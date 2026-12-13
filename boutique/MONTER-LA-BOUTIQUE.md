@@ -29,6 +29,22 @@ Tout ce qui est entre [crochets] est à remplacer (nom de marque, email, SIRET�
 
 Quand ChatGPT aura refait des photos, ouvre le produit concerné, supprime l'ancienne photo et glisse la nouvelle à la même place.
 
+## 3 bis. Catégorie et attributs (déjà réglé dans le fichier, à compléter)
+La **catégorie** est déjà remplie à l'import pour les 9 produits : **Vêtements et accessoires > Vêtements > Ensembles de vêtements**. Elle sert à Google Shopping, aux filtres de la boutique et aux réglages de taxes.
+
+Sous la catégorie, Shopify affiche des **attributs**. Ouvre chaque produit et remplis ceux-ci (environ 1 minute par produit) :
+
+| Attribut | À mettre |
+|---|---|
+| Couleur | la couleur du produit **+ Beige** (pour le gris : + Gris) |
+| Taille | S, M, L, XL, XXL |
+| Sexe cible | Homme |
+| Tranche d'âge | Adultes |
+| Tissu | Polyester |
+| Motif | Uni |
+
+Laisse tous les autres attributs vides.
+
 ## 4. Collections (Produits → Collections → Créer une collection)
 Choisis le type **Automatisée** et la condition « Balise du produit est égal à… ».
 
@@ -37,6 +53,8 @@ Choisis le type **Automatisée** et la condition « Balise du produit est égal 
 | Ensembles gilet | `gilet` |
 | Ensembles veste | `veste` |
 | Tous les ensembles | `ensemble` |
+
+**Filtres** : installe l'application gratuite **Search & Discovery** de Shopify. Dans **Filtres**, ajoute **Couleur**, **Taille** et **Prix**. Le filtre Couleur fonctionne grâce à l'attribut Couleur rempli à l'étape 3 bis.
 
 ## 5. Livraison (Paramètres → Expédition et livraison)
 1. Dans **Expédition générale**, garde uniquement la zone **France**.
