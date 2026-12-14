@@ -52,7 +52,7 @@ Fait ensuite, avec l'accord de l'utilisateur :
 - Collections matcha (Matcha, Coffrets & cadeaux) laissées en place : elles ne contiennent que des produits archivés et ne sont dans aucun menu.
 
 Catalogue rangé par famille (demande de l'utilisateur) :
-- 16 pièces seules créées avec `outils/make_pieces.py` et publiées : 6 gilets (marine, noir, kaki, gris, marron, bordeaux) à 55 €, 4 vestes (marine, noir, gris, marron) à 60 €, 6 pantalons slim à 45 €. Taille S à XXL.
+- 16 pièces seules créées avec `outils/make_pieces.py` et publiées : 6 gilets (marine, noir, kaki, gris, marron, bordeaux) à 55 €, 4 vestes (marine, noir, gris, marron) à 60 €, 6 pantalons slim à 55 € (45 € au départ, +10 € à la demande de l'utilisateur). Taille S à XXL.
 - Prix : même coefficient que l'ensemble (129 € pour 73,99 $ livraison comprise, dont 23 $ de port). Prix fournisseur sans port : pantalon 17,99 $, gilet 21,99 $, veste 23,99 $.
 - Les 9 ensembles sont passés en 3 pièces seulement (option « Ensemble » retirée), 129 €, 5 tailles.
 - Collections automatisées par type de produit : `ensembles-3-pieces` (Ensemble, 9), `gilets` (Gilet, 6), `vestes` (Veste, 4), `pantalons` (Pantalon, 6). Les anciennes adresses redirigent vers les nouvelles.
@@ -61,5 +61,14 @@ Catalogue rangé par famille (demande de l'utilisateur) :
 - FAQ, Livraison et CGV mises à jour (plus de « 2 pièces », pièces vendues à l'unité).
 - `produits-shopify.csv` décrit l'ancienne version (ensembles en 2 ou 3 pièces, sans pièces seules) : ne pas le réimporter, la boutique est à jour.
 - Accueil : photo, Nos catégories (4 tuiles), puis une rangée par famille, avantages, Réversible, Le chic sans effort, À propos. Bas de page : inscription, colonnes « Boutique » et « Informations », paiements.
+
+Nouvelle identité visuelle (demande de l'utilisateur : fond moins blanc, gilet kaki en avant, pas de mannequins en dehors des fiches) :
+- Charte : fond sable `#E2D8C6` (les photos sur fond blanc `#F0F0F0` ressortent), vert anglais `#1F3329` (bandeau, avantages, Réversible, bas de page, boutons), crème `#F5F0E6`, encre `#1C211D`. Titres en Cormorant, texte en Nunito Sans, boutons droits en capitales.
+- Visuels sans mannequins faits avec `outils/visuels.py` (pièces détourées) : `vander-hero-gilet-kaki.jpg` et `-telephone.jpg` (accueil), `vander-gilets-6-couleurs.jpg` (section « Six couleurs »), `vander-reversible-kaki.jpg`. Anciennes versions rangées dans `theme-images/anciens/`.
+- Accueil : gilet kaki (visuel) → gilet kaki à acheter (photos, tailles, panier) → avantages → catégories → ensembles → six couleurs → gilets → Réversible → vestes → pantalons → À propos.
+- Ensembles : la photo « à plat » (3 pièces pliées) passe en premier, le mannequin apparaît au survol. Pour les ensembles veste gris et marine (pas de photo à plat avec le haut), la veste seule passe en premier.
+- Collections : image « à plat » kaki pour les ensembles, gilet kaki seul pour les gilets.
+- Menu principal : Accueil ajouté en premier.
+- Fiches : « 100 % polyester » retiré à la demande de l'utilisateur, remplacé par une description du tissu (fini mat, toucher peau de pêche) sans composition. La composition exacte (étiquette du fournisseur) reste à ajouter : elle doit être affichée avant l'achat.
 
 À faire par l'utilisateur dans l'admin : nom de la boutique (Ma boutique → Vander), forfait, mot de passe de la boutique, paiements. Les mentions légales et les CGV ont encore [PRÉNOM NOM], [SIRET], [ADRESSE] et [NOM DU MÉDIATEUR] à remplir.

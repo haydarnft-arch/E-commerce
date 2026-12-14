@@ -18,7 +18,7 @@ PIECES = {
     # famille : (prix fournisseur $, prix de vente €, poids g)
     'gilet':    (21.99, '55.00', 450),
     'veste':    (23.99, '60.00', 600),
-    'pantalon': (17.99, '45.00', 450),
+    'pantalon': (17.99, '55.00', 450),  # +10 € demandé par le gérant
 }
 TAILLES = ['S', 'M', 'L', 'XL', 'XXL']
 COULEURS = {
@@ -80,8 +80,7 @@ for c in ['marine', 'noir', 'kaki', 'gris', 'marron', 'bordeaux']:
         f'<li>Réversible : portez-le côté {bas} ou côté clair</li>'
         '<li>Col montant, fermeture zippée métal argenté</li>'
         '<li>Sans manches, poches latérales, bas élastiqué</li>'
-        '<li>Tissu souple au toucher coton, qui ne se froisse pas</li>'
-        '<li>Composition : 100 % polyester</li></ul>'
+        '<li>Fini mat, toucher peau de pêche</li></ul>'
         '<p>Assorti au pantalon de la même couleur. Le look complet existe en ensemble 3 pièces.</p>',
         'Gilet', 'gid://shopify/TaxonomyCategory/aa-1-10-6', ['gilet', 'réversible', c],
         f'Gilet sans manches réversible {bas} pour homme, col montant zippé. Livraison offerte, paiement en plusieurs fois.',
@@ -102,8 +101,7 @@ for c in ['marine', 'noir', 'gris', 'marron']:
         f'<li>Réversible : portez-la côté {bas} ou côté clair</li>'
         '<li>Col montant, fermeture zippée métal argenté</li>'
         '<li>Coupe blouson, poignets et bas élastiqués</li>'
-        '<li>Tissu souple au toucher coton, qui ne se froisse pas</li>'
-        '<li>Composition : 100 % polyester</li></ul>'
+        '<li>Fini mat, toucher peau de pêche</li></ul>'
         '<p>Assortie au pantalon de la même couleur. Le look complet existe en ensemble 3 pièces.</p>',
         'Veste', 'gid://shopify/TaxonomyCategory/aa-1-10-2-2', ['veste', 'réversible', c],
         f'Veste réversible {fem} pour homme, coupe blouson, col montant zippé. Livraison offerte, paiement en plusieurs fois.',
@@ -123,8 +121,7 @@ for c in ['marine', 'noir', 'kaki', 'gris', 'marron', 'bordeaux']:
         '<li>Coupe slim, jambe droite</li>'
         '<li>Fermeture zip et bouton, passants de ceinture</li>'
         '<li>Poches latérales et poche arrière</li>'
-        '<li>Tissu souple au toucher coton, qui ne se froisse pas</li>'
-        '<li>Composition : 100 % polyester</li></ul>'
+        '<li>Fini mat, toucher peau de pêche</li></ul>'
         '<p>Assorti au gilet et à la veste de la même couleur.</p>',
         'Pantalon', 'gid://shopify/TaxonomyCategory/aa-1-12-3', ['pantalon', c],
         f'Pantalon slim {bas} pour homme, coupe ajustée jambe droite. Livraison offerte, paiement en plusieurs fois.',

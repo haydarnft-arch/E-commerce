@@ -34,7 +34,7 @@ def body(piece, color):
      f"<li>Col montant, fermeture zippée métal argenté</li>{extra}"
      f"<li>Pantalon assorti, coupe ajustée, poches latérales</li>"
      f"<li>Tissu souple au toucher coton, qui ne se froisse pas</li>"
-     f"<li>Composition : 100 % polyester</li></ul>"
+     f"</ul>"
      f"<h3>Taille</h3><p>Coupe ajustée : prenez votre taille habituelle. Entre deux tailles, prenez la taille au-dessus. "
      f"Un doute ? Écrivez-nous, on vous répond sous 24 h.</p>"
      f"<h3>Livraison offerte</h3><p>Chaque ensemble est préparé à la commande. Livraison en 10 à 15 jours ouvrés, avec numéro de suivi. "

@@ -172,9 +172,9 @@ hero = section('hero', {
     'image_1_mobile': IMG + 'vander-hero-gilet-kaki-telephone.jpg',
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'flex-start',
-    'vertical_alignment_flex_direction_column': 'center',
+    'vertical_alignment_flex_direction_column': 'flex-start',  # texte en haut : le gilet reste dégagé sur téléphone
     'gap': 16, 'section_width': 'page-width', 'section_height': 'full-screen',
-    'toggle_overlay': False, 'padding-block-start': 40, 'padding-block-end': 40,
+    'toggle_overlay': False, 'padding-block-start': 56, 'padding-block-end': 40,
 }, {
     'surtitre': surtitre('Pièce signature · Réversible'),
     'titre': text('<h1>Le gilet<br>réversible.</h1>', 'h1'),
