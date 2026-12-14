@@ -36,11 +36,12 @@ def paste(canvas, img, x, y, feather=100):
 def resize_h(a, H):
     im = Image.fromarray(a.astype(np.uint8)); w = round(im.width * H / im.height)
     return np.asarray(im.resize((w, H), Image.LANCZOS)).astype(np.float32)
-def lineup(rels, W, H, model_h, right_start, gap=-40, bottom=None):
+def lineup(rels, W, H, model_h, right_start, gap=-40, bottom=None, right_end=None):
     c = np.empty((H, W, 3), np.float32); c[:] = BG
     imgs = [resize_h(cut(r), model_h) for r in rels]
     total = sum(i.shape[1] for i in imgs) + gap*(len(imgs)-1)
     x = right_start if right_start is not None else (W - total)//2
+    if right_end is not None: x = right_end - total
     y = (H - model_h) if bottom is None else bottom - model_h
     for im in imgs:
         paste(c, im, x, y); x += im.shape[1] + gap
@@ -52,7 +53,8 @@ def save(a, name, q=88):
 G = 'ensemble-gilet-reversible/ensemble-gilet-reversible-'; V = 'ensemble-veste-reversible/ensemble-veste-reversible-'
 # 1. Accueil ordinateur : 3 mannequins à droite, place pour le texte à gauche
 # décale vers la droite : on recompose avec un départ fixe
-c = lineup([G+'kaki-1-face.jpg', V+'marine-1-face.jpg', G+'bordeaux-1-face.jpg'], 3840, 2160, 1960, 1500, gap=-340, bottom=2120)
+# mannequins dans la bande 19 %–84 % de la hauteur : têtes et pieds restent visibles même si l'écran rogne l'image
+c = lineup([G+'kaki-1-face.jpg', V+'marine-1-face.jpg', G+'bordeaux-1-face.jpg'], 3840, 2160, 1400, None, gap=-243, bottom=1815, right_end=3330)
 save(c, 'vander-accueil.jpg')
 # 2. Accueil mobile : un mannequin en bas, place pour le texte en haut
 m = np.empty((2560, 1440, 3), np.float32); m[:] = BG

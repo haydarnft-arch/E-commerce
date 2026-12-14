@@ -134,7 +134,7 @@ hero = section('hero', {
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'flex-start',
     'vertical_alignment_flex_direction_column': 'flex-start',
-    'gap': 20, 'section_width': 'full-width', 'section_height': 'full-screen',
+    'gap': 20, 'section_width': 'page-width', 'section_height': 'full-screen',
     'toggle_overlay': False, 'padding-block-start': 100, 'padding-block-end': 48,
 }, {
     'titre': text('<h1>Deux looks.<br>Une seule pièce.</h1>', 'h1'),
