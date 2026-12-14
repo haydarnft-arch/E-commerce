@@ -184,40 +184,29 @@ hero = section('hero', {
     'boutons': boutons,
 }, name='Le gilet kaki')
 
-# Le gilet kaki, prêt à acheter : photos, prix, tailles, panier
-cl_fpi = re.search(r'{%\s*schema\s*%}(.*?){%\s*endschema\s*%}',
-                   open(f'{SRC}/sections/featured-product-information.liquid').read(), re.S).group(1)
-fpi = json.loads(cl_fpi)['presets'][0]
-fpi = json.loads(json.dumps(fpi))
-fpi['blocks']['media-gallery']['settings'].update({'media_radius': 0, 'aspect_ratio': '1/1.25',
-                                                   'media_fit': 'cover', 'thumbnail_position': 'left'})
-det = fpi['blocks']['product-details']
-det['settings'].update({'gap': 24, 'details_position': 'center'})
-hb = det['blocks']['header']
-hb['blocks'] = {
-    'surtitre': surtitre('Notre pièce signature'),
-    'title': {'type': 'product-title', 'name': 't:names.title',
-              'settings': {'type_preset': 'h2', 'width': '100%'}},
-    'price': {'type': 'price', 'name': 't:names.product_price',
-              'settings': {'show_installments': True, 'show_tax_info': False, 'type_preset': 'h4'}},
-}
-hb['block_order'] = ['surtitre', 'title', 'price']
-det['blocks'].pop('review_stars', None)
-det['blocks']['pitch'] = text(
-    '<p>Côté kaki pour la ville, côté crème pour les beaux jours : le zip descend, '
-    'vous le retournez, la tenue change. Tissu au fini mat, toucher peau de pêche.</p>', 'rte',
-    width='100%', max_width='narrow')
-det['blocks']['buy_buttons']['blocks']['add-to-cart']['settings'] = {'style_class': 'button'}
-det['blocks']['fiche'] = button('Voir la fiche complète', 'shopify://products/gilet-reversible-kaki',
-                                'button-secondary')
-det['blocks']['livraison'] = {'type': 'vander-livraison', 'settings': {}}
-det['blocks']['rassurance'] = {'type': 'vander-rassurance', 'settings': {}}
-det['block_order'] = ['header', 'pitch', 'variant_picker', 'buy_buttons', 'livraison', 'rassurance',
-                      'fiche']
-fpi['settings'].update({'product': 'gilet-reversible-kaki', 'equal_columns': True, 'gap': 48,
-                        'padding-block-start': 72, 'padding-block-end': 72})
-produit_phare = section('featured-product-information', fpi['settings'], fpi['blocks'],
-                        name='Le gilet kaki – achat')
+# Le gilet kaki mis en avant, porté : pas de tailles ni de panier sur l'accueil,
+# la fiche s'ouvre au clic.
+gilet_phare = section('media-with-content', {
+    'media_position': 'right', 'media_width': 'medium', 'media_height': '100svh',
+    'section_width': 'full-width', 'extend_media': True,
+}, {
+    'media': {'type': '_media-without-appearance', 'static': True,
+              'settings': {'media_type': 'image', 'image': IMG + 'vander-gilet-kaki-porte.jpg',
+                           'image_position': 'cover'}},
+    'content': {'type': '_content-without-appearance', 'static': True, 'settings': {
+        'horizontal_alignment_flex_direction_column': 'flex-start',
+        'vertical_alignment_flex_direction_column': 'center', 'gap': 20}, 'blocks': {
+        'caption': surtitre('Notre pièce signature · Gilet sans manches'),
+        'heading': text('<h2>Kaki dehors,<br>crème dedans.</h2>', 'h2'),
+        'texte': text('<p>Le gilet réversible : le zip descend, vous le retournez, la tenue change. '
+                      'Tissu au fini mat, toucher peau de pêche.</p>', 'rte', max_width='narrow'),
+        'boutons': group({
+            'principal': button('Découvrir le gilet', 'shopify://products/gilet-reversible-kaki'),
+            'secondaire': button('Voir les 6 couleurs', 'shopify://collections/gilets', 'button-secondary'),
+        }, content_direction='row', vertical_on_mobile=False, horizontal_alignment='flex-start',
+           vertical_alignment='center', gap=12, width='fit-content', width_mobile='fill'),
+    }},
+}, name='Le gilet kaki')
 
 def avantage(icon, titre, phrase):
     return group({
@@ -247,7 +236,8 @@ grid['blocks']['group_Lg9LkF']['blocks']['text_bc98Wh']['settings'].update(
 card = grid['blocks']['static-collection-card']
 card['settings'].update({'placement': 'below_image', 'vertical_alignment': 'flex-start'})
 card['blocks']['collection-card-image']['settings']['image_ratio'] = 'portrait'
-card['blocks']['collection-title']['settings'].update({'background': False, 'type_preset': 'h5',
+# Nom de la catégorie en grand sous la photo : on sait tout de suite où on clique
+card['blocks']['collection-title']['settings'].update({'background': False, 'type_preset': 'h3',
                                                        'padding-inline-start': 0})
 gs = grid['settings']
 gs.update({'collection_list': ['ensembles-3-pieces', 'gilets', 'vestes', 'pantalons'], 'columns': 4,
@@ -329,7 +319,7 @@ apropos = section('section', {
 
 idx['sections'] = {
     'hero': hero,
-    'produit_phare': produit_phare,
+    'gilet_phare': gilet_phare,
     'look_kaki': look_kaki,
     'avantages': avantages,
     'categories': categories,

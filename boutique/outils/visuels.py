@@ -105,14 +105,14 @@ def enregistre(a, nom, q=88):
     print(nom, Image.open(f'{OUT}/{nom}').size)
 
 
-def mannequin_kaki():
-    """Le mannequin en ensemble 3 pièces kaki, entier, sur un carré au fond du studio.
+def mannequin(source, nom):
+    """Un mannequin entier, sur un carré au fond du studio.
 
     Carré 3000 x 3000 : la section de l'accueil recadre selon l'écran (ordinateur ou
     téléphone) sans jamais couper la tête ni les pieds. Le léger vignettage du studio est
     aplani, puis le fond est prolongé en couleur unie : aucun raccord visible.
     """
-    photo = Image.open(f'{P}/{G}kaki-1-face.jpg').convert('RGB')
+    photo = Image.open(f'{P}/{source}').convert('RGB')
     C, h, haut = 3000, 2400, 300
     w = round(photo.width * h / photo.height)
     a = np.asarray(photo.resize((w, h), Image.LANCZOS)).astype(float)
@@ -134,8 +134,15 @@ def mannequin_kaki():
     ImageDraw.Draw(masque).rectangle((80, 80, w - 80, h - 80), fill=255)
     masque = masque.filter(ImageFilter.GaussianBlur(50))
     toile.paste(Image.fromarray(a.astype(np.uint8)), ((C - w) // 2, haut), masque)
-    toile.save(f'{OUT}/vander-ensemble-kaki-porte.jpg', quality=88, optimize=True, progressive=True)
-    print('vander-ensemble-kaki-porte.jpg', toile.size)
+    toile.save(f'{OUT}/{nom}', quality=88, optimize=True, progressive=True)
+    print(nom, toile.size)
+
+
+def mannequin_kaki():
+    """Les deux visuels portés de l'accueil : le gilet ouvert (côté crème visible)
+    et l'ensemble 3 pièces kaki de face."""
+    mannequin(G + 'kaki-2-ouvert.jpg', 'vander-gilet-kaki-porte.jpg')
+    mannequin(G + 'kaki-1-face.jpg', 'vander-ensemble-kaki-porte.jpg')
 
 
 if __name__ == '__main__':
