@@ -138,17 +138,18 @@ def mannequin(source, nom):
     print(nom, toile.size)
 
 
-def mannequin_kaki():
-    """Les deux visuels portés de l'accueil : le gilet ouvert (côté crème visible)
-    et l'ensemble 3 pièces kaki de face."""
-    mannequin(G + 'kaki-2-ouvert.jpg', 'vander-gilet-kaki-porte.jpg')
+def mannequins():
+    """Les deux visuels portés de l'accueil, de couleurs différentes (le kaki est déjà
+    dans la grande photo du haut) : le gilet marine porté de face et l'ensemble 3 pièces
+    kaki de face. L'ancien gilet kaki porté est rangé dans theme-images/anciens/."""
+    mannequin(G + 'marine-1-face.jpg', 'vander-gilet-marine-porte.jpg')
     mannequin(G + 'kaki-1-face.jpg', 'vander-ensemble-kaki-porte.jpg')
 
 
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
     if len(sys.argv) > 2 and sys.argv[2] == 'mannequin':
-        mannequin_kaki()
+        mannequins()
         sys.exit()
     kaki = detoure(G + 'kaki-6-gilet-seul.jpg')
     kaki_clair = detoure(G + 'kaki-3-cote-clair.jpg')
@@ -195,5 +196,5 @@ if __name__ == '__main__':
     colle(r, b, x + a[0].shape[1] + gap, 230, ombre_force=0.4)
     enregistre(r, 'vander-reversible-kaki.jpg')
 
-    # 5. Le mannequin en ensemble kaki (accueil, section « L'ensemble kaki »).
-    mannequin_kaki()
+    # 5. Les mannequins de l'accueil : gilet marine porté, ensemble kaki.
+    mannequins()
