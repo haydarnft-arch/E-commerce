@@ -91,5 +91,5 @@ Livraison offerte dès 60 € (demande de l'utilisateur, 14/12) :
 Ensemble gris : photos cohérentes (demande de l'utilisateur, 14/12). Les anciennes photos portées montraient un pull et une doublure gris clair, alors que le gilet gris a l'intérieur crème :
 - Mannequin : les 3 photos envoyées par l'utilisateur (672 × 1454, basse qualité) remplacent `ensemble-gilet-reversible-gris-1-face` (appuyé sur le cube), `-2-ouvert` (gilet ouvert, intérieur crème) et `-4-dos`. Agrandies ×4 avec un réseau de super-résolution (EDSR, OpenCV `dnn_superres`), fond du studio aplani (raccord de fond supprimé sur la photo ouverte), recadrées en 2048 × 3072 comme les autres. Script : `outils/photos_gris.py`.
 - Photo à plat (`-5-a-plat`) : t-shirt et doublure du col repassés en crème (couleur relevée sur la face claire du gilet gris), ombres et fond intacts.
-- Anciennes versions rangées dans `photos/anciens/`.
+- Anciennes versions rangées dans `photos/anciens/`, originaux de l'utilisateur dans `photos/sources/`. Sur chaque ligne, tout ce qui est entre les bords du mannequin est gardé (le pull crème est presque de la couleur du fond).
 - Shopify : images remplacées sur place (`fileUpdate` + `originalSource`, même position, même lien) dans l'ensemble gilet gris, le gilet gris et le pantalon slim gris ; image de la catégorie Ensembles mise à la nouvelle photo de face.
