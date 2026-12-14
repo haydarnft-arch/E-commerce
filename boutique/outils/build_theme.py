@@ -429,6 +429,11 @@ complete('blocks/_product-card-gallery.liquid',
          "            {{ 'content.product_badge_sale' | t }}\n          {%- endif -%}",
          "            {{ 'content.product_badge_sale' | t }}\n          {%- else -%}\n"
          "            Coup de cœur\n          {%- endif -%}")
+# Cartes produit : stock bas (5 ou moins) sur la photo, « Plus que 2 en XL »
+complete('blocks/_product-card-gallery.liquid',
+         "    {% if product.available and settings.quick_add or settings.mobile_quick_add %}",
+         "    {% render 'vander-stock-carte', product: product %}\n"
+         "    {% if product.available and settings.quick_add or settings.mobile_quick_add %}")
 
 # Textes du stock : « Plus que 3 en stock »
 loc = json.load(open(f'{DST}/locales/fr.json', encoding='utf-8'))

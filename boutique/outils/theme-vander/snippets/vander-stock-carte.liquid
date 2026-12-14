@@ -1,0 +1,32 @@
+{%- doc -%}
+  Stock bas sur les cartes produit (accueil, catégories) : seulement les tailles dont le
+  stock est suivi dans Shopify et où il en reste 5 ou moins.
+  Une taille : « Plus que 2 en XL ». Plusieurs : « Dernières pièces : S, M, L ».
+
+  @param {object} product
+{%- enddoc -%}
+{%- liquid
+  assign seuil = 5
+  assign nb = 0
+  assign tailles = ''
+  for v in product.variants
+    if v.inventory_management == 'shopify' and v.inventory_quantity > 0 and v.inventory_quantity <= seuil
+      assign nb = nb | plus: 1
+      assign qte = v.inventory_quantity
+      assign taille = v.title
+      if tailles != ''
+        assign tailles = tailles | append: ', '
+      endif
+      assign tailles = tailles | append: v.title
+    endif
+  endfor
+-%}
+{%- if nb > 0 -%}
+  <p class="vander-stock-carte">
+    {%- if nb == 1 -%}
+      Plus que {{ qte }} en {{ taille }}
+    {%- else -%}
+      Dernières pièces : {{ tailles }}
+    {%- endif -%}
+  </p>
+{%- endif -%}

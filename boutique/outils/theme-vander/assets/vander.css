@@ -81,3 +81,11 @@
 .vander-seuil__barre span { display: block; height: 100%; border-radius: inherit; background: #1F3329; transition: width 0.4s ease; }
 .vander-seuil--atteint .vander-seuil__texte { color: #1F3329; }
 .vander-look__bonus { margin: 2px 0 0; font-size: 0.75rem; font-weight: 600; color: #1F3329; }
+
+/* Stock bas sur les cartes produit (accueil, catégories) : « Plus que 2 en XL » */
+.card-gallery > .vander-stock-carte {
+  position: absolute; inset-inline-start: 8px; bottom: 8px; z-index: var(--layer-flat);
+  margin: 0; padding: 5px 8px; background: var(--vander-creme); color: var(--vander-rouge);
+  font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.02em;
+}
+[product-grid-view='zoom-out'] .card-gallery > .vander-stock-carte { display: none; }
