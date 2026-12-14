@@ -1,0 +1,53 @@
+{%- doc -%}
+  « Complète ton look » dans le panier : pour chaque pièce du panier, propose la pièce
+  assortie de la même couleur (champ produit « Complète ton look »,
+  métachamp custom.complete_le_look). Une pièce déjà dans le panier n'est pas reproposée.
+
+  @param {string} [context] - 'drawer' dans le panier latéral.
+{%- enddoc -%}
+{%- liquid
+  assign dans_panier = cart.items | map: 'product_id' | join: ','
+  assign dans_panier = ',' | append: dans_panier | append: ','
+  assign deja = ','
+  assign nb = 0
+-%}
+{%- capture cartes -%}
+  {%- for item in cart.items -%}
+    {%- assign assorti = item.product.metafields.custom.complete_le_look.value -%}
+    {%- if assorti == blank or assorti.available == false or nb >= 2 -%}
+      {%- continue -%}
+    {%- endif -%}
+    {%- assign cle = assorti.id | append: ',' | prepend: ',' -%}
+    {%- if dans_panier contains cle or deja contains cle -%}
+      {%- continue -%}
+    {%- endif -%}
+    {%- assign deja = deja | append: assorti.id | append: ',' -%}
+    {%- assign nb = nb | plus: 1 -%}
+    {%- assign taille = item.variant.title -%}
+    <vander-look class="vander-look__carte">
+      <a class="vander-look__image" href="{{ assorti.url }}">
+        {{ assorti.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: assorti.title, widths: '120, 240' }}
+      </a>
+      <div class="vander-look__infos">
+        <p class="vander-look__pour">Assorti à : {{ item.product.title }}</p>
+        <a class="vander-look__nom" href="{{ assorti.url }}">{{ assorti.title }}</a>
+        <p class="vander-look__prix">{{ assorti.price | money }}</p>
+        <div class="vander-look__actions">
+          <label class="visually-hidden" for="VanderLook-{{ context }}-{{ assorti.id }}">Taille</label>
+          <select id="VanderLook-{{ context }}-{{ assorti.id }}" class="vander-look__taille">
+            {%- for v in assorti.variants -%}
+              <option value="{{ v.id }}"{% unless v.available %} disabled{% endunless %}{% if v.title == taille and v.available %} selected{% endif %}>{{ v.title }}</option>
+            {%- endfor -%}
+          </select>
+          <button type="button" class="button vander-look__ajouter">Ajouter</button>
+        </div>
+      </div>
+    </vander-look>
+  {%- endfor -%}
+{%- endcapture -%}
+{%- if nb > 0 -%}
+  <div class="vander-look{% if context == 'drawer' %} vander-look--tiroir{% endif %}">
+    <p class="vander-look__titre">Complète ton look</p>
+    {{ cartes }}
+  </div>
+{%- endif -%}

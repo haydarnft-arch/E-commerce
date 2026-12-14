@@ -1,6 +1,7 @@
-"""Visuels Vander sans mannequins : pièces détourées sur les couleurs de la marque.
+"""Visuels Vander : pièces détourées sur les couleurs de la marque, et le mannequin kaki.
 
-python3 visuels.py <dossier_sortie>
+python3 visuels.py <dossier_sortie>            tous les visuels
+python3 visuels.py <dossier_sortie> mannequin  seulement le mannequin kaki
 """
 import os, sys
 import numpy as np
@@ -104,8 +105,34 @@ def enregistre(a, nom, q=88):
     print(nom, Image.open(f'{OUT}/{nom}').size)
 
 
+def mannequin_kaki():
+    """Le mannequin en ensemble 3 pièces kaki, entier, sur un carré au fond du studio.
+
+    Carré 3000 x 3000 : la section de l'accueil recadre selon l'écran (ordinateur ou
+    téléphone) sans jamais couper la tête ni les pieds.
+    """
+    photo = Image.open(f'{P}/{G}kaki-1-face.jpg').convert('RGB')
+    a = np.asarray(photo).astype(float)
+    bord = np.concatenate([a[:40].reshape(-1, 3), a[-40:].reshape(-1, 3),
+                           a[:, :40].reshape(-1, 3), a[:, -40:].reshape(-1, 3)]).mean(0)
+    C, h = 3000, 2400
+    w = round(photo.width * h / photo.height)
+    photo = photo.resize((w, h), Image.LANCZOS)
+    # bords de la photo fondus dans la couleur du studio : aucune ligne visible
+    masque = Image.new('L', (w, h), 0)
+    ImageDraw.Draw(masque).rectangle((90, 90, w - 90, h - 90), fill=255)
+    masque = masque.filter(ImageFilter.GaussianBlur(60))
+    toile = Image.new('RGB', (C, C), tuple(int(round(x)) for x in bord))
+    toile.paste(photo, ((C - w) // 2, 300), masque)
+    toile.save(f'{OUT}/vander-ensemble-kaki-mannequin.jpg', quality=88, optimize=True, progressive=True)
+    print('vander-ensemble-kaki-mannequin.jpg', toile.size)
+
+
 if __name__ == '__main__':
     os.makedirs(OUT, exist_ok=True)
+    if len(sys.argv) > 2 and sys.argv[2] == 'mannequin':
+        mannequin_kaki()
+        sys.exit()
     kaki = detoure(G + 'kaki-6-gilet-seul.jpg')
     kaki_clair = detoure(G + 'kaki-3-cote-clair.jpg')
 
@@ -150,3 +177,6 @@ if __name__ == '__main__':
     colle(r, a, x, 230, ombre_force=0.4)
     colle(r, b, x + a[0].shape[1] + gap, 230, ombre_force=0.4)
     enregistre(r, 'vander-reversible-kaki.jpg')
+
+    # 5. Le mannequin en ensemble kaki (accueil, section « L'ensemble kaki »).
+    mannequin_kaki()

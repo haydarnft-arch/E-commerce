@@ -1,0 +1,21 @@
+{%- if closest.product.tags contains 'coup-de-coeur' -%}
+  <span class="vander-badge" {{ block.shopify_attributes }}>Coup de cœur</span>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Badge Coup de cœur",
+  "tag": null,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "S’affiche sur les produits qui ont l’étiquette « coup-de-coeur »."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Badge Coup de cœur"
+    }
+  ]
+}
+{% endschema %}

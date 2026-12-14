@@ -108,16 +108,17 @@ cur.update({
     'palette_selected_variant_border': VERT,
     'drawer_background_color': CREME, 'popover_background_color': CREME,
     'quick_add_background': CREME,
-    'badge_sale_background_color': VERT, 'badge_sale_text_color': CREME,
+    'badge_sale_background_color': '#A3302A', 'badge_sale_text_color': CREME,
 })
 data['presets'] = {'Default': dict(cur)}
 dump(f'{DST}/config/settings_data.json', data)
 
 # 3. En-tête : bandeau vert qui défile + logo centré sur fond sable
 announce = {}
-for i, t in enumerate(['Livraison offerte en France',
+for i, t in enumerate(['Noël chez Vander : livraison offerte en France',
+                       'Retours sous 14 jours',
                        'Réversible : deux looks, une seule pièce',
-                       'Paiement en plusieurs fois avec PayPal'], 1):
+                       'Paiement sécurisé, en plusieurs fois avec PayPal'], 1):
     announce[f'announcement_{i}'] = {'type': '_announcement', 'settings': {
         'text': t, 'link': '', 'font': 'var(--font-subheading--family)', 'font_size': '0.75rem',
         'weight': '', 'letter_spacing': 'normal', 'case': 'uppercase'}}
@@ -209,7 +210,10 @@ det['blocks']['pitch'] = text(
 det['blocks']['buy_buttons']['blocks']['add-to-cart']['settings'] = {'style_class': 'button'}
 det['blocks']['fiche'] = button('Voir la fiche complète', 'shopify://products/gilet-reversible-kaki',
                                 'button-secondary')
-det['block_order'] = ['header', 'pitch', 'variant_picker', 'buy_buttons', 'fiche']
+det['blocks']['livraison'] = {'type': 'vander-livraison', 'settings': {}}
+det['blocks']['rassurance'] = {'type': 'vander-rassurance', 'settings': {}}
+det['block_order'] = ['header', 'pitch', 'variant_picker', 'buy_buttons', 'livraison', 'rassurance',
+                      'fiche']
 fpi['settings'].update({'product': 'gilet-reversible-kaki', 'equal_columns': True, 'gap': 48,
                         'padding-block-start': 72, 'padding-block-end': 72})
 produit_phare = section('featured-product-information', fpi['settings'], fpi['blocks'],
@@ -288,6 +292,26 @@ reversible = section('media-with-content', {
     }},
 }, name='Réversible')
 
+look_kaki = section('media-with-content', {
+    'media_position': 'left', 'media_width': 'medium', 'media_height': '100svh',
+    'section_width': 'full-width', 'extend_media': True, 'background_color': CREME,
+}, {
+    'media': {'type': '_media-without-appearance', 'static': True,
+              'settings': {'media_type': 'image', 'image': IMG + 'vander-ensemble-kaki-mannequin.jpg',
+                           'image_position': 'cover'}},
+    'content': {'type': '_content-without-appearance', 'static': True, 'settings': {
+        'horizontal_alignment_flex_direction_column': 'flex-start',
+        'vertical_alignment_flex_direction_column': 'center', 'gap': 20}, 'blocks': {
+        'caption': surtitre('Coup de cœur · Ensemble 3 pièces'),
+        'heading': text('<h2>Le kaki,<br>de la tête aux pieds.</h2>', 'h2'),
+        'texte': text('<p>Gilet réversible, pantalon slim et haut manches longues, taillés pour aller '
+                      'ensemble. Le look complet, prêt à porter, en un seul clic.</p>',
+                      'rte', max_width='narrow'),
+        'bouton': button('Découvrir l’ensemble kaki', 'shopify://products/ensemble-gilet-reversible-kaki'),
+        'livraison': {'type': 'vander-livraison', 'settings': {}},
+    }},
+}, name='L’ensemble kaki')
+
 apropos = section('section', {
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'center',
@@ -306,6 +330,7 @@ apropos = section('section', {
 idx['sections'] = {
     'hero': hero,
     'produit_phare': produit_phare,
+    'look_kaki': look_kaki,
     'avantages': avantages,
     'categories': categories,
     'ensembles': rangee('ensembles-3-pieces', 'Ensembles 3 pièces', 'grid', 8, 4),
@@ -365,3 +390,68 @@ for f, reps in {
         assert a in t, (f, a)
         t = t.replace(a, b)
     open(p, 'w', encoding='utf-8').write(t)
+
+# 8. Ajouts Vander pour convertir : date de livraison, rassurance, « Complète ton look »,
+#    badge « Coup de cœur », stock bas en rouge. Les fichiers propres à Vander sont dans
+#    outils/theme-vander/, les fichiers Horizon sont seulement complétés.
+AJOUTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme-vander')
+for dossier, _, fichiers in os.walk(AJOUTS):
+    for f in fichiers:
+        src = os.path.join(dossier, f)
+        dst = os.path.join(DST, os.path.relpath(src, AJOUTS))
+        os.makedirs(os.path.dirname(dst), exist_ok=True)
+        shutil.copy(src, dst)
+
+def complete(fichier, avant, apres):
+    p = f'{DST}/{fichier}'
+    s = open(p, encoding='utf-8').read()
+    assert s.count(avant) == 1, (fichier, avant)
+    open(p, 'w', encoding='utf-8').write(s.replace(avant, apres))
+
+complete('layout/theme.liquid', "{%- render 'scripts' -%}",
+         "{%- render 'scripts' -%}\n    {{ 'vander.css' | asset_url | stylesheet_tag }}\n"
+         "    <script src=\"{{ 'vander.js' | asset_url }}\" type=\"module\"></script>")
+complete('snippets/cart-summary.liquid', '<div class="cart__ctas">',
+         "{% render 'vander-livraison', contexte: 'panier' %}\n<div class=\"cart__ctas\">")
+complete('snippets/cart-summary.liquid', '  {% endif %}\n</div>\n\n{% stylesheet %}',
+         "  {% endif %}\n</div>\n\n{% render 'vander-rassurance' %}\n\n{% stylesheet %}")
+complete('snippets/cart-products.liquid', '    </form>\n  {%- endif -%}\n</div>',
+         "    </form>\n    {% render 'vander-complete-look', context: context %}\n  {%- endif -%}\n</div>")
+complete('blocks/_product-card-gallery.liquid',
+         "{%- if product.available == false or product.compare_at_price > product.price -%}",
+         "{%- liquid\n      assign coup_de_coeur = false\n      if product.tags contains 'coup-de-coeur'\n"
+         "        assign coup_de_coeur = true\n      endif\n    -%}\n"
+         "    {%- if product.available == false or product.compare_at_price > product.price or coup_de_coeur -%}")
+complete('blocks/_product-card-gallery.liquid',
+         "{% elsif product.compare_at_price > product.price %} color-custom-badge-sale{% endif %}",
+         "{% elsif product.compare_at_price > product.price %} color-custom-badge-sale"
+         "{% else %} vander-badge-carte{% endif %}")
+complete('blocks/_product-card-gallery.liquid',
+         "            {{ 'content.product_badge_sale' | t }}\n          {%- endif -%}",
+         "            {{ 'content.product_badge_sale' | t }}\n          {%- else -%}\n"
+         "            Coup de cœur\n          {%- endif -%}")
+
+# Textes du stock : « Plus que 3 en stock »
+loc = json.load(open(f'{DST}/locales/fr.json', encoding='utf-8'))
+loc['content']['inventory_low_stock'] = 'Bientôt épuisé'
+loc['content']['inventory_low_stock_show_count'] = {k: 'Plus que {{ count }} en stock'
+                                                    for k in ('one', 'other', 'many')}
+json.dump(loc, open(f'{DST}/locales/fr.json', 'w', encoding='utf-8'), indent=2, ensure_ascii=False)
+
+# Page produit : badge, stock, date de livraison et rassurance sous le bouton d'achat
+pr = load(f'{DST}/templates/product.json')
+det = pr['sections']['main']['blocks']['product-details']
+entete = det['blocks']['group_icgrde']
+entete['blocks']['badge'] = {'type': 'vander-badge', 'settings': {}}
+entete['block_order'].insert(0, 'badge')
+det['blocks']['stock'] = {'type': 'product-inventory',
+                          'settings': {'inventory_threshold': 5, 'show_inventory_quantity': True}}
+det['blocks']['livraison'] = {'type': 'vander-livraison', 'settings': {}}
+det['blocks']['rassurance'] = {'type': 'vander-rassurance', 'settings': {}}
+ordre = det['block_order']
+ordre.insert(ordre.index('variant_picker_R3rGDr') + 1, 'stock')
+i = ordre.index('buy_buttons_eYQEYi') + 1
+ordre[i:i] = ['livraison', 'rassurance']
+dump(f'{DST}/templates/product.json', pr)
+print('ajouts vander ok')
+

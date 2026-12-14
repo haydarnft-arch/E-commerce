@@ -1,0 +1,41 @@
+<div class="vander-bloc spacing-style" style="{% render 'spacing-style', settings: block.settings %}" {{ block.shopify_attributes }}>
+  {% render 'vander-rassurance' %}
+</div>
+
+{% schema %}
+{
+  "name": "Rassurance",
+  "tag": null,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Livraison offerte, retours sous 14 jours, paiement sécurisé, et les logos des paiements activés."
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "Marge haute",
+      "min": 0,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "Marge basse",
+      "min": 0,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Rassurance"
+    }
+  ]
+}
+{% endschema %}

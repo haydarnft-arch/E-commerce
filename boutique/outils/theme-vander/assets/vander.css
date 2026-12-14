@@ -1,0 +1,74 @@
+/* Vander : date de livraison, rassurance, Complète ton look, badges, stock bas */
+:root {
+  --vander-vert: #1F3329;
+  --vander-creme: #F5F0E6;
+  --vander-lin: #C8B99F;
+  --vander-rouge: #A3302A;
+}
+
+.vander-icone { flex: 0 0 auto; width: 20px; height: 20px; }
+
+/* Date de livraison */
+.vander-livraison {
+  display: flex; align-items: flex-start; gap: 10px; margin: 0;
+  padding: 12px 14px; background: var(--vander-creme); border: 1px solid var(--vander-lin);
+  font-size: 0.875rem; line-height: 1.45; color: var(--vander-vert);
+}
+.vander-livraison strong { font-weight: 700; }
+.vander-livraison--panier { margin-block-end: 12px; font-size: 0.8125rem; padding: 10px 12px; }
+
+/* Rassurance */
+.vander-rassurance {
+  display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; margin: 0; padding: 0;
+  list-style: none;
+}
+.vander-rassurance li {
+  display: flex; flex-direction: column; align-items: center; text-align: center; gap: 6px;
+  padding: 10px 6px; border: 1px solid var(--vander-lin); font-size: 0.75rem; line-height: 1.35;
+}
+.vander-rassurance strong { display: block; font-weight: 700; }
+.cart__ctas + .vander-rassurance { margin-block-start: 14px; }
+.vander-paiements {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; margin-block-start: 12px;
+}
+.vander-paiements__logo { width: 38px; height: 24px; }
+
+/* Complète ton look */
+.vander-look {
+  margin-block: 20px 8px; padding: 16px; background: var(--vander-creme);
+  border: 1px solid var(--vander-lin); display: grid; gap: 14px;
+}
+.vander-look__titre {
+  margin: 0; font-family: var(--font-heading--family); font-size: 1.375rem; line-height: 1.2;
+}
+.vander-look__carte { display: grid; grid-template-columns: 84px 1fr; gap: 14px; align-items: center; }
+.vander-look__image img { display: block; width: 84px; height: 112px; object-fit: cover; background: #fff; }
+.vander-look__infos { display: grid; gap: 4px; min-width: 0; }
+.vander-look__pour {
+  margin: 0; font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.06em;
+  color: rgb(28 33 29 / 0.65);
+}
+.vander-look__nom { font-size: 0.9375rem; font-weight: 600; text-decoration: none; color: inherit; }
+.vander-look__prix { margin: 0; font-size: 0.875rem; }
+.vander-look__actions { display: flex; gap: 8px; margin-block-start: 4px; }
+.vander-look__taille {
+  min-width: 72px; padding: 8px 10px; border: 1px solid var(--vander-lin); background: #fff;
+  font: inherit; font-size: 0.8125rem; border-radius: 0;
+}
+.vander-look__ajouter { padding: 8px 16px; min-height: 0; font-size: 0.75rem; }
+.vander-look--tiroir { margin-inline: 0; }
+
+/* Badges */
+.vander-badge {
+  display: inline-block; padding: 5px 10px; background: var(--vander-vert); color: var(--vander-creme);
+  font-size: 0.6875rem; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1;
+}
+.product-badges__badge.vander-badge-carte { background: var(--vander-vert); color: var(--vander-creme); }
+
+/* Stock bas en rouge (s'affiche seulement si le stock est suivi et sous le seuil) */
+.product-inventory:has(.product-inventory__icon-low) .product-inventory__status,
+.product-inventory__icon-low { color: var(--vander-rouge); font-weight: 700; }
+
+@media screen and (max-width: 749px) {
+  .vander-rassurance li { font-size: 0.6875rem; padding: 8px 4px; }
+}

@@ -1,0 +1,31 @@
+{%- doc -%}
+  Rassurance avant l'achat : livraison offerte, retours 14 jours, paiement sécurisé,
+  puis les logos des moyens de paiement réellement activés sur la boutique.
+{%- enddoc -%}
+<ul class="vander-rassurance list-unstyled" role="list">
+  <li>
+    <svg class="vander-icone" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20" fill="currentColor">
+      {%- render 'icon', icon: 'truck' -%}
+    </svg>
+    <span><strong>Livraison offerte</strong> en France</span>
+  </li>
+  <li>
+    <svg class="vander-icone" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20" fill="currentColor">
+      {%- render 'icon', icon: 'return' -%}
+    </svg>
+    <span><strong>Retours</strong> sous 14 jours</span>
+  </li>
+  <li>
+    <svg class="vander-icone" aria-hidden="true" focusable="false" viewBox="0 0 20 20" width="20" height="20" fill="currentColor">
+      {%- render 'icon', icon: 'lock' -%}
+    </svg>
+    <span><strong>Paiement sécurisé</strong> et rapide</span>
+  </li>
+</ul>
+{%- if shop.enabled_payment_types.size > 0 -%}
+  <div class="vander-paiements" aria-label="Moyens de paiement acceptés">
+    {%- for type in shop.enabled_payment_types -%}
+      {{ type | payment_type_svg_tag: class: 'vander-paiements__logo' }}
+    {%- endfor -%}
+  </div>
+{%- endif -%}

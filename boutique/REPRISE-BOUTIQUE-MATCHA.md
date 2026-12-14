@@ -71,4 +71,14 @@ Nouvelle identité visuelle (demande de l'utilisateur : fond moins blanc, gilet 
 - Menu principal : Accueil ajouté en premier.
 - Fiches : « 100 % polyester » retiré à la demande de l'utilisateur, remplacé par une description du tissu (fini mat, toucher peau de pêche) sans composition. La composition exacte (étiquette du fournisseur) reste à ajouter : elle doit être affichée avant l'achat.
 
+Conversion (demande du 14/12 : panier, urgence, Noël). Fichiers Vander dans `outils/theme-vander/`, copiés et branchés par l'étape 8 de `build_theme.py` :
+- Date de livraison estimée (`vander-livraison`) : 10 à 15 jours ouvrés, hors week-ends et jours fériés, calculée au jour de la commande (Liquid côté serveur, puis `assets/vander.js` dans le navigateur). Sur la fiche produit, le bloc d'achat de l'accueil, la section ensemble kaki et le panier.
+- Rassurance (`vander-rassurance`) : livraison offerte, retours 14 jours, paiement sécurisé et rapide, logos des paiements activés. Sous le bouton d'achat et sous le bouton de commande du panier.
+- Apple Pay et Google Pay : les boutons express du panier sont activés dans le thème (`show_accelerated_checkout_buttons`). Ils s'affichent dès que Shopify Payments est activé, avec Apple Pay et Google Pay cochés (aujourd'hui `supportedDigitalWallets` est vide).
+- « Complète ton look » dans le panier (`vander-complete-look`) : métachamp produit `custom.complete_le_look` (référence produit). Gilets et vestes → pantalon de la même couleur, pantalons → gilet de la même couleur. 2 suggestions au plus, rien si la pièce est déjà dans le panier.
+- Badge « Coup de cœur » : étiquette `coup-de-coeur` sur Ensemble Gilet Kaki, Ensemble Gilet Gris anthracite, Veste Gris anthracite. Sur les cartes et en haut des fiches.
+- Stock bas : bloc stock sur la fiche, seuil 5, « Plus que X en stock » en rouge. Il ne s'affiche que si le stock est suivi dans Shopify (aujourd'hui non suivi : la fiche montre « En stock »).
+- Accueil : section « L'ensemble kaki » avec la photo du mannequin de face, juste après le bloc d'achat du gilet. Bandeau : « Noël chez Vander : livraison offerte en France », « Retours sous 14 jours ».
+- Pas de faux prix barrés ni de faux stocks : en France, un prix barré doit être le prix le plus bas pratiqué dans les 30 jours avant la baisse (article L112-1-1 du Code de la consommation), et un faux « plus que 4 » est une pratique commerciale trompeuse. Le badge « Promotion » est rouge : il apparaît tout seul quand un vrai prix barré (prix avant réduction) est saisi dans Shopify.
+
 À faire par l'utilisateur dans l'admin : nom de la boutique (Ma boutique → Vander), forfait, mot de passe de la boutique, paiements. Les mentions légales et les CGV ont encore [PRÉNOM NOM], [SIRET], [ADRESSE] et [NOM DU MÉDIATEUR] à remplir.
