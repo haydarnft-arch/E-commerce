@@ -110,13 +110,14 @@ if __name__ == '__main__':
     kaki_clair = detoure(G + 'kaki-3-cote-clair.jpg')
 
     # 1. Accueil ordinateur (3840 × 2160) : le gilet kaki en grand à droite, son côté clair derrière.
-    #    Texte à gauche (posé par le thème). Pièces entre 14 % et 90 % de la hauteur.
+    #    Texte à gauche (posé par le thème).
     c = fond(3840, 2160, SABLE, lumiere=(0.68, 0.45), force=0.12)
-    arriere = taille(kaki_clair, 1380)
-    avant = taille(kaki, 1640)
-    colle(c, arriere, 2010, 330, ombre_force=0.30)
-    colle(c, avant, 2430, 300, ombre_force=0.42)
-    enregistre(c, 'vander-hero-kaki.jpg')
+    # pièces entre 20 % et 80 % de la hauteur : rien n'est coupé, quel que soit l'écran
+    arriere = taille(kaki_clair, 1120)
+    avant = taille(kaki, 1300)
+    colle(c, arriere, 2020, 470, ombre_force=0.30)
+    colle(c, avant, 2390, 430, ombre_force=0.42)
+    enregistre(c, 'vander-hero-gilet-kaki.jpg')
 
     # 2. Accueil téléphone (1440 × 2560) : texte en haut, gilet en bas.
     m = fond(1440, 2560, SABLE, lumiere=(0.55, 0.70), force=0.12)
