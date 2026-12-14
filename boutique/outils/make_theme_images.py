@@ -58,7 +58,8 @@ c = lineup([G+'kaki-1-face.jpg', V+'marine-1-face.jpg', G+'bordeaux-1-face.jpg']
 save(c, 'vander-accueil.jpg')
 # 2. Accueil mobile : un mannequin en bas, place pour le texte en haut
 m = np.empty((2560, 1440, 3), np.float32); m[:] = BG
-im = resize_h(cut(V+'marine-1-face.jpg'), 1900); paste(m, im, (1440-im.shape[1])//2, 2560-1900-30)
+# mannequin dans la moitié basse (45 %–92 %) : le titre tient au-dessus de la tête
+im = resize_h(cut(V+'marine-1-face.jpg'), 1200); paste(m, im, (1440-im.shape[1])//2, 2355-1200)
 save(m, 'vander-accueil-mobile.jpg')
 # 3. Réversible : veste seule + côté clair, côte à côte
 r = np.empty((2100, 2800, 3), np.float32); r[:] = BG

@@ -135,7 +135,7 @@ hero = section('hero', {
     'horizontal_alignment_flex_direction_column': 'flex-start',
     'vertical_alignment_flex_direction_column': 'flex-start',
     'gap': 20, 'section_width': 'page-width', 'section_height': 'full-screen',
-    'toggle_overlay': False, 'padding-block-start': 100, 'padding-block-end': 48,
+    'toggle_overlay': False, 'padding-block-start': 64, 'padding-block-end': 48,
 }, {
     'titre': text('<h1>Deux looks.<br>Une seule pièce.</h1>', 'h1'),
     'sous_titre': text('<p>Ensembles réversibles pour homme · Livraison offerte</p>', 'paragraph'),
