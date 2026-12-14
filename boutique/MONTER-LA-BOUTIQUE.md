@@ -59,9 +59,10 @@ Choisis le type **Automatisée** et la condition « Balise du produit est égal 
 ## 5. Livraison (Paramètres → Expédition et livraison)
 1. Dans **Expédition générale**, garde uniquement la zone **France**.
 2. **Ajouter un tarif** :
-   - Nom : **Livraison offerte – 10 à 15 jours ouvrés** ;
-   - Prix : **0 €**.
+   - Nom : **Livraison suivie – 10 à 15 jours ouvrés** ;
+   - Prix : **4,90 €**, avec **livraison gratuite dès 60 €** (c'est ce qui donne envie d'ajouter une pièce : la barre du panier affiche « Plus que X € pour la livraison offerte »).
 3. Supprime les autres tarifs.
+4. Sur cette boutique, la livraison du paiement se règle dans le **marché France** (Paramètres → Marchés → France → Livraison). Le seuil de 60 € est aussi écrit dans le thème (`snippets/vander-seuil.liquid`) : changer les deux ensemble.
 
 ## 6. Paiements (Paramètres → Paiements)
 - **Shopify Payments** : carte bancaire, Apple Pay, Google Pay.
@@ -91,7 +92,7 @@ Le thème est prêt : `vander-theme.zip`. Il part d'Horizon, le thème gratuit d
 4. Clique **Personnaliser** pour vérifier. Si une image manque, clique sur la section, puis **Image → Sélectionner** et choisis-la.
 
 Ce que tu obtiens :
-- **Bandeau du haut**, 3 messages qui défilent : livraison offerte, réversible, paiement en plusieurs fois.
+- **Bandeau du haut**, 3 messages qui défilent : livraison offerte dès 60 €, réversible, paiement en plusieurs fois.
 - **En-tête** : logo Vander au centre, menu à gauche, recherche et panier à droite.
 - **Accueil** :
   1. grande photo avec « Deux looks. Une seule pièce. » ;
@@ -135,7 +136,7 @@ Ajoute cette phrase sous le message de remerciement :
 
 ## Livraison et retours
 
-**Livraison offerte en France métropolitaine.**
+**Livraison offerte dès 60 € d’achat en France métropolitaine** (4,90 € en dessous).
 Chaque ensemble est préparé à la commande. Vous le recevez sous **10 à 15 jours ouvrés**. Votre numéro de suivi vous est envoyé par email dès l'expédition.
 
 **Retours**
@@ -152,7 +153,7 @@ Vous disposez de **14 jours** à compter de la réception pour nous retourner un
 Sous 10 à 15 jours ouvrés. Chaque ensemble est préparé à la commande. Vous recevez votre numéro de suivi par email dès l'expédition.
 
 **La livraison est-elle payante ?**
-Non, elle est offerte en France métropolitaine.
+Elle est offerte dès 60 € d’achat en France métropolitaine. En dessous de 60 €, elle coûte 4,90 €.
 
 **Comment choisir ma taille ?**
 La coupe est ajustée : prenez votre taille habituelle. Entre deux tailles, prenez la taille au-dessus. Un doute ? Écrivez-nous, on vous conseille.

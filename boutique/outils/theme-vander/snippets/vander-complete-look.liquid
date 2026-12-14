@@ -2,6 +2,7 @@
   « Complète ton look » dans le panier : pour chaque pièce du panier, propose la pièce
   assortie de la même couleur (champ produit « Complète ton look »,
   métachamp custom.complete_le_look). Une pièce déjà dans le panier n'est pas reproposée.
+  Sous 60 €, la carte dit si la pièce rend la livraison offerte.
 
   @param {string} [context] - 'drawer' dans le panier latéral.
 {%- enddoc -%}
@@ -24,6 +25,7 @@
     {%- assign deja = deja | append: assorti.id | append: ',' -%}
     {%- assign nb = nb | plus: 1 -%}
     {%- assign taille = item.variant.title -%}
+    {%- assign apres = cart.total_price | plus: assorti.price -%}
     <vander-look class="vander-look__carte">
       <a class="vander-look__image" href="{{ assorti.url }}">
         {{ assorti.featured_image | image_url: width: 240 | image_tag: loading: 'lazy', alt: assorti.title, widths: '120, 240' }}
@@ -32,6 +34,9 @@
         <p class="vander-look__pour">Assorti à : {{ item.product.title }}</p>
         <a class="vander-look__nom" href="{{ assorti.url }}">{{ assorti.title }}</a>
         <p class="vander-look__prix">{{ assorti.price | money }}</p>
+        {%- if cart.total_price < 6000 and apres >= 6000 -%}
+          <p class="vander-look__bonus">Avec cette pièce, la livraison est offerte</p>
+        {%- endif -%}
         <div class="vander-look__actions">
           <label class="visually-hidden" for="VanderLook-{{ context }}-{{ assorti.id }}">Taille</label>
           <select id="VanderLook-{{ context }}-{{ assorti.id }}" class="vander-look__taille">

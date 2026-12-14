@@ -115,7 +115,7 @@ dump(f'{DST}/config/settings_data.json', data)
 
 # 3. En-tête : bandeau vert qui défile + logo centré sur fond sable
 announce = {}
-for i, t in enumerate(['Noël chez Vander : livraison offerte en France',
+for i, t in enumerate(['Noël chez Vander : livraison offerte dès 60 € d’achat',
                        'Retours sous 14 jours',
                        'Réversible : deux looks, une seule pièce',
                        'Paiement sécurisé, en plusieurs fois avec PayPal'], 1):
@@ -222,7 +222,7 @@ avantages = section('section', {
     'section_height': '', 'padding-block-start': 48, 'padding-block-end': 48,
     'background_media': 'none', 'border': 'none', 'background_color': VERT,
 }, {
-    'livraison': avantage('truck', 'Livraison offerte', 'En France, sous 10 à 15 jours ouvrés.'),
+    'livraison': avantage('truck', 'Livraison offerte dès 60 €', 'En France, sous 10 à 15 jours ouvrés.'),
     'paiement': avantage('lock', 'Paiement sécurisé', 'Carte bancaire, Apple Pay, PayPal en plusieurs fois.'),
     'retours': avantage('return', 'Retours 14 jours', 'Vous changez d’avis ? Vous avez 14 jours.'),
     'contact': avantage('chat_bubble', 'Une question ?', 'Réponse sous 24 h.'),
@@ -407,6 +407,13 @@ complete('snippets/cart-summary.liquid', '<div class="cart__ctas">',
          "{% render 'vander-livraison', contexte: 'panier' %}\n<div class=\"cart__ctas\">")
 complete('snippets/cart-summary.liquid', '  {% endif %}\n</div>\n\n{% stylesheet %}',
          "  {% endif %}\n</div>\n\n{% render 'vander-rassurance' %}\n\n{% stylesheet %}")
+# Panier : la phrase « Frais de douane et taxes inclus… » faisait peur (demande de
+# l'utilisateur) : à la place, la barre « Plus que X € pour la livraison offerte ».
+complete('snippets/cart-summary.liquid',
+         "    <div class=\"cart-totals__item cart-totals__tax-note cart-primary-typography\">\n"
+         "      {% render 'tax-info', has_discounts_enabled: settings.show_add_discount_code %}\n"
+         "    </div>\n",
+         "    {% render 'vander-seuil' %}\n")
 complete('snippets/cart-products.liquid', '    </form>\n  {%- endif -%}\n</div>',
          "    </form>\n    {% render 'vander-complete-look', context: context %}\n  {%- endif -%}\n</div>")
 complete('blocks/_product-card-gallery.liquid',

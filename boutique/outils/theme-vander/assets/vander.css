@@ -72,3 +72,12 @@
 @media screen and (max-width: 749px) {
   .vander-rassurance li { font-size: 0.6875rem; padding: 8px 4px; }
 }
+
+/* Livraison offerte dès 60 € : barre du panier, à la place de la phrase taxes / douane */
+.vander-seuil { display: grid; gap: 8px; margin-block: 4px 12px; }
+.vander-seuil__texte { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 0.8125rem; line-height: 1.4; }
+.vander-seuil__texte .vander-icone { flex: none; }
+.vander-seuil__barre { height: 6px; border-radius: 3px; background: rgb(200 185 159 / 0.45); overflow: hidden; }
+.vander-seuil__barre span { display: block; height: 100%; border-radius: inherit; background: #1F3329; transition: width 0.4s ease; }
+.vander-seuil--atteint .vander-seuil__texte { color: #1F3329; }
+.vander-look__bonus { margin: 2px 0 0; font-size: 0.75rem; font-weight: 600; color: #1F3329; }

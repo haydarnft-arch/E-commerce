@@ -47,7 +47,11 @@
   </svg>
   <span>
     {%- if contexte == 'panier' -%}
-      Livraison offerte, reçue entre le <strong data-du>{{ du_txt }}</strong> et le <strong data-au>{{ au_txt }}</strong>.
+      {%- if cart.total_price >= 6000 -%}
+        Livraison offerte, reçue entre le <strong data-du>{{ du_txt }}</strong> et le <strong data-au>{{ au_txt }}</strong>.
+      {%- else -%}
+        Livraison estimée entre le <strong data-du>{{ du_txt }}</strong> et le <strong data-au>{{ au_txt }}</strong>.
+      {%- endif -%}
     {%- else -%}
       Commandez aujourd’hui, recevez-le entre le <strong data-du>{{ du_txt }}</strong> et le <strong data-au>{{ au_txt }}</strong>.
     {%- endif -%}

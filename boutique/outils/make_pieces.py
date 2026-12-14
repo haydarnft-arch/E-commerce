@@ -31,8 +31,9 @@ COULEURS = {
 }
 COMMUN = ('<h3>Taille</h3><p>Coupe ajustée : prenez votre taille habituelle. Entre deux tailles, '
           'prenez la taille au-dessus. Un doute ? Écrivez-nous, on vous répond sous 24 h.</p>'
-          '<h3>Livraison offerte</h3><p>Chaque pièce est préparée à la commande. Livraison en 10 à 15 '
-          'jours ouvrés, avec numéro de suivi. Paiement en plusieurs fois possible.</p>'
+          '<h3>Livraison offerte dès 60 €</h3><p>Chaque pièce est préparée à la commande. Livraison en 10 à 15 '
+          'jours ouvrés, avec numéro de suivi : offerte dès 60 € d’achat, 4,90 € en dessous. '
+          'Paiement en plusieurs fois possible.</p>'
           '<h3>Entretien</h3><p>Lavage en machine à 30 °C, à l\'envers. Pas de sèche-linge. Repassage doux.</p>')
 
 
@@ -83,7 +84,7 @@ for c in ['marine', 'noir', 'kaki', 'gris', 'marron', 'bordeaux']:
         '<li>Fini mat, toucher peau de pêche</li></ul>'
         '<p>Assorti au pantalon de la même couleur. Le look complet existe en ensemble 3 pièces.</p>',
         'Gilet', 'gid://shopify/TaxonomyCategory/aa-1-10-6', ['gilet', 'réversible', c],
-        f'Gilet sans manches réversible {bas} pour homme, col montant zippé. Livraison offerte, paiement en plusieurs fois.',
+        f'Gilet sans manches réversible {bas} pour homme, col montant zippé. Livraison offerte dès 60 €, paiement en plusieurs fois.',
         images([(f'{G}{c}-6-gilet-seul.jpg', f'Gilet réversible {bas}'),
                 (f'{G}{c}-3-cote-clair.jpg', f'Gilet réversible {bas}, retourné côté clair'),
                 (f'{G}{c}-7-gilet-ouvert.jpg', f'Gilet réversible {bas} ouvert, face claire visible'),
@@ -104,7 +105,7 @@ for c in ['marine', 'noir', 'gris', 'marron']:
         '<li>Fini mat, toucher peau de pêche</li></ul>'
         '<p>Assortie au pantalon de la même couleur. Le look complet existe en ensemble 3 pièces.</p>',
         'Veste', 'gid://shopify/TaxonomyCategory/aa-1-10-2-2', ['veste', 'réversible', c],
-        f'Veste réversible {fem} pour homme, coupe blouson, col montant zippé. Livraison offerte, paiement en plusieurs fois.',
+        f'Veste réversible {fem} pour homme, coupe blouson, col montant zippé. Livraison offerte dès 60 €, paiement en plusieurs fois.',
         images([(f'{V}{c}-6-veste-seule.jpg', f'Veste réversible {fem}'),
                 (f'{V}{c}-3-cote-clair.jpg', f'Veste réversible {fem}, retournée côté clair'),
                 (f'{V}{c}-7-veste-ouverte.jpg', f'Veste réversible {fem} ouverte, face claire visible'),
@@ -124,7 +125,7 @@ for c in ['marine', 'noir', 'kaki', 'gris', 'marron', 'bordeaux']:
         '<li>Fini mat, toucher peau de pêche</li></ul>'
         '<p>Assorti au gilet et à la veste de la même couleur.</p>',
         'Pantalon', 'gid://shopify/TaxonomyCategory/aa-1-12-3', ['pantalon', c],
-        f'Pantalon slim {bas} pour homme, coupe ajustée jambe droite. Livraison offerte, paiement en plusieurs fois.',
+        f'Pantalon slim {bas} pour homme, coupe ajustée jambe droite. Livraison offerte dès 60 €, paiement en plusieurs fois.',
         images([(f'pantalon/pantalon-{c}-1-face.jpg', f'Pantalon slim {bas}'),
                 (f'pantalon/pantalon-{c}-2-profil.jpg', f'Pantalon slim {bas}, vue de profil'),
                 (f'{G}{c}-1-face.jpg', f'Pantalon slim {bas} porté avec le gilet assorti'),
