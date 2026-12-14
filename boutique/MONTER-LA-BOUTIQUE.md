@@ -1,13 +1,13 @@
-# Monter la boutique Shopify, étape par étape
+# Monter la boutique Vander sur Shopify, étape par étape
 
-Tout ce qui est entre [crochets] est à remplacer (nom de marque, email, SIRET…).
+Tout ce qui est entre [crochets] est à remplacer (email, SIRET…).
 
 ---
 
 ## 1. Créer la boutique
 1. Va sur shopify.com/fr et crée le compte, avec l'offre de départ (souvent 1 €/mois les premiers mois).
 2. Pays : **France**. Devise : **Euro**.
-3. Nom de la boutique : ta marque. Tu pourras le changer plus tard.
+3. Nom de la boutique : **Vander**.
 
 ## 2. Réglages de base (Paramètres, en bas à gauche)
 - **Détails de la boutique** : nom, email de contact, fuseau horaire Paris.
@@ -46,7 +46,7 @@ Sous la catégorie, Shopify affiche des **attributs**. Ouvre chaque produit et r
 Laisse tous les autres attributs vides.
 
 ## 4. Collections (Produits → Collections → Créer une collection)
-Choisis le type **Automatisée** et la condition « Balise du produit est égal à… ».
+Choisis le type **Automatisée** et la condition « Balise du produit est égal à… ». Écris les noms exactement comme dans le tableau : le thème retrouve les collections par leur nom.
 
 | Collection | Balise |
 |---|---|
@@ -79,38 +79,36 @@ Les textes sont plus bas.
 1. Clique sur **Créer à partir d'un modèle** pour la politique de remboursement, la politique de confidentialité et les conditions d'utilisation.
 2. Dans la politique de remboursement, mets le même texte de retours que la page « Livraison et retours ».
 
-## 8. Thème (Boutique en ligne → Thèmes → Personnaliser)
-Garde le **thème gratuit proposé par défaut**. Réglages pour le style old money :
+## 8. Thème Vander (même présentation que Glance)
+Le thème est prêt : `vander-theme.zip`. Il part d'Horizon, le thème gratuit de Shopify utilisé par Glance. Couleurs, police, logo et textes sont déjà réglés.
 
-### Couleurs et polices
-- Fond **#F5F3EF** (blanc cassé), texte **#1C1C1C**, boutons noirs.
-- Titres en police à empattements : **Playfair Display** ou **Cormorant**. Texte courant : la police par défaut.
+1. **Contenu → Fichiers → Importer des fichiers** : envoie les 6 images du dossier `theme-images` **sans changer leur nom** :
+   - `vander-accueil.jpg`, `vander-accueil-mobile.jpg`
+   - `vander-reversible.jpg`, `vander-collection.jpg`
+   - `vander-logo.png`, `vander-favicon.png`
+2. **Boutique en ligne → Thèmes → Ajouter un thème → Importer un fichier zip** : choisis `vander-theme.zip`.
+3. Sur le thème **Vander**, clique **⋯ → Publier**.
+4. Clique **Personnaliser** pour vérifier. Si une image manque, clique sur la section, puis **Image → Sélectionner** et choisis-la.
 
-### Barre d'annonce
-« Livraison offerte · Paiement en plusieurs fois »
+Ce que tu obtiens :
+- **Bandeau du haut**, 3 messages qui défilent : livraison offerte, réversible, paiement en plusieurs fois.
+- **En-tête** : logo Vander au centre, menu à gauche, recherche et panier à droite.
+- **Accueil** :
+  1. grande photo avec « Deux looks. Une seule pièce. » ;
+  2. les ensembles ;
+  3. les 4 avantages ;
+  4. le bloc Réversible ;
+  5. « Acheter par catégorie ».
+- **Bas de toutes les pages** :
+  - photo des 5 ensembles « Le chic, sans effort. » ;
+  - « À propos de Vander » ;
+  - inscription email, moyens de paiement et mention TVA.
 
-### Page d'accueil, dans cet ordre
-1. **Bannière** :
-   - photo : `ensemble-veste-reversible-marine-1-face.jpg` ;
-   - titre : « Deux looks. Une seule pièce. » ;
-   - bouton : « Voir les ensembles » → collection Tous les ensembles.
-2. **Collection en vedette** : Tous les ensembles.
-3. **Image avec texte** :
-   - photo : `ensemble-gilet-reversible-bordeaux-2-ouvert.jpg` ;
-   - titre : « Réversible » ;
-   - texte : « Une face couleur, une face claire. Retournez-la et changez de tenue en dix secondes. »
-4. **Texte en colonnes** :
-   - « Livraison offerte »
-   - « Paiement en plusieurs fois »
-   - « Réponse sous 24 h »
-5. **Inscription email** :
-   - titre : « Le prochain drop part vite » ;
-   - texte : « Inscrivez-vous pour être prévenu avant tout le monde. »
+**Réseaux sociaux** : quand tu as tes comptes, va dans **Personnaliser → bas de page → Liens sociaux** et colle tes liens Instagram, TikTok et Snapchat.
 
 ### Menus (Boutique en ligne → Navigation)
-- **Menu principal** : Ensembles gilet · Ensembles veste · FAQ · Contact
-- **Pied de page** : Livraison et retours · Mentions légales · Conditions · Confidentialité · Contact
-- **Texte du pied de page** : « TVA non applicable, art. 293 B du CGI »
+- **Menu principal** : Tous les ensembles · Ensembles gilet · Ensembles veste · FAQ · Contact
+- **Menu de pied de page** : Livraison et retours · FAQ · Mentions légales · Conditions · Confidentialité · Contact
 
 ## 9. Email de confirmation (Paramètres → Notifications → Confirmation de commande)
 Ajoute cette phrase sous le message de remerciement :
@@ -129,7 +127,7 @@ Ajoute cette phrase sous le message de remerciement :
 4. Désactive le mode test.
 
 ## 12. Nom de domaine
-Dès que le nom de marque est choisi : **Paramètres → Domaines → Acheter un domaine** (environ 15 €/an).
+**Paramètres → Domaines → Acheter un domaine** (environ 15 €/an). Shopify indique lesquels sont libres. Prends le premier disponible dans cet ordre : `vander.fr`, `vanderwear.com`, `wearvander.com`, `vander-paris.com`.
 
 ---
 
