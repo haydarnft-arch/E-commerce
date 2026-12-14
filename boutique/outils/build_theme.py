@@ -242,7 +242,7 @@ card['blocks']['collection-title']['settings'].update({'background': False, 'typ
 gs = grid['settings']
 gs.update({'collection_list': ['ensembles-3-pieces', 'gilets', 'vestes', 'pantalons'], 'columns': 4,
            'mobile_columns': '2', 'max_collections': 4, 'columns_gap': 16, 'rows_gap': 24,
-           'padding-block-start': 72, 'padding-block-end': 16})
+           'padding-block-start': 56, 'padding-block-end': 72})
 categories = section('collection-list', gs, grid['blocks'], grid['block_order'], name='Nos catégories')
 
 gamme = section('section', {
@@ -319,10 +319,9 @@ apropos = section('section', {
 
 idx['sections'] = {
     'hero': hero,
+    'categories': categories,
     'gilet_phare': gilet_phare,
     'look_kaki': look_kaki,
-    'avantages': avantages,
-    'categories': categories,
     'ensembles': rangee('ensembles-3-pieces', 'Ensembles 3 pièces', 'grid', 8, 4),
     'gamme': gamme,
     'gilets': rangee('gilets', 'Gilets réversibles', 'carousel', 6, 4),
@@ -330,6 +329,8 @@ idx['sections'] = {
     'vestes': rangee('vestes', 'Vestes', 'grid', 4, 4),
     'pantalons': rangee('pantalons', 'Pantalons', 'carousel', 6, 4, bottom=72),
     'apropos': apropos,
+    # Avantages tout en bas, juste avant le pied de page (demande de l'utilisateur)
+    'avantages': avantages,
 }
 idx['order'] = list(idx['sections'])
 dump(f'{DST}/templates/index.json', idx)
