@@ -135,7 +135,7 @@ hero = section('hero', {
     'horizontal_alignment_flex_direction_column': 'flex-start',
     'vertical_alignment_flex_direction_column': 'flex-start',
     'gap': 20, 'section_width': 'full-width', 'section_height': 'full-screen',
-    'toggle_overlay': False, 'padding-block-start': 120, 'padding-block-end': 48,
+    'toggle_overlay': False, 'padding-block-start': 100, 'padding-block-end': 48,
 }, {
     'titre': text('<h1>Deux looks.<br>Une seule pièce.</h1>', 'h1'),
     'sous_titre': text('<p>Ensembles réversibles pour homme · Livraison offerte</p>', 'paragraph'),
@@ -221,17 +221,25 @@ util['blocks']['copyright']['settings']['show_powered_by'] = False
 util['blocks']['social_icons']['settings'] = {
     'facebook_url': '', 'instagram_url': '', 'youtube_url': '', 'tiktok_url': '', 'twitter_url': ''}
 
+banniere_texte = section('section', {
+    'content_direction': 'column', 'vertical_on_mobile': True,
+    'horizontal_alignment_flex_direction_column': 'center',
+    'vertical_alignment_flex_direction_column': 'center', 'gap': 12,
+    'section_width': 'page-width', 'section_height': '', 'padding-block-start': 64,
+    'padding-block-end': 0, 'background_media': 'none', 'border': 'none',
+}, {
+    'titre': text('<h2>Le chic, sans effort.</h2>', 'h2', 'center'),
+    'texte': text('<p>Des ensembles intemporels, pensés pour votre quotidien.</p>', 'paragraph', 'center'),
+}, name='Bannière bas de page – texte')
+
 banniere = section('hero', {
     'media_type_1': 'image', 'image_1': IMG + 'vander-collection.jpg',
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'center',
-    'vertical_alignment_flex_direction_column': 'flex-start', 'gap': 12,
-    'section_width': 'full-width', 'section_height': 'large', 'toggle_overlay': False,
-    'padding-block-start': 72, 'padding-block-end': 48,
-}, {
-    'titre': text('<h2>Le chic, sans effort.</h2>', 'h2', 'center'),
-    'texte': text('<p>Des ensembles intemporels, pensés pour votre quotidien.</p>', 'paragraph', 'center'),
-}, name='Bannière bas de page')
+    'vertical_alignment_flex_direction_column': 'center', 'gap': 12,
+    'section_width': 'full-width', 'section_height': 'auto', 'toggle_overlay': False,
+    'padding-block-start': 0, 'padding-block-end': 0,
+}, {}, name='Bannière bas de page – photo')
 
 apropos = section('section', {
     'content_direction': 'column', 'vertical_on_mobile': True,
@@ -246,7 +254,7 @@ apropos = section('section', {
                   'classiques et des couleurs qui vont avec tout.</p>', 'rte', 'center', max_width='narrow'),
 }, name='À propos')
 
-fg['sections'] = {'banniere': banniere, 'apropos': apropos, 'footer': foot, 'utilities': util}
+fg['sections'] = {'banniere_texte': banniere_texte, 'banniere': banniere, 'apropos': apropos, 'footer': foot, 'utilities': util}
 fg['order'] = list(fg['sections'])
 dump(f'{DST}/sections/footer-group.json', fg)
 print('ok', DST)
