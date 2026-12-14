@@ -42,12 +42,13 @@ Fait dans la boutique (`dz9snc-bz`) :
 - Thème « Vander » créé (`gid://shopify/OnlineStoreTheme/215189684555`), **non publié**. Accueil, fiche produit et collection vérifiés sur ordinateur et mobile.
   - Shopify refuse en silence un modèle dont un réglage sort de sa plage (ex. marge du haut > 100). Vérifier les plages avant l'envoi.
 
-Reste à faire, **après le oui de l'utilisateur** :
-- archiver les 4 produits matcha (brouillons, vendeur OMBRE) ;
-- réécrire les 6 pages matcha avec les textes Vander et les publier ;
-- remplacer les liens du menu principal et du menu de pied de page ;
-- livraison : un seul tarif « Livraison offerte – 10 à 15 jours ouvrés » à 0 € pour la France ;
-- politiques : confidentialité, remboursement, conditions ;
-- publier le thème Vander (l'ancien thème OMBRE reste dans la bibliothèque).
+Fait ensuite, avec l'accord de l'utilisateur :
+- 4 produits matcha archivés.
+- 6 pages réécrites en Vander et publiées (notre-histoire, livraison, retours, faq, mentions-legales, cgv). Contact garde le modèle contact.
+- Menu principal : Tous les ensembles · Ensembles gilet · Ensembles veste · FAQ · Contact. Menu du bas (titre « Informations ») : Notre histoire · Livraison · Retours & remboursements · FAQ · Mentions légales · CGV · Contact.
+- Livraison : la boutique utilise la livraison par marché. Le tarif « Livraison offerte – 10 à 15 jours ouvrés » à 0 € est réglé sur le marché France (`marketUpdate`) et aussi sur le profil général.
+- Thème Vander publié. L'ancien thème « OMBRE (brouillon) » reste dans la bibliothèque.
+- Politiques : le connecteur n'a pas le droit `write_legal_policies`. La politique de confidentialité est gérée automatiquement par Shopify. Les autres textes sont sur les pages du site.
+- Collections matcha (Matcha, Coffrets & cadeaux) laissées en place : elles ne contiennent que des produits archivés et ne sont dans aucun menu.
 
-À faire par l'utilisateur dans l'admin : nom de la boutique (Ma boutique → Vander), forfait, mot de passe de la boutique, paiements, SIRET et médiateur dans les mentions légales.
+À faire par l'utilisateur dans l'admin : nom de la boutique (Ma boutique → Vander), forfait, mot de passe de la boutique, paiements. Les mentions légales et les CGV ont encore [PRÉNOM NOM], [SIRET], [ADRESSE] et [NOM DU MÉDIATEUR] à remplir.
