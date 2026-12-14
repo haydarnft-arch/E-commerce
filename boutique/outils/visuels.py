@@ -121,11 +121,12 @@ if __name__ == '__main__':
 
     # 2. Accueil téléphone (1440 × 2560) : texte en haut, gilet en bas.
     m = fond(1440, 2560, SABLE, lumiere=(0.55, 0.70), force=0.12)
-    arriere = taille(kaki_clair, 960)
-    avant = taille(kaki, 1140)
-    colle(m, arriere, 170, 1330, ombre_force=0.30)
-    colle(m, avant, 1440 - avant[0].shape[1] - 150, 1290, ombre_force=0.42)
-    enregistre(m, 'vander-hero-kaki-telephone.jpg')
+    # pièces entre 53 % et 94 % de la hauteur : le texte tient au-dessus
+    arriere = taille(kaki_clair, 880)
+    avant = taille(kaki, 1040)
+    colle(m, arriere, 200, 1400, ombre_force=0.30)
+    colle(m, avant, 1440 - avant[0].shape[1] - 180, 1360, ombre_force=0.42)
+    enregistre(m, 'vander-hero-gilet-kaki-telephone.jpg')
 
     # 3. La gamme : les six gilets côte à côte (sans mannequin), sur le vert de la marque.
     couleurs = ['marine', 'noir', 'kaki', 'gris', 'marron', 'bordeaux']

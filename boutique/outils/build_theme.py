@@ -66,99 +66,167 @@ if os.path.exists(DST):
 shutil.copytree(SRC, DST, ignore=shutil.ignore_patterns('.git', '.github', '.gitattributes',
                                                          '.gitignore', 'release-notes.md'))
 
-# 2. Réglages généraux : couleurs, police, boutons, logo
+# 2. Charte Vander : fond sable (les photos sur fond blanc ressortent), vert anglais, crème.
+#    Titres en Cormorant (serif chic), texte en Nunito Sans, boutons droits en capitales.
+SABLE, ENCRE, VERT, CREME, LIN = '#E2D8C6', '#1C211D', '#1F3329', '#F5F0E6', '#C8B99F'
 data = load(f'{SRC}/config/settings_data.json')
 cur = data['current']
 cur.update({
-    'logo': IMG + 'vander-logo.png', 'logo_height': 22, 'logo_height_mobile': 18,
+    'logo': IMG + 'vander-logo.png', 'logo_height': 24, 'logo_height_mobile': 20,
     'favicon': IMG + 'vander-favicon.png',
     'type_body_font': 'nunito_sans_n4', 'type_subheading_font': 'nunito_sans_n4',
-    'type_heading_font': 'nunito_sans_n4', 'type_accent_font': 'nunito_sans_n7',
-    'type_size_paragraph': '14',
-    'type_size_h1': '40', 'type_size_h2': '32', 'type_size_h3': '24',
-    'type_size_h4': '20', 'type_size_h5': '14', 'type_size_h6': '12',
-    'type_case_h6': 'uppercase', 'type_letter_spacing_h6': 'heading-loose',
-    'page_width': 'narrow', 'card_hover_effect': 'none',
-    'button_border_radius_primary': 14, 'button_border_radius_secondary': 14,
-    'product_corner_radius': 0, 'card_corner_radius': 4,
+    'type_heading_font': 'cormorant_n5', 'type_accent_font': 'cormorant_i5',
+    'type_size_paragraph': '14', 'type_line_height_paragraph': 'body-loose',
+    'type_font_h1': 'heading', 'type_size_h1': '72', 'type_line_height_h1': 'display-tight',
+    'type_font_h2': 'heading', 'type_size_h2': '48', 'type_line_height_h2': 'display-tight',
+    'type_font_h3': 'heading', 'type_size_h3': '32', 'type_line_height_h3': 'display-normal',
+    'type_font_h4': 'heading', 'type_size_h4': '24', 'type_line_height_h4': 'display-normal',
+    'type_font_h5': 'subheading', 'type_size_h5': '12', 'type_case_h5': 'uppercase',
+    'type_letter_spacing_h5': 'heading-loose', 'type_line_height_h5': 'display-loose',
+    'type_font_h6': 'subheading', 'type_size_h6': '12', 'type_case_h6': 'uppercase',
+    'type_letter_spacing_h6': 'heading-loose', 'type_line_height_h6': 'display-loose',
+    'page_width': 'normal', 'card_hover_effect': 'subtle-zoom',
+    'primary_button_border_width': 1, 'secondary_button_border_width': 1,
+    'button_border_radius_primary': 0, 'button_border_radius_secondary': 0,
+    'button_text_case_primary': 'uppercase', 'button_text_case_secondary': 'uppercase',
+    'product_corner_radius': 0, 'card_corner_radius': 0, 'inputs_border_radius': 0,
+    'popover_border_radius': 0, 'variant_button_radius': 0, 'badge_corner_radius': 0,
+    'badge_text_transform': 'uppercase',
     'cart_type': 'drawer', 'show_add_discount_code': True,
     'quick_add': True, 'show_second_image_on_hover': True, 'product_card_carousel': True,
     'currency_code_enabled_product_pages': False, 'currency_code_enabled_product_cards': False,
     'currency_code_enabled_cart_items': False,
-    'color_palette': {'background': '#F0F0F0', 'foreground': '#1C1A17',
-                      'color1': '#E6E3DE', 'color2': '#E6E3DE', 'color3': '#D3CFC9'},
+    'color_palette': {'background': SABLE, 'foreground': ENCRE,
+                      'color1': VERT, 'color2': CREME, 'color3': LIN},
+    'palette_primary_button_background': VERT, 'palette_primary_button_text': CREME,
+    'palette_primary_button_border': VERT,
+    'palette_secondary_button_background': SABLE, 'palette_secondary_button_text': ENCRE,
+    'palette_secondary_button_border': ENCRE,
+    'palette_input_background': CREME, 'palette_input_text': ENCRE, 'palette_input_border': LIN,
+    'palette_variant_background': CREME, 'palette_variant_text': ENCRE, 'palette_variant_border': LIN,
+    'palette_selected_variant_background': VERT, 'palette_selected_variant_text': CREME,
+    'palette_selected_variant_border': VERT,
+    'drawer_background_color': CREME, 'popover_background_color': CREME,
+    'quick_add_background': CREME,
+    'badge_sale_background_color': VERT, 'badge_sale_text_color': CREME,
 })
 data['presets'] = {'Default': dict(cur)}
 dump(f'{DST}/config/settings_data.json', data)
 
-# 3. En-tête : bandeau d'annonces qui défile + logo centré
+# 3. En-tête : bandeau vert qui défile + logo centré sur fond sable
 announce = {}
 for i, t in enumerate(['Livraison offerte en France',
                        'Réversible : deux looks, une seule pièce',
                        'Paiement en plusieurs fois avec PayPal'], 1):
     announce[f'announcement_{i}'] = {'type': '_announcement', 'settings': {
         'text': t, 'link': '', 'font': 'var(--font-subheading--family)', 'font_size': '0.75rem',
-        'weight': '', 'letter_spacing': 'normal', 'case': 'none'}}
+        'weight': '', 'letter_spacing': 'normal', 'case': 'uppercase'}}
 hg = load(f'{SRC}/sections/header-group.json')
 hg['sections'] = {
     'header_announcements': section('header-announcements', {
-        'speed': 5, 'section_width': 'page-width', 'divider_width': 1,
-        'padding-block-start': 10, 'padding-block-end': 10,
-        'divider_color': '{{ settings.color_palette.color3 }}'}, announce,
+        'speed': 5, 'section_width': 'full-width', 'divider_width': 0, 'background_color': VERT,
+        'padding-block-start': 10, 'padding-block-end': 10}, announce,
         name='t:names.announcement_bar'),
     'header_section': hg['sections']['header_section'],
 }
 hs = hg['sections']['header_section']['settings']
 hs.update({'logo_position': 'center', 'menu_position': 'left', 'show_search': True,
            'search_position': 'right', 'show_country': False, 'show_language': False,
-           'section_height': 'compact', 'enable_sticky_header': 'always',
-           'enable_transparent_header_home': False})
+           'section_height': 'standard', 'enable_sticky_header': 'always',
+           'enable_transparent_header_home': False,
+           'background_color_top': SABLE, 'text_color_top': ENCRE,
+           'background_color_bottom': SABLE, 'text_color_bottom': ENCRE,
+           'border_width': 1, 'bottom_border_color': LIN,
+           'bubble_background_color': VERT, 'bubble_text_color': CREME})
 hg['order'] = ['header_announcements', 'header_section']
 dump(f'{DST}/sections/header-group.json', hg)
 
-# 4. Page d'accueil : photo, catégories, puis une rangée par famille (ensembles, gilets, vestes, pantalons)
+# 4. Page d'accueil : le gilet kaki au premier plan, puis les familles. Aucun mannequin.
 idx = load(f'{SRC}/templates/index.json')
 base_plist = idx['sections']['product_list_fa6P9H']
 
-def rangee(collection, titre, layout='grid', max_products=8, columns=4, top=56, bottom=8):
+def rangee(collection, titre, layout='grid', max_products=8, columns=4, top=72, bottom=16):
     pl = json.loads(json.dumps(base_plist))
     pl['settings'].update({'collection': collection, 'layout_type': layout, 'max_products': max_products,
                            'columns': columns, 'mobile_columns': '2', 'carousel_on_mobile': True,
-                           'mobile_card_size': '60cqw', 'columns_gap': 12, 'rows_gap': 24,
+                           'mobile_card_size': '60cqw', 'columns_gap': 16, 'rows_gap': 32,
                            'padding-block-start': top, 'padding-block-end': bottom})
     h = pl['blocks']['static-header']['blocks']
-    h['product_list_text_YFtzcL']['settings'].update({'text': f'<h2>{titre}</h2>', 'type_preset': 'h3'})
+    h['product_list_text_YFtzcL']['settings'].update({'text': f'<h2>{titre}</h2>', 'type_preset': 'h2'})
     h['product_list_button_MWeP9V']['settings']['label'] = 'Tout voir'
     pl['name'] = titre
     return pl
 
+def surtitre(t, align='left'):
+    return text(f'<p>{t}</p>', 'h6', align)
+
+boutons = group({
+    'principal': button('Découvrir', 'shopify://products/gilet-reversible-kaki'),
+    'secondaire': button('Tous les gilets', 'shopify://collections/gilets', 'button-secondary'),
+}, content_direction='row', vertical_on_mobile=False, horizontal_alignment='flex-start',
+   vertical_alignment='center', gap=12, width='fit-content', width_mobile='fill')
+
 hero = section('hero', {
-    'media_type_1': 'image', 'image_1': IMG + 'vander-accueil.jpg',
+    'media_type_1': 'image', 'image_1': IMG + 'vander-hero-gilet-kaki.jpg',
     'custom_mobile_media': True, 'media_type_1_mobile': 'image',
-    'image_1_mobile': IMG + 'vander-accueil-mobile.jpg',
+    'image_1_mobile': IMG + 'vander-hero-gilet-kaki-telephone.jpg',
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'flex-start',
-    'vertical_alignment_flex_direction_column': 'flex-start',
-    'gap': 20, 'section_width': 'page-width', 'section_height': 'full-screen',
-    'toggle_overlay': False, 'padding-block-start': 64, 'padding-block-end': 48,
+    'vertical_alignment_flex_direction_column': 'center',
+    'gap': 16, 'section_width': 'page-width', 'section_height': 'full-screen',
+    'toggle_overlay': False, 'padding-block-start': 40, 'padding-block-end': 40,
 }, {
-    'titre': text('<h1>Deux looks.<br>Une seule pièce.</h1>', 'h1'),
-    'sous_titre': text('<p>Ensembles, gilets et vestes réversibles pour homme · Livraison offerte</p>', 'paragraph'),
-    'bouton': button('Découvrir les ensembles', 'shopify://collections/ensembles-3-pieces'),
-}, name='Accueil')
+    'surtitre': surtitre('Pièce signature · Réversible'),
+    'titre': text('<h1>Le gilet<br>réversible.</h1>', 'h1'),
+    'sous_titre': text('<p>Kaki d’un côté, crème de l’autre. Deux looks, une seule pièce.</p>',
+                       'paragraph', max_width='narrow'),
+    'boutons': boutons,
+}, name='Le gilet kaki')
+
+# Le gilet kaki, prêt à acheter : photos, prix, tailles, panier
+cl_fpi = re.search(r'{%\s*schema\s*%}(.*?){%\s*endschema\s*%}',
+                   open(f'{SRC}/sections/featured-product-information.liquid').read(), re.S).group(1)
+fpi = json.loads(cl_fpi)['presets'][0]
+fpi = json.loads(json.dumps(fpi))
+fpi['blocks']['media-gallery']['settings'].update({'media_radius': 0, 'aspect_ratio': '1/1.25',
+                                                   'media_fit': 'cover', 'thumbnail_position': 'left'})
+det = fpi['blocks']['product-details']
+det['settings'].update({'gap': 24, 'details_position': 'center'})
+hb = det['blocks']['header']
+hb['blocks'] = {
+    'surtitre': surtitre('Notre pièce signature'),
+    'title': {'type': 'product-title', 'name': 't:names.title',
+              'settings': {'type_preset': 'h2', 'width': '100%'}},
+    'price': {'type': 'price', 'name': 't:names.product_price',
+              'settings': {'show_installments': True, 'show_tax_info': False, 'type_preset': 'h4'}},
+}
+hb['block_order'] = ['surtitre', 'title', 'price']
+det['blocks'].pop('review_stars', None)
+det['blocks']['pitch'] = text(
+    '<p>Côté kaki pour la ville, côté crème pour les beaux jours : le zip descend, '
+    'vous le retournez, la tenue change. Tissu au fini mat, toucher peau de pêche.</p>', 'rte',
+    width='100%', max_width='narrow')
+det['blocks']['buy_buttons']['blocks']['add-to-cart']['settings'] = {'style_class': 'button'}
+det['blocks']['fiche'] = button('Voir la fiche complète', 'shopify://products/gilet-reversible-kaki',
+                                'button-secondary')
+det['block_order'] = ['header', 'pitch', 'variant_picker', 'buy_buttons', 'fiche']
+fpi['settings'].update({'product': 'gilet-reversible-kaki', 'equal_columns': True, 'gap': 48,
+                        'padding-block-start': 72, 'padding-block-end': 72})
+produit_phare = section('featured-product-information', fpi['settings'], fpi['blocks'],
+                        name='Le gilet kaki – achat')
 
 def avantage(icon, titre, phrase):
     return group({
         'icon': {'type': 'icon', 'settings': {'icon': icon, 'width': 28, 'link': ''}},
         'textes': group({'titre': text(f'<h3>{titre}</h3>', 'h5', 'center', '100%'),
-                         'phrase': text(f'<p>{phrase}</p>', 'rte', 'center', '100%')}, gap=4),
-    }, gap=12)
+                         'phrase': text(f'<p>{phrase}</p>', 'rte', 'center', '100%')}, gap=6),
+    }, gap=14)
 
 avantages = section('section', {
     'content_direction': 'row', 'vertical_on_mobile': True, 'horizontal_alignment': 'space-between',
     'vertical_alignment': 'flex-start', 'gap': 24, 'section_width': 'page-width',
-    'section_height': '', 'padding-block-start': 56, 'padding-block-end': 16,
-    'background_media': 'none', 'border': 'none',
+    'section_height': '', 'padding-block-start': 48, 'padding-block-end': 48,
+    'background_media': 'none', 'border': 'none', 'background_color': VERT,
 }, {
     'livraison': avantage('truck', 'Livraison offerte', 'En France, sous 10 à 15 jours ouvrés.'),
     'paiement': avantage('lock', 'Paiement sécurisé', 'Carte bancaire, Apple Pay, PayPal en plusieurs fois.'),
@@ -166,31 +234,12 @@ avantages = section('section', {
     'contact': avantage('chat_bubble', 'Une question ?', 'Réponse sous 24 h.'),
 }, name='Nos avantages')
 
-reversible = section('media-with-content', {
-    'media_position': 'left', 'media_width': 'medium', 'media_height': '80svh',
-    'section_width': 'full-width', 'extend_media': True,
-}, {
-    'media': {'type': '_media-without-appearance', 'static': True,
-              'settings': {'media_type': 'image', 'image': IMG + 'vander-reversible.jpg',
-                           'image_position': 'cover'}},
-    'content': {'type': '_content-without-appearance', 'static': True, 'settings': {
-        'horizontal_alignment_flex_direction_column': 'flex-start',
-        'vertical_alignment_flex_direction_column': 'center', 'gap': 20}, 'blocks': {
-        'caption': text('<p>Réversible</p>', 'h6'),
-        'heading': text('<h2>Une pièce, deux looks.</h2>', 'h2'),
-        'texte': text('<p>Une face couleur, une face claire. Retournez votre veste ou votre gilet '
-                      'et changez de tenue en dix secondes. Deux styles pour le prix d’un.</p>',
-                      'rte', max_width='narrow'),
-        'bouton': button('Voir les vestes', 'shopify://collections/vestes'),
-    }},
-}, name='Réversible')
-
 cl_schema = re.search(r'{%\s*schema\s*%}(.*?){%\s*endschema\s*%}',
                       open(f'{SRC}/sections/collection-list.liquid').read(), re.S).group(1)
 grid = next(p for p in json.loads(cl_schema)['presets'] if p['name'] == 't:names.collections_grid')
 grid = json.loads(json.dumps(grid))
 grid['blocks']['group_Lg9LkF']['blocks']['text_bc98Wh']['settings'].update(
-    {'text': '<h2>Nos catégories</h2>', 'type_preset': 'h3', 'padding-block-end': 8})
+    {'text': '<h2>Nos catégories</h2>', 'type_preset': 'h2', 'padding-block-end': 8})
 card = grid['blocks']['static-collection-card']
 card['settings'].update({'placement': 'below_image', 'vertical_alignment': 'flex-start'})
 card['blocks']['collection-card-image']['settings']['image_ratio'] = 'portrait'
@@ -198,38 +247,56 @@ card['blocks']['collection-title']['settings'].update({'background': False, 'typ
                                                        'padding-inline-start': 0})
 gs = grid['settings']
 gs.update({'collection_list': ['ensembles-3-pieces', 'gilets', 'vestes', 'pantalons'], 'columns': 4,
-           'mobile_columns': '2', 'max_collections': 4, 'columns_gap': 12, 'rows_gap': 24,
-           'padding-block-start': 56, 'padding-block-end': 8})
+           'mobile_columns': '2', 'max_collections': 4, 'columns_gap': 16, 'rows_gap': 24,
+           'padding-block-start': 72, 'padding-block-end': 16})
 categories = section('collection-list', gs, grid['blocks'], grid['block_order'], name='Nos catégories')
 
-banniere_texte = section('section', {
+gamme = section('section', {
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'center',
-    'vertical_alignment_flex_direction_column': 'center', 'gap': 12,
-    'section_width': 'page-width', 'section_height': '', 'padding-block-start': 64,
-    'padding-block-end': 24, 'background_media': 'none', 'border': 'none',
+    'vertical_alignment_flex_direction_column': 'center', 'gap': 16,
+    'section_width': 'full-width', 'section_height': '', 'padding-block-start': 72,
+    'padding-block-end': 72, 'background_media': 'none', 'border': 'none', 'background_color': CREME,
 }, {
-    'titre': text('<h2>Le chic, sans effort.</h2>', 'h2', 'center'),
-    'texte': text('<p>Des pièces intemporelles, pensées pour votre quotidien.</p>', 'paragraph', 'center'),
-}, name='Le chic, sans effort – texte')
+    'surtitre': surtitre('La collection', 'center'),
+    'titre': text('<h2>Six couleurs. Deux faces.</h2>', 'h2', 'center'),
+    'texte': text('<p>Chaque gilet se porte côté couleur ou côté clair. '
+                  'Choisissez votre teinte, retournez-le selon l’envie.</p>', 'paragraph', 'center',
+                  max_width='narrow'),
+    'image': {'type': 'image', 'settings': {'image': IMG + 'vander-gilets-6-couleurs.jpg',
+                                            'image_ratio': 'adapt', 'width': 'fill', 'width_mobile': 'fill',
+                                            'height': 'fit', 'border': 'none', 'border_radius': 0}},
+    'bouton': button('Choisir mon gilet', 'shopify://collections/gilets'),
+}, name='Six couleurs')
 
-banniere = section('hero', {
-    'media_type_1': 'image', 'image_1': IMG + 'vander-collection.jpg',
-    'content_direction': 'column', 'vertical_on_mobile': True,
-    'horizontal_alignment_flex_direction_column': 'center',
-    'vertical_alignment_flex_direction_column': 'center', 'gap': 12,
-    'section_width': 'full-width', 'section_height': 'auto', 'toggle_overlay': False,
-    'padding-block-start': 0, 'padding-block-end': 0,
-}, {}, name='Le chic, sans effort – photo')
+reversible = section('media-with-content', {
+    'media_position': 'right', 'media_width': 'medium', 'media_height': '80svh',
+    'section_width': 'full-width', 'extend_media': True, 'background_color': VERT,
+}, {
+    'media': {'type': '_media-without-appearance', 'static': True,
+              'settings': {'media_type': 'image', 'image': IMG + 'vander-reversible-kaki.jpg',
+                           'image_position': 'cover'}},
+    'content': {'type': '_content-without-appearance', 'static': True, 'settings': {
+        'horizontal_alignment_flex_direction_column': 'flex-start',
+        'vertical_alignment_flex_direction_column': 'center', 'gap': 20}, 'blocks': {
+        'caption': surtitre('Réversible'),
+        'heading': text('<h2>Une pièce,<br>deux looks.</h2>', 'h2'),
+        'texte': text('<p>Une face couleur, une face claire. Retournez votre gilet ou votre veste '
+                      'et changez de tenue en dix secondes. Deux styles pour le prix d’un.</p>',
+                      'rte', max_width='narrow'),
+        'bouton': button('Voir les vestes', 'shopify://collections/vestes', 'button-secondary'),
+    }},
+}, name='Réversible')
 
 apropos = section('section', {
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'center',
     'vertical_alignment_flex_direction_column': 'center', 'gap': 16,
-    'section_width': 'page-width', 'section_height': '', 'padding-block-start': 56,
-    'padding-block-end': 64, 'background_media': 'none', 'border': 'none',
+    'section_width': 'page-width', 'section_height': '', 'padding-block-start': 80,
+    'padding-block-end': 80, 'background_media': 'none', 'border': 'none',
 }, {
-    'titre': text('<h2>À propos de Vander</h2>', 'h3', 'center'),
+    'surtitre': surtitre('La maison', 'center'),
+    'titre': text('<h2>Le chic, sans effort.</h2>', 'h2', 'center'),
     'texte': text('<p>Vander est né d’une idée simple : s’habiller avec élégance sans se compliquer '
                   'la vie. Nos pièces réversibles vous donnent deux tenues en une, avec des coupes '
                   'classiques et des couleurs qui vont avec tout.</p>', 'rte', 'center', max_width='narrow'),
@@ -238,28 +305,28 @@ apropos = section('section', {
 
 idx['sections'] = {
     'hero': hero,
+    'produit_phare': produit_phare,
+    'avantages': avantages,
     'categories': categories,
     'ensembles': rangee('ensembles-3-pieces', 'Ensembles 3 pièces', 'grid', 8, 4),
-    'avantages': avantages,
-    'gilets': rangee('gilets', 'Gilets sans manches', 'carousel', 6, 4),
+    'gamme': gamme,
+    'gilets': rangee('gilets', 'Gilets réversibles', 'carousel', 6, 4),
     'reversible': reversible,
     'vestes': rangee('vestes', 'Vestes', 'grid', 4, 4),
-    'pantalons': rangee('pantalons', 'Pantalons', 'carousel', 6, 4),
-    'banniere_texte': banniere_texte,
-    'banniere': banniere,
+    'pantalons': rangee('pantalons', 'Pantalons', 'carousel', 6, 4, bottom=72),
     'apropos': apropos,
 }
 idx['order'] = list(idx['sections'])
 dump(f'{DST}/templates/index.json', idx)
 
-# 5. Bas de page : inscription, menus « Boutique » et « Informations », paiements
+# 5. Bas de page vert : inscription, menus « Boutique » et « Informations », paiements
 fg = load(f'{SRC}/sections/footer-group.json')
 foot = fg['sections']['footer']
+foot['settings']['background_color'] = VERT
 g = foot['blocks']['group_wErUQf']['blocks']
 g['text_pF6rVi']['settings']['text'] = '<h2>Rejoignez le cercle Vander</h2>'
 g['text_HafH7P']['settings']['text'] = '<p>Soyez prévenu en premier des nouveautés et des offres.</p>'
-g['email-signup_HafH7P']['settings'].update({
-    'label': 'S’inscrire', 'input_background_color': '{{ settings.color_palette.background }}'})
+g['email-signup_HafH7P']['settings'].update({'label': 'S’inscrire', 'input_background_color': CREME})
 foot['blocks']['menu_main']['settings'].update({'heading': 'Boutique', 'heading_preset': 'h6'})
 foot['blocks']['menu_footer']['settings'].update({'heading': 'Informations', 'heading_preset': 'h6'})
 foot['blocks']['paiements'] = norm({'g': group({
@@ -269,6 +336,7 @@ foot['blocks']['paiements'] = norm({'g': group({
 foot['block_order'] = ['group_wErUQf', 'menu_main', 'menu_footer', 'paiements']
 
 util = fg['sections']['utilities']
+util['settings']['background_color'] = VERT
 util['blocks']['copyright']['settings']['show_powered_by'] = False
 util['blocks']['social_icons']['settings'] = {
     'facebook_url': '', 'instagram_url': '', 'youtube_url': '', 'tiktok_url': '', 'twitter_url': ''}
