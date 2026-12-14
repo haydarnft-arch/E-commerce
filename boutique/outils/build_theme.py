@@ -184,29 +184,30 @@ hero = section('hero', {
     'boutons': boutons,
 }, name='Le gilet kaki')
 
-# Le gilet kaki mis en avant, porté : pas de tailles ni de panier sur l'accueil,
+# Le gilet mis en avant, porté par le mannequin, en marine (le kaki est déjà dans la grande
+# photo du haut et dans l'ensemble kaki) : pas de tailles ni de panier sur l'accueil,
 # la fiche s'ouvre au clic.
 gilet_phare = section('media-with-content', {
     'media_position': 'right', 'media_width': 'medium', 'media_height': '100svh',
     'section_width': 'full-width', 'extend_media': True,
 }, {
     'media': {'type': '_media-without-appearance', 'static': True,
-              'settings': {'media_type': 'image', 'image': IMG + 'vander-gilet-kaki-porte.jpg',
+              'settings': {'media_type': 'image', 'image': IMG + 'vander-gilet-marine-porte.jpg',
                            'image_position': 'cover'}},
     'content': {'type': '_content-without-appearance', 'static': True, 'settings': {
         'horizontal_alignment_flex_direction_column': 'flex-start',
         'vertical_alignment_flex_direction_column': 'center', 'gap': 20}, 'blocks': {
         'caption': surtitre('Notre pièce signature · Gilet sans manches'),
-        'heading': text('<h2>Kaki dehors,<br>crème dedans.</h2>', 'h2'),
+        'heading': text('<h2>Marine dehors,<br>crème dedans.</h2>', 'h2'),
         'texte': text('<p>Le gilet réversible : le zip descend, vous le retournez, la tenue change. '
                       'Tissu au fini mat, toucher peau de pêche.</p>', 'rte', max_width='narrow'),
         'boutons': group({
-            'principal': button('Découvrir le gilet', 'shopify://products/gilet-reversible-kaki'),
+            'principal': button('Découvrir le gilet', 'shopify://products/gilet-reversible-marine'),
             'secondaire': button('Voir les 6 couleurs', 'shopify://collections/gilets', 'button-secondary'),
         }, content_direction='row', vertical_on_mobile=False, horizontal_alignment='flex-start',
            vertical_alignment='center', gap=12, width='fit-content', width_mobile='fill'),
     }},
-}, name='Le gilet kaki')
+}, name='Le gilet marine')
 
 def avantage(icon, titre, phrase):
     return group({
