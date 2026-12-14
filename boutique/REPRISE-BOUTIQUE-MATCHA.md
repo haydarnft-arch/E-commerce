@@ -51,4 +51,13 @@ Fait ensuite, avec l'accord de l'utilisateur :
 - Politiques : le connecteur n'a pas le droit `write_legal_policies`. La politique de confidentialité est gérée automatiquement par Shopify. Les autres textes sont sur les pages du site.
 - Collections matcha (Matcha, Coffrets & cadeaux) laissées en place : elles ne contiennent que des produits archivés et ne sont dans aucun menu.
 
+Catalogue rangé par famille (demande de l'utilisateur) :
+- 16 pièces seules créées avec `outils/make_pieces.py` et publiées : 6 gilets (marine, noir, kaki, gris, marron, bordeaux) à 55 €, 4 vestes (marine, noir, gris, marron) à 60 €, 6 pantalons slim à 45 €. Taille S à XXL.
+- Prix : même coefficient que l'ensemble (129 € pour 73,99 $ livraison comprise, dont 23 $ de port). Prix fournisseur sans port : pantalon 17,99 $, gilet 21,99 $, veste 23,99 $.
+- Les 9 ensembles sont passés en 3 pièces seulement (option « Ensemble » retirée), 129 €, 5 tailles.
+- Collections automatisées par type de produit : `ensembles-3-pieces` (Ensemble, 9), `gilets` (Gilet, 6), `vestes` (Veste, 4), `pantalons` (Pantalon, 6). Les anciennes adresses redirigent vers les nouvelles.
+- Menu principal : Ensembles 3 pièces · Gilets · Vestes · Pantalons · FAQ · Contact.
+- `produits-shopify.csv` décrit l'ancienne version (ensembles en 2 ou 3 pièces, sans pièces seules) : ne pas le réimporter, la boutique est à jour.
+- Accueil : photo, Nos catégories (4 tuiles), puis une rangée par famille, avantages, Réversible, Le chic sans effort, À propos. Bas de page : inscription, colonnes « Boutique » et « Informations », paiements.
+
 À faire par l'utilisateur dans l'admin : nom de la boutique (Ma boutique → Vander), forfait, mot de passe de la boutique, paiements. Les mentions légales et les CGV ont encore [PRÉNOM NOM], [SIRET], [ADRESSE] et [NOM DU MÉDIATEUR] à remplir.

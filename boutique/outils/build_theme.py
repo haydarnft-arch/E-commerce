@@ -116,16 +116,21 @@ hs.update({'logo_position': 'center', 'menu_position': 'left', 'show_search': Tr
 hg['order'] = ['header_announcements', 'header_section']
 dump(f'{DST}/sections/header-group.json', hg)
 
-# 4. Page d'accueil
+# 4. Page d'accueil : photo, catégories, puis une rangée par famille (ensembles, gilets, vestes, pantalons)
 idx = load(f'{SRC}/templates/index.json')
-plist = idx['sections']['product_list_fa6P9H']
-plist['settings'].update({'collection': 'tous-les-ensembles', 'max_products': 8, 'columns': 4,
-                          'mobile_columns': '2', 'padding-block-start': 56, 'padding-block-end': 40})
-hdr = plist['blocks']['static-header']['blocks']
-hdr['product_list_text_YFtzcL']['settings']['text'] = '<h2>Les ensembles</h2>'
-hdr['product_list_text_YFtzcL']['settings']['type_preset'] = 'h3'
-hdr['product_list_button_MWeP9V']['settings']['label'] = 'Tout voir'
-plist['name'] = 'Les ensembles'
+base_plist = idx['sections']['product_list_fa6P9H']
+
+def rangee(collection, titre, layout='grid', max_products=8, columns=4, top=56, bottom=8):
+    pl = json.loads(json.dumps(base_plist))
+    pl['settings'].update({'collection': collection, 'layout_type': layout, 'max_products': max_products,
+                           'columns': columns, 'mobile_columns': '2', 'carousel_on_mobile': layout != 'grid' or max_products <= 4,
+                           'mobile_card_size': '60cqw', 'columns_gap': 12, 'rows_gap': 24,
+                           'padding-block-start': top, 'padding-block-end': bottom})
+    h = pl['blocks']['static-header']['blocks']
+    h['product_list_text_YFtzcL']['settings'].update({'text': f'<h2>{titre}</h2>', 'type_preset': 'h3'})
+    h['product_list_button_MWeP9V']['settings']['label'] = 'Tout voir'
+    pl['name'] = titre
+    return pl
 
 hero = section('hero', {
     'media_type_1': 'image', 'image_1': IMG + 'vander-accueil.jpg',
@@ -138,8 +143,8 @@ hero = section('hero', {
     'toggle_overlay': False, 'padding-block-start': 64, 'padding-block-end': 48,
 }, {
     'titre': text('<h1>Deux looks.<br>Une seule pièce.</h1>', 'h1'),
-    'sous_titre': text('<p>Ensembles réversibles pour homme · Livraison offerte</p>', 'paragraph'),
-    'bouton': button('Découvrir les ensembles', 'shopify://collections/tous-les-ensembles'),
+    'sous_titre': text('<p>Ensembles, gilets et vestes réversibles pour homme · Livraison offerte</p>', 'paragraph'),
+    'bouton': button('Découvrir les ensembles', 'shopify://collections/ensembles-3-pieces'),
 }, name='Accueil')
 
 def avantage(icon, titre, phrase):
@@ -152,7 +157,7 @@ def avantage(icon, titre, phrase):
 avantages = section('section', {
     'content_direction': 'row', 'vertical_on_mobile': True, 'horizontal_alignment': 'space-between',
     'vertical_alignment': 'flex-start', 'gap': 24, 'section_width': 'page-width',
-    'section_height': '', 'padding-block-start': 40, 'padding-block-end': 40,
+    'section_height': '', 'padding-block-start': 56, 'padding-block-end': 16,
     'background_media': 'none', 'border': 'none',
 }, {
     'livraison': avantage('truck', 'Livraison offerte', 'En France, sous 10 à 15 jours ouvrés.'),
@@ -176,7 +181,7 @@ reversible = section('media-with-content', {
         'texte': text('<p>Une face couleur, une face claire. Retournez votre veste ou votre gilet '
                       'et changez de tenue en dix secondes. Deux styles pour le prix d’un.</p>',
                       'rte', max_width='narrow'),
-        'bouton': button('Voir les vestes', 'shopify://collections/ensembles-veste'),
+        'bouton': button('Voir les vestes', 'shopify://collections/vestes'),
     }},
 }, name='Réversible')
 
@@ -185,52 +190,28 @@ cl_schema = re.search(r'{%\s*schema\s*%}(.*?){%\s*endschema\s*%}',
 grid = next(p for p in json.loads(cl_schema)['presets'] if p['name'] == 't:names.collections_grid')
 grid = json.loads(json.dumps(grid))
 grid['blocks']['group_Lg9LkF']['blocks']['text_bc98Wh']['settings'].update(
-    {'text': '<h2>Acheter par catégorie</h2>', 'type_preset': 'h3'})
+    {'text': '<h2>Nos catégories</h2>', 'type_preset': 'h3', 'padding-block-end': 8})
 card = grid['blocks']['static-collection-card']
 card['settings'].update({'placement': 'below_image', 'vertical_alignment': 'flex-start'})
+card['blocks']['collection-card-image']['settings']['image_ratio'] = 'portrait'
 card['blocks']['collection-title']['settings'].update({'background': False, 'type_preset': 'h5',
                                                        'padding-inline-start': 0})
 gs = grid['settings']
-gs.update({'collection_list': ['ensembles-gilet', 'ensembles-veste'], 'columns': 2,
-           'mobile_columns': '1', 'max_collections': 2, 'padding-block-start': 48,
-           'padding-block-end': 56})
-collections = section('collection-list', gs, grid['blocks'], grid['block_order'],
-                      name='Acheter par catégorie')
-
-idx['sections'] = {'hero': hero, 'ensembles': plist, 'avantages': avantages,
-                   'reversible': reversible, 'categories': collections}
-idx['order'] = list(idx['sections'])
-dump(f'{DST}/templates/index.json', idx)
-
-# 5. Bas de page (sur toutes les pages, comme Glance)
-fg = load(f'{SRC}/sections/footer-group.json')
-foot = fg['sections']['footer']
-g = foot['blocks']['group_wErUQf']['blocks']
-g['text_pF6rVi']['settings']['text'] = '<h2>Rejoignez le cercle Vander</h2>'
-g['text_HafH7P']['settings']['text'] = '<p>Soyez prévenu en premier des nouveautés et des offres.</p>'
-g['email-signup_HafH7P']['settings'].update({
-    'label': 'S’inscrire', 'input_background_color': '{{ settings.color_palette.background }}'})
-foot['blocks']['paiements'] = norm({'g': group({
-    'icones': {'type': 'payment-icons', 'settings': {}},
-    'tva': text('<p>TVA non applicable, art. 293 B du CGI</p>', 'custom', font_size='0.75rem'),
-}, gap=12, horizontal_alignment_flex_direction_column='flex-start', width='fit-content', width_mobile='fill')})['g']
-foot['block_order'] = ['group_wErUQf', 'menu_footer', 'paiements']
-
-util = fg['sections']['utilities']
-util['blocks']['copyright']['settings']['show_powered_by'] = False
-util['blocks']['social_icons']['settings'] = {
-    'facebook_url': '', 'instagram_url': '', 'youtube_url': '', 'tiktok_url': '', 'twitter_url': ''}
+gs.update({'collection_list': ['ensembles-3-pieces', 'gilets', 'vestes', 'pantalons'], 'columns': 4,
+           'mobile_columns': '2', 'max_collections': 4, 'columns_gap': 12, 'rows_gap': 24,
+           'padding-block-start': 56, 'padding-block-end': 8})
+categories = section('collection-list', gs, grid['blocks'], grid['block_order'], name='Nos catégories')
 
 banniere_texte = section('section', {
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'center',
     'vertical_alignment_flex_direction_column': 'center', 'gap': 12,
     'section_width': 'page-width', 'section_height': '', 'padding-block-start': 64,
-    'padding-block-end': 0, 'background_media': 'none', 'border': 'none',
+    'padding-block-end': 24, 'background_media': 'none', 'border': 'none',
 }, {
     'titre': text('<h2>Le chic, sans effort.</h2>', 'h2', 'center'),
-    'texte': text('<p>Des ensembles intemporels, pensés pour votre quotidien.</p>', 'paragraph', 'center'),
-}, name='Bannière bas de page – texte')
+    'texte': text('<p>Des pièces intemporelles, pensées pour votre quotidien.</p>', 'paragraph', 'center'),
+}, name='Le chic, sans effort – texte')
 
 banniere = section('hero', {
     'media_type_1': 'image', 'image_1': IMG + 'vander-collection.jpg',
@@ -239,22 +220,60 @@ banniere = section('hero', {
     'vertical_alignment_flex_direction_column': 'center', 'gap': 12,
     'section_width': 'full-width', 'section_height': 'auto', 'toggle_overlay': False,
     'padding-block-start': 0, 'padding-block-end': 0,
-}, {}, name='Bannière bas de page – photo')
+}, {}, name='Le chic, sans effort – photo')
 
 apropos = section('section', {
     'content_direction': 'column', 'vertical_on_mobile': True,
     'horizontal_alignment_flex_direction_column': 'center',
     'vertical_alignment_flex_direction_column': 'center', 'gap': 16,
     'section_width': 'page-width', 'section_height': '', 'padding-block-start': 56,
-    'padding-block-end': 56, 'background_media': 'none', 'border': 'none',
+    'padding-block-end': 64, 'background_media': 'none', 'border': 'none',
 }, {
     'titre': text('<h2>À propos de Vander</h2>', 'h3', 'center'),
     'texte': text('<p>Vander est né d’une idée simple : s’habiller avec élégance sans se compliquer '
-                  'la vie. Nos ensembles réversibles vous donnent deux tenues en une, avec des coupes '
+                  'la vie. Nos pièces réversibles vous donnent deux tenues en une, avec des coupes '
                   'classiques et des couleurs qui vont avec tout.</p>', 'rte', 'center', max_width='narrow'),
+    'bouton': button('Notre histoire', 'shopify://pages/notre-histoire', 'button-secondary'),
 }, name='À propos')
 
-fg['sections'] = {'banniere_texte': banniere_texte, 'banniere': banniere, 'apropos': apropos, 'footer': foot, 'utilities': util}
+idx['sections'] = {
+    'hero': hero,
+    'categories': categories,
+    'ensembles': rangee('ensembles-3-pieces', 'Ensembles 3 pièces', 'grid', 8, 4),
+    'avantages': avantages,
+    'gilets': rangee('gilets', 'Gilets sans manches', 'carousel', 6, 4),
+    'reversible': reversible,
+    'vestes': rangee('vestes', 'Vestes', 'grid', 4, 4),
+    'pantalons': rangee('pantalons', 'Pantalons', 'carousel', 6, 4),
+    'banniere_texte': banniere_texte,
+    'banniere': banniere,
+    'apropos': apropos,
+}
+idx['order'] = list(idx['sections'])
+dump(f'{DST}/templates/index.json', idx)
+
+# 5. Bas de page : inscription, menus « Boutique » et « Informations », paiements
+fg = load(f'{SRC}/sections/footer-group.json')
+foot = fg['sections']['footer']
+g = foot['blocks']['group_wErUQf']['blocks']
+g['text_pF6rVi']['settings']['text'] = '<h2>Rejoignez le cercle Vander</h2>'
+g['text_HafH7P']['settings']['text'] = '<p>Soyez prévenu en premier des nouveautés et des offres.</p>'
+g['email-signup_HafH7P']['settings'].update({
+    'label': 'S’inscrire', 'input_background_color': '{{ settings.color_palette.background }}'})
+foot['blocks']['menu_main']['settings'].update({'heading': 'Boutique', 'heading_preset': 'h6'})
+foot['blocks']['menu_footer']['settings'].update({'heading': 'Informations', 'heading_preset': 'h6'})
+foot['blocks']['paiements'] = norm({'g': group({
+    'icones': {'type': 'payment-icons', 'settings': {}},
+    'tva': text('<p>TVA non applicable, art. 293 B du CGI</p>', 'custom', font_size='0.75rem'),
+}, gap=12, horizontal_alignment_flex_direction_column='flex-start', width='fit-content', width_mobile='fill')})['g']
+foot['block_order'] = ['group_wErUQf', 'menu_main', 'menu_footer', 'paiements']
+
+util = fg['sections']['utilities']
+util['blocks']['copyright']['settings']['show_powered_by'] = False
+util['blocks']['social_icons']['settings'] = {
+    'facebook_url': '', 'instagram_url': '', 'youtube_url': '', 'tiktok_url': '', 'twitter_url': ''}
+
+fg['sections'] = {'footer': foot, 'utilities': util}
 fg['order'] = list(fg['sections'])
 dump(f'{DST}/sections/footer-group.json', fg)
 print('ok', DST)
