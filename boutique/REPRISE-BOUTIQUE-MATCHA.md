@@ -94,9 +94,12 @@ Ensemble gris : photos cohérentes (demande de l'utilisateur, 14/12). Les ancien
 - Anciennes versions rangées dans `photos/anciens/`, originaux de l'utilisateur dans `photos/sources/`. Sur chaque ligne, tout ce qui est entre les bords du mannequin est gardé (le pull crème est presque de la couleur du fond).
 - Shopify : images remplacées sur place (`fileUpdate` + `originalSource`, même position, même lien) dans l'ensemble gilet gris, le gilet gris et le pantalon slim gris ; image de la catégorie Ensembles mise à la nouvelle photo de face.
 
-Prix fournisseur (catalogue reçu le 14/12, en dollars) et marges estimées (1 $ ≈ 0,87 €, cotisations micro-entreprise ≈ 12 %, frais de paiement ≈ 2 %, livraison fournisseur 23 € DDP par colis, taxes d'import payées) :
-- Ensemble gilet 3 pièces manches longues (SZ6105 + SZ5402 + SZ2211) 48,99 $ → vendu 129,99 €, reste ≈ 45 € avant pub.
-- Ensemble veste 3 pièces (SZ6204 + SZ5402 + SZ2211) 50,99 $ → vendu 129,00 €, reste ≈ 43 € avant pub.
-- Gilet seul SZ6105 21,99 $ → ≈ 9 € ; veste seule SZ6204 23,99 $ → ≈ 12 € ; pantalon seul SZ2211 17,99 $ → ≈ 13 € (pièce + 4,90 € de livraison payée par le client).
-- Conclusion : pub sur les ensembles seulement ; les pièces seules servent d'ajout (« Complète ton look »), pas de pub dessus. À confirmer avec le fournisseur : 23 € par colis ou par pièce, et prix pour 2 pièces dans le même colis.
+Prix fournisseur (catalogue et devis reçus le 14/12, en dollars) et marges estimées (1 $ ≈ 0,87 €, cotisations micro-entreprise ≈ 12 %, frais de paiement ≈ 2 %, livraison fournisseur 23 $ DDP, soit ≈ 20 €, taxes d'import payées) :
+- Devis échantillon ensemble veste gris : 50,99 $ + 23 $ de livraison DDP = 73,99 $. Expédition sous 48 h, livraison 10 à 15 jours en France (cohérent avec les 10 à 15 jours ouvrés affichés sur le site).
+- Ensemble gilet 3 pièces manches longues (SZ6105 + SZ5402 + SZ2211) 48,99 $ → vendu 129,99 €, reste ≈ 49 € avant pub.
+- Ensemble veste 3 pièces (SZ6204 + SZ5402 + SZ2211) 50,99 $ → vendu 129,00 €, reste ≈ 46 € avant pub.
+- Gilet seul SZ6105 21,99 $ → ≈ 12 € ; veste seule SZ6204 23,99 $ → ≈ 11 € ; pantalon seul SZ2211 17,99 $ → ≈ 16 € ; gilet + pantalon dans un colis (110 €, livraison offerte) → ≈ 40 € (en comptant 23 $ de port par colis).
+- Prix en gros (sans livraison) : 20 ensembles 1 019 $, 50 → 2 549,50 $, 100 → 5 049 $, 200 → 10 000 $. Soit 50,95 $, 50,99 $, 50,49 $ et 50 $ l'ensemble : presque aucune remise. Pas de stock : on reste en dropshipping, commande par commande. Le stock ne vaudra le coup que pour aller plus vite (livraison en 2-3 jours) quand un modèle se vendra régulièrement, et seulement ses tailles qui partent.
+- Conclusion : pub sur les ensembles seulement ; les pièces seules servent d'ajout (« Complète ton look »), pas de pub dessus.
+- À confirmer avec le fournisseur : envoi direct au client (colis neutre, sans facture ni prix), numéro de suivi, prix du port pour une pièce seule et pour 2 pièces dans un colis, paiement PayPal, échange en cas de défaut, guide des tailles en cm.
 - Composition (catalogue) : gilet, veste et pantalon 100 % polyester. Haut manches longues SZ5402 : à demander.
