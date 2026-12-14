@@ -119,3 +119,15 @@ class VanderLook extends HTMLElement {
 }
 
 if (!customElements.get('vander-look')) customElements.define('vander-look', VanderLook);
+
+// Guide des tailles : le lien ouvre la fenêtre, un clic à côté la ferme.
+document.addEventListener('click', (e) => {
+  const lien = e.target.closest('[data-vander-fenetre]');
+  if (lien) {
+    document.getElementById(lien.dataset.vanderFenetre)?.showModal();
+    return;
+  }
+  if (e.target instanceof HTMLDialogElement && e.target.classList.contains('vander-tailles__fenetre')) {
+    e.target.close();
+  }
+});

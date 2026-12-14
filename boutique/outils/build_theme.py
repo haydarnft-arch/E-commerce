@@ -342,8 +342,14 @@ foot = fg['sections']['footer']
 foot['settings']['background_color'] = VERT
 g = foot['blocks']['group_wErUQf']['blocks']
 g['text_pF6rVi']['settings']['text'] = '<h2>Rejoignez le cercle Vander</h2>'
-g['text_HafH7P']['settings']['text'] = '<p>Soyez prévenu en premier des nouveautés et des offres.</p>'
-g['email-signup_HafH7P']['settings'].update({'label': 'S’inscrire', 'input_background_color': CREME})
+g['text_HafH7P']['settings']['text'] = ('<p><strong>-10 % sur votre première commande</strong> en vous inscrivant, '
+                                        'puis les nouveautés en avant-première.</p>')
+# Après l'inscription, le message donne le code de bienvenue (code BIENVENUE10 créé dans Shopify :
+# -10 % sur toute la commande, une fois par client, sans date de fin).
+g['email-signup_HafH7P']['settings'].update({
+    'label': 'S’inscrire', 'input_background_color': CREME,
+    'vander_succes': 'Bienvenue dans le cercle Vander. Votre code : <strong>BIENVENUE10</strong> '
+                     '(-10 % sur votre première commande, à saisir au paiement).'})
 foot['blocks']['menu_main']['settings'].update({'heading': 'Boutique', 'heading_preset': 'h6'})
 foot['blocks']['menu_footer']['settings'].update({'heading': 'Informations', 'heading_preset': 'h6'})
 foot['blocks']['paiements'] = norm({'g': group({
@@ -445,6 +451,29 @@ complete(G, "            Coup de cœur\n          {%- endif -%}\n        </div>\
          "            Coup de cœur\n          {%- endif -%}\n        </div>\n        {%- endif -%}\n"
          "        {{ stock_carte }}\n      </div>")
 
+# Inscription : message après l'inscription réglable dans l'éditeur (le code de bienvenue)
+E = 'blocks/email-signup.liquid'
+complete(E, '''    {
+      "type": "paragraph",
+      "content": "t:content.email_signups_create_customer_profiles"
+    },''',
+         '''    {
+      "type": "paragraph",
+      "content": "t:content.email_signups_create_customer_profiles"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "vander_succes",
+      "label": "Message après l'inscription",
+      "info": "Remplace le message par défaut. Vander : on y met le code de bienvenue."
+    },''')
+complete(E, "<p class=\"email-signup__message-text\">{{ 'blocks.email_signup.success' | t }}</p>",
+         "{%- if block_settings.vander_succes != blank -%}\n"
+         "          <p class=\"email-signup__message-text\">{{ block_settings.vander_succes }}</p>\n"
+         "        {%- else -%}\n"
+         "          <p class=\"email-signup__message-text\">{{ 'blocks.email_signup.success' | t }}</p>\n"
+         "        {%- endif -%}")
+
 # Textes du stock : « Plus que 3 en stock »
 loc = json.load(open(f'{DST}/locales/fr.json', encoding='utf-8'))
 loc['content']['inventory_low_stock'] = 'Bientôt épuisé'
@@ -463,7 +492,13 @@ det['blocks']['stock'] = {'type': 'product-inventory',
 det['blocks']['livraison'] = {'type': 'vander-livraison', 'settings': {}}
 det['blocks']['rassurance'] = {'type': 'vander-rassurance', 'settings': {}}
 ordre = det['block_order']
-ordre.insert(ordre.index('variant_picker_R3rGDr') + 1, 'stock')
+# Guide des tailles juste sous le choix de la taille (tableaux en cm à remplir avec ceux du fournisseur)
+det['blocks']['tailles'] = {'type': 'vander-guide-tailles', 'settings': {
+    'aide': 'Un doute ? <a href="/pages/contact">Écrivez-nous</a> avec votre taille et votre poids, '
+            'on vous conseille.',
+    'padding-block-start': 0, 'padding-block-end': 4}}
+ordre.insert(ordre.index('variant_picker_R3rGDr') + 1, 'tailles')
+ordre.insert(ordre.index('tailles') + 1, 'stock')
 i = ordre.index('buy_buttons_eYQEYi') + 1
 ordre[i:i] = ['livraison', 'rassurance']
 dump(f'{DST}/templates/product.json', pr)

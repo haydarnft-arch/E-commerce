@@ -91,3 +91,37 @@
   background: var(--vander-creme); color: var(--vander-rouge); font-weight: 700;
   box-shadow: inset 0 0 0 1px var(--vander-rouge);
 }
+
+/* Guide des tailles (fiche produit) */
+.vander-tailles__lien {
+  padding: 0; background: none; border: 0; cursor: pointer; color: inherit;
+  font-size: 0.8125rem; letter-spacing: 0.02em; text-decoration: underline; text-underline-offset: 3px;
+}
+.vander-tailles__lien:hover { color: var(--vander-vert); }
+.vander-tailles__fenetre {
+  padding: 0; border: 1px solid var(--vander-lin); background: var(--vander-creme); color: var(--vander-vert);
+  width: min(620px, calc(100vw - 32px)); max-height: calc(100dvh - 48px);
+}
+.vander-tailles__fenetre::backdrop { background: rgb(28 33 29 / 0.55); }
+.vander-tailles__contenu { padding: 24px; display: grid; gap: 18px; }
+.vander-tailles__entete { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.vander-tailles__entete h2 { margin: 0; }
+.vander-tailles__fermer {
+  width: 40px; height: 40px; display: grid; place-items: center; padding: 0; cursor: pointer;
+  background: none; border: 1px solid var(--vander-lin); color: inherit; font-size: 1.5rem; line-height: 1;
+}
+.vander-tailles__intro, .vander-tailles__aide { margin: 0; font-size: 0.875rem; }
+.vander-tailles__aide a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.vander-tailles__tableau { overflow-x: auto; }
+.vander-tailles__tableau table { width: 100%; border-collapse: collapse; font-size: 0.875rem; background: #fff; }
+.vander-tailles__tableau caption {
+  text-align: left; padding-bottom: 6px; font-weight: 700; font-size: 0.75rem;
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.vander-tailles__tableau th, .vander-tailles__tableau td {
+  padding: 8px 10px; border: 1px solid var(--vander-lin); text-align: center; white-space: nowrap;
+}
+.vander-tailles__tableau thead th { background: var(--vander-vert); color: var(--vander-creme); font-weight: 600; }
+.vander-tailles__tableau tbody th { font-weight: 700; }
+.vander-tailles__mesurer { font-size: 0.875rem; }
+.vander-tailles__mesurer p { margin: 0 0 6px; }

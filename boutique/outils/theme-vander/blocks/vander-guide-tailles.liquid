@@ -1,0 +1,243 @@
+{%- doc -%}
+  Guide des tailles de la fiche produit : un lien sous le choix de la taille ouvre une fenêtre
+  avec le tableau des mesures (en cm) de chaque pièce et la façon de se mesurer.
+  Un ensemble affiche le tableau de ses 3 pièces (gilet ou veste, haut, pantalon).
+  Tant qu'aucun tableau n'est rempli, le lien s'appelle « Trouver ma taille » et la fenêtre
+  donne seulement la façon de se mesurer et le lien vers le contact.
+{%- enddoc -%}
+{%- liquid
+  assign produit = closest.product
+  assign type = produit.type | downcase
+  case type
+    when 'ensemble'
+      if produit.handle contains 'veste'
+        assign ids = 'tailles_veste,tailles_haut,tailles_pantalon'
+      else
+        assign ids = 'tailles_gilet,tailles_haut,tailles_pantalon'
+      endif
+    when 'gilet'
+      assign ids = 'tailles_gilet'
+    when 'veste'
+      assign ids = 'tailles_veste'
+    when 'pantalon'
+      assign ids = 'tailles_pantalon'
+    else
+      assign ids = ''
+  endcase
+  assign ids = ids | split: ','
+  assign a_tableau = false
+  for id in ids
+    if block.settings[id] != blank
+      assign a_tableau = true
+    endif
+  endfor
+-%}
+<div
+  class="vander-tailles spacing-style"
+  style="{% render 'spacing-style', settings: block.settings %}"
+  {{ block.shopify_attributes }}
+>
+  <button
+    type="button"
+    class="vander-tailles__lien"
+    data-vander-fenetre="VanderTailles-{{ block.id }}"
+    aria-haspopup="dialog"
+  >
+    {%- if a_tableau -%}{{ block.settings.libelle }}{%- else -%}{{ block.settings.libelle_aide }}{%- endif -%}
+  </button>
+
+  <dialog
+    id="VanderTailles-{{ block.id }}"
+    class="vander-tailles__fenetre"
+    aria-labelledby="VanderTaillesTitre-{{ block.id }}"
+  >
+    <div class="vander-tailles__contenu">
+      <div class="vander-tailles__entete">
+        <h2 id="VanderTaillesTitre-{{ block.id }}" class="h4">
+          {%- if a_tableau -%}{{ block.settings.titre }}{%- else -%}{{ block.settings.libelle_aide }}{%- endif -%}
+        </h2>
+        <form method="dialog">
+          <button type="submit" class="vander-tailles__fermer" aria-label="Fermer">
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </form>
+      </div>
+
+      {%- if a_tableau -%}
+        {%- if block.settings.intro != blank -%}
+          <p class="vander-tailles__intro">{{ block.settings.intro }}</p>
+        {%- endif -%}
+        {%- for id in ids -%}
+          {%- assign donnees = block.settings[id] | strip -%}
+          {%- if donnees == blank -%}{%- continue -%}{%- endif -%}
+          {%- liquid
+            case id
+              when 'tailles_gilet'
+                assign nom = 'Gilet'
+              when 'tailles_veste'
+                assign nom = 'Veste'
+              when 'tailles_haut'
+                assign nom = 'Haut manches longues'
+              else
+                assign nom = 'Pantalon'
+            endcase
+            assign lignes = donnees | newline_to_br | split: '<br />'
+          -%}
+          <div class="vander-tailles__tableau">
+            <table>
+              <caption>{{ nom }}</caption>
+              {%- for ligne in lignes -%}
+                {%- assign texte_ligne = ligne | strip -%}
+                {%- if texte_ligne == blank -%}{%- continue -%}{%- endif -%}
+                {%- assign cases = texte_ligne | split: '|' -%}
+                {%- if forloop.first -%}
+                  <thead>
+                    <tr>
+                      {%- for c in cases -%}<th scope="col">{{ c | strip | escape }}</th>{%- endfor -%}
+                    </tr>
+                  </thead>
+                  <tbody>
+                {%- else -%}
+                  <tr>
+                    {%- for c in cases -%}
+                      {%- if forloop.first -%}
+                        <th scope="row">{{ c | strip | escape }}</th>
+                      {%- else -%}
+                        <td>{{ c | strip | escape }}</td>
+                      {%- endif -%}
+                    {%- endfor -%}
+                  </tr>
+                {%- endif -%}
+                {%- if forloop.last -%}</tbody>{%- endif -%}
+              {%- endfor -%}
+            </table>
+          </div>
+        {%- endfor -%}
+      {%- endif -%}
+
+      {%- if block.settings.comment_mesurer != blank -%}
+        <div class="vander-tailles__mesurer rte">
+          {%- if a_tableau and block.settings.titre_mesurer != blank -%}
+            <h3 class="h6">{{ block.settings.titre_mesurer }}</h3>
+          {%- endif -%}
+          {{ block.settings.comment_mesurer }}
+        </div>
+      {%- endif -%}
+
+      {%- if block.settings.aide != blank -%}
+        <p class="vander-tailles__aide">{{ block.settings.aide }}</p>
+      {%- endif -%}
+    </div>
+  </dialog>
+</div>
+
+{% schema %}
+{
+  "name": "Guide des tailles",
+  "tag": null,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Un ensemble montre le tableau de ses 3 pièces : gilet ou veste, haut, pantalon. Tant qu'aucun tableau n'est rempli, le lien s'appelle « Trouver ma taille »."
+    },
+    {
+      "type": "text",
+      "id": "libelle",
+      "label": "Lien quand un tableau est rempli",
+      "default": "Guide des tailles"
+    },
+    {
+      "type": "text",
+      "id": "libelle_aide",
+      "label": "Lien sans tableau",
+      "default": "Trouver ma taille"
+    },
+    {
+      "type": "text",
+      "id": "titre",
+      "label": "Titre de la fenêtre",
+      "default": "Guide des tailles"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "intro",
+      "label": "Phrase au-dessus des tableaux"
+    },
+    {
+      "type": "header",
+      "content": "Tableaux des mesures (cm)"
+    },
+    {
+      "type": "paragraph",
+      "content": "Une ligne par taille, colonnes séparées par | . La première ligne donne les titres. Exemple : Taille | Poitrine | Longueur"
+    },
+    {
+      "type": "textarea",
+      "id": "tailles_gilet",
+      "label": "Gilet"
+    },
+    {
+      "type": "textarea",
+      "id": "tailles_veste",
+      "label": "Veste"
+    },
+    {
+      "type": "textarea",
+      "id": "tailles_haut",
+      "label": "Haut manches longues"
+    },
+    {
+      "type": "textarea",
+      "id": "tailles_pantalon",
+      "label": "Pantalon"
+    },
+    {
+      "type": "header",
+      "content": "Aide"
+    },
+    {
+      "type": "text",
+      "id": "titre_mesurer",
+      "label": "Titre « se mesurer » (sous les tableaux)",
+      "default": "Comment vous mesurer"
+    },
+    {
+      "type": "richtext",
+      "id": "comment_mesurer",
+      "label": "Comment se mesurer",
+      "default": "<p><strong>Poitrine</strong> : faites le tour du torse au plus large, sous les bras, mètre ruban bien à plat.</p><p><strong>Tour de taille</strong> : mesurez à l’endroit où vous portez votre pantalon.</p><p><strong>Entrejambe</strong> : de l’entrejambe jusqu’au bas de la cheville.</p><p>Entre deux tailles ? Prenez la plus grande.</p>"
+    },
+    {
+      "type": "inline_richtext",
+      "id": "aide",
+      "label": "Phrase d'aide",
+      "default": "Un doute ? Écrivez-nous avec votre taille et votre poids, on vous conseille."
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "Marge haute",
+      "min": 0,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "Marge basse",
+      "min": 0,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 0
+    }
+  ],
+  "presets": [
+    {
+      "name": "Guide des tailles"
+    }
+  ]
+}
+{% endschema %}
