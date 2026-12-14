@@ -150,7 +150,7 @@ def avantage(icon, titre, phrase):
     }, gap=12)
 
 avantages = section('section', {
-    'content_direction': 'row', 'vertical_on_mobile': False, 'horizontal_alignment': 'space-between',
+    'content_direction': 'row', 'vertical_on_mobile': True, 'horizontal_alignment': 'space-between',
     'vertical_alignment': 'flex-start', 'gap': 24, 'section_width': 'page-width',
     'section_height': '', 'padding-block-start': 40, 'padding-block-end': 40,
     'background_media': 'none', 'border': 'none',
@@ -266,3 +266,15 @@ for g in ss:
         g['theme_name'] = 'Vander'
 json.dump(ss, open(f'{DST}/config/settings_schema.json', 'w'), indent=2, ensure_ascii=False)
 print('theme_info', [g for g in ss if g.get('name') == 'theme_info'])
+
+# 7. Textes en français et pas de mention « Taxes incluses » (TVA non applicable)
+for f, reps in {
+    'templates/product.json': [('<h2>You may also like </h2>', '<h2>Vous aimerez aussi</h2>'),
+                               ('"show_tax_info": true', '"show_tax_info": false')],
+    'templates/cart.json': [('<h2>You may also like</h2>', '<h2>Vous aimerez aussi</h2>')],
+}.items():
+    p = f'{DST}/{f}'; t = open(p, encoding='utf-8').read()
+    for a, b in reps:
+        assert a in t, (f, a)
+        t = t.replace(a, b)
+    open(p, 'w', encoding='utf-8').write(t)
