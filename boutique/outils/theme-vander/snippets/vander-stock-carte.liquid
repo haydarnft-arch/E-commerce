@@ -1,32 +1,27 @@
 {%- doc -%}
-  Stock bas sur les cartes produit (accueil, catégories) : seulement les tailles dont le
-  stock est suivi dans Shopify et où il en reste 5 ou moins.
-  Une taille : « Plus que 2 en XL ». Plusieurs : « Dernières pièces : S, M, L ».
+  Stock bas sur les cartes produit (accueil, catégories) : badge « Plus que 4 en stock »,
+  sans la taille. Le chiffre est le total de toutes les tailles : il ne s'affiche que si
+  toutes les tailles ont « Suivre la quantité » dans Shopify et qu'il en reste 5 ou moins
+  au total (sinon l'article n'est pas vraiment rare et le badge serait faux).
 
   @param {object} product
 {%- enddoc -%}
 {%- liquid
   assign seuil = 5
-  assign nb = 0
-  assign tailles = ''
+  assign total = 0
+  assign suivi = true
   for v in product.variants
-    if v.inventory_management == 'shopify' and v.inventory_quantity > 0 and v.inventory_quantity <= seuil
-      assign nb = nb | plus: 1
-      assign qte = v.inventory_quantity
-      assign taille = v.title
-      if tailles != ''
-        assign tailles = tailles | append: ', '
-      endif
-      assign tailles = tailles | append: v.title
+    if v.inventory_management != 'shopify'
+      assign suivi = false
+      break
+    endif
+    if v.inventory_quantity > 0
+      assign total = total | plus: v.inventory_quantity
     endif
   endfor
 -%}
-{%- if nb > 0 -%}
-  <p class="vander-stock-carte">
-    {%- if nb == 1 -%}
-      Plus que {{ qte }} en {{ taille }}
-    {%- else -%}
-      Dernières pièces : {{ tailles }}
-    {%- endif -%}
-  </p>
+{%- if suivi and total > 0 and total <= seuil -%}
+  <div class="product-badges__badge product-badges__badge--rectangle vander-badge-stock">
+    Plus que {{ total }} en stock
+  </div>
 {%- endif -%}

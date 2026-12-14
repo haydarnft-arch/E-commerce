@@ -82,10 +82,12 @@
 .vander-seuil--atteint .vander-seuil__texte { color: #1F3329; }
 .vander-look__bonus { margin: 2px 0 0; font-size: 0.75rem; font-weight: 600; color: #1F3329; }
 
-/* Stock bas sur les cartes produit (accueil, catégories) : « Plus que 2 en XL » */
-.card-gallery > .vander-stock-carte {
-  position: absolute; inset-inline-start: 8px; bottom: 8px; z-index: var(--layer-flat);
-  margin: 0; padding: 5px 8px; background: var(--vander-creme); color: var(--vander-rouge);
-  font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.02em;
+/* Stock bas sur les cartes produit (accueil, catégories) : « Plus que 4 en stock » en haut à
+   droite de la photo, sous Promotion / Coup de cœur */
+.product-badges.vander-badges { display: flex; flex-direction: column; align-items: flex-end; gap: 4px; }
+.product-badges--top-left.vander-badges, .product-badges--bottom-left.vander-badges { align-items: flex-start; }
+.product-badges__badge.vander-badge-stock {
+  --badge-font-size: 0.75rem;
+  background: var(--vander-creme); color: var(--vander-rouge); font-weight: 700;
+  box-shadow: inset 0 0 0 1px var(--vander-rouge);
 }
-[product-grid-view='zoom-out'] .card-gallery > .vander-stock-carte { display: none; }

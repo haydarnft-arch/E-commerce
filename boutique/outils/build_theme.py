@@ -429,11 +429,21 @@ complete('blocks/_product-card-gallery.liquid',
          "            {{ 'content.product_badge_sale' | t }}\n          {%- endif -%}",
          "            {{ 'content.product_badge_sale' | t }}\n          {%- else -%}\n"
          "            Coup de cœur\n          {%- endif -%}")
-# Cartes produit : stock bas (5 ou moins) sur la photo, « Plus que 2 en XL »
-complete('blocks/_product-card-gallery.liquid',
-         "    {% if product.available and settings.quick_add or settings.mobile_quick_add %}",
-         "    {% render 'vander-stock-carte', product: product %}\n"
-         "    {% if product.available and settings.quick_add or settings.mobile_quick_add %}")
+# Cartes produit : « Plus que 4 en stock » en badge en haut à droite de la photo (sous
+# Promotion / Coup de cœur), quand toutes les tailles sont suivies et qu'il en reste 5 ou moins.
+G = 'blocks/_product-card-gallery.liquid'
+complete(G, "    {%- if product.available == false or product.compare_at_price > product.price or coup_de_coeur -%}",
+         "    {%- capture stock_carte -%}{% render 'vander-stock-carte', product: product %}{%- endcapture -%}\n"
+         "    {%- if product.available == false or product.compare_at_price > product.price or coup_de_coeur"
+         " or stock_carte != blank -%}")
+complete(G, 'class="product-badges product-badges--{{ settings.badge_position }}"',
+         'class="product-badges product-badges--{{ settings.badge_position }} vander-badges"')
+complete(G, '        <div\n          class="\n            product-badges__badge product-badges__badge--rectangle',
+         '        {%- if product.available == false or product.compare_at_price > product.price or coup_de_coeur -%}\n'
+         '        <div\n          class="\n            product-badges__badge product-badges__badge--rectangle')
+complete(G, "            Coup de cœur\n          {%- endif -%}\n        </div>\n      </div>",
+         "            Coup de cœur\n          {%- endif -%}\n        </div>\n        {%- endif -%}\n"
+         "        {{ stock_carte }}\n      </div>")
 
 # Textes du stock : « Plus que 3 en stock »
 loc = json.load(open(f'{DST}/locales/fr.json', encoding='utf-8'))
