@@ -52,6 +52,16 @@ def agrandit(a):
     return out[..., ::-1].astype(float)
 
 
+def rangs(m):
+    """Sur chaque ligne, tout ce qui est entre le premier et le dernier pixel du sujet :
+    le pull crème, presque aussi clair que le fond, n'est jamais pris pour du fond."""
+    out = np.zeros_like(m)
+    for y in np.where(m.any(1))[0]:
+        xs = np.where(m[y])[0]
+        out[y, xs[0]:xs[-1] + 1] = True
+    return out
+
+
 def remplissage(v, w, sy, sx):
     num = ndimage.gaussian_filter(v * w, (sy, sx))
     den = ndimage.gaussian_filter(w, (sy, sx))
@@ -69,7 +79,7 @@ def portee(nom):
     sujet = np.abs(a - uni).sum(2) > 24
     if nom == '1-face':
         sujet[630:, 335:] = True                     # cube blanc et son ombre : intouchés
-    sujet = ndimage.binary_dilation(sujet, iterations=8)
+    sujet = ndimage.binary_dilation(rangs(ndimage.binary_opening(sujet, iterations=2)), iterations=8)
     libre = (~sujet).astype(float)
     B = np.stack([remplissage(a[..., c], libre, 2.5, 40)[0] for c in range(3)], -1)
     den = np.clip(remplissage(a[..., 0], libre, 2.5, 40)[1] * 4, 0, 1)[..., None]
@@ -79,8 +89,13 @@ def portee(nom):
     garde = np.abs(ndimage.gaussian_filter(c, (1.5, 1.5, 0)) - uni).sum(2) > 9
     if nom == '1-face':
         garde[630:, 335:] = True
-    garde = ndimage.binary_dilation(ndimage.binary_opening(garde, iterations=1), iterations=6)
+    garde = ndimage.binary_dilation(rangs(ndimage.binary_opening(garde, iterations=2)), iterations=6)
     K = ndimage.gaussian_filter(garde.astype(float), 3)
+    xx = np.arange(W)[None, :]                       # fondu là où la toile prolonge l'original
+    if x0 < 0:
+        K = K * np.clip(xx / 24, 0, 1)
+    if x0 + CW > W:
+        K = K * np.clip((W - 1 - xx) / 24, 0, 1)
     # x4, puis même correction en grand
     X = agrandit(a)
     up = lambda f: cv2.resize(f.astype(np.float32), (W * 4, H * 4), interpolation=cv2.INTER_LINEAR)
