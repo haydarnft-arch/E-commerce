@@ -109,23 +109,33 @@ def mannequin_kaki():
     """Le mannequin en ensemble 3 pièces kaki, entier, sur un carré au fond du studio.
 
     Carré 3000 x 3000 : la section de l'accueil recadre selon l'écran (ordinateur ou
-    téléphone) sans jamais couper la tête ni les pieds.
+    téléphone) sans jamais couper la tête ni les pieds. Le léger vignettage du studio est
+    aplani, puis le fond est prolongé en couleur unie : aucun raccord visible.
     """
     photo = Image.open(f'{P}/{G}kaki-1-face.jpg').convert('RGB')
-    a = np.asarray(photo).astype(float)
-    bord = np.concatenate([a[:40].reshape(-1, 3), a[-40:].reshape(-1, 3),
-                           a[:, :40].reshape(-1, 3), a[:, -40:].reshape(-1, 3)]).mean(0)
-    C, h = 3000, 2400
+    C, h, haut = 3000, 2400, 300
     w = round(photo.width * h / photo.height)
-    photo = photo.resize((w, h), Image.LANCZOS)
-    # bords de la photo fondus dans la couleur du studio : aucune ligne visible
+    a = np.asarray(photo.resize((w, h), Image.LANCZOS)).astype(float)
+    bords = np.concatenate([a[:30].reshape(-1, 3), a[-30:].reshape(-1, 3),
+                            a[:, :30].reshape(-1, 3), a[:, -30:].reshape(-1, 3)])
+    uni = np.median(bords, 0)
+    # tout ce qui n'est pas le fond (mannequin, ombre au sol), avec une marge
+    sujet = np.abs(a - uni).sum(2) > 24
+    sujet = ndimage.binary_dilation(sujet, iterations=30)
+    libre = (~sujet).astype(float)
+    # fond du studio estimé sous le mannequin, puis aplani à la couleur unie
+    poids = ndimage.gaussian_filter(libre, 250)
+    fond_photo = np.stack([ndimage.gaussian_filter(a[..., c] * libre, 250) for c in range(3)], -1)
+    fond_photo = fond_photo / np.maximum(poids, 1e-3)[..., None]
+    gain = np.clip(uni / np.maximum(fond_photo, 1), 0.95, 1.05)
+    a = np.clip(a * gain, 0, 255)
+    toile = Image.new('RGB', (C, C), tuple(int(round(x)) for x in uni))
     masque = Image.new('L', (w, h), 0)
-    ImageDraw.Draw(masque).rectangle((90, 90, w - 90, h - 90), fill=255)
-    masque = masque.filter(ImageFilter.GaussianBlur(60))
-    toile = Image.new('RGB', (C, C), tuple(int(round(x)) for x in bord))
-    toile.paste(photo, ((C - w) // 2, 300), masque)
-    toile.save(f'{OUT}/vander-ensemble-kaki-mannequin.jpg', quality=88, optimize=True, progressive=True)
-    print('vander-ensemble-kaki-mannequin.jpg', toile.size)
+    ImageDraw.Draw(masque).rectangle((80, 80, w - 80, h - 80), fill=255)
+    masque = masque.filter(ImageFilter.GaussianBlur(50))
+    toile.paste(Image.fromarray(a.astype(np.uint8)), ((C - w) // 2, haut), masque)
+    toile.save(f'{OUT}/vander-ensemble-kaki-porte.jpg', quality=88, optimize=True, progressive=True)
+    print('vander-ensemble-kaki-porte.jpg', toile.size)
 
 
 if __name__ == '__main__':

@@ -297,7 +297,7 @@ look_kaki = section('media-with-content', {
     'section_width': 'full-width', 'extend_media': True, 'background_color': CREME,
 }, {
     'media': {'type': '_media-without-appearance', 'static': True,
-              'settings': {'media_type': 'image', 'image': IMG + 'vander-ensemble-kaki-mannequin.jpg',
+              'settings': {'media_type': 'image', 'image': IMG + 'vander-ensemble-kaki-porte.jpg',
                            'image_position': 'cover'}},
     'content': {'type': '_content-without-appearance', 'static': True, 'settings': {
         'horizontal_alignment_flex_direction_column': 'flex-start',
