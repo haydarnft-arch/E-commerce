@@ -120,16 +120,16 @@ if __name__ == '__main__':
 
     # 2. Accueil téléphone (1440 × 2560) : texte en haut, gilet en bas.
     m = fond(1440, 2560, SABLE, lumiere=(0.55, 0.70), force=0.12)
-    arriere = taille(kaki_clair, 1060)
-    avant = taille(kaki, 1260)
-    colle(m, arriere, 70, 1180, ombre_force=0.30)
-    colle(m, avant, 1440 - avant[0].shape[1] - 40, 1150, ombre_force=0.42)
-    enregistre(m, 'vander-hero-kaki-mobile.jpg')
+    arriere = taille(kaki_clair, 960)
+    avant = taille(kaki, 1140)
+    colle(m, arriere, 170, 1330, ombre_force=0.30)
+    colle(m, avant, 1440 - avant[0].shape[1] - 150, 1290, ombre_force=0.42)
+    enregistre(m, 'vander-hero-kaki-telephone.jpg')
 
     # 3. La gamme : les six gilets côte à côte (sans mannequin), sur le vert de la marque.
     couleurs = ['marine', 'noir', 'kaki', 'gris', 'marron', 'bordeaux']
     W, H = 3840, 1700
-    g = fond(W, H, CREME, lumiere=(0.5, 0.35), force=0.06)
+    g = fond(W, H, CREME, force=0)  # uni : se fond dans la section crème du thème
     pieces = [taille(detoure(G + f'{col}-6-gilet-seul.jpg'), 900) for col in couleurs]
     larg = sum(p[0].shape[1] for p in pieces)
     gap = (W - 2 * 230 - larg) / (len(pieces) - 1)
@@ -137,7 +137,7 @@ if __name__ == '__main__':
     for p in pieces:
         colle(g, p, int(x), H - 900 - 330, ombre_force=0.38)
         x += p[0].shape[1] + gap
-    enregistre(g, 'vander-gamme-gilets.jpg')
+    enregistre(g, 'vander-gilets-6-couleurs.jpg')
 
     # 4. Réversible : le gilet kaki ouvert (deux faces visibles), sur crème.
     r = fond(2800, 2100, CREME, lumiere=(0.5, 0.45), force=0.06)
