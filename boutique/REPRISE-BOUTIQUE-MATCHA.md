@@ -57,6 +57,8 @@ Catalogue rangé par famille (demande de l'utilisateur) :
 - Les 9 ensembles sont passés en 3 pièces seulement (option « Ensemble » retirée), 129 €, 5 tailles.
 - Collections automatisées par type de produit : `ensembles-3-pieces` (Ensemble, 9), `gilets` (Gilet, 6), `vestes` (Veste, 4), `pantalons` (Pantalon, 6). Les anciennes adresses redirigent vers les nouvelles.
 - Menu principal : Ensembles 3 pièces · Gilets · Vestes · Pantalons · FAQ · Contact.
+- Panne corrigée : après le changement de livraison du 14/12 au matin, tous les produits s'affichaient « Épuisé » en France. Cause : le tarif du marché France n'était rattaché à aucun entrepôt. Correction : groupe de tarif avec `originLocationsToAdd` = Emplacement de la boutique (`marketUpdate`). Pour tout nouveau tarif de marché, toujours mettre l'entrepôt.
+- FAQ, Livraison et CGV mises à jour (plus de « 2 pièces », pièces vendues à l'unité).
 - `produits-shopify.csv` décrit l'ancienne version (ensembles en 2 ou 3 pièces, sans pièces seules) : ne pas le réimporter, la boutique est à jour.
 - Accueil : photo, Nos catégories (4 tuiles), puis une rangée par famille, avantages, Réversible, Le chic sans effort, À propos. Bas de page : inscription, colonnes « Boutique » et « Informations », paiements.
 

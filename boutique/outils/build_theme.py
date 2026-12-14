@@ -123,7 +123,7 @@ base_plist = idx['sections']['product_list_fa6P9H']
 def rangee(collection, titre, layout='grid', max_products=8, columns=4, top=56, bottom=8):
     pl = json.loads(json.dumps(base_plist))
     pl['settings'].update({'collection': collection, 'layout_type': layout, 'max_products': max_products,
-                           'columns': columns, 'mobile_columns': '2', 'carousel_on_mobile': layout != 'grid' or max_products <= 4,
+                           'columns': columns, 'mobile_columns': '2', 'carousel_on_mobile': True,
                            'mobile_card_size': '60cqw', 'columns_gap': 12, 'rows_gap': 24,
                            'padding-block-start': top, 'padding-block-end': bottom})
     h = pl['blocks']['static-header']['blocks']
