@@ -59,7 +59,8 @@ def rangs(m):
     for y in np.where(m.any(1))[0]:
         xs = np.where(m[y])[0]
         out[y, xs[0]:xs[-1] + 1] = True
-    return out
+    # trous de quelques lignes (manche crème sans rien de foncé à côté) : bouchés à la verticale
+    return ndimage.binary_closing(out, structure=np.ones((41, 1), bool)) | out
 
 
 def remplissage(v, w, sy, sx):
