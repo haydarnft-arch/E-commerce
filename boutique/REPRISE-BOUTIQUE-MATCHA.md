@@ -33,3 +33,21 @@ Avec l'utilisateur : en français, en le tutoyant, des phrases simples. Choisis 
     - et, si besoin : SIRET, Shopify Payments, PayPal, domaine.
 
 Si le connecteur ne permet pas une étape (thème, fichiers, menus…) : demande une clé Admin API avec `request_credential` pour l'hôte `<boutique>.myshopify.com`, puis fais l'étape avec l'API GraphQL Admin.
+
+## Où on en est (14/12/2026)
+Fait dans la boutique (`dz9snc-bz`) :
+- 9 ensembles Vander créés, actifs, photos prêtes, publiés sur la boutique en ligne.
+- 3 collections automatisées créées et publiées : `tous-les-ensembles` (9), `ensembles-gilet` (6), `ensembles-veste` (3).
+- 6 images du thème envoyées dans Contenu → Fichiers, avec leurs noms exacts.
+- Thème « Vander » créé (`gid://shopify/OnlineStoreTheme/215189684555`), **non publié**. Accueil, fiche produit et collection vérifiés sur ordinateur et mobile.
+  - Shopify refuse en silence un modèle dont un réglage sort de sa plage (ex. marge du haut > 100). Vérifier les plages avant l'envoi.
+
+Reste à faire, **après le oui de l'utilisateur** :
+- archiver les 4 produits matcha (brouillons, vendeur OMBRE) ;
+- réécrire les 6 pages matcha avec les textes Vander et les publier ;
+- remplacer les liens du menu principal et du menu de pied de page ;
+- livraison : un seul tarif « Livraison offerte – 10 à 15 jours ouvrés » à 0 € pour la France ;
+- politiques : confidentialité, remboursement, conditions ;
+- publier le thème Vander (l'ancien thème OMBRE reste dans la bibliothèque).
+
+À faire par l'utilisateur dans l'admin : nom de la boutique (Ma boutique → Vander), forfait, mot de passe de la boutique, paiements, SIRET et médiateur dans les mentions légales.
