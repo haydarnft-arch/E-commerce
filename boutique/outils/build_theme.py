@@ -75,8 +75,10 @@ cur.update({
     'logo': IMG + 'vander-logo.png', 'logo_height': 24, 'logo_height_mobile': 20,
     'favicon': IMG + 'vander-favicon.png',
     'type_body_font': 'nunito_sans_n4', 'type_subheading_font': 'nunito_sans_n4',
-    'type_heading_font': 'cormorant_n5', 'type_accent_font': 'cormorant_i5',
-    'type_size_paragraph': '14', 'type_line_height_paragraph': 'body-loose',
+    # Titres en Cormorant 600 et italique 600 pour le mot d'accent, texte à 16 px
+    # (accueil plus vivant, 15/12 : voir theme-vander/DESIGN.md).
+    'type_heading_font': 'cormorant_n6', 'type_accent_font': 'cormorant_i6',
+    'type_size_paragraph': '16', 'type_line_height_paragraph': 'body-loose',
     'type_font_h1': 'heading', 'type_size_h1': '72', 'type_line_height_h1': 'display-tight',
     'type_font_h2': 'heading', 'type_size_h2': '48', 'type_line_height_h2': 'display-tight',
     'type_font_h3': 'heading', 'type_size_h3': '32', 'type_line_height_h3': 'display-normal',
@@ -396,6 +398,9 @@ for f, reps in {
 # 8. Ajouts Vander pour convertir : date de livraison, rassurance, « Complète ton look »,
 #    badge « Coup de cœur », stock bas en rouge. Les fichiers propres à Vander sont dans
 #    outils/theme-vander/, les fichiers Horizon sont seulement complétés.
+#    theme-vander/templates/index.json (accueil refait le 15/12 : ouverture « Deux looks »,
+#    comparateur « Glissez. Retournez. », bandeau couleurs) remplace l'accueil généré plus
+#    haut : c'est la version en ligne. L'ancienne version générée reste dans ce script.
 AJOUTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme-vander')
 for dossier, _, fichiers in os.walk(AJOUTS):
     for f in fichiers:

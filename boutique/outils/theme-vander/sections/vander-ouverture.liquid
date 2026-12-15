@@ -1,0 +1,92 @@
+{%- doc -%}
+  Ouverture de l'accueil Vander : un panneau vert au centre avec le titre, le texte et les
+  boutons, entre deux photos portées (« Deux looks »). Chaque photo mène à son produit et
+  affiche son nom et son prix (lus sur le produit, jamais écrits à la main).
+  Sur téléphone : le texte d'abord, puis les deux photos côte à côte.
+  Shopify n'accepte qu'un réglage « produit » par section : les deux produits sont donc
+  dans une seule liste (« produits », deux au plus).
+{%- enddoc -%}
+
+{% render 'contrast-override', background_color: section.settings.background_color, section_id: section.id %}
+
+<div class="section-background color-custom-{{ section.id }}"></div>
+<div class="section section--full-width color-custom-{{ section.id }} vander-ouverture">
+  <div class="vander-ouverture__scene">
+    <div class="vander-ouverture__contenu" style="background-color: {{ section.settings.background_color }};">
+      {% content_for 'blocks' %}
+    </div>
+
+    {%- for produit in section.settings.produits limit: 2 -%}
+      {%- liquid
+        assign cle_image = 'image_' | append: forloop.index
+        assign image = section.settings[cle_image]
+        if image == blank
+          assign image = produit.featured_image
+        endif
+        assign priorite = 'auto'
+        if forloop.first
+          assign priorite = 'high'
+        endif
+      -%}
+      {%- if image != blank -%}
+        <a class="vander-ouverture__panneau vander-ouverture__panneau--{{ forloop.index }}" href="{{ produit.url }}">
+          {{
+            image
+            | image_url: width: 1400
+            | image_tag:
+              class: 'vander-ouverture__photo',
+              widths: '360, 480, 640, 800, 1000, 1200, 1400',
+              sizes: '(min-width: 750px) 32vw, 50vw',
+              loading: 'eager',
+              fetchpriority: priorite,
+              alt: image.alt
+          }}
+          <span class="vander-ouverture__legende">
+            <span class="vander-ouverture__nom">{{ produit.title }}</span>
+            <span class="vander-ouverture__prix">{{ produit.price | money }}</span>
+          </span>
+        </a>
+      {%- endif -%}
+    {%- endfor -%}
+  </div>
+</div>
+
+{% schema %}
+{
+  "name": "Ouverture Vander",
+  "tag": "section",
+  "class": "section-wrapper",
+  "blocks": [{ "type": "@theme" }, { "type": "@app" }],
+  "disabled_on": { "groups": ["header", "footer"] },
+  "settings": [
+    { "type": "header", "content": "Photos" },
+    {
+      "type": "product_list",
+      "id": "produits",
+      "label": "Produits (gauche puis droite)",
+      "limit": 2,
+      "info": "Chaque photo mène à son produit et affiche son nom et son prix."
+    },
+    { "type": "image_picker", "id": "image_1", "label": "Photo de gauche (sinon, photo du produit)" },
+    { "type": "image_picker", "id": "image_2", "label": "Photo de droite (sinon, photo du produit)" },
+    { "type": "header", "content": "Couleurs" },
+    { "type": "color", "id": "background_color", "label": "Fond du panneau", "default": "#1F3329" }
+  ],
+  "presets": [
+    {
+      "name": "Ouverture Vander",
+      "blocks": {
+        "titre": {
+          "type": "text",
+          "settings": { "text": "<h1>Deux looks.<br><em>Une seule pièce.</em></h1>", "type_preset": "h1", "width": "100%", "alignment": "center" }
+        },
+        "texte": {
+          "type": "text",
+          "settings": { "text": "<p>Une face couleur, une face claire : <strong>retournez-la, la tenue change.</strong></p>", "type_preset": "paragraph", "width": "100%", "alignment": "center" }
+        }
+      },
+      "block_order": ["titre", "texte"]
+    }
+  ]
+}
+{% endschema %}

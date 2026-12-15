@@ -1,0 +1,1332 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "sections": {
+    "avantages": {
+      "type": "section",
+      "blocks": {
+        "livraison": {
+          "type": "group",
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 14
+          },
+          "blocks": {
+            "icon": {
+              "type": "icon",
+              "settings": {
+                "icon": "truck",
+                "width": 28,
+                "link": ""
+              }
+            },
+            "textes": {
+              "type": "group",
+              "settings": {
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 6
+              },
+              "blocks": {
+                "titre": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Livraison offerte dès 60 €</h3>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                },
+                "phrase": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>En France, sous 10 à 15 jours ouvrés.</p>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                }
+              },
+              "block_order": [
+                "titre",
+                "phrase"
+              ]
+            }
+          },
+          "block_order": [
+            "icon",
+            "textes"
+          ]
+        },
+        "paiement": {
+          "type": "group",
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 14
+          },
+          "blocks": {
+            "icon": {
+              "type": "icon",
+              "settings": {
+                "icon": "lock",
+                "width": 28,
+                "link": ""
+              }
+            },
+            "textes": {
+              "type": "group",
+              "settings": {
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 6
+              },
+              "blocks": {
+                "titre": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Paiement sécurisé</h3>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                },
+                "phrase": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Carte bancaire, Apple Pay, PayPal en plusieurs fois.</p>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                }
+              },
+              "block_order": [
+                "titre",
+                "phrase"
+              ]
+            }
+          },
+          "block_order": [
+            "icon",
+            "textes"
+          ]
+        },
+        "retours": {
+          "type": "group",
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 14
+          },
+          "blocks": {
+            "icon": {
+              "type": "icon",
+              "settings": {
+                "icon": "return",
+                "width": 28,
+                "link": ""
+              }
+            },
+            "textes": {
+              "type": "group",
+              "settings": {
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 6
+              },
+              "blocks": {
+                "titre": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Retours 14 jours</h3>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                },
+                "phrase": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Vous changez d’avis ? Vous avez 14 jours.</p>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                }
+              },
+              "block_order": [
+                "titre",
+                "phrase"
+              ]
+            }
+          },
+          "block_order": [
+            "icon",
+            "textes"
+          ]
+        },
+        "contact": {
+          "type": "group",
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "center",
+            "gap": 14
+          },
+          "blocks": {
+            "icon": {
+              "type": "icon",
+              "settings": {
+                "icon": "chat_bubble",
+                "width": 28,
+                "link": ""
+              }
+            },
+            "textes": {
+              "type": "group",
+              "settings": {
+                "horizontal_alignment_flex_direction_column": "center",
+                "gap": 6
+              },
+              "blocks": {
+                "titre": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<h3>Une question ?</h3>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "type_preset": "h5",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                },
+                "phrase": {
+                  "type": "text",
+                  "settings": {
+                    "text": "<p>Réponse sous 24 h.</p>",
+                    "width": "100%",
+                    "alignment": "center",
+                    "font_size": "",
+                    "wrap": "pretty"
+                  }
+                }
+              },
+              "block_order": [
+                "titre",
+                "phrase"
+              ]
+            }
+          },
+          "block_order": [
+            "icon",
+            "textes"
+          ]
+        }
+      },
+      "block_order": [
+        "livraison",
+        "paiement",
+        "retours",
+        "contact"
+      ],
+      "name": "Nos avantages",
+      "settings": {
+        "content_direction": "row",
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "flex-start",
+        "gap": 24,
+        "background_color": "#1F3329",
+        "padding-block-start": 48,
+        "padding-block-end": 48
+      }
+    },
+    "categories": {
+      "type": "collection-list",
+      "blocks": {
+        "group_Lg9LkF": {
+          "type": "group",
+          "name": "t:names.header",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true
+          },
+          "blocks": {
+            "text_bc98Wh": {
+              "type": "text",
+              "name": "t:names.text",
+              "settings": {
+                "text": "<h2>Nos catégories</h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "pretty",
+                "padding-block-end": 8
+              }
+            },
+            "tout_voir": {
+              "type": "button",
+              "settings": {
+                "label": "Tout voir",
+                "link": "/collections/all",
+                "style_class": "button-unstyled"
+              }
+            }
+          },
+          "block_order": [
+            "text_bc98Wh",
+            "tout_voir"
+          ]
+        },
+        "static-collection-card": {
+          "type": "_collection-card",
+          "name": "t:names.collection_card",
+          "static": true,
+          "settings": {
+            "placement": "below_image",
+            "vertical_alignment": "flex-start"
+          },
+          "blocks": {
+            "collection-card-image": {
+              "type": "_collection-card-image",
+              "name": "t:names.collection_card_image",
+              "static": true,
+              "settings": {}
+            },
+            "collection-title": {
+              "type": "collection-title",
+              "name": "t:names.collection_title",
+              "settings": {
+                "type_preset": "h3",
+                "font_size": "",
+                "wrap": "pretty",
+                "padding-block-start": 10,
+                "padding-block-end": 0,
+                "padding-inline-end": 0
+              }
+            }
+          },
+          "block_order": [
+            "collection-title"
+          ]
+        }
+      },
+      "block_order": [
+        "group_Lg9LkF"
+      ],
+      "name": "Nos catégories",
+      "settings": {
+        "collection_list": [
+          "ensembles-2-pieces",
+          "ensembles-3-pieces",
+          "gilets",
+          "vestes",
+          "pantalons"
+        ],
+        "carousel_on_mobile": true,
+        "columns": 5,
+        "columns_gap": 16,
+        "rows_gap": 24,
+        "padding-block-start": 56,
+        "padding-block-end": 72
+      }
+    },
+    "ensembles": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true
+          },
+          "blocks": {
+            "product_list_text_YFtzcL": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h2>Ensembles 3 pièces</h2><p>Gilet réversible, haut manches longues <strong>et pantalon assorti</strong>.</p>",
+                "type_preset": "rte",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "product_list_button_MWeP9V": {
+              "type": "_product-list-button",
+              "name": "t:names.product_list_button",
+              "settings": {
+                "label": "Tout voir",
+                "style_class": "button-unstyled"
+              }
+            }
+          },
+          "block_order": [
+            "product_list_text_YFtzcL",
+            "product_list_button_MWeP9V"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 4
+          },
+          "blocks": {
+            "product_card_gallery_677WP3": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt"
+              }
+            },
+            "product_title_YXxMTj": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "type_preset": "paragraph",
+                "wrap": "pretty",
+                "padding-block-start": 4
+              }
+            },
+            "price_JQzVV4": {
+              "type": "price",
+              "name": "t:names.product_price",
+              "settings": {
+                "type_preset": "h6"
+              }
+            }
+          },
+          "block_order": [
+            "product_card_gallery_677WP3",
+            "product_title_YXxMTj",
+            "price_JQzVV4"
+          ]
+        }
+      },
+      "name": "Ensembles 3 pièces",
+      "settings": {
+        "collection": "ensembles-3-pieces",
+        "carousel_on_mobile": true,
+        "max_products": 4,
+        "columns_gap": 16,
+        "rows_gap": 32,
+        "gap": 28,
+        "padding-block-start": 24,
+        "padding-block-end": 88
+      }
+    },
+    "gamme": {
+      "type": "section",
+      "blocks": {
+        "titre": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Six couleurs.<br><em>Deux faces.</em></h2>",
+            "alignment": "center",
+            "type_preset": "h2",
+            "font_size": "",
+            "wrap": "pretty"
+          }
+        },
+        "texte": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Chaque gilet se porte <strong>côté couleur ou côté clair</strong>. Choisissez votre teinte, retournez-le selon l’envie.</p>",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "paragraph",
+            "font_size": "",
+            "wrap": "pretty"
+          }
+        },
+        "image": {
+          "type": "image",
+          "settings": {
+            "image": "shopify://shop_images/vander-gilets-6-couleurs.jpg"
+          }
+        },
+        "bouton": {
+          "type": "button",
+          "settings": {
+            "label": "Choisir mon gilet",
+            "link": "shopify://collections/gilets"
+          }
+        }
+      },
+      "block_order": [
+        "titre",
+        "texte",
+        "image",
+        "bouton"
+      ],
+      "name": "Six couleurs",
+      "settings": {
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 16,
+        "section_width": "full-width",
+        "background_color": "#F5F0E6",
+        "padding-block-start": 32,
+        "padding-block-end": 24
+      }
+    },
+    "gilets": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true
+          },
+          "blocks": {
+            "product_list_text_YFtzcL": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h2>Gilets réversibles</h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "product_list_button_MWeP9V": {
+              "type": "_product-list-button",
+              "name": "t:names.product_list_button",
+              "settings": {
+                "label": "Tout voir",
+                "style_class": "button-unstyled"
+              }
+            }
+          },
+          "block_order": [
+            "product_list_text_YFtzcL",
+            "product_list_button_MWeP9V"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 4
+          },
+          "blocks": {
+            "product_card_gallery_677WP3": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt"
+              }
+            },
+            "product_title_YXxMTj": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "type_preset": "paragraph",
+                "wrap": "pretty",
+                "padding-block-start": 4
+              }
+            },
+            "price_JQzVV4": {
+              "type": "price",
+              "name": "t:names.product_price",
+              "settings": {
+                "type_preset": "h6"
+              }
+            }
+          },
+          "block_order": [
+            "product_card_gallery_677WP3",
+            "product_title_YXxMTj",
+            "price_JQzVV4"
+          ]
+        }
+      },
+      "name": "Gilets réversibles",
+      "settings": {
+        "collection": "gilets",
+        "layout_type": "carousel",
+        "carousel_on_mobile": true,
+        "max_products": 6,
+        "columns_gap": 16,
+        "rows_gap": 32,
+        "gap": 28,
+        "background_color": "#F5F0E6",
+        "padding-block-start": 40,
+        "padding-block-end": 88
+      }
+    },
+    "vestes": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true
+          },
+          "blocks": {
+            "product_list_text_YFtzcL": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h2>Vestes</h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "product_list_button_MWeP9V": {
+              "type": "_product-list-button",
+              "name": "t:names.product_list_button",
+              "settings": {
+                "label": "Tout voir",
+                "style_class": "button-unstyled"
+              }
+            }
+          },
+          "block_order": [
+            "product_list_text_YFtzcL",
+            "product_list_button_MWeP9V"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 4
+          },
+          "blocks": {
+            "product_card_gallery_677WP3": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt"
+              }
+            },
+            "product_title_YXxMTj": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "type_preset": "paragraph",
+                "wrap": "pretty",
+                "padding-block-start": 4
+              }
+            },
+            "price_JQzVV4": {
+              "type": "price",
+              "name": "t:names.product_price",
+              "settings": {
+                "type_preset": "h6"
+              }
+            }
+          },
+          "block_order": [
+            "product_card_gallery_677WP3",
+            "product_title_YXxMTj",
+            "price_JQzVV4"
+          ]
+        }
+      },
+      "name": "Vestes",
+      "settings": {
+        "collection": "vestes",
+        "carousel_on_mobile": true,
+        "columns_gap": 16,
+        "rows_gap": 32,
+        "gap": 28,
+        "padding-block-start": 88,
+        "padding-block-end": 24
+      }
+    },
+    "pantalons": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true
+          },
+          "blocks": {
+            "product_list_text_YFtzcL": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h2>Pantalons</h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "product_list_button_MWeP9V": {
+              "type": "_product-list-button",
+              "name": "t:names.product_list_button",
+              "settings": {
+                "label": "Tout voir",
+                "style_class": "button-unstyled"
+              }
+            }
+          },
+          "block_order": [
+            "product_list_text_YFtzcL",
+            "product_list_button_MWeP9V"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 4
+          },
+          "blocks": {
+            "product_card_gallery_677WP3": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt"
+              }
+            },
+            "product_title_YXxMTj": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "type_preset": "paragraph",
+                "wrap": "pretty",
+                "padding-block-start": 4
+              }
+            },
+            "price_JQzVV4": {
+              "type": "price",
+              "name": "t:names.product_price",
+              "settings": {
+                "type_preset": "h6"
+              }
+            }
+          },
+          "block_order": [
+            "product_card_gallery_677WP3",
+            "product_title_YXxMTj",
+            "price_JQzVV4"
+          ]
+        }
+      },
+      "name": "Pantalons",
+      "settings": {
+        "collection": "pantalons",
+        "layout_type": "carousel",
+        "carousel_on_mobile": true,
+        "max_products": 6,
+        "columns_gap": 16,
+        "rows_gap": 32,
+        "gap": 28,
+        "padding-block-start": 56,
+        "padding-block-end": 88
+      }
+    },
+    "apropos": {
+      "type": "section",
+      "blocks": {
+        "titre": {
+          "type": "text",
+          "settings": {
+            "text": "<h2>Le chic,<br><em>sans effort.</em></h2>",
+            "alignment": "center",
+            "type_preset": "h2",
+            "font_size": "",
+            "wrap": "pretty"
+          }
+        },
+        "texte": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Vander est né d’une idée simple : <strong>s’habiller avec élégance sans se compliquer la vie.</strong> Nos pièces réversibles vous donnent deux tenues en une, avec des coupes classiques et des couleurs qui vont avec tout.</p>",
+            "max_width": "narrow",
+            "alignment": "center",
+            "font_size": "",
+            "wrap": "pretty"
+          }
+        },
+        "bouton": {
+          "type": "button",
+          "settings": {
+            "label": "Notre histoire",
+            "link": "shopify://pages/notre-histoire",
+            "style_class": "button-secondary"
+          }
+        }
+      },
+      "block_order": [
+        "titre",
+        "texte",
+        "bouton"
+      ],
+      "name": "À propos",
+      "settings": {
+        "horizontal_alignment_flex_direction_column": "center",
+        "gap": 20,
+        "background_color": "#F5F0E6",
+        "padding-block-start": 96,
+        "padding-block-end": 96
+      }
+    },
+    "look_kaki": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "image": "shopify://shop_images/vander-ensemble-kaki-porte.jpg"
+          }
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "gap": 20
+          },
+          "blocks": {
+            "caption": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Coup de cœur · Ensemble 3 pièces</p>",
+                "type_preset": "h6",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "heading": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Le kaki,<br><em>de la tête aux pieds.</em></h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "texte": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Gilet réversible, pantalon slim et haut manches longues, <strong>taillés pour aller ensemble</strong>. Le look complet, prêt à porter, en un seul clic.</p>",
+                "max_width": "narrow",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "bouton": {
+              "type": "button",
+              "settings": {
+                "label": "Découvrir l’ensemble kaki",
+                "link": "shopify://products/ensemble-gilet-reversible-kaki"
+              }
+            },
+            "livraison": {
+              "type": "vander-livraison",
+              "settings": {}
+            }
+          },
+          "block_order": [
+            "caption",
+            "heading",
+            "texte",
+            "bouton",
+            "livraison"
+          ]
+        }
+      },
+      "name": "L’ensemble kaki",
+      "settings": {
+        "media_width": "medium",
+        "media_height": "100svh"
+      }
+    },
+    "gilet_phare": {
+      "type": "media-with-content",
+      "blocks": {
+        "media": {
+          "type": "_media-without-appearance",
+          "static": true,
+          "settings": {
+            "image": "shopify://shop_images/vander-gilet-marine-porte.jpg"
+          }
+        },
+        "content": {
+          "type": "_content-without-appearance",
+          "static": true,
+          "settings": {
+            "horizontal_alignment_flex_direction_column": "flex-start",
+            "gap": 20
+          },
+          "blocks": {
+            "caption": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Notre pièce signature · Gilet sans manches</p>",
+                "type_preset": "h6",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "heading": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Marine dehors,<br><em>crème dedans.</em></h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "texte": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Le gilet réversible : le zip descend, vous le retournez, <strong>la tenue change</strong>. Tissu au fini mat, toucher peau de pêche.</p>",
+                "max_width": "narrow",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "boutons": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "horizontal_alignment_flex_direction_column": "center",
+                "width": "fit-content"
+              },
+              "blocks": {
+                "principal": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Découvrir le gilet",
+                    "link": "shopify://products/gilet-reversible-marine",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#F5F0E6",
+                    "custom_button_text": "#1C211D",
+                    "custom_button_border": "#F5F0E6"
+                  }
+                },
+                "secondaire": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Voir les 6 couleurs",
+                    "link": "shopify://collections/gilets",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#F5F0E600",
+                    "custom_button_text": "#F5F0E6",
+                    "custom_button_border": "#F5F0E6"
+                  }
+                }
+              },
+              "block_order": [
+                "principal",
+                "secondaire"
+              ]
+            }
+          },
+          "block_order": [
+            "caption",
+            "heading",
+            "texte",
+            "boutons"
+          ]
+        }
+      },
+      "name": "Le gilet marine",
+      "settings": {
+        "media_position": "right",
+        "media_width": "medium",
+        "media_height": "100svh",
+        "background_color": "#1F3329"
+      }
+    },
+    "ensembles_2p": {
+      "type": "product-list",
+      "blocks": {
+        "static-header": {
+          "type": "_product-list-content",
+          "name": "t:names.header",
+          "static": true,
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "space-between",
+            "vertical_alignment": "flex-end",
+            "align_baseline": true
+          },
+          "blocks": {
+            "product_list_text_YFtzcL": {
+              "type": "_product-list-text",
+              "name": "t:names.collection_title",
+              "settings": {
+                "text": "<h2>Ensembles 2 pièces</h2><p>La veste réversible <strong>et son pantalon assorti</strong>, livraison offerte.</p>",
+                "type_preset": "rte",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "product_list_button_MWeP9V": {
+              "type": "_product-list-button",
+              "name": "t:names.product_list_button",
+              "settings": {
+                "label": "Tout voir",
+                "style_class": "button-unstyled"
+              }
+            }
+          },
+          "block_order": [
+            "product_list_text_YFtzcL",
+            "product_list_button_MWeP9V"
+          ]
+        },
+        "static-product-card": {
+          "type": "_product-card",
+          "name": "t:names.product_card",
+          "static": true,
+          "settings": {
+            "product_card_gap": 4
+          },
+          "blocks": {
+            "product_card_gallery_677WP3": {
+              "type": "_product-card-gallery",
+              "name": "t:names.product_card_media",
+              "settings": {
+                "image_ratio": "adapt"
+              }
+            },
+            "product_title_YXxMTj": {
+              "type": "product-title",
+              "name": "t:names.product_title",
+              "settings": {
+                "width": "100%",
+                "type_preset": "paragraph",
+                "wrap": "pretty",
+                "padding-block-start": 4
+              }
+            },
+            "price_JQzVV4": {
+              "type": "price",
+              "name": "t:names.product_price",
+              "settings": {
+                "type_preset": "h6"
+              }
+            }
+          },
+          "block_order": [
+            "product_card_gallery_677WP3",
+            "product_title_YXxMTj",
+            "price_JQzVV4"
+          ]
+        }
+      },
+      "name": "Ensembles 2 pièces",
+      "settings": {
+        "collection": "ensembles-2-pieces",
+        "carousel_on_mobile": true,
+        "max_products": 8,
+        "columns_gap": 16,
+        "rows_gap": 32,
+        "gap": 28,
+        "background_color": "#F5F0E6",
+        "padding-block-start": 80,
+        "padding-block-end": 80
+      }
+    },
+    "ouverture": {
+      "type": "vander-ouverture",
+      "blocks": {
+        "titre": {
+          "type": "text",
+          "settings": {
+            "text": "<h1>Deux looks.<br><em>Une seule pièce.</em></h1>",
+            "width": "100%",
+            "alignment": "center",
+            "type_preset": "h1",
+            "font_size": "",
+            "wrap": "balance"
+          }
+        },
+        "texte": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Gilets, vestes et ensembles <strong>réversibles</strong> : une face couleur, une face claire. Retournez-les, la tenue change.</p>",
+            "width": "100%",
+            "max_width": "narrow",
+            "alignment": "center",
+            "type_preset": "paragraph",
+            "font_size": "",
+            "wrap": "pretty"
+          }
+        },
+        "boutons": {
+          "type": "group",
+          "settings": {
+            "content_direction": "row",
+            "vertical_on_mobile": false,
+            "horizontal_alignment": "center",
+            "gap": 12,
+            "width": "fit-content"
+          },
+          "blocks": {
+            "principal": {
+              "type": "button",
+              "settings": {
+                "label": "Découvrir la collection",
+                "link": "/collections/all",
+                "style_class": "button-custom",
+                "custom_button_background": "#F5F0E6",
+                "custom_button_text": "#1C211D",
+                "custom_button_border": "#F5F0E6"
+              }
+            },
+            "secondaire": {
+              "type": "button",
+              "settings": {
+                "label": "Ensembles 2 pièces",
+                "link": "shopify://collections/ensembles-2-pieces",
+                "style_class": "button-custom",
+                "custom_button_background": "#F5F0E600",
+                "custom_button_text": "#F5F0E6",
+                "custom_button_border": "#F5F0E6"
+              }
+            }
+          },
+          "block_order": [
+            "principal",
+            "secondaire"
+          ]
+        },
+        "promesse": {
+          "type": "text",
+          "settings": {
+            "text": "<p><strong>Livraison offerte</strong> dès 60 € · Retours sous 14 jours · Paiement sécurisé</p>",
+            "width": "100%",
+            "alignment": "center",
+            "type_preset": "custom",
+            "font": "var(--font-body--family)",
+            "font_size": "0.875rem",
+            "line_height": "normal",
+            "letter_spacing": "normal",
+            "case": "none",
+            "wrap": "pretty"
+          }
+        }
+      },
+      "block_order": [
+        "titre",
+        "texte",
+        "boutons",
+        "promesse"
+      ],
+      "name": "Ouverture",
+      "settings": {
+        "produits": [
+          "ensemble-gilet-reversible-kaki",
+          "ensemble-veste-reversible-noir"
+        ],
+        "image_1": "shopify://shop_images/ensemble-gilet-reversible-kaki-1-face.jpg",
+        "image_2": "shopify://shop_images/ensemble-2-pieces-noir-1-face.jpg",
+        "background_color": "#1F3329"
+      }
+    },
+    "retourne": {
+      "type": "section",
+      "blocks": {
+        "curseur": {
+          "type": "comparison-slider",
+          "settings": {
+            "before_image": "shopify://shop_images/ensemble-gilet-reversible-kaki-6-gilet-seul.jpg",
+            "after_image": "shopify://shop_images/ensemble-gilet-reversible-kaki-3-cote-clair.jpg",
+            "slider_style": "horizontal",
+            "show_text": true,
+            "before_text": "Côté kaki",
+            "after_text": "Côté crème",
+            "text_preset": "paragraph",
+            "text_position_horizontal": "start",
+            "text_position_vertical": "end",
+            "text_background": true,
+            "text_background_color": "#F5F0E6",
+            "text_color": "#1C211D",
+            "image_ratio": "portrait",
+            "width": "custom",
+            "custom_width": 46,
+            "width_mobile": "fill",
+            "slider_handle_color": "#F5F0E6"
+          }
+        },
+        "texte": {
+          "type": "group",
+          "settings": {
+            "content_direction": "column",
+            "gap": 22,
+            "width": "fill"
+          },
+          "blocks": {
+            "titre": {
+              "type": "text",
+              "settings": {
+                "text": "<h2>Glissez.<br><em>Retournez.</em></h2>",
+                "type_preset": "h2",
+                "font_size": "",
+                "wrap": "balance"
+              }
+            },
+            "para": {
+              "type": "text",
+              "settings": {
+                "text": "<p>Chaque gilet et chaque veste Vander a <strong>deux faces</strong> : une couleur, une claire. Un zip, on retourne, <strong>la tenue change</strong>. Deux looks pour le prix d’un.</p>",
+                "max_width": "narrow",
+                "type_preset": "paragraph",
+                "font_size": "",
+                "wrap": "pretty"
+              }
+            },
+            "boutons": {
+              "type": "group",
+              "settings": {
+                "content_direction": "row",
+                "vertical_on_mobile": false,
+                "gap": 12,
+                "width": "fit-content"
+              },
+              "blocks": {
+                "gilets": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Voir les gilets",
+                    "link": "shopify://collections/gilets",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#F5F0E6",
+                    "custom_button_text": "#1C211D",
+                    "custom_button_border": "#F5F0E6"
+                  }
+                },
+                "vestes": {
+                  "type": "button",
+                  "settings": {
+                    "label": "Voir les vestes",
+                    "link": "shopify://collections/vestes",
+                    "style_class": "button-custom",
+                    "custom_button_background": "#F5F0E600",
+                    "custom_button_text": "#F5F0E6",
+                    "custom_button_border": "#F5F0E6"
+                  }
+                }
+              },
+              "block_order": [
+                "gilets",
+                "vestes"
+              ]
+            }
+          },
+          "block_order": [
+            "titre",
+            "para",
+            "boutons"
+          ]
+        }
+      },
+      "block_order": [
+        "curseur",
+        "texte"
+      ],
+      "name": "Retournez-le",
+      "settings": {
+        "content_direction": "row",
+        "vertical_on_mobile": true,
+        "horizontal_alignment": "space-between",
+        "vertical_alignment": "center",
+        "gap": 64,
+        "section_width": "page-width",
+        "background_color": "#1F3329",
+        "padding-block-start": 88,
+        "padding-block-end": 88
+      }
+    },
+    "couleurs": {
+      "type": "marquee",
+      "blocks": {
+        "mots": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Kaki · Noir · Bordeaux · Marine · Gris anthracite · Marron ·</p>",
+            "width": "fit-content",
+            "type_preset": "custom",
+            "font": "var(--font-accent--family)",
+            "font_size": "4.5rem",
+            "line_height": "tight",
+            "letter_spacing": "tight",
+            "case": "none",
+            "wrap": "nowrap"
+          }
+        }
+      },
+      "block_order": [
+        "mots"
+      ],
+      "name": "Les six couleurs",
+      "settings": {
+        "movement_direction": "normal",
+        "background_color": "#F5F0E6",
+        "padding-block-start": 64,
+        "padding-block-end": 8,
+        "gap_between_elements": 40
+      }
+    }
+  },
+  "order": [
+    "ouverture",
+    "categories",
+    "ensembles_2p",
+    "retourne",
+    "look_kaki",
+    "ensembles",
+    "couleurs",
+    "gamme",
+    "gilets",
+    "gilet_phare",
+    "vestes",
+    "pantalons",
+    "apropos",
+    "avantages"
+  ]
+}
