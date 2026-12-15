@@ -139,6 +139,8 @@ hs.update({'logo_position': 'center', 'menu_position': 'left', 'show_search': Tr
            'background_color_bottom': SABLE, 'text_color_bottom': ENCRE,
            'border_width': 1, 'bottom_border_color': LIN,
            'bubble_background_color': VERT, 'bubble_text_color': CREME})
+# Menu mobile : « Catégories » s'ouvre en liste déroulante sous son titre (demande de l'utilisateur).
+hg['sections']['header_section']['blocks']['header-menu'].setdefault('settings', {})['drawer_accordion'] = True
 hg['order'] = ['header_announcements', 'header_section']
 dump(f'{DST}/sections/header-group.json', hg)
 
