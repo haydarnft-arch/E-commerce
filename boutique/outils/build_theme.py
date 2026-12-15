@@ -243,8 +243,9 @@ card['blocks']['collection-card-image']['settings']['image_ratio'] = 'portrait'
 card['blocks']['collection-title']['settings'].update({'background': False, 'type_preset': 'h3',
                                                        'padding-inline-start': 0})
 gs = grid['settings']
-gs.update({'collection_list': ['ensembles-3-pieces', 'gilets', 'vestes', 'pantalons'], 'columns': 4,
-           'mobile_columns': '2', 'max_collections': 4, 'columns_gap': 16, 'rows_gap': 24,
+# Ensembles 2 pièces en premier (demande de l'utilisateur), donc 5 catégories sur une ligne
+gs.update({'collection_list': ['ensembles-2-pieces', 'ensembles-3-pieces', 'gilets', 'vestes', 'pantalons'],
+           'columns': 5, 'mobile_columns': '2', 'max_collections': 5, 'carousel_on_mobile': True, 'columns_gap': 16, 'rows_gap': 24,
            'padding-block-start': 56, 'padding-block-end': 72})
 categories = section('collection-list', gs, grid['blocks'], grid['block_order'], name='Nos catégories')
 
@@ -325,6 +326,7 @@ idx['sections'] = {
     'categories': categories,
     'gilet_phare': gilet_phare,
     'look_kaki': look_kaki,
+    'ensembles_2p': rangee('ensembles-2-pieces', 'Ensembles 2 pièces', 'grid', 8, 4),
     'ensembles': rangee('ensembles-3-pieces', 'Ensembles 3 pièces', 'grid', 8, 4),
     'gamme': gamme,
     'gilets': rangee('gilets', 'Gilets réversibles', 'carousel', 6, 4),

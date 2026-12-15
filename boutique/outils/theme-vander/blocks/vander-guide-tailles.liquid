@@ -1,7 +1,8 @@
 {%- doc -%}
   Guide des tailles de la fiche produit : un lien sous le choix de la taille ouvre une fenêtre
   avec le tableau des mesures (en cm) de chaque pièce et la façon de se mesurer.
-  Un ensemble affiche le tableau de ses 3 pièces (gilet ou veste, haut, pantalon).
+  Un ensemble 3 pièces affiche le tableau de ses 3 pièces (gilet ou veste, haut, pantalon),
+  un ensemble 2 pièces celui de la veste et du pantalon.
   Tant qu'aucun tableau n'est rempli, le lien s'appelle « Trouver ma taille » et la fenêtre
   donne seulement la façon de se mesurer et le lien vers le contact.
 {%- enddoc -%}
@@ -15,6 +16,8 @@
       else
         assign ids = 'tailles_gilet,tailles_haut,tailles_pantalon'
       endif
+    when 'ensemble 2 pièces'
+      assign ids = 'tailles_veste,tailles_pantalon'
     when 'gilet'
       assign ids = 'tailles_gilet'
     when 'veste'
@@ -138,7 +141,7 @@
   "settings": [
     {
       "type": "paragraph",
-      "content": "Un ensemble montre le tableau de ses 3 pièces : gilet ou veste, haut, pantalon. Tant qu'aucun tableau n'est rempli, le lien s'appelle « Trouver ma taille »."
+      "content": "Un ensemble 3 pièces montre le tableau de ses 3 pièces (gilet ou veste, haut, pantalon), un ensemble 2 pièces celui de la veste et du pantalon. Tant qu'aucun tableau n'est rempli, le lien s'appelle « Trouver ma taille »."
     },
     {
       "type": "text",
