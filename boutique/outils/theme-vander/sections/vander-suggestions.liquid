@@ -1,0 +1,143 @@
+{%- doc -%}
+  « Vous aimerez aussi » sous chaque fiche produit : d'autres produits de la même famille
+  (ensembles 2 pièces, ensembles 3 pièces, gilets, vestes ou pantalons), puis, s'il en manque,
+  le reste du catalogue. Les cartes sont les mêmes que partout ailleurs (photo, étiquette
+  « Promotion » si le produit a un prix barré, nom, prix).
+
+  Rendu côté serveur : contrairement à la section « Recommandations » de Horizon, la rangée
+  s'affiche tout de suite, même tant que Shopify n'a pas encore calculé de recommandations
+  (boutique neuve, pas encore de ventes : la rangée restait vide).
+{%- enddoc -%}
+
+{% liquid
+  assign familles = 'ensembles-2-pieces,ensembles-3-pieces,gilets,vestes,pantalons' | split: ','
+  assign source = nil
+  for collection_produit in product.collections
+    if familles contains collection_produit.handle
+      assign source = collection_produit
+      break
+    endif
+  endfor
+
+  capture styles
+    echo '--column-count-mobile: ' | append: section.settings.mobile_columns | append: ';'
+    echo '--column-count: ' | append: section.settings.columns | append: ';'
+    echo '--resource-list-columns: repeat(' | append: section.settings.columns | append: ', 1fr);'
+    echo '--resource-list-columns-mobile: repeat(' | append: section.settings.mobile_columns | append: ', 1fr);'
+    echo '--resource-list-column-gap-desktop: ' | append: section.settings.columns_gap | append: 'px;'
+    echo '--resource-list-row-gap-desktop: ' | append: section.settings.rows_gap | append: 'px;'
+  endcapture
+%}
+
+{% render 'quick-add-styles' %}
+{% render 'quick-add-modal-styles' %}
+{% render 'swatch-styles' %}
+{% render 'quantity-selector-styles' %}
+{% render 'variant-picker-styles' %}
+{% render 'product-badges-styles' %}
+{% render 'resource-list-styles' %}
+
+{%- if product != blank -%}
+  {%- liquid
+    assign deja = ',' | append: product.id | append: ','
+    assign compte = 0
+  -%}
+  {%- liquid
+    assign catalogue = collections.all.products | where: 'available'
+    if source != blank
+      assign candidats = source.products | where: 'available' | concat: catalogue
+    else
+      assign candidats = catalogue
+    endif
+  -%}
+  {%- capture cartes -%}
+    {%- for p in candidats -%}
+      {%- if compte >= section.settings.max_products -%}{%- break -%}{%- endif -%}
+      {%- assign cle = ',' | append: p.id | append: ',' -%}
+      {%- if deja contains cle -%}{%- continue -%}{%- endif -%}
+      <div class="resource-list__item">
+        {% content_for 'block',
+          type: '_product-card',
+          id: 'static-product-card',
+          closest.product: p,
+          product_view_context: 'recommendation'
+        %}
+      </div>
+      {%- assign deja = deja | append: p.id | append: ',' -%}
+      {%- assign compte = compte | plus: 1 -%}
+    {%- endfor -%}
+  {%- endcapture -%}
+
+  {%- if compte > 0 -%}
+    {% liquid
+      if section.settings.background_color != blank
+        render 'contrast-override', background_color: section.settings.background_color, section_id: section.id
+      endif
+    %}
+    <div
+      class="section-background{% if section.settings.background_color != blank %} color-custom-{{ section.id }}{% endif %}"
+    ></div>
+    <div
+      class="
+        section
+        section--page-width
+        {% if section.settings.background_color != blank %}color-custom-{{ section.id }}{% endif %}
+        section-resource-list
+        spacing-style
+        gap-style
+        vander-suggestions
+      "
+      style="
+        {% render 'spacing-style', settings: section.settings %}
+        {% render 'gap-style', value: section.settings.gap %}
+        {{ styles }}
+      "
+    >
+      <div class="section-resource-list__content">
+        {% content_for 'blocks' %}
+      </div>
+      <div class="resource-list resource-list--grid">
+        {{ cartes }}
+      </div>
+    </div>
+  {%- endif -%}
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Suggestions Vander",
+  "tag": "section",
+  "class": "section-wrapper",
+  "disabled_on": { "groups": ["header", "footer"] },
+  "blocks": [{ "type": "@theme" }, { "type": "@app" }],
+  "settings": [
+    { "type": "range", "id": "max_products", "label": "Nombre de produits", "min": 2, "max": 8, "step": 1, "default": 4 },
+    { "type": "range", "id": "columns", "label": "Colonnes (ordinateur)", "min": 2, "max": 4, "step": 1, "default": 4 },
+    {
+      "type": "select",
+      "id": "mobile_columns",
+      "label": "Colonnes (téléphone)",
+      "options": [{ "value": "1", "label": "1" }, { "value": "2", "label": "2" }],
+      "default": "2"
+    },
+    { "type": "range", "id": "columns_gap", "label": "Espace entre colonnes", "min": 0, "max": 50, "step": 1, "unit": "px", "default": 12 },
+    { "type": "range", "id": "rows_gap", "label": "Espace entre lignes", "min": 0, "max": 50, "step": 1, "unit": "px", "default": 24 },
+    { "type": "range", "id": "gap", "label": "Espace sous le titre", "min": 0, "max": 100, "step": 1, "unit": "px", "default": 28 },
+    { "type": "color", "id": "background_color", "label": "Fond" },
+    { "type": "range", "id": "padding-block-start", "label": "Marge en haut", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 56 },
+    { "type": "range", "id": "padding-block-end", "label": "Marge en bas", "min": 0, "max": 120, "step": 4, "unit": "px", "default": 56 }
+  ],
+  "presets": [
+    {
+      "name": "Suggestions Vander",
+      "blocks": {
+        "titre": {
+          "type": "text",
+          "settings": { "text": "<h2>Vous aimerez <em>aussi</em></h2>", "type_preset": "h2" }
+        }
+      },
+      "block_order": ["titre"]
+    }
+  ]
+}
+{% endschema %}

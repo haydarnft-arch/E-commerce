@@ -510,6 +510,24 @@ ordre.insert(ordre.index('variant_picker_R3rGDr') + 1, 'tailles')
 ordre.insert(ordre.index('tailles') + 1, 'stock')
 i = ordre.index('buy_buttons_eYQEYi') + 1
 ordre[i:i] = ['livraison', 'rassurance']
+# « Vous aimerez aussi » (16/12, demande de l'utilisateur) : la section Recommandations de
+# Horizon restait vide (pas encore de ventes, donc pas de recommandations Shopify). Elle est
+# désactivée (gardée) et remplacée par theme-vander/sections/vander-suggestions.liquid, rendue
+# côté serveur : 4 autres produits de la même famille, puis le reste du catalogue.
+reco = next(k for k, v in pr['sections'].items() if v['type'] == 'product-recommendations')
+pr['sections'][reco]['disabled'] = True
+pr['sections']['suggestions'] = {
+    'type': 'vander-suggestions',
+    'blocks': {
+        'titre': {'type': 'text', 'settings': {'text': '<h2>Vous aimerez <em>aussi</em></h2>',
+                                               'type_preset': 'h2'}},
+        'static-product-card': pr['sections'][reco]['blocks']['static-product-card'],
+    },
+    'block_order': ['titre'],
+    'settings': {'max_products': 4, 'columns': 4, 'mobile_columns': '2', 'columns_gap': 12,
+                 'rows_gap': 24, 'gap': 28, 'padding-block-start': 56, 'padding-block-end': 64},
+}
+pr['order'] = ['main', 'suggestions', reco]
 dump(f'{DST}/templates/product.json', pr)
 print('ajouts vander ok')
 
