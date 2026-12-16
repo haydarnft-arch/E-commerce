@@ -1,0 +1,209 @@
+# Plan cash Vander
+
+Version de la nuit du 16 au 17 décembre 2026 (passe 1). Je la complète pendant la nuit : passe 2 vers 4 h, passe 3 vers 6 h, version finale à 8 h.
+
+## La réponse courte : c'est viable ?
+
+**Oui.** Mais l'argent ne viendra pas du site seul. Il viendra des **vidéos**. Le produit a un vrai atout : il se retourne. Un ensemble, deux looks. Ça se montre en 3 secondes dans une vidéo, et c'est exactement ce qui marche sur TikTok et Instagram.
+
+Trois choses décident de tout :
+
+1. **La boutique doit pouvoir encaisser.** Aujourd'hui elle est encore en essai : personne ne peut payer. Tant que ce n'est pas réglé, on gagne 0 €.
+2. **La marge est correcte, mais pas énorme.** Il reste environ 40 € par ensemble 3 pièces avant la pub. Donc on commence **sans payer de pub** : vidéos gratuites et petits créateurs. La pub vient seulement pour pousser une vidéo qui a déjà marché toute seule.
+3. **Le délai de livraison (10 à 15 jours ouvrés) est notre point faible.** On vit avec au début. Dès qu'un modèle se vend bien, on en stocke un peu en France.
+
+## Les 5 coups à jouer cette semaine
+
+Classés du plus rentable au moins rentable, pour l'effort demandé.
+
+1. **Ouvrir la boutique pour de vrai** (1 h, ≈ 15 €).
+   - Choisis le forfait : 1 € par mois pendant 3 mois. Ensuite, le forfait Basic coûte environ 36 € par mois.
+   - Active Shopify Payments, avec Apple Pay et Google Pay.
+   - Retire le mot de passe de la boutique.
+   - Remplis [PRÉNOM NOM], [SIRET], [ADRESSE] et [NOM DU MÉDIATEUR] dans les mentions légales et les CGV.
+   - Achète un domaine, par exemple vander-paris.fr, pour environ 10 à 15 € par an.
+   - Si tu n'as pas encore de SIRET : la micro-entreprise se crée gratuitement sur formalites.entreprises.gouv.fr. Il te faut le SIRET pour les paiements, pour TikTok en compte professionnel et pour les mentions légales.
+2. **Commander 2 ensembles pour toi**, pour tourner les vidéos (≈ 120 €).
+   - Le kaki 3 pièces, celui qui marche le mieux en photo.
+   - Un 2 pièces gris.
+   - Commande-les sur Alibaba, comme d'habitude. Ils arrivent vers le 5 janvier, juste à temps pour janvier.
+   - Sans le produit dans les mains, pas de vraie vidéo « retourne-le ». C'est la vidéo qui fera vendre.
+3. **Ouvrir TikTok et Instagram dès demain**, avec les photos qu'on a déjà.
+   - Format : carrousels photo (5 à 8 images avec du texte), 1 par jour, en attendant les échantillons.
+   - Un nom partout : **vander.paris**.
+   - Compte professionnel. Sur TikTok, le lien du site dans la bio demande souvent un compte professionnel vérifié (avec le SIRET), sinon 1 000 abonnés ([Metricool](https://metricool.com/fr/lien-sur-tiktok/), [Smash Balloon](https://smashballoon.com/fr/how-to-add-a-link-in-tiktok-bio/)). Instagram donne le lien tout de suite.
+4. **Brancher les outils gratuits avant la première visite** (30 min, dans l'admin Shopify).
+   - Applis gratuites : Google & YouTube (tes produits gratuits dans Google Shopping), TikTok (pixel), Facebook & Instagram (pixel), Pinterest, Shopify Email.
+   - Allume la relance des paniers abandonnés : Marketing > Automatisations.
+   - Les pixels doivent tourner dès la première visite. Sinon, plus tard, la pub n'aura aucune donnée pour apprendre.
+5. **Trouver 10 à 15 petits créateurs mode homme** (5 000 à 50 000 abonnés) et leur offrir un ensemble.
+   - Commande-le chez le fournisseur, livré directement chez eux (≈ 63 € l'un).
+   - En échange, une vidéo, plus un code perso à -10 % pour leurs abonnés, plus 10 à 15 % de commission sur leurs ventes.
+   - Commence par 5 créateurs (≈ 315 €). Garde ceux qui vendent.
+
+**Budget de départ conseillé : ≈ 750 €.** Ça fait 15 € pour l'ouverture, 120 € d'échantillons, 315 € pour 5 créateurs, et 300 € de pub au maximum, seulement plus tard, sur une vidéo qui a déjà prouvé qu'elle marche.
+
+## 1. Les chiffres qui décident tout
+
+Calculs avec 1 $ = 0,87 €, cotisations micro-entreprise ≈ 12,3 % et frais de paiement ≈ 2 %. La livraison fournisseur est de 23 $ par colis, taxes d'import payées.
+
+| Produit | Prix de vente | Coût livré | Reste avant pub | Avec le code -10 % | Pub max par vente pour ne pas perdre |
+|---|---|---|---|---|---|
+| Ensemble 3 pièces (gilet + haut + pantalon) | 119,99 € | ≈ 62,60 € | **≈ 40 €** | ≈ 30 € | 30 à 40 € |
+| Ensemble 3 pièces marron | 114,99 € | ≈ 62,60 € | ≈ 36 € | ≈ 26 € | 26 à 36 € |
+| Ensemble 2 pièces (veste + pantalon) | 99,99 € | ≈ 56,50 € | **≈ 29 €** | ≈ 21 € | 21 à 29 € |
+| Gilet seul (+ 4,90 € de port) | 54,99 € | ≈ 39 € | ≈ 12 € | — | ne pas en faire la pub |
+
+Ce que ça veut dire :
+
+- **L'ensemble 3 pièces est notre produit star pour la pub.** Le 2 pièces se vend en complément. Les pièces seules, jamais en pub : elles servent seulement à compléter un panier.
+- **Le « ROAS de survie », c'est-à-dire ventes ÷ pub, est d'environ 3.** Pour 100 € de pub, il faut au moins 300 € de ventes d'ensembles 3 pièces pour ne pas perdre, et environ 3,6 si le client utilise BIENVENUE10. En dessous, on coupe.
+- **Objectif simple : 1 000 € de bénéfice par mois.** Il faut environ 25 ensembles 3 pièces vendus sans pub. Avec le taux de conversion moyen d'une boutique Shopify (≈ 1,4 %, [Influee](https://influee.co/fr/blog/ecommerce-conversion-rate-optimization)), ça demande environ 1 800 visites par mois, soit 60 par jour. Une seule vidéo qui marche peut les apporter.
+- Les prix de gros ne baissent presque pas : environ 50 $ l'ensemble, de 20 à 200 pièces. Donc pas de stock pour gagner de la marge. Le stock ne servira qu'à livrer plus vite (voir partie 7).
+
+## 2. Les canaux, dans l'ordre
+
+### 1er : TikTok et Instagram Reels en gratuit (le moteur)
+
+- **Le rythme :** 1 vidéo par jour, et au strict minimum 3 par semaine. La même vidéo sur TikTok, Reels et YouTube Shorts.
+- **Ce qui compte pour l'algorithme :** les enregistrements et les vues jusqu'au bout. Il faut un début qui accroche dans la première seconde.
+- **Le thème #oldmoney est toujours énorme** : des milliards de vues. On s'y accroche avec nos hashtags, nos sons et nos décors : rues de Paris, Palais-Royal, Luxembourg, Trocadéro. Ce sont des décors chics et gratuits.
+- **Pas besoin d'être une star.** Ta tête n'est même pas obligatoire : cadre du cou aux chaussures, ou filme un pote. Ce qui compte, c'est le geste du retournement.
+
+### 2e : petits créateurs en cadeau, plus commission (le démultiplicateur)
+
+- Créateurs de 5 000 à 50 000 abonnés en mode homme ou style. Les créateurs de moins de 10 000 demandent souvent 50 à 200 € par Reel. Nous, on propose plutôt **produit offert + commission**.
+- Suivi des ventes : je crée **un code promo par créateur** dans Shopify (VANDER-PRENOM, -10 %). Tu vois ses ventes dans Analytics et tu lui verses sa commission chaque mois.
+- L'appli Shopify Collabs n'est ouverte en France que sur invitation. Les codes promo suffisent.
+- **Obligatoire :** le créateur écrit « Publicité » ou « Collaboration commerciale » de façon lisible, en citant Vander. Au-delà de 1 000 € HT pour un même créateur (argent et produits compris), un **contrat écrit** est obligatoire depuis le 1er janvier 2026 ([economie.gouv.fr](https://economie.gouv.fr/influenceurs-quels-sont-mes-devoirs), [guide officiel 2026](https://www.economie.gouv.fr/files/files/2026/Guide-influence-commerciale.pdf), [Blog du Modérateur](https://www.blogdumoderateur.com/partenariats-marques-influenceurs-nouvelles-regles-2026/)). Je te prépare un modèle de message et un mini-contrat.
+
+### 3e : Google gratuit (le filet)
+
+- L'appli Google & YouTube met tes produits gratuitement dans l'onglet Shopping de Google en France.
+- Les gens qui cherchent « ensemble homme chic », « gilet réversible homme » ou « tenue old money homme » tombent sur nous sans payer.
+- Je peux remplir moi-même ce que Google demande pour les vêtements : genre, âge, couleur, taille, sur les 26 produits. C'est aussi moi qui écris des textes de catégories pour ces recherches.
+
+### 4e : la pub payante, seulement quand une vidéo a déjà marché
+
+- **TikTok Spark Ads** : on pousse ta meilleure vidéo gratuite, avec ses likes et ses commentaires. L'affichage coûte 3 à 8 € les 1 000 vues en France, contre 12 à 20 € sur Instagram et Facebook. TikTok demande environ 20 € par jour et par groupe d'annonces ([TikTok Spark Ads](https://ads.tiktok.com/business/fr/inspiration/solution/Spark), [Influee](https://influee.co/fr/blog/tiktok-cpm)).
+- **Quand lancer :** quand une vidéo dépasse environ 10 000 vues gratuites, ou reçoit beaucoup de « c'est où ? » ou de « lien ? » en commentaire.
+- **Règles d'arrêt :**
+  - à 45 € dépensés sans vente sur une annonce → on coupe ;
+  - si une vente coûte moins de 25 € de pub pendant 3 jours → on monte le budget de 20 % tous les 2 à 3 jours ;
+  - test total maximum : 300 €.
+- **Meta (Instagram et Facebook)** vient ensuite, avec les mêmes vidéos. Une vente y coûte souvent 30 à 38 $ en moyenne ([Influee](https://influee.co/fr/blog/average-cpa-facebook-ads)) : c'est trop pour notre marge, sauf avec une vidéo très forte.
+
+### 5e : Pinterest (petit, gratuit, durable)
+
+- Le style old money vit sur Pinterest. En France, il y a environ 18 millions de comptes, dont un tiers d'hommes ([Digitiz](https://digitiz.fr/statistiques-pinterest)).
+- On épingle les photos portées avec un lien vers la fiche. Une épingle continue d'apporter des visites pendant des mois.
+
+### Pas maintenant (et pourquoi)
+
+- **TikTok Shop.** Commission de 9 %, et 4 % pendant 60 jours pour un nouveau vendeur ([eDesk](https://www.edesk.com/fr/blog/combien-coute-la-vente-sur-tiktok-shop-fr/), [Ecommerce Nation](https://www.ecommerce-nation.fr/tiktok-shop-les-commissions-doublent-janvier-2026/)). Mais TikTok Shop exige d'expédier sous 2 à 3 jours ouvrés et de livrer vite. L'envoi depuis la Chine en 10 à 15 jours n'est pas compatible : retards, avertissements, puis suspension ([Speed-ecom](https://speed-ecom.eu/blog/tiktok-shop-france-2026-guide-complet-vendre/), [Iambeezy](https://blog.iambeezy.app/fr/tiktok-shop-france-mode-emploi-7-pieges-fr-2026/)). **On l'ouvre le jour où on a du stock en France**, pas avant, pour ne pas gâcher les 60 jours à 4 %.
+- **Vinted Pro.** Gratuit, sans commission, mais il faut du stock et accepter les retours sous 14 jours. Même règle : plus tard, avec du stock.
+- **Paiement après achat (« ajoute un gilet en 1 clic »).** Ça demande Shopify Payments actif et un peu de volume : à brancher après les 20 premières ventes.
+
+## 3. Les vidéos qui vont vendre
+
+Le message unique : **« Un ensemble. Deux looks. »** Toutes les vidéos tournent autour de ça.
+
+10 idées, à tourner dès que les échantillons arrivent :
+
+1. **Le retournement.** Tu portes le côté clair, tu enlèves le gilet, tu le retournes, coupe, tu portes le côté foncé. Texte : « Ce gilet a un secret. »
+2. **Écran partagé.** À gauche le côté A, à droite le côté B. « 1 ensemble = 2 tenues. Tu choisis laquelle ? »
+3. **Le prix par look.** « 2 looks old money pour 119,99 €, soit 60 € le look. »
+4. **La valise.** « Je pars 3 jours avec un seul ensemble. » Jour 1 côté A, jour 2 côté B.
+5. **L'occasion.** « Tenue pour un dîner / un date / un mariage / les fêtes : 30 secondes pour être prêt. »
+6. **Avant / après.** « De survêt à old money en 10 secondes. »
+7. **Le vote.** On montre 6 couleurs : « Kaki, marine ou bordeaux ? Dis-moi en commentaire. » Ça fait des commentaires, donc de la portée.
+8. **Réponse aux commentaires.** TikTok permet de répondre en vidéo à un commentaire (« c'est quelle taille ? », « ça vient d'où ? »). C'est très puissant pour la confiance.
+9. **La rue.** « Je demande aux gens de noter ma tenue. » À Paris, dans un quartier chic.
+10. **Le détail.** Gros plan sur le zip à double curseur, les poches sur les deux faces, le toucher du tissu.
+
+**Mettre la vidéo « retourne-le » sur chaque fiche produit.** Les éditeurs de vidéo annoncent +65 à +86 % de ventes avec une vidéo produit ([ShortGenius](https://shortgenius.com/fr/blog/videos-produits-e-commerce)). C'est leur chiffre, mais c'est le levier le plus évident pour nous. Dès que tu m'envoies une vidéo, je la mets en haut des fiches.
+
+## 4. Vendre plus à chaque commande
+
+- **Déjà en place :** « Complète ton look » dans le panier, livraison offerte dès 60 €, « Vous aimerez aussi » sur les fiches.
+- **À ajouter : un pack « 2 ensembles ».** Deux couleurs, -10 % sur le deuxième. Avant de le lancer, il faut demander au fournisseur le prix du port pour **2 ensembles dans un seul colis**. Si le port ne double pas, c'est notre meilleure offre : 2 ensembles = 4 looks.
+- **À ajouter : la carte cadeau.** Elle est livrée par e-mail, sans délai : c'est **la seule chose qu'on peut vendre pour Noël** vu nos délais de livraison. Elle servira aussi pour la Saint-Valentin. Shopify la propose sur tous les forfaits ([aide Shopify](https://help.shopify.com/fr/manual/products/gift-card-products/issue-gift-card)). Je peux la créer.
+- **Plus tard :** le paiement en 4 fois avec PayPal (à connecter par toi), et l'offre « ajoute un gilet » juste après le paiement ([ReConvert](https://apps.shopify.com/reconvert), [Aftersell](https://apps.shopify.com/aftersell)), une fois Shopify Payments actif.
+
+## 5. Les e-mails (argent gratuit)
+
+Avec Shopify Email (gratuit jusqu'à 10 000 e-mails par mois) et les automatisations Shopify :
+
+1. **Bienvenue** : il donne BIENVENUE10, montre le retournement et rappelle « 2 looks en 1 ».
+2. **Panier abandonné** : un e-mail 1 h après, un autre 24 h après. Dans la mode, à peu près 3 % des relances finissent en vente ([Klaviyo](https://klaviyo.com/blog/abandoned-cart-benchmarks)). C'est peu en pourcentage, mais ce sont des ventes qui ne coûtent rien.
+3. **Après l'achat** : le jour J, merci et suivi. Après réception, comment porter les 2 faces. 10 jours plus tard, demande d'avis avec photo.
+
+Je t'écris les textes pendant la nuit (passe 3).
+
+## 6. Le calendrier
+
+| Quand | Quoi | À quoi faire attention |
+|---|---|---|
+| 16 → 24 déc | Carte cadeau « Offre-lui deux looks » | Les ensembles n'arriveraient pas avant Noël |
+| 17 déc → 5 janv | Comptes TikTok, Instagram et Pinterest, 1 post par jour avec les photos existantes, recherche de créateurs | Échantillons en route |
+| 6 janv → 2 févr | **Offre de janvier** (promo normale) + premières vraies vidéos | **Ne pas écrire « soldes »** : voir la partie 8 |
+| 14 févr | Saint-Valentin : angle cadeau, « offre-lui deux looks » | Commandes avant le 22 janvier environ pour une livraison à temps. Ensuite, carte cadeau seulement |
+| Mi-février → mi-mars | Ramadan puis Aïd el-Fitr (vers le 10 mars 2027, date approximative) : « la tenue de fête » | Commandes avant le 20 février environ |
+| Avril → septembre | Mariages et cérémonies : « tenue d'invité facile », surtout l'ensemble 3 pièces avec gilet. Le gilet est très présent dans les tenues d'invité 2026 ([Comme un camion](https://www.commeuncamion.com/2025/01/14/couleurs-tendance-costume-croise-jaquette-artling-devoile-sa-vision-du-marie-pour-2025/)) | Vers le 16 mai 2027 : Aïd el-Adha (date approximative) |
+| 20 juin 2027 | Fête des pères | Commandes avant le 1er juin environ |
+
+## 7. Le délai de livraison : le plan pour le réduire
+
+- **Au début :** on ne parle du délai qu'au panier (c'est déjà fait). On donne le numéro de suivi, et on répond vite sur le chat.
+- **Dès qu'un modèle dépasse environ 10 ventes par semaine :** acheter 20 pièces de ce modèle, dans ses 2 ou 3 meilleures tailles (≈ 1 000 $).
+  - Les stocker dans une logistique en France. Octopia n'a pas de minimum, Bigblue coûte environ 99 € par mois ([Bigblue](https://www.bigblue.co/fr/blog/tarif-logistique-e-commerce)).
+  - La livraison passe alors à 2 ou 3 jours. Ça fait monter les ventes : 31 % des Français ont déjà abandonné un achat à cause d'un délai trop long (Sendcloud 2026).
+  - Et ça ouvre TikTok Shop et Vinted Pro.
+- **À demander au fournisseur dès maintenant :**
+  - la composition du haut manches longues ;
+  - le guide des tailles en cm ;
+  - le prix du port pour 2 ensembles dans un colis ;
+  - s'il a une ligne d'envoi plus rapide (7 à 10 jours), et à quel prix.
+
+## 8. Les règles à respecter (je m'en occupe, tu n'as qu'à suivre)
+
+- **« Soldes » : le mot est interdit pour nous en janvier 2027.** Les articles soldés doivent avoir été mis en vente **et payés** au moins un mois avant le début des soldes ([DGCCRF](https://www.haut-rhin.gouv.fr/contenu/telechargement/37737/230254/file/Depliant-soldes.pdf), [CEPC](https://www.economie.gouv.fr/files/files/directions_services/cepc/media-document/avis-ndeg-21-11-relatif-une-demande-davis-dun-cabinet-davocats-portant-sur-la-conformite.pdf)). Nos produits sont en ligne depuis le 14 décembre, et en dropshipping on n'a rien payé d'avance. L'amende peut aller jusqu'à 15 000 € ([Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053488)). À la place : « Offre de janvier », « Promo d'hiver ». C'est autorisé tout le temps.
+- **Prix barré :** il doit être le prix le plus bas des 30 derniers jours.
+- **Créateurs :** mention « Publicité » ou « Collaboration commerciale », et contrat écrit au-delà de 1 000 € HT (voir la partie 2).
+- **Avis clients :** seulement de vrais avis de vrais acheteurs. On peut offrir un petit geste pour un avis avec photo, à condition de le dire et d'accepter aussi les avis négatifs.
+- **Concours sur Instagram ou TikTok** (« gagne l'ensemble kaki ») : c'est autorisé si la participation est gratuite, sans achat obligatoire, avec un règlement accessible.
+- **Ne jamais écrire** « fabriqué en France », « écologique », ou une matière qu'on n'a pas vérifiée.
+
+## Ce que je peux faire moi-même dans Shopify
+
+Sans rien te demander, au fil des passes :
+
+- créer la carte cadeau ;
+- les codes promo des créateurs (le jour où tu as des noms) ;
+- les textes de catégories pour Google ;
+- remplir genre, âge, couleur et taille des 26 produits pour Google Shopping ;
+- une page « Idées cadeau » pour la Saint-Valentin ;
+- le bandeau « Offre de janvier » au bon moment ;
+- mettre les vidéos sur les fiches dès que tu me les envoies.
+
+Ce que toi seul peux faire, parce que Shopify ne me laisse pas le faire :
+
+- choisir le forfait ;
+- activer les paiements ;
+- acheter le domaine ;
+- installer les applis ;
+- allumer les automatisations e-mail ;
+- remplir les infos légales.
+
+## Sources principales
+
+- TikTok Shop France : [eDesk](https://www.edesk.com/fr/blog/combien-coute-la-vente-sur-tiktok-shop-fr/), [Ecommerce Nation](https://www.ecommerce-nation.fr/tiktok-shop-les-commissions-doublent-janvier-2026/), [Speed-ecom](https://speed-ecom.eu/blog/tiktok-shop-france-2026-guide-complet-vendre/), [Iambeezy](https://blog.iambeezy.app/fr/tiktok-shop-france-mode-emploi-7-pieges-fr-2026/)
+- Coûts de la pub : [Influee TikTok CPM](https://influee.co/fr/blog/tiktok-cpm), [Influee coût par vente Meta](https://influee.co/fr/blog/average-cpa-facebook-ads), [TikTok Spark Ads](https://ads.tiktok.com/business/fr/inspiration/solution/Spark)
+- Influence : [economie.gouv.fr](https://economie.gouv.fr/influenceurs-quels-sont-mes-devoirs), [guide officiel 2026](https://www.economie.gouv.fr/files/files/2026/Guide-influence-commerciale.pdf), [Kolsquare](https://www.kolsquare.com/es-latam/blog/loi-influence-2026-nouvelles-regles-et-impacts-pour-les-marques)
+- Soldes : [dates 2027](https://lessentieldeleco.fr/9941-soldes-dhiver-2027-dates-regles-et-faux-rabais/), [règle du mois (DGCCRF)](https://www.haut-rhin.gouv.fr/contenu/telechargement/37737/230254/file/Depliant-soldes.pdf)
+- Conversion et vidéo : [Influee](https://influee.co/fr/blog/ecommerce-conversion-rate-optimization), [ShortGenius](https://shortgenius.com/fr/blog/videos-produits-e-commerce), [La Fabrique du Net](https://www.lafabriquedunet.fr/creation-site-ecommerce/guide/conception-redaction-fiches-produits/)
+- E-mails : [Klaviyo](https://klaviyo.com/blog/abandoned-cart-benchmarks)
+- Saint-Valentin : [JDN](https://www.journaldunet.com/retail/1548177-la-saint-valentin-en-france-la-romance-ne-fait-plus-tout-et-c-est-une-bonne-nouvelle-pour-le-commerce/)
+- Logistique : [Bigblue](https://www.bigblue.co/fr/blog/tarif-logistique-e-commerce)
+- Pinterest : [Digitiz](https://digitiz.fr/statistiques-pinterest)
+- Lien TikTok : [Metricool](https://metricool.com/fr/lien-sur-tiktok/)
