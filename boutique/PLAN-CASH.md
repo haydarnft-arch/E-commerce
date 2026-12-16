@@ -1,6 +1,6 @@
 # Plan cash Vander
 
-Version de la nuit du 16 au 17 décembre 2026 (passe 3 : plan jour par jour, scripts, e-mails, budget pub). Version finale à 8 h.
+Version finale du 16 décembre 2026, 8 h, après une nuit de recherche. Tout est classé par argent rapporté et par effort. Les chiffres viennent des sources en bas de page, ou de nos vrais prix et coûts.
 
 ## La réponse courte : c'est viable ?
 
@@ -16,27 +16,28 @@ Trois choses décident de tout :
 
 Classés du plus rentable au moins rentable, pour l'effort demandé.
 
-1. **Ouvrir la boutique pour de vrai** (1 h, ≈ 15 €).
+1. **Ouvrir la boutique pour de vrai** (1 h, ≈ 15 € ; sans ça, 0 € de ventes).
    - Choisis le forfait : 1 € par mois pendant 3 mois. Ensuite, le forfait Basic coûte environ 36 € par mois.
    - Active Shopify Payments, avec Apple Pay et Google Pay.
    - Retire le mot de passe de la boutique.
    - Remplis [PRÉNOM NOM], [SIRET], [ADRESSE] et [NOM DU MÉDIATEUR] dans les mentions légales et les CGV.
    - Achète un domaine, par exemple vander-paris.fr, pour environ 10 à 15 € par an.
    - Si tu n'as pas encore de SIRET : la micro-entreprise se crée gratuitement sur formalites.entreprises.gouv.fr. Il te faut le SIRET pour les paiements, pour TikTok en compte professionnel et pour les mentions légales.
-2. **Commander 2 ensembles pour toi**, pour tourner les vidéos (≈ 120 €).
+   - Dis-moi « go » : je crée dans la foulée la carte cadeau, l'offre « 2e ensemble à -20 % » et le bandeau (liste complète en fin de plan).
+2. **Commander 2 ensembles pour toi**, pour tourner les vidéos (≈ 120 € ; à faire le jour 1 car ils mettent 2 à 3 semaines).
    - Le kaki 3 pièces, celui qui marche le mieux en photo.
    - Un 2 pièces gris.
-   - Commande-les sur Alibaba, comme d'habitude. Ils arrivent vers le 5 janvier, juste à temps pour janvier.
+   - Commande-les sur Alibaba, comme d'habitude. Ils arrivent entre le 4 et le 8 janvier, juste à temps pour janvier.
    - Sans le produit dans les mains, pas de vraie vidéo « retourne-le ». C'est la vidéo qui fera vendre.
-3. **Ouvrir TikTok et Instagram dès demain**, avec les photos qu'on a déjà.
+3. **Ouvrir TikTok et Instagram dès demain**, avec les photos qu'on a déjà (gratuit, 20 min par jour ; c'est le moteur des ventes).
    - Format : carrousels photo (5 à 8 images avec du texte), 1 par jour, en attendant les échantillons.
-   - Un nom partout : **vander.paris**.
+   - Un nom partout : **vander.paris** (ou vanderparis s'il est pris).
    - Compte professionnel. Sur TikTok, le lien du site dans la bio demande souvent un compte professionnel vérifié (avec le SIRET), sinon 1 000 abonnés ([Metricool](https://metricool.com/fr/lien-sur-tiktok/), [Smash Balloon](https://smashballoon.com/fr/how-to-add-a-link-in-tiktok-bio/)). Instagram donne le lien tout de suite.
-4. **Brancher les outils gratuits avant la première visite** (30 min, dans l'admin Shopify).
+4. **Brancher les outils gratuits avant la première visite** (30 min, gratuit ; ça récupère des ventes perdues).
    - Applis gratuites : Google & YouTube (tes produits gratuits dans Google Shopping), TikTok (pixel), Facebook & Instagram (pixel), Pinterest, Shopify Email.
    - Allume la relance des paniers abandonnés : Marketing > Automatisations.
    - Les pixels doivent tourner dès la première visite. Sinon, plus tard, la pub n'aura aucune donnée pour apprendre.
-5. **Trouver 10 à 15 petits créateurs mode homme** (5 000 à 50 000 abonnés) et leur offrir un ensemble.
+5. **Trouver 10 à 15 petits créateurs mode homme** (5 000 à 50 000 abonnés) et leur offrir un ensemble (≈ 315 € pour 5 ; ça multiplie les vidéos).
    - Commande-le chez le fournisseur, livré directement chez eux (≈ 63 € l'un).
    - En échange, une vidéo, plus un code perso à -10 % pour leurs abonnés, plus 15 % de commission sur leurs ventes (message prêt dans la partie 10).
    - Commence par 5 créateurs (≈ 315 €). Garde ceux qui vendent.
@@ -73,10 +74,10 @@ Ce que ça veut dire :
 
 ### 2e : petits créateurs en cadeau, plus commission (le démultiplicateur)
 
-- Créateurs de 5 000 à 50 000 abonnés en mode homme ou style. Les créateurs de moins de 10 000 demandent souvent 50 à 200 € par Reel. Nous, on propose plutôt **produit offert + commission**.
+- Créateurs de 5 000 à 50 000 abonnés en mode homme ou style. Les créateurs de moins de 10 000 abonnés demandent souvent 50 à 200 € par Reel ([Digitiz](https://digitiz.fr/blog/prix-partenariat-influenceur/)). Nous, on propose plutôt **produit offert + commission**.
 - Suivi des ventes : je crée **un code promo par créateur** dans Shopify (VANDER-PRENOM, -10 %). Tu vois ses ventes dans Analytics et tu lui verses sa commission chaque mois.
 - L'appli Shopify Collabs n'est ouverte en France que sur invitation. Les codes promo suffisent.
-- **Obligatoire :** le créateur écrit « Publicité » ou « Collaboration commerciale » de façon lisible, en citant Vander. Au-delà de 1 000 € HT pour un même créateur (argent et produits compris), un **contrat écrit** est obligatoire depuis le 1er janvier 2026 ([economie.gouv.fr](https://economie.gouv.fr/influenceurs-quels-sont-mes-devoirs), [guide officiel 2026](https://www.economie.gouv.fr/files/files/2026/Guide-influence-commerciale.pdf), [Blog du Modérateur](https://www.blogdumoderateur.com/partenariats-marques-influenceurs-nouvelles-regles-2026/)). Je te prépare un modèle de message et un mini-contrat.
+- **Obligatoire :** le créateur écrit « Publicité » ou « Collaboration commerciale » de façon lisible, en citant Vander. Au-delà de 1 000 € HT pour un même créateur (argent et produits compris), un **contrat écrit** est obligatoire depuis le 1er janvier 2026 ([economie.gouv.fr](https://economie.gouv.fr/influenceurs-quels-sont-mes-devoirs), [guide officiel 2026](https://www.economie.gouv.fr/files/files/2026/Guide-influence-commerciale.pdf), [Blog du Modérateur](https://www.blogdumoderateur.com/partenariats-marques-influenceurs-nouvelles-regles-2026/)). Le message est prêt dans la partie 10. Avec un ensemble offert et une commission, on reste loin des 1 000 € : pas de contrat obligatoire. Si un créateur dépasse ce montant, je te rédige le contrat.
 
 ### 3e : Google gratuit (le filet)
 
@@ -86,7 +87,7 @@ Ce que ça veut dire :
 
 ### 4e : la pub payante, seulement quand une vidéo a déjà marché
 
-- **TikTok Spark Ads** : on pousse ta meilleure vidéo gratuite, avec ses likes et ses commentaires. L'affichage coûte 3 à 8 € les 1 000 vues en France, contre 12 à 20 € sur Instagram et Facebook. TikTok demande environ 20 € par jour et par groupe d'annonces ([TikTok Spark Ads](https://ads.tiktok.com/business/fr/inspiration/solution/Spark), [Influee](https://influee.co/fr/blog/tiktok-cpm)).
+- **TikTok Spark Ads** : on pousse ta meilleure vidéo gratuite, avec ses likes et ses commentaires. L'affichage coûte 3 à 8 € les 1 000 vues en France, contre 12 à 20 € sur Instagram et Facebook. TikTok demande plus de 20 $ par jour et par groupe d'annonces ([TikTok Spark Ads](https://ads.tiktok.com/business/fr/inspiration/solution/Spark), [Influee](https://influee.co/fr/blog/tiktok-cpm), [aide TikTok](https://ads.tiktok.com/help/article/budget?lang=fr)).
 - **Quand lancer :** quand une vidéo dépasse environ 10 000 vues gratuites, ou reçoit beaucoup de « c'est où ? » ou de « lien ? » en commentaire.
 - **Règles d'arrêt :** test plafonné à 300 €, avec des règles précises dans la partie 13 (on coupe une vidéo à 45 € sans vente, on monte seulement sous 20 € par vente).
 - **Meta (Instagram et Facebook)** vient ensuite, avec les mêmes vidéos. Une vente y coûte souvent 30 à 38 $ en moyenne ([Influee](https://influee.co/fr/blog/average-cpa-facebook-ads)) : c'est trop pour notre marge, sauf avec une vidéo très forte.
@@ -141,28 +142,19 @@ Sources : [TikTok Creative Center](https://ads.tiktok.com/business/creativecente
 1. « Ce gilet a un secret. » (puis tu le retournes)
 2. « J'ai payé une tenue. J'en ai eu deux. »
 3. « Arrête d'acheter deux gilets. »
-4. « Côté clair ou côté foncé ? »
+4. « Quelle face tu préfères ? »
 5. « 3 secondes pour changer de tenue. »
 6. « Devine le prix de cet ensemble. » (réponse en fin de vidéo ou en commentaire)
 7. « POV : tu pars 3 jours avec une seule tenue. »
 8. « Le look old money le plus simple du monde. »
 9. « Si t'as un mariage cette année, regarde ça. »
 10. « Combien de tenues avec un seul ensemble ? »
-11. « Personne n'a remarqué que c'était le même gilet. »
+11. « Un gilet. Deux faces. Deux looks. »
 12. « Le cadeau qu'il va vraiment porter. » (pour la Saint-Valentin, pour les femmes qui offrent)
 
-### 10 vidéos à tourner dès que les échantillons arrivent
+### Les 10 vidéos à tourner
 
-1. **Le lancer.** Tu lances le gilet vers la caméra, coupe, tu le rattrapes en portant l'autre face. C'est la transition qui fait le plus de vues dans la mode.
-2. **Le retournement simple.** Gilet côté clair, tu l'enlèves, tu le retournes face caméra, tu le remets.
-3. **Écran partagé.** Côté A à gauche, côté B à droite : « Tu choisis lequel ? »
-4. **Le prix par look.** « 2 looks old money pour 119,99 €, soit 60 € le look. »
-5. **La valise.** « Je pars 3 jours avec un seul ensemble. » Jour 1 côté A, jour 2 côté B, jour 3 avec ton propre jean.
-6. **L'occasion.** « Dîner, date, mariage, fêtes : prêt en 30 secondes. »
-7. **Avant / après.** « De survêt à old money en 10 secondes. »
-8. **Le vote des couleurs.** Les 6 gilets alignés : « Kaki, marine ou bordeaux ? » Ça fait des commentaires, donc de la portée.
-9. **La réponse aux commentaires.** TikTok permet de répondre en vidéo (« c'est quelle taille ? », « ça vient d'où ? »). C'est excellent pour la confiance. Réponds toujours vrai : préparé à la commande, livré avec suivi.
-10. **Le détail.** Gros plan sur le zip à double curseur, les poches sur les deux faces, le toucher du tissu.
+Plan par plan, dans la partie 11 : le lancer, le retournement, l'écran partagé, le prix par look, la valise, l'occasion, l'avant/après, le vote des couleurs, la réponse aux commentaires, les détails de la veste.
 
 ### Où et comment
 
@@ -209,7 +201,7 @@ Avec Shopify Email (gratuit jusqu'à 10 000 e-mails par mois) et les automatisat
 
 1. **Bienvenue** : il donne BIENVENUE10, montre le retournement et rappelle « 2 looks en 1 ».
 2. **Panier abandonné** : un e-mail 1 h après, un autre 24 h après. Dans la mode, à peu près 3 % des relances finissent en vente ([Klaviyo](https://klaviyo.com/blog/abandoned-cart-benchmarks)). C'est peu en pourcentage, mais ce sont des ventes qui ne coûtent rien.
-3. **Après l'achat** : le jour J, merci et suivi. Après réception, comment porter les 2 faces. 10 jours plus tard, demande d'avis avec photo.
+3. **Après l'achat** : le jour J, merci et suivi. Vers la réception (≈ 15 jours), comment porter les 2 faces. Vers 20 jours, demande d'avis avec photo.
 
 Les textes prêts à coller sont dans la partie 12.
 
@@ -221,9 +213,9 @@ Les textes prêts à coller sont dans la partie 12.
 | 17 déc → 5 janv | Comptes TikTok, Instagram et Pinterest, 1 post par jour avec les photos existantes, recherche de créateurs | Échantillons en route |
 | 6 janv → 2 févr | **Offre de janvier : le 2e ensemble à -20 %** (partie 5) + premières vraies vidéos | **Ne pas écrire « soldes »** : voir la partie 9 |
 | 14 févr | Saint-Valentin : angle cadeau, « offre-lui deux looks » | Commandes avant le 22 janvier environ pour une livraison à temps. Ensuite, carte cadeau seulement |
-| Mi-février → mi-mars | Ramadan puis Aïd el-Fitr (vers le 10 mars 2027, date approximative) : « la tenue de fête » | Commandes avant le 20 février environ |
+| Mi-février → mi-mars | Ramadan puis Aïd el-Fitr (vers le 10 mars 2027, date approximative) : « la tenue de fête » | Commandes avant le 12 février environ |
 | Avril → septembre | Mariages et cérémonies : « tenue d'invité facile », surtout l'ensemble 3 pièces avec gilet. Le gilet est très présent dans les tenues d'invité 2026 ([Comme un camion](https://www.commeuncamion.com/2025/01/14/couleurs-tendance-costume-croise-jaquette-artling-devoile-sa-vision-du-marie-pour-2025/)) | Vers le 16 mai 2027 : Aïd el-Adha (date approximative) |
-| 20 juin 2027 | Fête des pères | Commandes avant le 1er juin environ |
+| 20 juin 2027 | Fête des pères | Commandes avant le 25 mai environ |
 
 ## 8. Le délai de livraison : le plan pour le réduire
 
@@ -241,10 +233,15 @@ Les textes prêts à coller sont dans la partie 12.
 ## 9. Les règles à respecter (je m'en occupe, tu n'as qu'à suivre)
 
 - **« Soldes » : le mot est interdit pour nous en janvier 2027.** Les articles soldés doivent avoir été mis en vente **et payés** au moins un mois avant le début des soldes ([DGCCRF](https://www.haut-rhin.gouv.fr/contenu/telechargement/37737/230254/file/Depliant-soldes.pdf), [CEPC](https://www.economie.gouv.fr/files/files/directions_services/cepc/media-document/avis-ndeg-21-11-relatif-une-demande-davis-dun-cabinet-davocats-portant-sur-la-conformite.pdf)). Nos produits sont en ligne depuis le 14 décembre, et en dropshipping on n'a rien payé d'avance. L'amende peut aller jusqu'à 15 000 € ([Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053488)). À la place : « Offre de janvier », « Promo d'hiver ». C'est autorisé tout le temps.
-- **Prix barré :** il doit être le prix le plus bas des 30 derniers jours.
+- **Prix barré :** il doit être le prix le plus bas des 30 derniers jours. Pour les prix barrés actuels, le jour où la boutique ouvre au public :
+  - 3 pièces : 129,99 € barré ;
+  - 2 pièces : 104,99 € barré ;
+  - gilets seuls : pas de prix barré.
+  - l'étiquette « Promotion » reste affichée avec ces vrais prix.
 - **Créateurs :** mention « Publicité » ou « Collaboration commerciale », et contrat écrit au-delà de 1 000 € HT (voir la partie 2).
 - **Avis clients :** seulement de vrais avis de vrais acheteurs. On peut offrir un petit geste pour un avis avec photo, à condition de le dire et d'accepter aussi les avis négatifs.
 - **Concours sur Instagram ou TikTok** (« gagne l'ensemble kaki ») : c'est autorisé si la participation est gratuite, sans achat obligatoire, avec un règlement accessible.
+- **Stock :** le badge « Plus que X en stock » ne s'affiche qu'avec un vrai stock suivi dans Shopify. On ne met jamais de faux chiffre pour créer l'urgence.
 - **Ne jamais écrire** « fabriqué en France », « écologique », ou une matière qu'on n'a pas vérifiée.
 
 ## 10. Les 30 premiers jours, jour par jour
@@ -353,7 +350,7 @@ Chaque carrousel fait 5 à 8 images, avec le texte en gros sur la première.
 2. « Kaki, marine ou bordeaux ? Dis-moi en commentaire. »
 3. « La carte cadeau : le cadeau de dernière minute. » (jusqu'au 24/12)
 4. « Ce qu'il y a dans l'ensemble 3 pièces » : gilet + haut + pantalon, une photo par pièce.
-5. « Old money : les 5 règles » : couleurs neutres, coupe nette, matières mates, pas de gros logo, haut et bas assortis. Ce genre de post est très enregistré.
+5. « Old money : les 5 règles » : couleurs neutres, coupe nette, matières mates, pas de gros logo, haut et bas assortis. Un post de conseils donne envie d'être enregistré, et TikTok pousse les posts enregistrés.
 6. « La tenue des fêtes. »
 7. « 2 ensembles = 4 looks » : l'offre du 2e à -20 %.
 8. « La veste grise, une face foncée, une face gris clair. »
@@ -449,10 +446,10 @@ Avec 15 % de commission, il nous reste encore environ 14 € par ensemble vendu 
 
 **Script 8 : Le vote des couleurs** (10 s)
 
-1. Les gilets à plat sur un lit ou sur des cintres, ta main passe sur chacun.
+1. Effet « écran vert » de TikTok : les photos des 6 couleurs du site défilent derrière toi, et tu les montres du doigt.
 2. Texte : « Laquelle tu prends ? »
-3. Légende : « Réponds en commentaire, je te montre la tienne portée. »
-4. Le lendemain, tu fais vraiment la vidéo de la couleur la plus demandée.
+3. Légende : « Réponds en commentaire. »
+4. La couleur la plus demandée : tu la commandes, puis tu la filmes portée. Ou je mets sa photo portée en avant sur le site.
 
 **Script 9 : La réponse à un commentaire** (15-20 s, avec le bouton « Répondre en vidéo »)
 
@@ -642,4 +639,5 @@ Ce que toi seul peux faire, parce que Shopify ne me laisse pas le faire :
 - Vidéos : [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/quicktok/online/creative-tips-fashion-apparel/pc/en), [Tlinky](https://tlinky.com/tiktok-fashion-ad-strategies/), [Influee](https://influee.co/blog/tiktok-ad-examples)
 - Budget TikTok Ads : [aide TikTok](https://ads.tiktok.com/help/article/budget?lang=fr)
 - TVA : [service-public.fr](https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746)
+- Prix des créateurs : [Digitiz](https://digitiz.fr/blog/prix-partenariat-influenceur/)
 - Lien TikTok : [Metricool](https://metricool.com/fr/lien-sur-tiktok/)
