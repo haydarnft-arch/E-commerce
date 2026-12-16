@@ -48,7 +48,7 @@
                 "phrase": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>En France, sous 10 à 15 jours ouvrés.</p>",
+                    "text": "<p>En France, avec numéro de suivi.</p>",
                     "width": "100%",
                     "alignment": "center",
                     "font_size": "",
@@ -429,8 +429,8 @@
         "columns_gap": 16,
         "rows_gap": 32,
         "gap": 28,
-        "padding-block-start": 24,
-        "padding-block-end": 88
+        "padding-block-start": 80,
+        "padding-block-end": 80
       }
     },
     "gamme": {
@@ -878,7 +878,9 @@
       "settings": {
         "media_width": "medium",
         "media_height": "100svh"
-      }
+      },
+      "disabled": true,
+      "block_order": []
     },
     "gilet_phare": {
       "type": "media-with-content",
@@ -977,7 +979,8 @@
         "media_width": "medium",
         "media_height": "100svh",
         "background_color": "#1F3329"
-      }
+      },
+      "block_order": []
     },
     "ensembles_2p": {
       "type": "product-list",
@@ -1315,11 +1318,10 @@
   },
   "order": [
     "ouverture",
-    "categories",
-    "ensembles_2p",
     "retourne",
-    "look_kaki",
     "ensembles",
+    "ensembles_2p",
+    "categories",
     "couleurs",
     "gamme",
     "gilets",
@@ -1327,6 +1329,7 @@
     "vestes",
     "pantalons",
     "apropos",
-    "avantages"
+    "avantages",
+    "look_kaki"
   ]
 }

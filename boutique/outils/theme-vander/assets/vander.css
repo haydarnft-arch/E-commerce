@@ -278,3 +278,9 @@
 @media screen and (max-width: 749px) {
   .vander-ouverture__promo { inset-block-start: 8px; inset-inline-end: 8px; padding: 4px 8px; font-size: 0.625rem; }
 }
+
+/* Contenu des ensembles sous le titre (16/12) : « Gilet + haut + pantalon », « Veste + pantalon » */
+.vander-contenu { margin: 0; font-size: 0.8125rem; line-height: 1.35; letter-spacing: 0.01em; opacity: 0.72; }
+.vander-contenu--fiche { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-block: 2px 4px; font-size: 0.9375rem; opacity: 1; }
+.vander-contenu__nombre { padding: 4px 9px; background: #1F3329; color: #F5F0E6; font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; }
+.vander-contenu__pieces { font-weight: 600; }

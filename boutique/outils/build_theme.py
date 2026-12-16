@@ -460,6 +460,11 @@ complete(G, "            Coup de cœur\n          {%- endif -%}\n        </div>\
          "            Coup de cœur\n          {%- endif -%}\n        </div>\n        {%- endif -%}\n"
          "        {{ stock_carte }}\n      </div>")
 
+# Cartes produit : « Gilet + haut + pantalon » / « Veste + pantalon » sous le nom des ensembles
+# (16/12, demande de l'utilisateur), lu sur le type du produit par snippets/vander-contenu.liquid.
+complete('blocks/product-title.liquid', '  </a>\n{% endif %}',
+         "  </a>\n  {%- render 'vander-contenu', product: closest.product, contexte: 'carte' -%}\n{% endif %}")
+
 # Inscription : message après l'inscription réglable dans l'éditeur (le code de bienvenue)
 E = 'blocks/email-signup.liquid'
 complete(E, '''    {
@@ -498,7 +503,12 @@ entete['blocks']['badge'] = {'type': 'vander-badge', 'settings': {}}
 entete['block_order'].insert(0, 'badge')
 det['blocks']['stock'] = {'type': 'product-inventory',
                           'settings': {'inventory_threshold': 5, 'show_inventory_quantity': True}}
-det['blocks']['livraison'] = {'type': 'vander-livraison', 'settings': {}}
+# Date de livraison : retirée de la fiche le 16/12 (« ça fait plus peur qu'autre chose »,
+# demande de l'utilisateur : les délais seulement au panier). Bloc gardé, désactivé.
+det['blocks']['livraison'] = {'type': 'vander-livraison', 'settings': {}, 'disabled': True}
+# Sous le titre des ensembles : « Ensemble 3 pièces · Gilet + haut + pantalon » (16/12)
+entete['blocks']['contenu'] = {'type': 'vander-contenu', 'settings': {}}
+entete['block_order'].insert(entete['block_order'].index('badge') + 2, 'contenu')
 det['blocks']['rassurance'] = {'type': 'vander-rassurance', 'settings': {}}
 ordre = det['block_order']
 # Guide des tailles juste sous le choix de la taille (tableaux en cm à remplir avec ceux du fournisseur)

@@ -1,0 +1,19 @@
+{%- render 'vander-contenu', product: closest.product, contexte: 'fiche', attributs: block.shopify_attributes -%}
+
+{% schema %}
+{
+  "name": "Contenu de l'ensemble",
+  "tag": null,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Sous le titre des ensembles : « Gilet + haut + pantalon » (3 pièces) ou « Veste + pantalon » (2 pièces)."
+    }
+  ],
+  "presets": [
+    {
+      "name": "Contenu de l'ensemble"
+    }
+  ]
+}
+{% endschema %}

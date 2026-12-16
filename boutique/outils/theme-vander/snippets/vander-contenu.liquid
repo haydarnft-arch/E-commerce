@@ -1,0 +1,26 @@
+{%- doc -%}
+  Ce que contient un ensemble, sous son titre (demande de l'utilisateur, 16/12) :
+  « Gilet + haut + pantalon » pour les 3 pièces, « Veste + pantalon » pour les 2 pièces.
+  Lu sur le type du produit. contexte : 'carte' (cartes produit) ou 'fiche' (page produit).
+{%- enddoc -%}
+{%- liquid
+  assign pieces = ''
+  case product.type
+    when 'Ensemble'
+      assign nombre = '3 pièces'
+      assign pieces = 'Gilet + haut + pantalon'
+    when 'Ensemble 2 pièces'
+      assign nombre = '2 pièces'
+      assign pieces = 'Veste + pantalon'
+  endcase
+-%}
+{%- if pieces != blank -%}
+  {%- if contexte == 'fiche' -%}
+    <p class="vander-contenu vander-contenu--fiche" {{ attributs }}>
+      <span class="vander-contenu__nombre">Ensemble {{ nombre }}</span>
+      <span class="vander-contenu__pieces">{{ pieces }}</span>
+    </p>
+  {%- else -%}
+    <p class="vander-contenu">{{ pieces }}</p>
+  {%- endif -%}
+{%- endif -%}
