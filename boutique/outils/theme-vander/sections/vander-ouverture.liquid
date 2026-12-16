@@ -1,7 +1,8 @@
 {%- doc -%}
   Ouverture de l'accueil Vander : un panneau vert au centre avec le titre, le texte et les
   boutons, entre deux photos portées (« Deux looks »). Chaque photo mène à son produit et
-  affiche son nom et son prix (lus sur le produit, jamais écrits à la main).
+  affiche son nom et son prix (lus sur le produit, jamais écrits à la main). Si le produit a un
+  prix barré dans Shopify, il est affiché barré avec l'étiquette « Promotion » des cartes produit.
   Sur téléphone : le texte d'abord, puis les deux photos côte à côte.
   Shopify n'accepte qu'un réglage « produit » par section : les deux produits sont donc
   dans une seule liste (« produits », deux au plus).
@@ -41,9 +42,26 @@
               fetchpriority: priorite,
               alt: image.alt
           }}
+          {%- liquid
+            assign en_promo = false
+            if produit.compare_at_price > produit.price
+              assign en_promo = true
+            endif
+          -%}
+          {%- if en_promo -%}
+            <span class="vander-ouverture__promo">{{ 'content.product_badge_sale' | t }}</span>
+          {%- endif -%}
           <span class="vander-ouverture__legende">
             <span class="vander-ouverture__nom">{{ produit.title }}</span>
-            <span class="vander-ouverture__prix">{{ produit.price | money }}</span>
+            <span class="vander-ouverture__prix">
+              {%- if en_promo -%}
+                <span class="visually-hidden">Prix promotionnel</span>
+              {%- endif -%}
+              {{ produit.price | money }}
+              {%- if en_promo -%}
+                <s class="vander-ouverture__barre"><span class="visually-hidden">Prix habituel</span>{{ produit.compare_at_price | money }}</s>
+              {%- endif -%}
+            </span>
           </span>
         </a>
       {%- endif -%}

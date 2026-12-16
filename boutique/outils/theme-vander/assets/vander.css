@@ -267,3 +267,14 @@
     }
   }
 }
+
+/* Ouverture : prix barré et étiquette « Promotion » (même rouge que les cartes produit) */
+.vander-ouverture__barre { margin-inline-start: 8px; font-weight: 400; opacity: 0.6; }
+.vander-ouverture__promo {
+  position: absolute; inset-block-start: 16px; inset-inline-end: 16px; z-index: 1;
+  padding: 5px 10px; background: var(--vander-rouge); color: #FFFFFF;
+  font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase;
+}
+@media screen and (max-width: 749px) {
+  .vander-ouverture__promo { inset-block-start: 8px; inset-inline-end: 8px; padding: 4px 8px; font-size: 0.625rem; }
+}
