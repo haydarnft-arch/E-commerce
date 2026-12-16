@@ -1,6 +1,6 @@
 # Plan cash Vander
 
-Version de la nuit du 16 au 17 décembre 2026 (passe 2 : concurrents, vidéos, offres). Passe 3 vers 6 h, version finale à 8 h.
+Version de la nuit du 16 au 17 décembre 2026 (passe 3 : plan jour par jour, scripts, e-mails, budget pub). Version finale à 8 h.
 
 ## La réponse courte : c'est viable ?
 
@@ -38,7 +38,7 @@ Classés du plus rentable au moins rentable, pour l'effort demandé.
    - Les pixels doivent tourner dès la première visite. Sinon, plus tard, la pub n'aura aucune donnée pour apprendre.
 5. **Trouver 10 à 15 petits créateurs mode homme** (5 000 à 50 000 abonnés) et leur offrir un ensemble.
    - Commande-le chez le fournisseur, livré directement chez eux (≈ 63 € l'un).
-   - En échange, une vidéo, plus un code perso à -10 % pour leurs abonnés, plus 10 à 15 % de commission sur leurs ventes.
+   - En échange, une vidéo, plus un code perso à -10 % pour leurs abonnés, plus 15 % de commission sur leurs ventes (message prêt dans la partie 10).
    - Commence par 5 créateurs (≈ 315 €). Garde ceux qui vendent.
 
 **Budget de départ conseillé : ≈ 750 €.** Ça fait 15 € pour l'ouverture, 120 € d'échantillons, 315 € pour 5 créateurs, et 300 € de pub au maximum, seulement plus tard, sur une vidéo qui a déjà prouvé qu'elle marche.
@@ -59,6 +59,7 @@ Ce que ça veut dire :
 - **L'ensemble 3 pièces est notre produit star pour la pub.** Le 2 pièces se vend en complément. Les pièces seules, jamais en pub : elles servent seulement à compléter un panier.
 - **Le « ROAS de survie », c'est-à-dire ventes ÷ pub, est d'environ 3.** Pour 100 € de pub, il faut au moins 300 € de ventes d'ensembles 3 pièces pour ne pas perdre, et environ 3,6 si le client utilise BIENVENUE10. En dessous, on coupe.
 - **Objectif simple : 1 000 € de bénéfice par mois.** Il faut environ 25 ensembles 3 pièces vendus sans pub. Avec le taux de conversion moyen d'une boutique Shopify (≈ 1,4 %, [Influee](https://influee.co/fr/blog/ecommerce-conversion-rate-optimization)), ça demande environ 1 800 visites par mois, soit 60 par jour. Une seule vidéo qui marche peut les apporter.
+- **TVA :** tous ces calculs supposent que tu restes en franchise de TVA, c'est-à-dire moins de 85 000 € de ventes par an pour la vente de marchandises en 2026 ([service-public.fr](https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746)). Au-delà, il faudra revoir les prix.
 - Les prix de gros ne baissent presque pas : environ 50 $ l'ensemble, de 20 à 200 pièces. Donc pas de stock pour gagner de la marge. Le stock ne servira qu'à livrer plus vite (voir partie 8).
 
 ## 2. Les canaux, dans l'ordre
@@ -87,10 +88,7 @@ Ce que ça veut dire :
 
 - **TikTok Spark Ads** : on pousse ta meilleure vidéo gratuite, avec ses likes et ses commentaires. L'affichage coûte 3 à 8 € les 1 000 vues en France, contre 12 à 20 € sur Instagram et Facebook. TikTok demande environ 20 € par jour et par groupe d'annonces ([TikTok Spark Ads](https://ads.tiktok.com/business/fr/inspiration/solution/Spark), [Influee](https://influee.co/fr/blog/tiktok-cpm)).
 - **Quand lancer :** quand une vidéo dépasse environ 10 000 vues gratuites, ou reçoit beaucoup de « c'est où ? » ou de « lien ? » en commentaire.
-- **Règles d'arrêt :**
-  - à 45 € dépensés sans vente sur une annonce → on coupe ;
-  - si une vente coûte moins de 25 € de pub pendant 3 jours → on monte le budget de 20 % tous les 2 à 3 jours ;
-  - test total maximum : 300 €.
+- **Règles d'arrêt :** test plafonné à 300 €, avec des règles précises dans la partie 13 (on coupe une vidéo à 45 € sans vente, on monte seulement sous 20 € par vente).
 - **Meta (Instagram et Facebook)** vient ensuite, avec les mêmes vidéos. Une vente y coûte souvent 30 à 38 $ en moyenne ([Influee](https://influee.co/fr/blog/average-cpa-facebook-ads)) : c'est trop pour notre marge, sauf avec une vidéo très forte.
 
 ### 5e : Pinterest (petit, gratuit, durable)
@@ -191,7 +189,7 @@ Calculs comme dans la partie 1 : environ 14,3 % de cotisations et de frais de pa
 
 Pourquoi « le 2e à -20 % » plutôt qu'une grosse remise :
 
-- **On paie la pub ou le créateur une seule fois pour une commande qui rapporte 60 € au lieu de 40 €.** Ça fait passer le ROAS de survie d'environ 3 à environ 3,6 sur un panier deux fois plus gros, donc beaucoup plus de marge pour payer la pub.
+- **On paie la pub ou le créateur une seule fois pour une commande qui rapporte 60 € au lieu de 40 €.** On peut donc payer jusqu'à 60 € de pub pour cette commande au lieu de 40 €, sans perdre d'argent.
 - **C'est facile à dire en vidéo** : « 2 ensembles = 4 looks ».
 - **Ça ne touche pas au prix d'un seul ensemble.** On ne casse pas l'image de marque.
 - **Réglage :** une réduction automatique Shopify « Achetez X, obtenez Y » (1 ensemble acheté, le 2e à -20 %, le moins cher des deux), non cumulable avec BIENVENUE10. Je peux la créer.
@@ -213,7 +211,7 @@ Avec Shopify Email (gratuit jusqu'à 10 000 e-mails par mois) et les automatisat
 2. **Panier abandonné** : un e-mail 1 h après, un autre 24 h après. Dans la mode, à peu près 3 % des relances finissent en vente ([Klaviyo](https://klaviyo.com/blog/abandoned-cart-benchmarks)). C'est peu en pourcentage, mais ce sont des ventes qui ne coûtent rien.
 3. **Après l'achat** : le jour J, merci et suivi. Après réception, comment porter les 2 faces. 10 jours plus tard, demande d'avis avec photo.
 
-Je t'écris les textes pendant la nuit (passe 3).
+Les textes prêts à coller sont dans la partie 12.
 
 ## 7. Le calendrier
 
@@ -249,27 +247,385 @@ Je t'écris les textes pendant la nuit (passe 3).
 - **Concours sur Instagram ou TikTok** (« gagne l'ensemble kaki ») : c'est autorisé si la participation est gratuite, sans achat obligatoire, avec un règlement accessible.
 - **Ne jamais écrire** « fabriqué en France », « écologique », ou une matière qu'on n'a pas vérifiée.
 
-## Ce que je peux faire moi-même dans Shopify
+## 10. Les 30 premiers jours, jour par jour
 
-Sans rien te demander, au fil des passes :
+On part du principe que tu commences le **mercredi 16 décembre**. Si tu commences plus tard, décale tout d'autant. « Moi » = ce que je fais dans Shopify dès que tu me dis « go ».
 
-- créer la carte cadeau ;
-- la réduction automatique « 2e ensemble à -20 % » ;
-- les codes promo des créateurs (le jour où tu as des noms) ;
-- les textes de catégories pour Google ;
-- remplir genre, âge, couleur et taille des 26 produits pour Google Shopping ;
-- une page « Idées cadeau » pour la Saint-Valentin ;
-- le bandeau « Offre de janvier » au bon moment ;
-- mettre les vidéos sur les fiches dès que tu me les envoies.
+### Semaine 1 : ouvrir la boutique et se montrer
+
+- **Mer 16/12 (J1)**
+  - Toi :
+    - forfait à 1 €, Shopify Payments, mot de passe retiré, domaine ;
+    - si tu n'as pas de SIRET : crée la micro-entreprise sur formalites.entreprises.gouv.fr ;
+    - commande les 2 échantillons sur Alibaba (kaki 3 pièces + gris 2 pièces) ;
+    - dis-moi « go ».
+  - Moi : la carte cadeau, la réduction « 2e ensemble à -20 % » et le bandeau « carte cadeau, le cadeau de dernière minute ».
+- **Jeu 17/12 (J2)**
+  - Toi :
+    - crée **vander.paris** sur TikTok, Instagram et Pinterest (bio prête plus bas) ;
+    - installe les applis gratuites ;
+    - allume la relance des paniers et l'e-mail de bienvenue (textes dans la partie 12).
+  - Post 1 : carrousel « Un ensemble. Deux looks. »
+- **Ven 18/12 (J3)**
+  - Toi :
+    - envoie au fournisseur les 5 questions (message prêt plus bas) ;
+    - commence la liste de 30 créateurs (méthode plus bas).
+  - Post 2 : vote des couleurs.
+- **Sam 19/12 (J4)**
+  - Toi : écris à 10 créateurs (message prêt plus bas).
+  - Post 3 : la carte cadeau.
+- **Dim 20/12 (J5)**
+  - Toi : 10 épingles Pinterest (photos portées, chacune avec le lien de sa fiche).
+  - Post 4.
+- **Lun 21/12 (J6)**
+  - Toi : écris à 10 créateurs de plus.
+  - Post 5 : les 5 règles old money.
+- **Mar 22/12 (J7)**
+  - Post 6.
+  - Bilan de la semaine : vues, abonnés, visites du site (Shopify > Statistiques).
+  - Relance les créateurs qui n'ont pas répondu.
+
+### Semaine 2 : Noël et créateurs
+
+- **Mer 23/12 (J8)**
+  - Toi : commande les ensembles des créateurs qui ont dit oui, livrés directement chez eux (≈ 63 € l'un, 5 au maximum pour commencer).
+  - Post 7 : « Dernier moment pour la carte cadeau ».
+- **Jeu 24/12 (J9)** : dernier jour de la carte cadeau de Noël. Post 8.
+- **Ven 25/12 (J10)** : Noël, repos. Une seule story « Joyeux Noël ».
+- **Sam 26/12 (J11)**
+  - Post 9 : « 3 façons de porter le gilet ».
+  - Moi : le bandeau passe à « 2 ensembles = 4 looks : le 2e à -20 % ».
+- **Dim 27/12 (J12)** : post 10.
+- **Lun 28/12 (J13)**
+  - Réponds à tous les commentaires et messages.
+  - Mets les meilleurs carrousels sur Pinterest.
+- **Mar 29/12 (J14)**
+  - Bilan de la semaine 2.
+  - Le carrousel le plus enregistré : on en refait 2 versions.
+
+### Semaine 3 : préparer janvier
+
+- **Mer 30/12 (J15)**
+  - Repère 3 décors pour le tournage (partie 4).
+  - Reposte une version du meilleur carrousel.
+- **Jeu 31/12 (J16)** : carrousel « La tenue du réveillon ».
+- **Ven 1/1 (J17)** : post « Nouvelle année, nouveau style ».
+- **Sam 2/1 (J18)**
+  - Post.
+  - Moi : l'e-mail « Offre de janvier » est prêt pour le 6.
+- **Dim 3/1 (J19)** : post. Suis le colis des échantillons.
+- **Lun 4/1 (J20)**
+  - Les échantillons arrivent normalement entre le 4 et le 8 : **journée de tournage**, scripts 1 à 5 (partie 11).
+  - Toi : envoie-moi la vidéo « retourne-le » la plus propre.
+  - Moi : je la mets en haut des fiches.
+- **Mar 5/1 (J21)**
+  - Tournage des scripts 6 à 10.
+  - Moi : le bandeau « Offre de janvier : le 2e ensemble à -20 % ».
+
+### Semaine 4 : l'offre de janvier
+
+- **Mer 6/1 (J22)**
+  - **Lancement de l'offre de janvier.**
+  - Vidéo 1 (le lancer), e-mail à toute la liste, story.
+- **Jeu 7/1 (J23)** : vidéo 2.
+- **Ven 8/1 (J24)**
+  - Vidéo 3.
+  - Les vidéos des créateurs commencent à sortir : reposte-les en story, avec leur accord.
+- **Sam 9/1 (J25)** : vidéo 4, et réponses en vidéo aux commentaires.
+- **Dim 10/1 (J26)** : vidéo 5.
+- **Lun 11/1 (J27)** : vidéo 6.
+- **Mar 12/1 (J28)**
+  - Vidéo 7.
+  - Bilan : quelle vidéo a le plus de vues et d'enregistrements ?
+- **Mer 13/1 (J29)**
+  - Vidéo 8.
+  - Refais la meilleure vidéo dans une autre couleur.
+- **Jeu 14/1 (J30)**
+  - Vidéo 9.
+  - **Décision pub :** si une vidéo dépasse 10 000 vues ou reçoit beaucoup de « c'est où ? », on lance la pub sur elle (partie 13). Sinon, on reste en gratuit et on contacte 5 nouveaux créateurs.
+  - Moi : la page « Idées cadeau » de la Saint-Valentin. Dernière commande d'ensemble conseillée pour la Saint-Valentin : le 22 janvier.
+
+### Les 10 premiers carrousels (avec les photos qu'on a déjà)
+
+Chaque carrousel fait 5 à 8 images, avec le texte en gros sur la première.
+
+1. « Un ensemble. Deux looks. » : ensemble kaki porté, l'autre face, photo à plat, prix.
+2. « Kaki, marine ou bordeaux ? Dis-moi en commentaire. »
+3. « La carte cadeau : le cadeau de dernière minute. » (jusqu'au 24/12)
+4. « Ce qu'il y a dans l'ensemble 3 pièces » : gilet + haut + pantalon, une photo par pièce.
+5. « Old money : les 5 règles » : couleurs neutres, coupe nette, matières mates, pas de gros logo, haut et bas assortis. Ce genre de post est très enregistré.
+6. « La tenue des fêtes. »
+7. « 2 ensembles = 4 looks » : l'offre du 2e à -20 %.
+8. « La veste grise, une face foncée, une face gris clair. »
+9. « 3 façons de porter le gilet » : avec l'ensemble, sur un jean, sous la veste.
+10. « Nouvelle année, nouveau style. »
+
+### Messages prêts à envoyer
+
+**Bio des comptes :**
+> Vander · Ensembles homme réversibles
+> Un ensemble. Deux looks.
+> Livraison offerte dès 60 €
+> ⬇️ La boutique
+
+**Au fournisseur, sur Alibaba (en anglais, comme d'habitude) :**
+> Hello! Before we start selling, 5 questions:
+> 1. What is the exact fabric composition of the long-sleeve top SZ5402 (as on the label)?
+> 2. Can you send the size chart in cm for SZ6105, SZ6204, SZ5402 and SZ2211 (chest, length, sleeve, waist, hip, inseam)?
+> 3. If a customer orders 2 sets (or 1 set + 1 piece), can you ship them in ONE parcel? What is the DDP price to France for 2 sets in one parcel?
+> 4. Do you have a faster shipping line to France (7–10 days)? At what price?
+> 5. Can you confirm a neutral parcel (no invoice, no price, no supplier logo) and a tracking number for every order?
+> Thank you!
+
+**Aux créateurs (message privé) :**
+> Salut [prénom] ! Je lance Vander, des ensembles homme réversibles : un gilet, deux looks. J'aime beaucoup ton style ([un détail précis d'une de ses vidéos]).
+> Je t'offre l'ensemble de ton choix (couleur + taille), livré chez toi en 2 à 3 semaines. S'il te plaît, tu fais une vidéo où tu le retournes, avec la mention « collaboration commerciale ».
+> En plus, tu as un code perso à -10 % pour ta commu, et 15 % de commission sur chaque vente faite avec ton code.
+> Ça te dit ?
+
+Avec 15 % de commission, il nous reste encore environ 14 € par ensemble vendu avec son code : 107,99 € − 16,20 € de commission, soit 29,90 € − 16,20 €. L'ensemble offert (≈ 63 €) est remboursé dès la 5e vente.
+
+**Comment trouver les créateurs :**
+
+- **Où chercher :** sur TikTok et Instagram, les mots « old money homme », « tenue homme », « outfit homme », « mode homme Paris », #oldmoneystyle, #outfithomme.
+- **Qui garder :** 5 000 à 50 000 abonnés, en France, qui postent des tenues au moins une fois par semaine. Il faut aussi des vues par vidéo d'au moins 10 % du nombre d'abonnés, et de vrais commentaires.
+- **Le suivi :** note-les dans une liste : nom, lien, abonnés, vues moyennes, date du message, réponse.
+
+## 11. 10 scripts de vidéos prêts à tourner
+
+**Pour tous les scripts :**
+
+- Téléphone sur un trépied ou posé, toujours au même endroit, à la même lumière.
+- Cadre vertical, du cou aux chaussures si tu ne veux pas montrer ton visage.
+- Le texte à l'écran en gros, au milieu ou en haut.
+- **La légende de base :** « Côté A ou côté B ? 👇 »
+- **Les hashtags de base :** #oldmoney #oldmoneystyle #tenuehomme #modehomme #outfithomme #reversible
+
+**Script 1 : Le lancer** (8 s, son tendance avec un « drop »)
+
+1. 0-1 s : ensemble complet, gilet sur une face. Texte : « Ce gilet a un secret. »
+2. 1-2 s : tu enlèves le gilet et tu le lances vers la caméra : le tissu couvre l'objectif.
+3. 2-4 s : coupe. Même cadre, tu rattrapes le gilet en portant l'autre face. Texte : « Réversible. »
+4. 4-8 s : un tour sur toi-même. Texte : « 1 ensemble. 2 looks. 119,99 € »
+
+**Script 2 : Le retournement simple** (10 s)
+
+1. 0-2 s : gilet sur une face. Texte : « Regarde bien le gilet. »
+2. 2-6 s : tu l'enlèves, tu le retournes face caméra (on voit l'intérieur devenir l'extérieur) et tu le remets.
+3. 6-10 s : pose finale. Texte : « Deux gilets en un. »
+
+**Script 3 : L'écran partagé** (7 s)
+
+1. Tourne deux fois le même plan, à la même place : une fois sur chaque face.
+2. Au montage (CapCut, gratuit), mets-les côte à côte. Texte : « Tu choisis lequel ? »
+3. Légende : « Gauche ou droite ? »
+
+**Script 4 : Le prix par look** (12 s, en voix ou en texte)
+
+1. « Cet ensemble coûte 119,99 €. » (plan sur l'ensemble porté)
+2. « Mais le gilet est réversible. » (tu le retournes)
+3. « Donc ça fait deux tenues. 60 € la tenue. » (pose finale, une face puis l'autre)
+
+**Script 5 : La valise** (15 s)
+
+1. Texte : « Je pars 3 jours avec un seul ensemble. »
+2. Jour 1 : une face (plan dans une rue).
+3. Jour 2 : l'autre face (plan dans un café ou devant un monument).
+4. Jour 3 : le gilet seul sur ton propre jean.
+5. Fin : « Un ensemble. Trois tenues. »
+
+**Script 6 : L'occasion** (12 s)
+
+1. Texte : « Tu as un dîner ce soir ? »
+2. Plan d'une seconde par moment, une face puis l'autre : dîner, date, mariage, fêtes.
+3. Fin : « Prêt en 30 secondes. »
+
+**Script 7 : Avant / après** (8 s)
+
+1. 0-3 s : survêt ou tenue de tous les jours. Texte : « De ça… »
+2. Un claquement de doigts ou un saut, coupe.
+3. 3-8 s : ensemble Vander. Texte : « …à ça. »
+4. Légende : « Old money en 10 secondes. »
+
+**Script 8 : Le vote des couleurs** (10 s)
+
+1. Les gilets à plat sur un lit ou sur des cintres, ta main passe sur chacun.
+2. Texte : « Laquelle tu prends ? »
+3. Légende : « Réponds en commentaire, je te montre la tienne portée. »
+4. Le lendemain, tu fais vraiment la vidéo de la couleur la plus demandée.
+
+**Script 9 : La réponse à un commentaire** (15-20 s, avec le bouton « Répondre en vidéo »)
+
+1. Le commentaire s'affiche (« c'est quelle taille ? »).
+2. Tu dis ta taille, ton poids, et la taille que tu portes.
+3. Tu montres la coupe de face et de profil.
+4. Toujours la vérité. Sur la livraison : « préparé à la commande, livré avec numéro de suivi ».
+
+**Script 10 : Le détail, sur la veste du 2 pièces** (10 s)
+
+1. Gros plan sur le zip à double curseur, qui s'ouvre aussi par le bas.
+2. Les poches sur les deux faces.
+3. La main sur le tissu.
+4. Texte : « Les détails. »
+5. Fin : la veste portée sur une face, puis sur l'autre.
+
+## 12. Les e-mails, prêts à coller
+
+Dans Shopify : **Marketing > Automatisations**, modèles Shopify Email, gratuits jusqu'à 10 000 e-mails par mois. Les produits du panier s'ajoutent tout seuls dans les modèles de relance. On vouvoie, comme sur le site.
+
+**E-mail 1 : Bienvenue** (tout de suite après l'inscription)
+
+- Objet : Bienvenue chez Vander : -10 % pour vous
+- Aperçu : Votre code pour votre première commande.
+
+> Bonjour,
+>
+> Merci de nous rejoindre.
+>
+> Chez Vander, chaque gilet est réversible : un ensemble, deux looks. Vous le retournez, vous changez de tenue.
+>
+> Votre code de bienvenue : **BIENVENUE10**, -10 % sur votre première commande.
+>
+> [Découvrir les ensembles]
+>
+> Livraison offerte dès 60 € · Retours sous 14 jours · Paiement sécurisé
+>
+> À très vite,
+> Vander
+
+**E-mail 2 : Panier abandonné, 1 heure après**
+
+- Objet : Vous avez oublié quelque chose
+- Aperçu : Votre sélection vous attend.
+
+> Bonjour,
+>
+> Votre sélection vous attend toujours dans votre panier.
+>
+> Petit rappel : le gilet est réversible. Deux looks pour le prix d'un.
+>
+> [Reprendre ma commande]
+>
+> Une question sur la taille ? Répondez simplement à cet e-mail, ou écrivez-nous sur le chat du site.
+
+**E-mail 3 : Panier abandonné, 24 heures après**
+
+- Objet : Une question avant de commander ?
+- Aperçu : On vous répond vite.
+
+> Bonjour,
+>
+> Vous hésitez encore ? Voici les questions qu'on nous pose le plus :
+>
+> - **La taille ?** Écrivez-nous votre taille et votre poids, on vous conseille.
+> - **La livraison ?** Offerte dès 60 €, avec numéro de suivi.
+> - **Et si ça ne va pas ?** Vous avez 14 jours pour nous le retourner.
+>
+> En ce moment : le 2e ensemble à -20 %.
+>
+> [Reprendre ma commande]
+
+(Enlève la ligne « En ce moment » quand l'offre s'arrête.)
+
+**Confirmation de commande** : c'est l'e-mail automatique de Shopify (Paramètres > Notifications > Confirmation de commande). Ajoute juste cette phrase :
+
+> Votre commande est préparée spécialement pour vous. Vous recevrez votre numéro de suivi par e-mail dès l'envoi.
+
+**E-mail 4 : Comment le porter** (15 jours après la commande, à peu près à la réception)
+
+- Objet : 2 façons de porter votre ensemble
+- Aperçu : Une face pour la journée, l'autre pour le soir.
+
+> Bonjour,
+>
+> Votre ensemble Vander est arrivé, ou il arrive très bientôt. Trois idées pour en profiter :
+>
+> - **Une face pour la journée**, avec le pantalon de l'ensemble ou un jean.
+> - **L'autre face pour le soir** : dîner, sortie, occasion.
+> - **Le gilet seul**, sur un t-shirt blanc.
+>
+> Envie de compléter le look ? [Voir les pièces seules]
+
+**E-mail 5 : Demande d'avis** (20 jours après la commande, avec l'appli gratuite Judge.me)
+
+- Objet : Votre avis compte vraiment
+- Aperçu : 1 minute, avec une photo si vous voulez.
+
+> Bonjour,
+>
+> Vous portez votre ensemble Vander depuis quelques jours. Qu'en pensez-vous ?
+>
+> Laissez votre avis en 1 minute, avec une photo si vous voulez. Tous les avis sont publiés, bons ou mauvais.
+>
+> Pour vous remercier d'un avis avec photo, quel qu'il soit : -10 % sur votre prochaine commande.
+>
+> [Donner mon avis]
+
+## 13. Le budget pub et les seuils d'arrêt
+
+**La base de calcul**, prudente : on compte que le client utilise BIENVENUE10. Il reste alors **30 € par ensemble 3 pièces** (partie 1).
+
+- **Coût de pub maximum par vente pour ne pas perdre : 30 €.**
+- **Objectif : 20 € maximum par vente.** Ça laisse au moins 10 € par ensemble, et 40 € sur les commandes de 2 ensembles.
+- **En ROAS** (ventes ÷ pub) :
+  - sous 3,6, on perd ;
+  - de 3,6 à 5,4, on couvre à peu près, on ne monte pas ;
+  - au-dessus de 5,4, on gagne et on monte.
+
+**Le test (seulement après la décision du J30) :**
+
+- TikTok Ads Manager : une campagne « Ventes sur le site », **sans budget au niveau de la campagne**. TikTok y exige plus de 50 $ par jour, contre plus de 20 $ par jour au niveau du groupe d'annonces ([aide TikTok](https://ads.tiktok.com/help/article/budget?lang=fr)).
+- Un groupe d'annonces à **20 € par jour**, France, hommes 18-34 ans, avec 2 ou 3 de tes meilleures vidéos en Spark Ads.
+- Si TikTok dit qu'il manque de données pour viser l'achat, vise l'ajout au panier pendant les 7 premiers jours.
+- TikTok conseille des budgets bien plus gros pour optimiser ses campagnes. Nous, le but est d'abord de **tester la vidéo** sans brûler d'argent.
+
+**Les règles, sans état d'âme :**
+
+| Situation | Décision |
+|---|---|
+| Une vidéo a dépensé 30 € sans aucun ajout au panier | On l'arrête |
+| Une vidéo a dépensé 45 € sans vente | On l'arrête |
+| Coût par vente entre 20 et 30 € | On garde le budget et on ajoute une nouvelle vidéo |
+| 3 jours de suite sous 20 € par vente, avec au moins 3 ventes | +20 % de budget tous les 3 jours |
+| 150 € dépensés et coût par vente au-dessus de 30 € | On arrête tout, retour au gratuit et aux créateurs |
+| Plafond total du test | **300 €** |
+| Au-delà du test | On ne dépense jamais en pub plus que la marge gagnée la semaine d'avant |
+
+**Si ça ne vend pas, où est le problème :**
+
+- **Beaucoup de vues, peu de clics** (moins d'environ 1 clic pour 100 vues) : la vidéo ne donne pas envie. Change l'accroche, montre le prix.
+- **Beaucoup de clics, peu d'ajouts au panier** : la fiche produit freine. Dis-le-moi, je la retravaille (photos, texte, vidéo, taille).
+- **Beaucoup de paniers, peu d'achats** : c'est le paiement ou la livraison. On vérifie Shopify Payments, les frais et ce qu'affiche le panier.
+
+**Ensuite, si ça marche :** on ajoute Instagram et Facebook (Reels) à 15 € par jour avec la même vidéo et les mêmes règles. Pour la Saint-Valentin, un deuxième groupe vise les femmes de 20 à 40 ans avec l'accroche « Le cadeau qu'il va vraiment porter », jusqu'au 22 janvier pour les ensembles, puis avec la carte cadeau.
+
+## Ce que je fais moi-même dans Shopify dès que tu dis « go »
+
+J'ai vérifié que Shopify me laisse faire tout ça :
+
+1. **La carte cadeau** : montants 60 €, 100 € et 120 €, envoyée par e-mail.
+2. **La réduction automatique « 2e ensemble à -20 % »** : ensembles 3 et 2 pièces, le moins cher des deux réduit, non cumulable avec BIENVENUE10.
+3. **Le bandeau du haut** : « Carte cadeau : le cadeau de dernière minute » jusqu'au 24/12, puis « 2 ensembles = 4 looks : le 2e à -20 % ».
+4. **Les codes créateurs** VANDER-PRENOM (-10 %, une fois par client), dès que tu as des noms.
+5. **Google Shopping** : genre homme, âge adulte, couleur et taille sur les 26 produits, plus des textes de catégories pour « ensemble homme », « gilet réversible homme » et « tenue old money homme ».
+6. **La page « Idées cadeau »** pour la Saint-Valentin, avec sa catégorie.
+7. **Les vidéos sur les fiches**, dès que tu me les envoies.
+8. **La FAQ et les CGV** : ajout de la carte cadeau et de l'offre du 2e ensemble.
 
 Ce que toi seul peux faire, parce que Shopify ne me laisse pas le faire :
 
-- choisir le forfait ;
-- activer les paiements ;
-- acheter le domaine ;
-- installer les applis ;
-- allumer les automatisations e-mail ;
-- remplir les infos légales.
+- **Dans l'admin Shopify :**
+  - choisir le forfait ;
+  - activer les paiements (avec ton SIRET) ;
+  - acheter le domaine ;
+  - installer les applis (Google & YouTube, TikTok, Facebook & Instagram, Pinterest, Shopify Email, Judge.me) ;
+  - allumer les automatisations e-mail (textes partie 12) ;
+  - ajouter la phrase à la confirmation de commande ;
+  - remplir les infos légales.
+- **En dehors de Shopify :**
+  - créer les comptes réseaux ;
+  - commander les échantillons ;
+  - écrire au fournisseur et aux créateurs.
 
 ## Sources principales
 
@@ -284,4 +640,6 @@ Ce que toi seul peux faire, parce que Shopify ne me laisse pas le faire :
 - Pinterest : [Digitiz](https://digitiz.fr/statistiques-pinterest)
 - Concurrents : [old-money-style.fr](https://old-money-style.fr/), [style-old-money.com](https://style-old-money.com/), [le-old-money.com](https://le-old-money.com/), [oldcouture.com](https://www.oldcouture.com/), [COS](https://www.cos.com/fr-fr/men/menswear/coatsjackets/giletsandcapes/product/reversible-denim-utility-gilet-indigo-black-1239173001), [Mango](https://www.mangooutlet.com/lu/fr/p/homme/vestes/gilet-reversible-resistant-a-leau/17094402/43/00)
 - Vidéos : [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/quicktok/online/creative-tips-fashion-apparel/pc/en), [Tlinky](https://tlinky.com/tiktok-fashion-ad-strategies/), [Influee](https://influee.co/blog/tiktok-ad-examples)
+- Budget TikTok Ads : [aide TikTok](https://ads.tiktok.com/help/article/budget?lang=fr)
+- TVA : [service-public.fr](https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746)
 - Lien TikTok : [Metricool](https://metricool.com/fr/lien-sur-tiktok/)
