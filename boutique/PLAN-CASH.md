@@ -1,6 +1,6 @@
 # Plan cash Vander
 
-Version de la nuit du 16 au 17 décembre 2026 (passe 1). Je la complète pendant la nuit : passe 2 vers 4 h, passe 3 vers 6 h, version finale à 8 h.
+Version de la nuit du 16 au 17 décembre 2026 (passe 2 : concurrents, vidéos, offres). Passe 3 vers 6 h, version finale à 8 h.
 
 ## La réponse courte : c'est viable ?
 
@@ -59,7 +59,7 @@ Ce que ça veut dire :
 - **L'ensemble 3 pièces est notre produit star pour la pub.** Le 2 pièces se vend en complément. Les pièces seules, jamais en pub : elles servent seulement à compléter un panier.
 - **Le « ROAS de survie », c'est-à-dire ventes ÷ pub, est d'environ 3.** Pour 100 € de pub, il faut au moins 300 € de ventes d'ensembles 3 pièces pour ne pas perdre, et environ 3,6 si le client utilise BIENVENUE10. En dessous, on coupe.
 - **Objectif simple : 1 000 € de bénéfice par mois.** Il faut environ 25 ensembles 3 pièces vendus sans pub. Avec le taux de conversion moyen d'une boutique Shopify (≈ 1,4 %, [Influee](https://influee.co/fr/blog/ecommerce-conversion-rate-optimization)), ça demande environ 1 800 visites par mois, soit 60 par jour. Une seule vidéo qui marche peut les apporter.
-- Les prix de gros ne baissent presque pas : environ 50 $ l'ensemble, de 20 à 200 pièces. Donc pas de stock pour gagner de la marge. Le stock ne servira qu'à livrer plus vite (voir partie 7).
+- Les prix de gros ne baissent presque pas : environ 50 $ l'ensemble, de 20 à 200 pièces. Donc pas de stock pour gagner de la marge. Le stock ne servira qu'à livrer plus vite (voir partie 8).
 
 ## 2. Les canaux, dans l'ordre
 
@@ -104,33 +104,108 @@ Ce que ça veut dire :
 - **Vinted Pro.** Gratuit, sans commission, mais il faut du stock et accepter les retours sous 14 jours. Même règle : plus tard, avec du stock.
 - **Paiement après achat (« ajoute un gilet en 1 clic »).** Ça demande Shopify Payments actif et un peu de volume : à brancher après les 20 premières ventes.
 
-## 3. Les vidéos qui vont vendre
+## 3. Les concurrents, et comment on les bat
+
+Ce qu'on trouve en France aujourd'hui (relevé de la nuit du 16/12) :
+
+| Qui | Prix | Ce qu'ils font | Leur faiblesse |
+|---|---|---|---|
+| Boutiques « old money » en dropshipping ([old-money-style.fr](https://old-money-style.fr/), [style-old-money.com](https://style-old-money.com/), [le-old-money.com](https://le-old-money.com/), [oldcouture.com](https://www.oldcouture.com/)) | Ensembles de 45 à 90 €, pulls de 30 à 85 € | Livraison gratuite, -10 % contre l'e-mail. Une seule montre des retours sous 30 jours. Oldcouture affiche des remises jusqu'à -69 % et « 10 000 clients » | **Aucun vrai avis**, pas de vidéo, homme et femme mélangés, produits génériques. **Aucun ne parle de réversible** |
+| Grandes marques avec un gilet ou une veste réversible ([COS](https://www.cos.com/fr-fr/men/menswear/coatsjackets/giletsandcapes/product/reversible-denim-utility-gilet-indigo-black-1239173001), [Mango](https://www.mangooutlet.com/lu/fr/p/homme/vestes/gilet-reversible-resistant-a-leau/17094402/43/00), [La Pièce Paris](https://www.marques-de-france.fr/produit/gilet-polaire-reversible-camden/), Lacoste) | Gilet réversible seul : 56 € chez Mango, **129 à 150 € chez COS** | Le réversible existe, mais c'est un détail dans un grand catalogue | Ils vendent une pièce, pas une tenue complète « 2 looks » |
+
+Ce que ça veut dire pour nous :
+
+- **Personne ne vend « un ensemble, deux looks ».** C'est notre place, et on la prend en premier.
+- **Notre prix tient la route.** 119,99 € pour 3 pièces dont un gilet réversible, quand COS vend le gilet réversible seul entre 129 et 150 €. On est en haut de la fourchette des petites boutiques old money, donc on doit **avoir l'air d'une vraie marque** : vraies vidéos, vrais visages, vrais avis, un seul style.
+- **Les 10 premiers avis sont notre avance.** Aucun concurrent n'en montre. Dès les premières commandes, on demande un avis avec photo (voir la partie 6).
+- **On ne copie pas leurs « -69 % » ni leurs « 10 000 clients ».** C'est interdit si c'est faux, et c'est ce qui les fait passer pour des sites douteux.
+- **On ne cite jamais une autre marque dans nos vidéos ou nos pubs** (« comme COS mais moins cher »). La publicité comparative a des règles strictes. On dit plutôt « 2 looks pour 119,99 € », et le client fait la comparaison tout seul.
+
+## 4. Les vidéos qui vont vendre
 
 Le message unique : **« Un ensemble. Deux looks. »** Toutes les vidéos tournent autour de ça.
 
-10 idées, à tourner dès que les échantillons arrivent :
+### La règle d'or : le retournement dans les 2 premières secondes
 
-1. **Le retournement.** Tu portes le côté clair, tu enlèves le gilet, tu le retournes, coupe, tu portes le côté foncé. Texte : « Ce gilet a un secret. »
-2. **Écran partagé.** À gauche le côté A, à droite le côté B. « 1 ensemble = 2 tenues. Tu choisis laquelle ? »
-3. **Le prix par look.** « 2 looks old money pour 119,99 €, soit 60 € le look. »
-4. **La valise.** « Je pars 3 jours avec un seul ensemble. » Jour 1 côté A, jour 2 côté B.
-5. **L'occasion.** « Tenue pour un dîner / un date / un mariage / les fêtes : 30 secondes pour être prêt. »
-6. **Avant / après.** « De survêt à old money en 10 secondes. »
-7. **Le vote.** On montre 6 couleurs : « Kaki, marine ou bordeaux ? Dis-moi en commentaire. » Ça fait des commentaires, donc de la portée.
-8. **Réponse aux commentaires.** TikTok permet de répondre en vidéo à un commentaire (« c'est quelle taille ? », « ça vient d'où ? »). C'est très puissant pour la confiance.
-9. **La rue.** « Je demande aux gens de noter ma tenue. » À Paris, dans un quartier chic.
+Les guides pub de TikTok répètent que presque tout se joue dans les premières secondes ([TikTok, conseils mode](https://ads.tiktok.com/business/creativecenter/quicktok/online/creative-tips-fashion-apparel/pc/en), [Tlinky](https://tlinky.com/tiktok-fashion-ad-strategies/)). Donc on ne commence jamais par une intro. On commence par le geste.
+
+Les formats qui marchent le mieux pour un vêtement réversible :
+
+- **la révélation**, qui pique la curiosité ;
+- **la démo directe** ;
+- **le défi de style** (« combien de tenues avec un seul ensemble ? ») ;
+- **le prix par port** (« 119,99 € ÷ 2 looks »).
+
+Sources : [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/quicktok/online/creative-tips-fashion-apparel/pc/en), [Influee](https://influee.co/blog/tiktok-ad-examples), [Tlinky](https://tlinky.com/tiktok-ad-ideas-for-clothing-brands/).
+
+### 12 accroches prêtes à dire ou à écrire à l'écran
+
+1. « Ce gilet a un secret. » (puis tu le retournes)
+2. « J'ai payé une tenue. J'en ai eu deux. »
+3. « Arrête d'acheter deux gilets. »
+4. « Côté clair ou côté foncé ? »
+5. « 3 secondes pour changer de tenue. »
+6. « Devine le prix de cet ensemble. » (réponse en fin de vidéo ou en commentaire)
+7. « POV : tu pars 3 jours avec une seule tenue. »
+8. « Le look old money le plus simple du monde. »
+9. « Si t'as un mariage cette année, regarde ça. »
+10. « Combien de tenues avec un seul ensemble ? »
+11. « Personne n'a remarqué que c'était le même gilet. »
+12. « Le cadeau qu'il va vraiment porter. » (pour la Saint-Valentin, pour les femmes qui offrent)
+
+### 10 vidéos à tourner dès que les échantillons arrivent
+
+1. **Le lancer.** Tu lances le gilet vers la caméra, coupe, tu le rattrapes en portant l'autre face. C'est la transition qui fait le plus de vues dans la mode.
+2. **Le retournement simple.** Gilet côté clair, tu l'enlèves, tu le retournes face caméra, tu le remets.
+3. **Écran partagé.** Côté A à gauche, côté B à droite : « Tu choisis lequel ? »
+4. **Le prix par look.** « 2 looks old money pour 119,99 €, soit 60 € le look. »
+5. **La valise.** « Je pars 3 jours avec un seul ensemble. » Jour 1 côté A, jour 2 côté B, jour 3 avec ton propre jean.
+6. **L'occasion.** « Dîner, date, mariage, fêtes : prêt en 30 secondes. »
+7. **Avant / après.** « De survêt à old money en 10 secondes. »
+8. **Le vote des couleurs.** Les 6 gilets alignés : « Kaki, marine ou bordeaux ? » Ça fait des commentaires, donc de la portée.
+9. **La réponse aux commentaires.** TikTok permet de répondre en vidéo (« c'est quelle taille ? », « ça vient d'où ? »). C'est excellent pour la confiance. Réponds toujours vrai : préparé à la commande, livré avec suivi.
 10. **Le détail.** Gros plan sur le zip à double curseur, les poches sur les deux faces, le toucher du tissu.
 
-**Mettre la vidéo « retourne-le » sur chaque fiche produit.** Les éditeurs de vidéo annoncent +65 à +86 % de ventes avec une vidéo produit ([ShortGenius](https://shortgenius.com/fr/blog/videos-produits-e-commerce)). C'est leur chiffre, mais c'est le levier le plus évident pour nous. Dès que tu m'envoies une vidéo, je la mets en haut des fiches.
+### Où et comment
 
-## 4. Vendre plus à chaque commande
+- **Décors gratuits qui font old money à Paris :** Palais-Royal, jardin du Luxembourg, place Vendôme, Trocadéro, quais de Seine, une terrasse de café, un escalier d'immeuble haussmannien.
+- **Le meilleur moment :** la lumière du matin ou de la fin d'après-midi.
+- **Le son :** les sons « old money » à la mode, piano ou jazz, ou un son tendance du moment.
+- **Le texte à l'écran :** gros, en haut ou au milieu, jamais en bas (les boutons TikTok le cachent).
+- **Une seule idée par vidéo, 7 à 15 secondes.** Si une vidéo marche, on refait la même avec une autre couleur. On ne change pas une formule qui gagne.
 
-- **Déjà en place :** « Complète ton look » dans le panier, livraison offerte dès 60 €, « Vous aimerez aussi » sur les fiches.
-- **À ajouter : un pack « 2 ensembles ».** Deux couleurs, -10 % sur le deuxième. Avant de le lancer, il faut demander au fournisseur le prix du port pour **2 ensembles dans un seul colis**. Si le port ne double pas, c'est notre meilleure offre : 2 ensembles = 4 looks.
-- **À ajouter : la carte cadeau.** Elle est livrée par e-mail, sans délai : c'est **la seule chose qu'on peut vendre pour Noël** vu nos délais de livraison. Elle servira aussi pour la Saint-Valentin. Shopify la propose sur tous les forfaits ([aide Shopify](https://help.shopify.com/fr/manual/products/gift-card-products/issue-gift-card)). Je peux la créer.
-- **Plus tard :** le paiement en 4 fois avec PayPal (à connecter par toi), et l'offre « ajoute un gilet » juste après le paiement ([ReConvert](https://apps.shopify.com/reconvert), [Aftersell](https://apps.shopify.com/aftersell)), une fois Shopify Payments actif.
+**Et sur le site :** la vidéo « retourne-le » va en haut de chaque fiche produit. Les éditeurs de vidéo annoncent +65 à +86 % de ventes avec une vidéo produit ([ShortGenius](https://shortgenius.com/fr/blog/videos-produits-e-commerce)). C'est leur chiffre, mais c'est notre levier le plus évident. Dès que tu m'envoies une vidéo, je la mets.
 
-## 5. Les e-mails (argent gratuit)
+## 5. Les offres, chiffrées avec nos vraies marges
+
+Calculs comme dans la partie 1 : environ 14,3 % de cotisations et de frais de paiement, et 23 $ de port par colis. Dans le pire des cas, chaque ensemble part dans son propre colis.
+
+| Offre | Le client paie | Il nous reste | Mon choix |
+|---|---|---|---|
+| 1 ensemble 3 pièces | 119,99 € | ≈ 40 € | la base |
+| 1 ensemble 3 pièces avec BIENVENUE10 | 107,99 € | ≈ 30 € | on garde, ça remplit la liste e-mail |
+| **2 ensembles 3 pièces, le 2e à -20 %** | 215,98 € | **≈ 60 €** (plus si le fournisseur met les 2 dans un colis) | **✅ notre offre principale, dès l'ouverture et pour janvier** |
+| 1 ensemble 3 pièces + 1 ensemble 2 pièces, le 2e à -20 % | 199,98 € | ≈ 52 € | ✅ compris dans la même offre |
+| -15 % sur tout le site | 101,99 € l'ensemble | ≈ 25 € | ❌ ça coûte trop pour rien |
+| 2 gilets seuls dans un colis (si le fournisseur confirme le port) | 99,99 € | ≈ 27 € | plus tard, après la réponse du fournisseur |
+
+Pourquoi « le 2e à -20 % » plutôt qu'une grosse remise :
+
+- **On paie la pub ou le créateur une seule fois pour une commande qui rapporte 60 € au lieu de 40 €.** Ça fait passer le ROAS de survie d'environ 3 à environ 3,6 sur un panier deux fois plus gros, donc beaucoup plus de marge pour payer la pub.
+- **C'est facile à dire en vidéo** : « 2 ensembles = 4 looks ».
+- **Ça ne touche pas au prix d'un seul ensemble.** On ne casse pas l'image de marque.
+- **Réglage :** une réduction automatique Shopify « Achetez X, obtenez Y » (1 ensemble acheté, le 2e à -20 %, le moins cher des deux), non cumulable avec BIENVENUE10. Je peux la créer.
+
+Les autres leviers :
+
+- **La carte cadeau (montants 60 €, 100 €, 120 €).** Envoyée par e-mail tout de suite : pas de délai, pas de problème de taille. C'est **le produit de Noël et de la Saint-Valentin**, et l'argent arrive avant la livraison du produit. Disponible sur tous les forfaits Shopify ([aide Shopify](https://help.shopify.com/fr/manual/products/gift-card-products/issue-gift-card)).
+- **Retours sous 30 jours** au lieu de 14 : un concurrent l'affiche déjà, et c'est rassurant pour un premier achat. Bonus : une pièce retournée devient du stock en France, qu'on peut revendre et livrer vite. On le fait dès que l'adresse de retour est réglée dans les mentions légales. Le client paie le retour, sauf défaut.
+- **Pas de cadeau physique offert** (chaussettes, pochette) : le colis part de chez le fournisseur, on ne peut rien y ajouter. Pas de compte à rebours non plus, sauf pour une vraie date de fin.
+- **Plus tard :**
+  - le paiement en 4 fois avec PayPal (à connecter par toi) ;
+  - l'offre « ajoute un gilet » juste après le paiement ([ReConvert](https://apps.shopify.com/reconvert), [Aftersell](https://apps.shopify.com/aftersell)), une fois Shopify Payments actif.
+
+## 6. Les e-mails (argent gratuit)
 
 Avec Shopify Email (gratuit jusqu'à 10 000 e-mails par mois) et les automatisations Shopify :
 
@@ -140,19 +215,19 @@ Avec Shopify Email (gratuit jusqu'à 10 000 e-mails par mois) et les automatisat
 
 Je t'écris les textes pendant la nuit (passe 3).
 
-## 6. Le calendrier
+## 7. Le calendrier
 
 | Quand | Quoi | À quoi faire attention |
 |---|---|---|
 | 16 → 24 déc | Carte cadeau « Offre-lui deux looks » | Les ensembles n'arriveraient pas avant Noël |
 | 17 déc → 5 janv | Comptes TikTok, Instagram et Pinterest, 1 post par jour avec les photos existantes, recherche de créateurs | Échantillons en route |
-| 6 janv → 2 févr | **Offre de janvier** (promo normale) + premières vraies vidéos | **Ne pas écrire « soldes »** : voir la partie 8 |
+| 6 janv → 2 févr | **Offre de janvier : le 2e ensemble à -20 %** (partie 5) + premières vraies vidéos | **Ne pas écrire « soldes »** : voir la partie 9 |
 | 14 févr | Saint-Valentin : angle cadeau, « offre-lui deux looks » | Commandes avant le 22 janvier environ pour une livraison à temps. Ensuite, carte cadeau seulement |
 | Mi-février → mi-mars | Ramadan puis Aïd el-Fitr (vers le 10 mars 2027, date approximative) : « la tenue de fête » | Commandes avant le 20 février environ |
 | Avril → septembre | Mariages et cérémonies : « tenue d'invité facile », surtout l'ensemble 3 pièces avec gilet. Le gilet est très présent dans les tenues d'invité 2026 ([Comme un camion](https://www.commeuncamion.com/2025/01/14/couleurs-tendance-costume-croise-jaquette-artling-devoile-sa-vision-du-marie-pour-2025/)) | Vers le 16 mai 2027 : Aïd el-Adha (date approximative) |
 | 20 juin 2027 | Fête des pères | Commandes avant le 1er juin environ |
 
-## 7. Le délai de livraison : le plan pour le réduire
+## 8. Le délai de livraison : le plan pour le réduire
 
 - **Au début :** on ne parle du délai qu'au panier (c'est déjà fait). On donne le numéro de suivi, et on répond vite sur le chat.
 - **Dès qu'un modèle dépasse environ 10 ventes par semaine :** acheter 20 pièces de ce modèle, dans ses 2 ou 3 meilleures tailles (≈ 1 000 $).
@@ -165,7 +240,7 @@ Je t'écris les textes pendant la nuit (passe 3).
   - le prix du port pour 2 ensembles dans un colis ;
   - s'il a une ligne d'envoi plus rapide (7 à 10 jours), et à quel prix.
 
-## 8. Les règles à respecter (je m'en occupe, tu n'as qu'à suivre)
+## 9. Les règles à respecter (je m'en occupe, tu n'as qu'à suivre)
 
 - **« Soldes » : le mot est interdit pour nous en janvier 2027.** Les articles soldés doivent avoir été mis en vente **et payés** au moins un mois avant le début des soldes ([DGCCRF](https://www.haut-rhin.gouv.fr/contenu/telechargement/37737/230254/file/Depliant-soldes.pdf), [CEPC](https://www.economie.gouv.fr/files/files/directions_services/cepc/media-document/avis-ndeg-21-11-relatif-une-demande-davis-dun-cabinet-davocats-portant-sur-la-conformite.pdf)). Nos produits sont en ligne depuis le 14 décembre, et en dropshipping on n'a rien payé d'avance. L'amende peut aller jusqu'à 15 000 € ([Légifrance](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000047053488)). À la place : « Offre de janvier », « Promo d'hiver ». C'est autorisé tout le temps.
 - **Prix barré :** il doit être le prix le plus bas des 30 derniers jours.
@@ -179,6 +254,7 @@ Je t'écris les textes pendant la nuit (passe 3).
 Sans rien te demander, au fil des passes :
 
 - créer la carte cadeau ;
+- la réduction automatique « 2e ensemble à -20 % » ;
 - les codes promo des créateurs (le jour où tu as des noms) ;
 - les textes de catégories pour Google ;
 - remplir genre, âge, couleur et taille des 26 produits pour Google Shopping ;
@@ -206,4 +282,6 @@ Ce que toi seul peux faire, parce que Shopify ne me laisse pas le faire :
 - Saint-Valentin : [JDN](https://www.journaldunet.com/retail/1548177-la-saint-valentin-en-france-la-romance-ne-fait-plus-tout-et-c-est-une-bonne-nouvelle-pour-le-commerce/)
 - Logistique : [Bigblue](https://www.bigblue.co/fr/blog/tarif-logistique-e-commerce)
 - Pinterest : [Digitiz](https://digitiz.fr/statistiques-pinterest)
+- Concurrents : [old-money-style.fr](https://old-money-style.fr/), [style-old-money.com](https://style-old-money.com/), [le-old-money.com](https://le-old-money.com/), [oldcouture.com](https://www.oldcouture.com/), [COS](https://www.cos.com/fr-fr/men/menswear/coatsjackets/giletsandcapes/product/reversible-denim-utility-gilet-indigo-black-1239173001), [Mango](https://www.mangooutlet.com/lu/fr/p/homme/vestes/gilet-reversible-resistant-a-leau/17094402/43/00)
+- Vidéos : [TikTok Creative Center](https://ads.tiktok.com/business/creativecenter/quicktok/online/creative-tips-fashion-apparel/pc/en), [Tlinky](https://tlinky.com/tiktok-fashion-ad-strategies/), [Influee](https://influee.co/blog/tiktok-ad-examples)
 - Lien TikTok : [Metricool](https://metricool.com/fr/lien-sur-tiktok/)
