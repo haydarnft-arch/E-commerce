@@ -461,6 +461,23 @@ complete(G, "            Coup de cœur\n          {%- endif -%}\n        </div>\
          "            Coup de cœur\n          {%- endif -%}\n        </div>\n        {%- endif -%}\n"
          "        {{ stock_carte }}\n      </div>")
 
+# Cartes produit des ensembles 3 pièces : une seule photo, les vêtements pliés (17/12, demande
+# de l'utilisateur). Sans ça, en faisant glisser la rangée sur téléphone, la carte passait à
+# une autre photo (mannequin, gilet seul…).
+C = 'snippets/card-gallery.liquid'
+complete(C, "  assign image_sizes = '(min-width: 750px) 50vw, 100vw'\n",
+         "  assign image_sizes = '(min-width: 750px) 50vw, 100vw'\n\n"
+         "  # Vander : sur les ensembles 3 pièces, la carte montre une seule photo, les vêtements\n"
+         "  # pliés (demande de l'utilisateur, 17/12). Sans ça, en faisant glisser la rangée sur\n"
+         "  # téléphone, la carte passait à une autre photo.\n"
+         "  assign vander_une_photo = false\n"
+         "  if product.type == 'Ensemble'\n"
+         "    assign vander_une_photo = true\n"
+         "  endif\n")
+complete(C, "{% if settings.show_second_image_on_hover and product.media.size > 1 %}",
+         "{% if settings.show_second_image_on_hover and product.media.size > 1 and vander_une_photo == false %}")
+complete(C, "{%- if product.media.size == 1 -%}", "{%- if product.media.size == 1 or vander_une_photo -%}")
+
 # Cartes produit : « Gilet + haut + pantalon » / « Veste + pantalon » sous le nom des ensembles
 # (16/12, demande de l'utilisateur), lu sur le type du produit par snippets/vander-contenu.liquid.
 complete('blocks/product-title.liquid', '  </a>\n{% endif %}',
