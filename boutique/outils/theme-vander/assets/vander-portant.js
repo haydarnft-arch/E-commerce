@@ -1,6 +1,7 @@
 // Vander : le portant. Les pièces pendent sur une barre courbe et tournent comme un carrousel ;
-// « Retourner » fait descendre l'autre face comme un rideau ; la pièce du milieu ouvre une fenêtre
-// (face, taille, ajout au panier sans quitter la page).
+// « Retourner » fait descendre l'autre face comme un rideau ; la pièce du milieu ouvre sa fiche
+// produit ; « Choisir ma taille » ouvre une fenêtre (toutes les photos, taille, ajout au panier
+// sans quitter la page).
 
 const ANGLE = 64; // rotation des pièces de côté, en degrés
 const ECHELLES = [1, 0.84, 0.74, 0.66, 0.6, 0.56, 0.52, 0.5];
@@ -40,6 +41,7 @@ class VanderPortant extends HTMLElement {
     this.touche = false;
     this.glisse = false;
     this.ouverte = -1;
+    this.photo = 0;
     this.fenetre = this.querySelector('.vp-fenetre');
 
     this.lier();
@@ -70,12 +72,13 @@ class VanderPortant extends HTMLElement {
     this.q('[data-vp-ouvrir]')?.addEventListener('click', () => this.agir(() => this.ouvrir()));
 
     this.pieces.forEach((li, i) => {
+      // La pièce du milieu est un lien vers sa fiche ; une pièce de côté vient au milieu.
       li.querySelector('.vp__accroche')?.addEventListener('click', (e) => {
-        if (this.glisse) {
-          e.preventDefault();
-          return;
-        }
-        this.agir(() => (i === this.actif ? this.ouvrir() : this.aller(i)));
+        if (this.glisse || i !== this.actif) e.preventDefault();
+        if (this.glisse) return;
+        this.agir(() => {
+          if (i !== this.actif) this.aller(i);
+        });
       });
     });
 
@@ -104,12 +107,22 @@ class VanderPortant extends HTMLElement {
       document.documentElement.style.removeProperty('overflow');
       this.ouverte = -1;
     });
-    f.querySelectorAll('[data-vp-f-choix]').forEach((r) => {
-      r.addEventListener('change', () => {
-        if (r.checked && this.ouverte >= 0) this.retourner(this.ouverte, r.value);
-      });
-    });
     f.querySelector('[data-vp-f-ajouter]')?.addEventListener('click', () => this.ajouter());
+
+    // La galerie de photos : flèches, glisser du doigt, et les points suivent.
+    f.querySelector('[data-vp-g-avant]')?.addEventListener('click', () => this.allerPhoto(this.photo - 1));
+    f.querySelector('[data-vp-g-apres]')?.addEventListener('click', () => this.allerPhoto(this.photo + 1));
+    f.querySelector('[data-vp-g-liste]')?.addEventListener(
+      'scroll',
+      () => {
+        if (this.imagePhoto) return;
+        this.imagePhoto = requestAnimationFrame(() => {
+          this.imagePhoto = 0;
+          this.majPhoto();
+        });
+      },
+      { passive: true }
+    );
   }
 
   agir(action) {
@@ -243,16 +256,21 @@ class VanderPortant extends HTMLElement {
     if (nouvelle === this.faces[i]) return;
     this.faces[i] = nouvelle;
     this.basculer(this.pieces[i].querySelector('.vp__habit'), nouvelle);
-    if (this.fenetre?.open && this.ouverte === i) {
-      this.basculer(this.fenetre.querySelector('.vp-fenetre__habit'), nouvelle);
-      this.majFaceFenetre();
-    }
     if (i === this.actif) this.majFace();
   }
 
+  // La nouvelle face repart de sous la pièce sans animation, puis les deux faces glissent
+  // ensemble : la nouvelle apparaît au-dessus du rideau, l'ancienne s'efface au même endroit.
   basculer(habit, face) {
     if (!habit) return;
     habit.dataset.face = face;
+    const entrant = habit.querySelector(face === 'b' ? '.vp__face--b' : '.vp__face--a');
+    const sortant = habit.querySelector(face === 'b' ? '.vp__face--a' : '.vp__face--b');
+    if (!entrant || !sortant) return;
+    entrant.dataset.etat = 'attente';
+    void entrant.offsetWidth;
+    entrant.dataset.etat = 'vue';
+    sortant.dataset.etat = 'partie';
     if (reduit()) return;
     habit.animate(
       [
@@ -260,7 +278,7 @@ class VanderPortant extends HTMLElement {
         { transform: 'perspective(1000px) rotateY(-12deg) scale(0.97)', offset: 0.45 },
         { transform: 'perspective(1000px) rotateY(0deg) scale(1)' },
       ],
-      { duration: 1150, easing: 'cubic-bezier(0.65, 0, 0.35, 1)' }
+      { duration: 1100, easing: 'cubic-bezier(0.65, 0, 0.35, 1)' }
     );
   }
 
@@ -327,20 +345,42 @@ class VanderPortant extends HTMLElement {
     }
   }
 
-  majFaceFenetre() {
-    const f = this.fenetre;
-    const i = this.ouverte;
-    if (!f || i < 0) return;
-    const d = this.donnees[i];
-    const face = this.faces[i];
-    const nom = f.querySelector('[data-vp-f-face]');
-    if (nom) nom.textContent = this.nomFace(d, face);
-    f.querySelectorAll('[data-vp-f-choix]').forEach((r) => {
-      r.checked = r.value === face;
-    });
+  // Galerie : amène la photo k au milieu.
+  allerPhoto(k, doux = true) {
+    const liste = this.fenetre?.querySelector('[data-vp-g-liste]');
+    const photos = liste ? liste.children : [];
+    if (!photos.length) return;
+    const cible = photos[Math.max(0, Math.min(photos.length - 1, k))];
+    const gauche = cible.offsetLeft - (liste.clientWidth - cible.offsetWidth) / 2;
+    liste.scrollTo({ left: gauche, behavior: doux && !reduit() ? 'smooth' : 'auto' });
+    if (!doux || reduit()) this.majPhoto();
   }
 
-  // La fenêtre de la pièce du milieu.
+  // Galerie : la photo la plus proche du milieu devient la photo vue.
+  majPhoto() {
+    const f = this.fenetre;
+    const liste = f?.querySelector('[data-vp-g-liste]');
+    if (!liste) return;
+    const photos = [...liste.children];
+    const centre = liste.scrollLeft + liste.clientWidth / 2;
+    let vue = 0;
+    let ecart = Infinity;
+    photos.forEach((ph, k) => {
+      const d = Math.abs(ph.offsetLeft + ph.offsetWidth / 2 - centre);
+      if (d < ecart) {
+        ecart = d;
+        vue = k;
+      }
+    });
+    this.photo = vue;
+    f.querySelectorAll('[data-vp-g-points] span').forEach((p, k) => p.toggleAttribute('data-actif', k === vue));
+    const avant = f.querySelector('[data-vp-g-avant]');
+    const apres = f.querySelector('[data-vp-g-apres]');
+    if (avant) avant.disabled = vue === 0;
+    if (apres) apres.disabled = vue >= photos.length - 1;
+  }
+
+  // La fenêtre « Choisir ma taille » de la pièce du milieu.
   ouvrir() {
     const f = this.fenetre;
     if (!f) return;
@@ -353,27 +393,50 @@ class VanderPortant extends HTMLElement {
     this.remplirPrix(f.querySelector('[data-vp-f-prix]'), d);
     f.querySelector('[data-vp-f-fiche]').href = d.url || '#';
 
-    const habit = f.querySelector('.vp-fenetre__habit');
-    habit.style.setProperty('--ratio', String(this.ratios[i]));
-    const sources = this.pieces[i].querySelectorAll('.vp__face');
-    habit.querySelectorAll('.vp__face').forEach((img, k) => {
-      const src = sources[k];
-      if (!src) return;
-      img.sizes = '(min-width: 750px) 480px, 240px';
-      if (src.srcset) img.srcset = src.srcset;
-      img.src = src.currentSrc || src.src;
+    // Toutes les photos du produit (à défaut, les deux faces détourées).
+    let photos = Array.isArray(d.photos) ? d.photos.filter((ph) => ph && ph.src) : [];
+    if (!photos.length) {
+      photos = [...this.pieces[i].querySelectorAll('.vp__face')].map((img) => ({
+        src: img.currentSrc || img.src,
+        srcset: img.srcset,
+        ratio: this.ratios[i],
+        alt: '',
+      }));
+    }
+    const liste = f.querySelector('[data-vp-g-liste]');
+    const points = f.querySelector('[data-vp-g-points]');
+    liste.replaceChildren();
+    points.replaceChildren();
+    photos.forEach((ph, k) => {
+      const li = document.createElement('li');
+      li.className = 'vp-galerie__photo';
+      li.style.setProperty('--r', String(ph.ratio || 0.6667));
+      const img = document.createElement('img');
+      img.alt = ph.alt || d.titre || '';
+      img.decoding = 'async';
+      img.draggable = false;
+      img.loading = k < 2 ? 'eager' : 'lazy';
+      if (ph.srcset) {
+        img.sizes = '(min-width: 750px) 380px, 66vw';
+        img.srcset = ph.srcset;
+      }
+      img.src = ph.src;
+      li.append(img);
+      liste.append(li);
+      if (photos.length > 1) points.append(document.createElement('span'));
     });
-    habit.classList.add('vp-fige');
-    habit.dataset.face = this.faces[i];
-    void habit.offsetWidth;
-    habit.classList.remove('vp-fige');
+    f.querySelector('.vp-galerie')?.classList.toggle('vp-galerie--seule', photos.length < 2);
+    // Si la pièce est retournée, la galerie commence sur la photo du côté clair.
+    let depart = 0;
+    if (this.faces[i] === 'b') {
+      depart = Math.max(0, photos.findIndex((ph) => /c[ôo]t[ée] clair/i.test(ph.alt || '')));
+    }
 
     ['a', 'b'].forEach((face) => {
       f.querySelector(`[data-vp-f-rond="${face}"]`)?.style.setProperty('--c', face === 'b' ? d.couleurB : d.couleurA);
       const nom = f.querySelector(`[data-vp-f-nom="${face}"]`);
       if (nom) nom.textContent = this.nomFace(d, face);
     });
-    this.majFaceFenetre();
 
     const boite = f.querySelector('[data-vp-f-tailles]');
     boite.replaceChildren();
@@ -413,6 +476,8 @@ class VanderPortant extends HTMLElement {
 
     document.documentElement.style.overflow = 'hidden';
     f.showModal();
+    liste.scrollLeft = 0;
+    this.allerPhoto(depart, false);
   }
 
   async ajouter() {
