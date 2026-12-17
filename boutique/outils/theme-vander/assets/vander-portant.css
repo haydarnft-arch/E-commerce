@@ -382,3 +382,32 @@
 .vp:not([data-pret]) .vp__barre,
 .vp:not([data-pret]) .vp__piece { opacity: 0; visibility: hidden; }
 .vp__barre { transition: opacity 0.45s var(--vp-ease-ui); }
+
+/* Téléphone : le portant tient dans le premier écran, boutons « Retourner » et
+   « Voir l'article » compris (demande de l'utilisateur, 17/12). Sans surtitre ni phrase,
+   pièces un peu plus petites, flèches sur la ligne de la face. */
+@media (max-width: 749px) {
+  .vp { --vp-h: clamp(190px, 56vw, 250px); --vp-crochet: 36px; padding-block: 14px 36px; }
+  .vp__surtitre, .vp__texte, .vp__type { display: none; }
+  .vp__titre { font-size: 1.75rem; }
+  .vp__scene { height: calc(var(--vp-h) + var(--vp-crochet) + 36px); margin-top: 6px; }
+  .vp__pied {
+    grid-template-columns: 44px minmax(0, 1fr) 44px;
+    grid-template-areas: 'nom nom nom' 'prix prix prix' 'avant cote apres' 'actions actions actions' 'compteur compteur compteur';
+    row-gap: 0;
+  }
+  .vp__infos { display: contents; }
+  .vp__fleche { margin-top: 6px; }
+  .vp__fleche--avant { grid-area: avant; }
+  .vp__fleche--apres { grid-area: apres; }
+  .vp__nom { grid-area: nom; margin-top: 0; }
+  .vp__prix { grid-area: prix; margin-top: 4px; }
+  .vp__cote { grid-area: cote; justify-self: center; margin-top: 6px; }
+  .vp__actions { grid-area: actions; margin: 10px 0 0; }
+  .vp__compteur { grid-area: compteur; margin-top: 10px; }
+}
+@supports (height: 100svh) {
+  @media (max-width: 749px) {
+    .vp { --vp-h: clamp(170px, min(56vw, 100svh - 410px), 250px); }
+  }
+}
