@@ -1450,15 +1450,15 @@
       },
       "block_order": [
         "gilet_noir",
+        "veste_gris",
+        "gilet_bordeaux",
+        "veste_noir",
+        "gilet_kaki",
         "veste_marron",
         "gilet_marine",
-        "veste_gris",
-        "gilet_kaki",
-        "gilet_bordeaux",
+        "gilet_marron",
         "veste_marine",
-        "gilet_gris",
-        "veste_noir",
-        "gilet_marron"
+        "gilet_gris"
       ],
       "name": "Le portant",
       "settings": {
@@ -1466,7 +1466,7 @@
         "titre": "Faites glisser. <em>Retournez.</em>",
         "texte": "Chaque pièce a deux faces. Touchez « Retourner » pour voir l'autre.",
         "libelle_retourner": "Retourner",
-        "libelle_choisir": "Choisir ma taille",
+        "libelle_choisir": "Voir l'article",
         "note_faces": "Une seule pièce, deux faces : vous la retournez quand vous voulez.",
         "libelle_ensemble": "Existe aussi en ensemble :",
         "livraison": "Livraison offerte dès 60 € d'achat. Retours sous 14 jours.",
