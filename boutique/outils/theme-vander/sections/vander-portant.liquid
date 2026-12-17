@@ -23,6 +23,7 @@
   if depart < 0
     assign depart = 0
   endif
+  assign n_piece = 0
 -%}
 
 <div class="section-background color-custom-{{ section.id }}"></div>
@@ -83,6 +84,22 @@
             assign tailles_img = '(min-width: 750px) ' | append: largeur_max | append: 'px, ' | append: largeur_tel | append: 'px'
             assign e = block.settings.ensemble
           -%}
+          {%- comment -%} La pièce du départ : son nom et son prix sont écrits tout de suite sous le portant. {%- endcomment -%}
+          {%- if n_piece <= depart -%}
+            {%- assign d_type = libelle_type -%}
+            {%- assign d_titre = p.title -%}
+            {%- assign d_url = p.url -%}
+            {%- assign d_face = block.settings.face_a | downcase -%}
+            {%- assign d_couleur = block.settings.couleur_a -%}
+            {%- capture d_prix -%}
+              {%- if p.compare_at_price > p.price -%}
+                <span><span class="visually-hidden">Prix promotionnel </span>{{ p.price | money | strip_html }}</span><s><span class="visually-hidden">Prix habituel </span>{{ p.compare_at_price | money | strip_html }}</s><span class="vp-promo">{{ 'content.product_badge_sale' | t }}</span>
+              {%- else -%}
+                <span>{{ p.price | money | strip_html }}</span>
+              {%- endif -%}
+            {%- endcapture -%}
+          {%- endif -%}
+          {%- assign n_piece = n_piece | plus: 1 -%}
           <li
             class="vp__piece"
             style="--ratio: {{ ratio }}; --echelle: {{ echelle }};"
@@ -158,12 +175,18 @@
       </button>
 
       <div class="vp__infos">
-        <p class="vp__type" data-vp-type></p>
-        <p class="vp__nom"><a data-vp-lien href="#"></a></p>
-        <p class="vp__prix" data-vp-prix></p>
+        {%- liquid
+          assign numero = depart | plus: 1
+          if numero > n_piece
+            assign numero = n_piece
+          endif
+        -%}
+        <p class="vp__type" data-vp-type>{{ d_type }}</p>
+        <p class="vp__nom"><a data-vp-lien href="{{ d_url | default: '#' }}">{{ d_titre }}</a></p>
+        <p class="vp__prix" data-vp-prix>{{ d_prix }}</p>
         <p class="vp__cote">
-          <span class="vp__pastille" data-vp-pastille aria-hidden="true"></span>
-          <span data-vp-face></span>
+          <span class="vp__pastille" data-vp-pastille aria-hidden="true"{% if d_couleur != blank %} style="--c: {{ d_couleur }};"{% endif %}></span>
+          <span data-vp-face>{% if d_face != blank %}Face {{ d_face }}{% endif %}</span>
         </p>
         <div class="vp__actions">
           <button type="button" class="vp__retourner" data-vp-retourner>
@@ -172,7 +195,7 @@
           </button>
           <button type="button" class="vp__choisir" data-vp-ouvrir>{{ section.settings.libelle_choisir }}</button>
         </div>
-        <p class="vp__compteur" aria-hidden="true"><span data-vp-numero>1</span> / <span data-vp-total>1</span></p>
+        <p class="vp__compteur" aria-hidden="true"><span data-vp-numero>{{ numero }}</span> / <span data-vp-total>{{ n_piece }}</span></p>
         <p class="visually-hidden" role="status" aria-live="polite" data-vp-annonce></p>
       </div>
 

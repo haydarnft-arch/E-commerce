@@ -227,6 +227,7 @@ class VanderPortant extends HTMLElement {
     });
     void this.scene.offsetWidth;
     this.pieces.forEach((li) => li.classList.remove('vp-fige'));
+    if (!this.hasAttribute('data-pret')) this.setAttribute('data-pret', '');
   }
 
   // Les cintres se balancent un peu quand le portant tourne.

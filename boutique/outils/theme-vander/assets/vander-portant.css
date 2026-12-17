@@ -376,3 +376,9 @@
     transition: none !important;
   }
 }
+
+/* Au chargement : tant que le script n'a pas placé les pièces sur la barre, elles seraient
+   empilées au milieu. On les cache, puis elles apparaissent en fondu, barre comprise. */
+.vp:not([data-pret]) .vp__barre,
+.vp:not([data-pret]) .vp__piece { opacity: 0; visibility: hidden; }
+.vp__barre { transition: opacity 0.45s var(--vp-ease-ui); }
