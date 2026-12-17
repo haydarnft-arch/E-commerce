@@ -1290,7 +1290,7 @@
         "mots": {
           "type": "text",
           "settings": {
-            "text": "<p>Kaki · Noir · Bordeaux · Marine · Gris anthracite · Marron ·</p>",
+            "text": "<p>Kaki · Noir · Bordeaux · Marine · Gris · Marron ·</p>",
             "width": "fit-content",
             "type_preset": "custom",
             "font": "var(--font-accent--family)",
@@ -1361,7 +1361,7 @@
           "settings": {
             "produit": "veste-reversible-gris",
             "image_a": "shopify://shop_images/vander-portant-veste-gris-a.webp",
-            "face_a": "Gris anthracite",
+            "face_a": "Gris",
             "couleur_a": "#373739",
             "image_b": "shopify://shop_images/vander-portant-veste-gris-b.webp",
             "face_b": "Gris clair",
@@ -1413,7 +1413,7 @@
           "settings": {
             "produit": "gilet-reversible-gris",
             "image_a": "shopify://shop_images/vander-portant-gilet-gris-a.webp",
-            "face_a": "Gris anthracite",
+            "face_a": "Gris",
             "couleur_a": "#444444",
             "image_b": "shopify://shop_images/vander-portant-gilet-gris-b.webp",
             "face_b": "Gris clair",

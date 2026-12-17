@@ -8,7 +8,7 @@ COLS = ["Handle","Title","Body (HTML)","Vendor","Product Category","Type","Tags"
         "Variant Taxable","Variant Barcode","Image Src","Image Position","Image Alt Text","Gift Card",
         "SEO Title","SEO Description","Variant Image","Variant Weight Unit","Variant Tax Code","Cost per item","Status"]
 COLORS = {  # code fichier -> (nom affiché, code SKU)
- 'bordeaux':('Bordeaux','BOR'), 'gris':('Gris anthracite','GRI'), 'kaki':('Kaki','KAK'),
+ 'bordeaux':('Bordeaux','BOR'), 'gris':('Gris','GRI'), 'kaki':('Kaki','KAK'),
  'marine':('Bleu marine','MAR'), 'marron':('Marron','MRN'), 'noir':('Noir','NOI')}
 PRODUCTS = [
  ('gilet', 'ensemble-gilet-reversible', ['bordeaux','gris','kaki','marine','marron','noir'], {'3':62.00,'2':54.00}),
@@ -46,7 +46,7 @@ for piece, folder, colors, cost in PRODUCTS:
     for c in colors:
         name, code = COLORS[c]
         handle = f"{folder}-{c}"
-        title = f"Ensemble {piece.capitalize()} Réversible {name}"
+        title = f"Ensemble Réversible {name}"
         first = True
         for ens, ecode, price, grams in ENS:
             for s in SIZES:

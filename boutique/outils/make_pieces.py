@@ -23,7 +23,7 @@ PIECES = {
 TAILLES = ['S', 'M', 'L', 'XL', 'XXL']
 COULEURS = {
     'bordeaux': ('Bordeaux', 'bordeaux', 'BOR'),
-    'gris': ('Gris anthracite', 'gris anthracite', 'GRI'),
+    'gris': ('Gris', 'gris', 'GRI'),
     'kaki': ('Kaki', 'kaki', 'KAK'),
     'marine': ('Bleu marine', 'bleu marine', 'MAR'),
     'marron': ('Marron', 'marron', 'MRN'),
