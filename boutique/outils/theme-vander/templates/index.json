@@ -874,13 +874,12 @@
           ]
         }
       },
+      "disabled": true,
       "name": "L’ensemble kaki",
       "settings": {
         "media_width": "medium",
         "media_height": "100svh"
-      },
-      "disabled": true,
-      "block_order": []
+      }
     },
     "gilet_phare": {
       "type": "media-with-content",
@@ -979,8 +978,7 @@
         "media_width": "medium",
         "media_height": "100svh",
         "background_color": "#1F3329"
-      },
-      "block_order": []
+      }
     },
     "ensembles_2p": {
       "type": "product-list",
@@ -1314,6 +1312,166 @@
         "padding-block-end": 8,
         "gap_between_elements": 40
       }
+    },
+    "portant": {
+      "type": "vander-portant",
+      "blocks": {
+        "gilet_noir": {
+          "type": "piece",
+          "settings": {
+            "produit": "gilet-reversible-noir",
+            "image_a": "shopify://shop_images/vander-portant-gilet-noir-a.webp",
+            "face_a": "Noir",
+            "couleur_a": "#1D1D1D",
+            "image_b": "shopify://shop_images/vander-portant-gilet-noir-b.webp",
+            "face_b": "Crème",
+            "couleur_b": "#E1D3B8",
+            "ensemble": "ensemble-gilet-reversible-noir"
+          }
+        },
+        "veste_marron": {
+          "type": "piece",
+          "settings": {
+            "produit": "veste-reversible-marron",
+            "image_a": "shopify://shop_images/vander-portant-veste-marron-a.webp",
+            "face_a": "Marron",
+            "couleur_a": "#34221B",
+            "image_b": "shopify://shop_images/vander-portant-veste-marron-b.webp",
+            "face_b": "Camel",
+            "couleur_b": "#A16C3A",
+            "ensemble": "ensemble-veste-reversible-marron"
+          }
+        },
+        "gilet_marine": {
+          "type": "piece",
+          "settings": {
+            "produit": "gilet-reversible-marine",
+            "image_a": "shopify://shop_images/vander-portant-gilet-marine-a.webp",
+            "face_a": "Bleu marine",
+            "couleur_a": "#1E242A",
+            "image_b": "shopify://shop_images/vander-portant-gilet-marine-b.webp",
+            "face_b": "Crème",
+            "couleur_b": "#E7D8B8",
+            "ensemble": "ensemble-gilet-reversible-marine"
+          }
+        },
+        "veste_gris": {
+          "type": "piece",
+          "settings": {
+            "produit": "veste-reversible-gris",
+            "image_a": "shopify://shop_images/vander-portant-veste-gris-a.webp",
+            "face_a": "Gris anthracite",
+            "couleur_a": "#373739",
+            "image_b": "shopify://shop_images/vander-portant-veste-gris-b.webp",
+            "face_b": "Gris clair",
+            "couleur_b": "#C1BDB5",
+            "ensemble": "ensemble-veste-reversible-gris"
+          }
+        },
+        "gilet_kaki": {
+          "type": "piece",
+          "settings": {
+            "produit": "gilet-reversible-kaki",
+            "image_a": "shopify://shop_images/vander-portant-gilet-kaki-a.webp",
+            "face_a": "Kaki",
+            "couleur_a": "#48482C",
+            "image_b": "shopify://shop_images/vander-portant-gilet-kaki-b.webp",
+            "face_b": "Crème",
+            "couleur_b": "#E1CFB5",
+            "ensemble": "ensemble-gilet-reversible-kaki"
+          }
+        },
+        "gilet_bordeaux": {
+          "type": "piece",
+          "settings": {
+            "produit": "gilet-reversible-bordeaux",
+            "image_a": "shopify://shop_images/vander-portant-gilet-bordeaux-a.webp",
+            "face_a": "Bordeaux",
+            "couleur_a": "#511928",
+            "image_b": "shopify://shop_images/vander-portant-gilet-bordeaux-b.webp",
+            "face_b": "Crème",
+            "couleur_b": "#E1D2B8",
+            "ensemble": "ensemble-gilet-reversible-bordeaux"
+          }
+        },
+        "veste_marine": {
+          "type": "piece",
+          "settings": {
+            "produit": "veste-reversible-marine",
+            "image_a": "shopify://shop_images/vander-portant-veste-marine-a.webp",
+            "face_a": "Bleu marine",
+            "couleur_a": "#121929",
+            "image_b": "shopify://shop_images/vander-portant-veste-marine-b.webp",
+            "face_b": "Crème",
+            "couleur_b": "#E2D4BE",
+            "ensemble": "ensemble-veste-reversible-marine"
+          }
+        },
+        "gilet_gris": {
+          "type": "piece",
+          "settings": {
+            "produit": "gilet-reversible-gris",
+            "image_a": "shopify://shop_images/vander-portant-gilet-gris-a.webp",
+            "face_a": "Gris anthracite",
+            "couleur_a": "#444444",
+            "image_b": "shopify://shop_images/vander-portant-gilet-gris-b.webp",
+            "face_b": "Gris clair",
+            "couleur_b": "#D4CEC3",
+            "ensemble": "ensemble-gilet-reversible-gris"
+          }
+        },
+        "veste_noir": {
+          "type": "piece",
+          "settings": {
+            "produit": "veste-reversible-noir",
+            "image_a": "shopify://shop_images/vander-portant-veste-noir-a.webp",
+            "face_a": "Noir",
+            "couleur_a": "#161616",
+            "image_b": "shopify://shop_images/vander-portant-veste-noir-b.webp",
+            "face_b": "Crème",
+            "couleur_b": "#E0D0BA",
+            "ensemble": "ensemble-veste-reversible-noir"
+          }
+        },
+        "gilet_marron": {
+          "type": "piece",
+          "settings": {
+            "produit": "gilet-reversible-marron",
+            "image_a": "shopify://shop_images/vander-portant-gilet-marron-a.webp",
+            "face_a": "Marron",
+            "couleur_a": "#36211C",
+            "image_b": "shopify://shop_images/vander-portant-gilet-marron-b.webp",
+            "face_b": "Camel",
+            "couleur_b": "#A16C3A",
+            "ensemble": "ensemble-gilet-reversible-marron"
+          }
+        }
+      },
+      "block_order": [
+        "gilet_noir",
+        "veste_marron",
+        "gilet_marine",
+        "veste_gris",
+        "gilet_kaki",
+        "gilet_bordeaux",
+        "veste_marine",
+        "gilet_gris",
+        "veste_noir",
+        "gilet_marron"
+      ],
+      "name": "Le portant",
+      "settings": {
+        "surtitre": "Le portant",
+        "titre": "Faites glisser. <em>Retournez.</em>",
+        "texte": "Chaque pièce a deux faces. Touchez « Retourner » pour voir l'autre.",
+        "libelle_retourner": "Retourner",
+        "libelle_choisir": "Choisir ma taille",
+        "note_faces": "Une seule pièce, deux faces : vous la retournez quand vous voulez.",
+        "libelle_ensemble": "Existe aussi en ensemble :",
+        "livraison": "Livraison offerte dès 60 € d'achat. Retours sous 14 jours.",
+        "depart": 5,
+        "background_color": "#F5F0E6"
+      }
     }
   },
   "order": [
@@ -1321,6 +1479,7 @@
     "retourne",
     "ensembles",
     "ensembles_2p",
+    "portant",
     "categories",
     "couleurs",
     "gamme",

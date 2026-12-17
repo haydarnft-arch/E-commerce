@@ -399,7 +399,8 @@ for f, reps in {
 #    badge « Coup de cœur », stock bas en rouge. Les fichiers propres à Vander sont dans
 #    outils/theme-vander/, les fichiers Horizon sont seulement complétés.
 #    theme-vander/templates/index.json (accueil refait le 15/12 : ouverture « Deux looks »,
-#    comparateur « Glissez. Retournez. », bandeau couleurs) remplace l'accueil généré plus
+#    comparateur « Glissez. Retournez. », bandeau couleurs ; portant animé ajouté le 17/12 :
+#    section vander-portant + assets vander-portant.css/js) remplace l'accueil généré plus
 #    haut : c'est la version en ligne. L'ancienne version générée reste dans ce script.
 AJOUTS = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'theme-vander')
 for dossier, _, fichiers in os.walk(AJOUTS):

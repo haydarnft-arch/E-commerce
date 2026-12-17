@@ -1,0 +1,281 @@
+{%- doc -%}
+  Le portant Vander : les pièces pendent sur une barre courbe, en carrousel 3D.
+  Les flèches, le glisser du doigt, les touches ← → ou un clic sur une pièce font tourner le
+  portant. « Retourner » montre l'autre face de la pièce : la nouvelle face descend comme un
+  rideau, du haut vers le bas. Un clic sur la pièce du milieu ouvre une fenêtre : face, taille
+  et ajout au panier sans quitter la page (le tiroir panier du thème s'ouvre ensuite).
+  Chaque pièce est un bloc : le produit, la photo détourée de chaque face, le nom et la
+  couleur de chaque face, et l'ensemble assorti (facultatif).
+  Le nom, le prix, le prix barré et les tailles sont lus sur le produit, jamais écrits à la main.
+  Avec « réduire les animations » activé sur l'appareil, rien ne bouge : les changements sont
+  immédiats.
+{%- enddoc -%}
+
+{{ 'vander-portant.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'vander-portant.js' | asset_url }}" type="module"></script>
+
+{% render 'contrast-override', background_color: section.settings.background_color, section_id: section.id %}
+
+{%- liquid
+  assign depart = section.settings.depart | minus: 1
+  if depart < 0
+    assign depart = 0
+  endif
+-%}
+
+<div class="section-background color-custom-{{ section.id }}"></div>
+<div
+  class="section section--full-width color-custom-{{ section.id }} vp-section"
+  style="--vp-fond: {{ section.settings.background_color }};"
+>
+  <vander-portant
+    class="vp"
+    data-depart="{{ depart }}"
+    data-promo="{{ 'content.product_badge_sale' | t | escape }}"
+  >
+    <div class="vp__entete">
+      {%- if section.settings.surtitre != blank -%}
+        <p class="vp__surtitre">{{ section.settings.surtitre }}</p>
+      {%- endif -%}
+      {%- if section.settings.titre != blank -%}
+        <h2 class="vp__titre">{{ section.settings.titre }}</h2>
+      {%- endif -%}
+      {%- if section.settings.texte != blank -%}
+        <p class="vp__texte">{{ section.settings.texte }}</p>
+      {%- endif -%}
+    </div>
+
+    <div
+      class="vp__scene"
+      role="region"
+      aria-roledescription="carrousel"
+      aria-label="{{ section.settings.surtitre | default: 'Le portant' | escape }}"
+    >
+      <span class="vp__mesure" aria-hidden="true"></span>
+      <svg class="vp__barre" aria-hidden="true" focusable="false">
+        <path class="vp__barre-ombre" d=""/>
+        <path class="vp__barre-tube" d=""/>
+        <path class="vp__barre-reflet" d=""/>
+        <path class="vp__barre-dessous" d=""/>
+      </svg>
+
+      <ul class="vp__liste" role="list">
+        {%- for block in section.blocks -%}
+          {%- assign p = block.settings.produit -%}
+          {%- if p != blank -%}
+          {%- liquid
+            assign img_a = block.settings.image_a | default: p.featured_image
+            assign img_b = block.settings.image_b | default: img_a
+            assign ratio = img_a.aspect_ratio | default: 0.65
+            assign type_piece = p.type | downcase
+            assign echelle = 1
+            assign libelle_type = p.type
+            if type_piece contains 'gilet'
+              assign echelle = 0.86
+              assign libelle_type = 'Gilet réversible'
+            elsif type_piece contains 'veste'
+              assign libelle_type = 'Veste réversible'
+            endif
+            assign largeur_max = ratio | times: 420 | times: echelle | ceil
+            assign largeur_tel = ratio | times: 270 | times: echelle | ceil
+            assign tailles_img = '(min-width: 750px) ' | append: largeur_max | append: 'px, ' | append: largeur_tel | append: 'px'
+            assign e = block.settings.ensemble
+          -%}
+          <li
+            class="vp__piece"
+            style="--ratio: {{ ratio }}; --echelle: {{ echelle }};"
+            {{ block.shopify_attributes }}
+          >
+            <button type="button" class="vp__accroche" tabindex="-1">
+              <span class="visually-hidden">{{ p.title }}, {{ p.price | money | strip_html }}</span>
+              <span class="vp__balance">
+                <svg class="vp__crochet" viewBox="0 0 24 48" aria-hidden="true" focusable="false">
+                  <path d="M12 47V26M12 26c0-5 7-6 7-13a7 7 0 1 0-14 0" fill="none" stroke="#A9A7A0" stroke-width="2.6" stroke-linecap="round"/>
+                  <path d="M12 47V26M12 26c0-5 7-6 7-13a7 7 0 1 0-14 0" fill="none" stroke="#EFEDE7" stroke-width="1" stroke-linecap="round" transform="translate(-0.6 -0.6)"/>
+                </svg>
+                <svg class="vp__cintre" viewBox="0 0 100 14" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+                  <path d="M1 12.5C20 9 38 2.5 50 1.5C62 2.5 80 9 99 12.5L99 13.5L1 13.5Z" fill="#8A5A34"/>
+                  <path d="M3 12C21 8.6 38 2.6 50 1.9C62 2.6 79 8.6 97 12" fill="none" stroke="#B98352" stroke-width="0.8"/>
+                </svg>
+                <span class="vp__habit" data-face="a">
+                  {{
+                    img_a
+                    | image_url: width: 900
+                    | image_tag:
+                      class: 'vp__face vp__face--a',
+                      widths: '240, 360, 480, 640, 900',
+                      sizes: tailles_img,
+                      loading: 'lazy',
+                      draggable: 'false',
+                      alt: ''
+                  }}
+                  {{
+                    img_b
+                    | image_url: width: 900
+                    | image_tag:
+                      class: 'vp__face vp__face--b',
+                      widths: '240, 360, 480, 640, 900',
+                      sizes: tailles_img,
+                      loading: 'lazy',
+                      draggable: 'false',
+                      alt: ''
+                  }}
+                </span>
+              </span>
+            </button>
+            <script type="application/json" data-vp-donnees>
+              {
+                "titre": {{ p.title | json }},
+                "url": {{ p.url | json }},
+                "type": {{ libelle_type | json }},
+                "prix": {{ p.price | money | strip_html | json }},
+                "barre": {% if p.compare_at_price > p.price %}{{ p.compare_at_price | money | strip_html | json }}{% else %}null{% endif %},
+                "faceA": {{ block.settings.face_a | json }},
+                "faceB": {{ block.settings.face_b | json }},
+                "couleurA": "{{ block.settings.couleur_a }}",
+                "couleurB": "{{ block.settings.couleur_b }}",
+                "tailles": [
+                  {%- for v in p.variants -%}
+                    {"id": {{ v.id }}, "nom": {{ v.title | json }}, "dispo": {{ v.available | json }}}{% unless forloop.last %},{% endunless %}
+                  {%- endfor -%}
+                ],
+                "ensemble": {% if e != blank %}{"titre": {{ e.title | json }}, "url": {{ e.url | json }}, "prix": {{ e.price | money | strip_html | json }}}{% else %}null{% endif %}
+              }
+            </script>
+          </li>
+          {%- endif -%}
+        {%- endfor -%}
+      </ul>
+    </div>
+
+    <div class="vp__pied">
+      <button type="button" class="vp__fleche vp__fleche--avant" data-vp-avant aria-label="Pièce précédente">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+
+      <div class="vp__infos">
+        <p class="vp__type" data-vp-type></p>
+        <p class="vp__nom"><a data-vp-lien href="#"></a></p>
+        <p class="vp__prix" data-vp-prix></p>
+        <p class="vp__cote">
+          <span class="vp__pastille" data-vp-pastille aria-hidden="true"></span>
+          <span data-vp-face></span>
+        </p>
+        <div class="vp__actions">
+          <button type="button" class="vp__retourner" data-vp-retourner>
+            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 11a8 8 0 0 0-14.7-4.4M4 4v3.2h3.2M4 13a8 8 0 0 0 14.7 4.4M20 20v-3.2h-3.2" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>{{ section.settings.libelle_retourner }}</span>
+          </button>
+          <button type="button" class="vp__choisir" data-vp-ouvrir>{{ section.settings.libelle_choisir }}</button>
+        </div>
+        <p class="vp__compteur" aria-hidden="true"><span data-vp-numero>1</span> / <span data-vp-total>1</span></p>
+        <p class="visually-hidden" role="status" aria-live="polite" data-vp-annonce></p>
+      </div>
+
+      <button type="button" class="vp__fleche vp__fleche--apres" data-vp-apres aria-label="Pièce suivante">
+        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <dialog class="vp-fenetre" aria-labelledby="vp-titre-{{ section.id }}">
+      <div class="vp-fenetre__corps">
+        <button type="button" class="vp-fenetre__fermer" data-vp-fermer aria-label="Fermer">
+          <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
+        </button>
+
+        <div class="vp-fenetre__visuel">
+          <span class="vp__habit vp-fenetre__habit" data-face="a">
+            <img class="vp__face vp__face--a" alt="" draggable="false">
+            <img class="vp__face vp__face--b" alt="" draggable="false">
+          </span>
+        </div>
+
+        <div class="vp-fenetre__carte">
+          <p class="vp-fenetre__type" data-vp-f-type></p>
+          <h3 class="vp-fenetre__titre" id="vp-titre-{{ section.id }}" data-vp-f-titre></h3>
+          <p class="vp-fenetre__prix" data-vp-f-prix></p>
+
+          <fieldset class="vp-fenetre__groupe">
+            <legend class="vp-fenetre__legende">Face : <strong data-vp-f-face></strong></legend>
+            <div class="vp-pastilles">
+              <label class="vp-pastille-choix">
+                <input type="radio" name="vp-face-{{ section.id }}" value="a" data-vp-f-choix>
+                <span class="vp-pastille-choix__rond" data-vp-f-rond="a"></span>
+                <span class="visually-hidden" data-vp-f-nom="a"></span>
+              </label>
+              <label class="vp-pastille-choix">
+                <input type="radio" name="vp-face-{{ section.id }}" value="b" data-vp-f-choix>
+                <span class="vp-pastille-choix__rond" data-vp-f-rond="b"></span>
+                <span class="visually-hidden" data-vp-f-nom="b"></span>
+              </label>
+            </div>
+            <p class="vp-fenetre__note">{{ section.settings.note_faces }}</p>
+          </fieldset>
+
+          <fieldset class="vp-fenetre__groupe">
+            <legend class="vp-fenetre__legende">Taille</legend>
+            <div class="vp-tailles" data-vp-f-tailles></div>
+          </fieldset>
+
+          <button type="button" class="vp-fenetre__ajouter" data-vp-f-ajouter>Ajouter au panier</button>
+          <p class="vp-fenetre__etat" role="status" aria-live="polite" data-vp-f-etat></p>
+
+          <p class="vp-fenetre__ensemble" data-vp-f-ensemble hidden>
+            <span>{{ section.settings.libelle_ensemble }}</span>
+            <a href="#" data-vp-f-ensemble-lien></a>
+          </p>
+
+          {%- if section.settings.livraison != blank -%}
+            <details class="vp-fenetre__details">
+              <summary>Livraison et retours</summary>
+              <p>{{ section.settings.livraison }}</p>
+            </details>
+          {%- endif -%}
+
+          <a class="vp-fenetre__fiche" href="#" data-vp-f-fiche>Voir la fiche complète</a>
+        </div>
+      </div>
+    </dialog>
+  </vander-portant>
+</div>
+
+{% schema %}
+{
+  "name": "Portant Vander",
+  "tag": "section",
+  "class": "section-wrapper",
+  "disabled_on": { "groups": ["header", "footer"] },
+  "max_blocks": 16,
+  "settings": [
+    { "type": "header", "content": "Textes" },
+    { "type": "text", "id": "surtitre", "label": "Surtitre", "default": "Le portant" },
+    { "type": "inline_richtext", "id": "titre", "label": "Titre", "default": "Faites glisser. <em>Retournez.</em>", "info": "Le mot en italique passe dans l'italique de Cormorant." },
+    { "type": "text", "id": "texte", "label": "Texte", "default": "Chaque pièce a deux faces. Touchez « Retourner » pour voir l'autre." },
+    { "type": "text", "id": "libelle_retourner", "label": "Bouton pour retourner", "default": "Retourner" },
+    { "type": "text", "id": "libelle_choisir", "label": "Bouton pour choisir", "default": "Choisir ma taille" },
+    { "type": "text", "id": "note_faces", "label": "Note sous les faces (fenêtre)", "default": "Une seule pièce, deux faces : vous la retournez quand vous voulez." },
+    { "type": "text", "id": "libelle_ensemble", "label": "Phrase avant l'ensemble assorti (fenêtre)", "default": "Existe aussi en ensemble :" },
+    { "type": "text", "id": "livraison", "label": "Livraison et retours (fenêtre)", "default": "Livraison offerte dès 60 € d'achat. Retours sous 14 jours." },
+    { "type": "header", "content": "Portant" },
+    { "type": "range", "id": "depart", "label": "Pièce au centre au départ", "min": 1, "max": 16, "step": 1, "default": 5 },
+    { "type": "color", "id": "background_color", "label": "Fond", "default": "#F5F0E6" }
+  ],
+  "blocks": [
+    {
+      "type": "piece",
+      "name": "Pièce",
+      "settings": [
+        { "type": "product", "id": "produit", "label": "Produit" },
+        { "type": "image_picker", "id": "image_a", "label": "Photo détourée, première face", "info": "Fond transparent. Sinon, la photo du produit est utilisée." },
+        { "type": "text", "id": "face_a", "label": "Nom de la première face", "default": "Couleur" },
+        { "type": "color", "id": "couleur_a", "label": "Couleur de la première face", "default": "#1C211D" },
+        { "type": "image_picker", "id": "image_b", "label": "Photo détourée, seconde face" },
+        { "type": "text", "id": "face_b", "label": "Nom de la seconde face", "default": "Crème" },
+        { "type": "color", "id": "couleur_b", "label": "Couleur de la seconde face", "default": "#E1D3B8" },
+        { "type": "product", "id": "ensemble", "label": "Ensemble assorti (facultatif)", "info": "Proposé dans la fenêtre de la pièce." }
+      ]
+    }
+  ],
+  "presets": [{ "name": "Portant Vander" }]
+}
+{% endschema %}
