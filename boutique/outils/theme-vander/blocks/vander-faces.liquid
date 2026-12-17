@@ -1,0 +1,101 @@
+{%- doc -%}
+  Les deux faces de la pièce réversible, côte à côte, sur la fiche produit (17/12) :
+  le point fort de Vander montré tout de suite, sans faire défiler les photos.
+  Gilets, vestes et ensembles (le gilet des 3 pièces, la veste des 2 pièces). Les photos
+  sont les détourages du portant (Contenu > Fichiers : vander-portant-[gilet|veste]-[couleur]-[a|b].webp),
+  la couleur est lue à la fin de l'adresse du produit (ex. ensemble-gilet-reversible-kaki → kaki).
+  Rien ne s'affiche pour les pantalons, ou si une photo manque.
+{%- enddoc -%}
+{%- liquid
+  assign p = closest.product
+  assign piece = ''
+  if p.handle contains 'veste'
+    assign piece = 'veste'
+    assign sujet = 'La veste'
+  elsif p.handle contains 'gilet'
+    assign piece = 'gilet'
+    assign sujet = 'Le gilet'
+  endif
+
+  assign trouve = false
+  if piece != ''
+    assign couleur = p.handle | split: '-' | last
+    assign cle = piece | append: '-' | append: couleur
+    assign donnees = 'gilet-marron|Marron|#36211C|Camel|#A16C3A;gilet-bordeaux|Bordeaux|#511928|Crème|#E1D2B8;gilet-marine|Bleu marine|#1E242A|Crème|#E7D8B8;gilet-kaki|Kaki|#48482C|Crème|#E1CFB5;gilet-gris|Gris|#444444|Gris clair|#D4CEC3;gilet-noir|Noir|#1D1D1D|Crème|#E1D3B8;veste-noir|Noir|#161616|Crème|#E0D0BA;veste-gris|Gris|#373739|Gris clair|#C1BDB5;veste-marine|Bleu marine|#121929|Crème|#E2D4BE;veste-marron|Marron|#34221B|Camel|#A16C3A' | split: ';'
+    for ligne in donnees
+      assign champs = ligne | split: '|'
+      if champs[0] == cle
+        assign nom_a = 'vander-portant-' | append: cle | append: '-a.webp'
+        assign nom_b = 'vander-portant-' | append: cle | append: '-b.webp'
+        assign img_a = images[nom_a]
+        assign img_b = images[nom_b]
+        if img_a != blank and img_b != blank
+          assign trouve = true
+          assign face_a = champs[1]
+          assign rond_a = champs[2]
+          assign face_b = champs[3]
+          assign rond_b = champs[4]
+        endif
+        break
+      endif
+    endfor
+  endif
+-%}
+{%- if trouve -%}
+  <div class="vander-faces spacing-style" style="{% render 'spacing-style', settings: block.settings %}" {{ block.shopify_attributes }}>
+    <p class="vander-faces__titre">Deux faces, <em>deux looks</em></p>
+    <p class="vander-faces__texte">{{ sujet }} se retourne en un geste.</p>
+    <div class="vander-faces__duo">
+      <figure class="vander-faces__face">
+        <div class="vander-faces__photo">
+          {{ img_a | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 750px) 220px, 44vw', loading: 'lazy', alt: '' }}
+        </div>
+        <figcaption><span class="vander-faces__rond" style="--c: {{ rond_a }};" aria-hidden="true"></span>Face {{ face_a | downcase }}</figcaption>
+      </figure>
+      <figure class="vander-faces__face">
+        <div class="vander-faces__photo">
+          {{ img_b | image_url: width: 600 | image_tag: widths: '300, 450, 600', sizes: '(min-width: 750px) 220px, 44vw', loading: 'lazy', alt: '' }}
+        </div>
+        <figcaption><span class="vander-faces__rond" style="--c: {{ rond_b }};" aria-hidden="true"></span>Face {{ face_b | downcase }}</figcaption>
+      </figure>
+    </div>
+  </div>
+{%- endif -%}
+
+{% schema %}
+{
+  "name": "Deux faces",
+  "tag": null,
+  "settings": [
+    {
+      "type": "paragraph",
+      "content": "Les deux faces de la pièce réversible, côte à côte (photos du portant). Gilets, vestes et ensembles ; rien pour les pantalons."
+    },
+    {
+      "type": "range",
+      "id": "padding-block-start",
+      "label": "Marge haute",
+      "min": 0,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 8
+    },
+    {
+      "type": "range",
+      "id": "padding-block-end",
+      "label": "Marge basse",
+      "min": 0,
+      "max": 48,
+      "step": 2,
+      "unit": "px",
+      "default": 8
+    }
+  ],
+  "presets": [
+    {
+      "name": "Deux faces"
+    }
+  ]
+}
+{% endschema %}

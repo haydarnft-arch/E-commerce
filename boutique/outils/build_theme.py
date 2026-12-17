@@ -117,7 +117,8 @@ dump(f'{DST}/config/settings_data.json', data)
 
 # 3. En-tête : bandeau vert qui défile + logo centré sur fond sable
 announce = {}
-for i, t in enumerate(['Noël chez Vander : livraison offerte dès 60 € d’achat',
+# 17/12 : « Noël » retiré (commandes reçues après les fêtes, 10 à 15 jours ouvrés).
+for i, t in enumerate(['Livraison offerte dès 60 € d’achat',
                        'Retours sous 14 jours',
                        'Réversible : deux looks, une seule pièce',
                        'Paiement sécurisé, en plusieurs fois avec PayPal'], 1):
@@ -478,6 +479,13 @@ complete(C, "{% if settings.show_second_image_on_hover and product.media.size > 
          "{% if settings.show_second_image_on_hover and product.media.size > 1 and vander_une_photo == false %}")
 complete(C, "{%- if product.media.size == 1 -%}", "{%- if product.media.size == 1 or vander_une_photo -%}")
 
+# Panier : sous le nom, ce que contient l'ensemble (17/12). Les 2 et 3 pièces d'une couleur
+# portent le même nom depuis le 17/12 (« Ensemble Réversible Noir »).
+complete('snippets/cart-products.liquid',
+         "                        mode: 'trigger'\n                      -%}\n                    </div>\n",
+         "                        mode: 'trigger'\n                      -%}\n                    </div>\n"
+         "                    {%- render 'vander-contenu', product: item.product, contexte: 'carte' -%}\n")
+
 # Cartes produit : « Gilet + haut + pantalon » / « Veste + pantalon » sous le nom des ensembles
 # (16/12, demande de l'utilisateur), lu sur le type du produit par snippets/vander-contenu.liquid.
 complete('blocks/product-title.liquid', '  </a>\n{% endif %}',
@@ -538,6 +546,9 @@ ordre.insert(ordre.index('variant_picker_R3rGDr') + 1, 'tailles')
 ordre.insert(ordre.index('tailles') + 1, 'stock')
 i = ordre.index('buy_buttons_eYQEYi') + 1
 ordre[i:i] = ['livraison', 'rassurance']
+# Les deux faces de la pièce réversible, côte à côte, avant la description (17/12)
+det['blocks']['faces'] = {'type': 'vander-faces', 'settings': {'padding-block-start': 8, 'padding-block-end': 8}}
+ordre.insert(ordre.index('rassurance') + 1, 'faces')
 # « Vous aimerez aussi » (16/12, demande de l'utilisateur) : la section Recommandations de
 # Horizon restait vide (pas encore de ventes, donc pas de recommandations Shopify). Elle est
 # désactivée (gardée) et remplacée par theme-vander/sections/vander-suggestions.liquid, rendue

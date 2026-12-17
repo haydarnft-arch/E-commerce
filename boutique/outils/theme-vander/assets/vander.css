@@ -284,3 +284,15 @@
 .vander-contenu--fiche { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-block: 2px 4px; font-size: 0.9375rem; opacity: 1; }
 .vander-contenu__nombre { padding: 4px 9px; background: #1F3329; color: #F5F0E6; font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; }
 .vander-contenu__pieces { font-weight: 600; }
+
+/* Fiche produit : les deux faces côte à côte (17/12) */
+.vander-faces__titre { margin: 0; font-family: var(--font-heading--family); font-weight: var(--font-heading--weight, 600); font-size: 1.5rem; line-height: 1.15; color: #1F3329; }
+.vander-faces__titre em { font-family: var(--font-accent--family); font-style: var(--font-accent--style, italic); }
+.vander-faces__texte { margin: 4px 0 0; font-size: 0.875rem; opacity: 0.78; }
+.vander-faces__duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-block-start: 12px; }
+.vander-faces__face { margin: 0; }
+.vander-faces__photo { display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 14px 10px 8px; background: #F5F0E6; }
+.vander-faces__photo img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(28, 33, 29, 0.16)); }
+.vander-faces__face figcaption { display: flex; align-items: center; justify-content: center; gap: 8px; margin-block-start: 8px; font-size: 0.875rem; }
+.vander-faces__rond { width: 12px; height: 12px; border-radius: 50%; background: var(--c, #ccc); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.18); }
+.cart-items__title-row + .vander-contenu { margin-block-start: 2px; }
