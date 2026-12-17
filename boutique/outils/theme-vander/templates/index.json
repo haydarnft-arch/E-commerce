@@ -1158,6 +1158,7 @@
         "boutons",
         "promesse"
       ],
+      "disabled": true,
       "name": "Ouverture",
       "settings": {
         "produits": [
