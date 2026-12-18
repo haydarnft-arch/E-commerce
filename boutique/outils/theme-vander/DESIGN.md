@@ -14,13 +14,13 @@ Dans chaque titre, un mot passe en italique : c'est « l'autre face » de la phr
 | Rôle | Nom | Hex |
 | --- | --- | --- |
 | Fond fort, sections signature | Vert Vander | `#1F3329` |
-| Fond clair principal | Crème | `#F5F0E6` |
-| Fond d'alternance | Sable | `#E2D8C6` |
+| Fond principal (toutes les pages) | Sable | `#E2D8C6` |
+| Fond d'alternance, panier, champs | Crème | `#F5F0E6` |
 | Texte, prix | Encre | `#1C211D` |
 | Filets, bordures | Lin | `#C8B99F` |
 | Pastilles « Promotion » seulement | Rouge | `#A3302A` |
 
-Les sections alternent crème, sable et vert pour rythmer la page. Jamais deux sections vertes
+Les sections alternent sable, crème et vert pour rythmer la page. Jamais deux sections vertes
 à la suite.
 
 ## Typographie
