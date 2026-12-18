@@ -1,0 +1,115 @@
+{
+ "sous_titres": [
+  {
+   "txt": "119,99 €",
+   "debut": 0.0424375,
+   "fin": 1.1
+  },
+  {
+   "txt": "POUR",
+   "debut": 1.1,
+   "fin": 1.56
+  },
+  {
+   "txt": "UN ENSEMBLE",
+   "debut": 1.56,
+   "fin": 2.02
+  },
+  {
+   "txt": "TROIS",
+   "debut": 2.02,
+   "fin": 2.3
+  },
+  {
+   "txt": "PIÈCES ?",
+   "debut": 2.3,
+   "fin": 2.9
+  },
+  {
+   "txt": "SAUF",
+   "debut": 2.9,
+   "fin": 3.24
+  },
+  {
+   "txt": "QU'IL",
+   "debut": 3.24,
+   "fin": 3.42
+  },
+  {
+   "txt": "A DEUX",
+   "debut": 3.42,
+   "fin": 3.66
+  },
+  {
+   "txt": "FACES",
+   "debut": 3.66,
+   "fin": 4.3
+  },
+  {
+   "txt": "DONC",
+   "debut": 4.3,
+   "fin": 4.52
+  },
+  {
+   "txt": "ÇA FAIT",
+   "debut": 4.52,
+   "fin": 4.94
+  },
+  {
+   "txt": "60 €",
+   "debut": 4.94,
+   "fin": 5.62
+  },
+  {
+   "txt": "LE LOOK",
+   "debut": 5.62,
+   "fin": 6.34
+  },
+  {
+   "txt": "MAIS",
+   "debut": 6.34,
+   "fin": 6.52
+  },
+  {
+   "txt": "ATTENDEZ !",
+   "debut": 6.52,
+   "fin": 7.22
+  },
+  {
+   "txt": "LE 2E ENSEMBLE",
+   "debut": 7.22,
+   "fin": 8.14
+  },
+  {
+   "txt": "C'EST",
+   "debut": 8.14,
+   "fin": 8.48
+  },
+  {
+   "txt": "-20 %",
+   "debut": 8.48,
+   "fin": 9.34
+  },
+  {
+   "txt": "LIVRAISON",
+   "debut": 9.34,
+   "fin": 10.0
+  },
+  {
+   "txt": "OFFERTE",
+   "debut": 10.0,
+   "fin": 10.6
+  },
+  {
+   "txt": "LIEN",
+   "debut": 10.6,
+   "fin": 10.8
+  },
+  {
+   "txt": "EN BIO",
+   "debut": 10.8,
+   "fin": 11.8
+  }
+ ],
+ "duree": 12.36
+}

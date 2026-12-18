@@ -1,0 +1,50 @@
+[
+ {
+  "nom": "kaki-probleme",
+  "couleur": "kaki",
+  "clair": "crème",
+  "script": "probleme",
+  "voix": "kaki-probleme.mp3",
+  "texte": "Les gars, on a un gros problème chez Vander. Le côté kaki ou le côté crème ? Impossible de choisir. Alors on a fait les deux. Un zip, tu le retournes, et la tenue change. Gilet, haut et pantalon, du S au XXL. Mais attendez ! Le deuxième ensemble, c'est moins vingt pour cent. Livraison offerte, lien en bio."
+ },
+ {
+  "nom": "marine-surtout-pas",
+  "couleur": "marine",
+  "clair": "crème",
+  "script": "surtout-pas",
+  "voix": "marine-surtout-pas.mp3",
+  "texte": "Ne prends surtout pas l'ensemble Vander si tu aimes porter la même tenue tous les jours. Le gilet a deux faces : marine dehors, crème dedans. Un ensemble, deux looks. Six couleurs. Mais attendez ! Le deuxième ensemble, c'est moins vingt pour cent. Livraison offerte, lien en bio."
+ },
+ {
+  "nom": "noir-prix",
+  "couleur": "noir",
+  "clair": "crème",
+  "script": "prix",
+  "voix": "noir-prix.mp3",
+  "texte": "Cent dix-neuf quatre-vingt-dix-neuf pour un ensemble trois pièces ? Sauf qu'il a deux faces. Donc ça fait soixante euros le look. Mais attendez ! Le deuxième ensemble, c'est moins vingt pour cent. Livraison offerte, lien en bio."
+ },
+ {
+  "nom": "bordeaux-probleme",
+  "couleur": "bordeaux",
+  "clair": "crème",
+  "script": "probleme",
+  "voix": "bordeaux-probleme.mp3",
+  "texte": "Les gars, on a un gros problème chez Vander. Le côté bordeaux ou le côté crème ? Impossible de choisir. Alors on a fait les deux. Un zip, tu le retournes, et la tenue change. Gilet, haut et pantalon, du S au XXL. Mais attendez ! Le deuxième ensemble, c'est moins vingt pour cent. Livraison offerte, lien en bio."
+ },
+ {
+  "nom": "gris-surtout-pas",
+  "couleur": "gris",
+  "clair": "gris clair",
+  "script": "surtout-pas",
+  "voix": "gris-surtout-pas.mp3",
+  "texte": "Ne prends surtout pas l'ensemble Vander si tu aimes porter la même tenue tous les jours. Le gilet a deux faces : gris dehors, gris clair dedans. Un ensemble, deux looks. Six couleurs. Mais attendez ! Le deuxième ensemble, c'est moins vingt pour cent. Livraison offerte, lien en bio."
+ },
+ {
+  "nom": "marron-prix",
+  "couleur": "marron",
+  "clair": "camel",
+  "script": "prix",
+  "voix": "marron-prix.mp3",
+  "texte": "Cent quatorze quatre-vingt-dix-neuf pour un ensemble trois pièces ? Sauf qu'il a deux faces. Donc ça fait moins de soixante euros le look. Mais attendez ! Le deuxième ensemble, c'est moins vingt pour cent. Livraison offerte, lien en bio."
+ }
+]
