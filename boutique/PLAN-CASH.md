@@ -594,6 +594,15 @@ Dans Shopify : **Marketing > Automatisations**, modèles Shopify Email, gratuits
 - **Beaucoup de clics, peu d'ajouts au panier** : la fiche produit freine. Dis-le-moi, je la retravaille (photos, texte, vidéo, taille).
 - **Beaucoup de paniers, peu d'achats** : c'est le paiement ou la livraison. On vérifie Shopify Payments, les frais et ce qu'affiche le panier.
 
+**Décision du 18/12 : test Meta (Instagram et Facebook) de 300 €, en janvier, en même temps que les vidéos gratuites.** L'utilisateur préfère Meta pour vendre directement. C'est jouable, avec ces conditions :
+
+- On lance début janvier. En décembre, la pub coûte le plus cher de l'année à cause de Noël, et nos colis n'arriveraient pas avant le 25 de toute façon.
+- Avant le premier euro, il faut : la boutique ouverte, le domaine, l'appli « Facebook & Instagram » de Shopify avec le partage de données au maximum, et 4 ou 5 vraies vidéos tournées avec l'ensemble reçu.
+- 300 € ne suffisent pas pour que Meta « apprenne le client ». Il lui faut environ 50 ventes en une semaine. Ce qu'on teste, c'est la vidéo et l'offre. Aujourd'hui, c'est surtout la vidéo qui fait le ciblage.
+- Les vidéos postées gratuitement sur TikTok servent de test gratuit. Celles qui retiennent le mieux deviennent les pubs Meta.
+- Réglages : une campagne « Ventes », objectif achat, environ 20 € par jour pendant 15 jours. France, hommes, âge large, ciblage et placements automatiques. Un seul groupe d'annonces avec 3 à 5 vidéos aux accroches différentes. Seulement les ensembles 3 pièces, et l'offre « 2e ensemble à -20 % » activée le jour du lancement.
+- On ne touche à rien pendant les 3 premiers jours. Ensuite, on applique le même tableau d'arrêt que ci-dessus.
+
 **Ensuite, si ça marche :** on ajoute Instagram et Facebook (Reels) à 15 € par jour avec la même vidéo et les mêmes règles. Pour la Saint-Valentin, un deuxième groupe vise les femmes de 20 à 40 ans avec l'accroche « Le cadeau qu'il va vraiment porter », jusqu'au 22 janvier pour les ensembles, puis avec la carte cadeau.
 
 ## Ce que je fais moi-même dans Shopify dès que tu dis « go »
