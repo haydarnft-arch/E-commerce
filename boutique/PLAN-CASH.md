@@ -603,6 +603,17 @@ Dans Shopify : **Marketing > Automatisations**, modèles Shopify Email, gratuits
 - Réglages : une campagne « Ventes », objectif achat, environ 20 € par jour pendant 15 jours. France, hommes, âge large, ciblage et placements automatiques. Un seul groupe d'annonces avec 3 à 5 vidéos aux accroches différentes. Seulement les ensembles 3 pièces, et l'offre « 2e ensemble à -20 % » activée le jour du lancement.
 - On ne touche à rien pendant les 3 premiers jours. Ensuite, on applique le même tableau d'arrêt que ci-dessus.
 
+**Budget de l'utilisateur : 600 € en tout (18/12).** Répartition :
+
+| Poste | Montant |
+|---|---|
+| Ouverture : forfait à 1 € et domaine | ≈ 15 € |
+| 1 ensemble 3 pièces pour tourner les vidéos | ≈ 65 € |
+| Réserve pour payer le fournisseur à chaque commande : l'argent du client arrive quelques jours après | ≈ 120 € |
+| Pub Meta : 300 € de test, puis 100 € pour pousser la vidéo gagnante | 400 € |
+
+Les créateurs viendront plus tard, payés avec les premières marges.
+
 **Ensuite, si ça marche :** on ajoute Instagram et Facebook (Reels) à 15 € par jour avec la même vidéo et les mêmes règles. Pour la Saint-Valentin, un deuxième groupe vise les femmes de 20 à 40 ans avec l'accroche « Le cadeau qu'il va vraiment porter », jusqu'au 22 janvier pour les ensembles, puis avec la carte cadeau.
 
 ## Ce que je fais moi-même dans Shopify dès que tu dis « go »
