@@ -16,3 +16,14 @@ d'une voix off et des photos produit. Sous-titres mot par mot calés sur la voix
   Chaque phrase du texte = un plan ; garder le même découpage en phrases.
 - Les vidéos annoncent « le 2e ensemble -20 % » et « livraison offerte » :
   la remise automatique doit être active avant de poster.
+
+## Pub 20 s (HyperFrames)
+
+Pub « marque » sans voix : gilet qui se retourne, mannequin, 6 coloris, ensemble 3 pièces, écran final.
+Musique faite maison (aucun service payant), -14 LUFS environ.
+
+    python3 boutique/outils/pub_vander.py        # images détourées, photos, musique -> pub-vander/assets
+    cd boutique/videos/pub-vander
+    npx hyperframes@0.10.46 render -q delivery -o ../sortie/vander-pub-20s.mp4
+
+Tout le montage est dans `pub-vander/index.html` (textes, minutage, animations).

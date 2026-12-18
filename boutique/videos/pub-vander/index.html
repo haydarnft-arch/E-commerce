@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Cormorant"; src: url("assets/fonts/Cormorant-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+      @font-face { font-family: "Cormorant"; src: url("assets/fonts/Cormorant-SemiBoldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: block; }
+      @font-face { font-family: "Nunito Sans"; src: url("assets/fonts/NunitoSans.woff2") format("woff2"); font-weight: 200 1000; font-display: block; }
+      :root {
+        --sable: #e2d8c6; --creme: #f5f0e6; --vert: #1f3329; --encre: #1c211d; --lin: #c8b99f; --photo: #f0f0f0;
+        --serif: "Cormorant", Georgia, serif; --sans: "Nunito Sans", Arial, sans-serif;
+      }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--sable); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--sable); color: var(--encre); }
+      .clip, .scene { position: absolute; inset: 0; }
+      .scene { overflow: hidden; }
+
+      /* zone titre, commune à toutes les scènes */
+      .titre { position: absolute; left: 120px; top: 252px; width: 860px; }
+      .label { font: 800 24px/1 var(--sans); letter-spacing: .3em; text-transform: uppercase; opacity: .72; margin-bottom: 26px; }
+      .h { font: 600 136px/.96 var(--serif); letter-spacing: -.01em; }
+      .h em { font-style: italic; }
+      .ligne { display: block; overflow: hidden; padding-bottom: .1em; margin-bottom: -.1em; }
+      .ligne > .in { display: inline-block; will-change: transform; }
+      .sous { position: absolute; left: 80px; top: 538px; font: 700 30px/1 var(--sans); letter-spacing: .02em; opacity: 0; }
+
+      /* gilet détouré au centre */
+      .centre { position: absolute; inset: 0; display: flex; justify-content: center; align-items: flex-end; padding-bottom: 210px; }
+      .centre img { position: absolute; bottom: 210px; height: 1060px; width: auto; left: 50%; translate: -50% 0; transform-origin: 50% 55%; }
+      .ombre { position: absolute; left: 50%; bottom: 170px; width: 640px; height: 70px; margin-left: -320px;
+               background: radial-gradient(closest-side, rgba(28,33,29,.32), rgba(28,33,29,0)); }
+
+      /* carte photo (bas de l'écran) */
+      .carte { position: absolute; left: 0; top: 640px; width: 1080px; height: 1280px; overflow: hidden; background: var(--photo); }
+      .carte img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+      .zoom { position: absolute; inset: 0; transform-origin: 50% 40%; }
+
+      /* étiquettes façon tag shopping */
+      .tag { position: absolute; width: 0; height: 0; }
+      .tag .dot { position: absolute; left: -12px; top: -12px; width: 24px; height: 24px; border-radius: 50%;
+                  background: var(--creme); box-shadow: 0 0 0 3px var(--encre), 0 4px 14px rgba(0,0,0,.25); }
+      .tag .pill { position: absolute; bottom: 30px; left: 0; white-space: nowrap; transform: translateX(-50%);
+                   background: rgba(28,33,29,.9); color: var(--creme); font: 800 24px/1 var(--sans); letter-spacing: .16em;
+                   text-transform: uppercase; padding: 16px 24px 15px; }
+
+      /* coloris */
+      .compteur { position: absolute; right: 100px; top: 252px; font: 800 24px/1 var(--sans); letter-spacing: .2em; opacity: .72; white-space: nowrap; }
+      .compteur span, .noms .nom { position: absolute; right: 0; top: 0; opacity: 0; white-space: nowrap; }
+      .noms { position: absolute; left: 120px; top: 302px; width: 860px; height: 300px; }
+      .noms .nom { left: 0; right: auto; opacity: 1; }
+      #six { position: absolute; left: 60px; top: 690px; width: 960px; display: grid; grid-template-columns: repeat(3, 1fr); row-gap: 30px; justify-items: center; }
+      #six img { height: 430px; width: auto; opacity: 0; }
+
+      /* écran final */
+      #s6 { background: var(--vert); color: var(--creme); }
+      #s6 .gilet { position: absolute; left: 50%; top: 236px; height: 780px; translate: -50% 0; }
+      #s6 .ombre { bottom: auto; top: 1004px; background: radial-gradient(closest-side, rgba(0,0,0,.45), rgba(0,0,0,0)); }
+      #logo { position: absolute; left: 50%; top: 1082px; width: 720px; margin-left: -360px; }
+      #devise { position: absolute; left: 0; width: 1080px; top: 1200px; text-align: center; font: 600 78px/1 var(--serif); }
+      #devise em { font-style: italic; }
+      #prix { position: absolute; left: 0; width: 1080px; top: 1322px; text-align: center; font: 700 32px/1 var(--sans); opacity: 0; }
+      #livraison { position: absolute; left: 0; width: 1080px; top: 1374px; text-align: center; font: 800 28px/1 var(--sans);
+                   letter-spacing: .2em; text-transform: uppercase; color: var(--lin); opacity: 0; }
+      #bouton { position: absolute; left: 50%; top: 1446px; transform: translateX(-50%); background: var(--creme); color: var(--vert);
+                font: 900 30px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; padding: 30px 66px 29px; opacity: 0; white-space: nowrap; }
+
+      #grain { position: absolute; left: -128px; top: -128px; width: 1336px; height: 2176px; background: url("assets/grain.png");
+               opacity: .075; mix-blend-mode: overlay; pointer-events: none; z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="20" data-width="1080" data-height="1920">
+
+      <!-- 1. Un gilet. Deux faces. -->
+      <div id="s1" class="scene clip" data-start="0" data-duration="2.75" data-track-index="0">
+        <div class="titre">
+          <div class="label" id="s1-label">Le gilet réversible</div>
+          <div class="h"><span class="ligne l1"><span class="in">Un gilet.</span></span><span class="ligne l2"><span class="in">Deux <em>faces</em>.</span></span></div>
+        </div>
+        <div class="ombre" id="s1-ombre"></div>
+        <div class="centre" id="s1-centre">
+          <img id="g1a" src="assets/gilets/kaki-face.webp" alt="" />
+          <img id="g1b" src="assets/gilets/kaki-clair.webp" alt="" />
+        </div>
+      </div>
+
+      <!-- 2. Un zip. Deux looks. -->
+      <div id="s2" class="scene clip" data-start="2.3" data-duration="2.95" data-track-index="1">
+        <div class="titre">
+          <div class="label" id="s2-label">Tu le retournes</div>
+          <div class="h"><span class="ligne a"><span class="in">Un zip.</span></span></div>
+          <div class="h" style="position:absolute;top:50px;left:0"><span class="ligne b"><span class="in">Deux <em>looks</em>.</span></span></div>
+        </div>
+        <div class="carte" id="s2-carte">
+          <img id="p2a" src="assets/photos/kaki-1-face.jpg" style="object-position:50% 8%" alt="" />
+          <div id="w2b" style="position:absolute;inset:0;clip-path:inset(0% 0% 0% 100%)">
+            <img id="p2b" src="assets/photos/kaki-2-ouvert.jpg" style="object-position:50% 8%" alt="" />
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Six coloris -->
+      <div id="s3" class="scene clip" data-start="4.85" data-duration="4.4" data-track-index="2">
+        <div class="titre"><div class="label" id="s3-label">Six coloris</div></div>
+        <div class="compteur" id="s3-compteur"><span>01 / 06</span><span>02 / 06</span><span>03 / 06</span><span>04 / 06</span><span>05 / 06</span><span>06 / 06</span></div>
+        <div class="noms">
+          <div class="h nom"><span class="ligne"><span class="in"><em>Kaki</em></span></span><span class="ligne"><span class="in">&amp; crème.</span></span></div>
+          <div class="h nom"><span class="ligne"><span class="in"><em>Noir</em></span></span><span class="ligne"><span class="in">&amp; crème.</span></span></div>
+          <div class="h nom"><span class="ligne"><span class="in"><em>Bordeaux</em></span></span><span class="ligne"><span class="in">&amp; crème.</span></span></div>
+          <div class="h nom"><span class="ligne"><span class="in"><em>Marine</em></span></span><span class="ligne"><span class="in">&amp; crème.</span></span></div>
+          <div class="h nom"><span class="ligne"><span class="in"><em>Gris</em></span></span><span class="ligne"><span class="in">&amp; gris clair.</span></span></div>
+          <div class="h nom"><span class="ligne"><span class="in"><em>Marron</em></span></span><span class="ligne"><span class="in">&amp; camel.</span></span></div>
+          <div class="h nom" id="s3-six"><span class="ligne"><span class="in">Un gilet,</span></span><span class="ligne"><span class="in">six <em>coloris</em>.</span></span></div>
+        </div>
+        <div class="ombre" id="s3-ombre"></div>
+        <div class="centre" id="s3-gilets">
+          <img src="assets/gilets/kaki-ouvert.webp" alt="" />
+          <img src="assets/gilets/noir-ouvert.webp" alt="" />
+          <img src="assets/gilets/bordeaux-ouvert.webp" alt="" />
+          <img src="assets/gilets/marine-ouvert.webp" alt="" />
+          <img src="assets/gilets/gris-ouvert.webp" alt="" />
+          <img src="assets/gilets/marron-ouvert.webp" alt="" />
+        </div>
+        <div id="six"><img src="assets/gilets/kaki-ouvert.webp" alt="" /><img src="assets/gilets/noir-ouvert.webp" alt="" /><img src="assets/gilets/bordeaux-ouvert.webp" alt="" /><img src="assets/gilets/marine-ouvert.webp" alt="" /><img src="assets/gilets/gris-ouvert.webp" alt="" /><img src="assets/gilets/marron-ouvert.webp" alt="" /></div>
+      </div>
+
+      <!-- 4. L'ensemble trois pièces -->
+      <div id="s4" class="scene clip" data-start="8.85" data-duration="3.65" data-track-index="3">
+        <div class="titre">
+          <div class="label" id="s4-label">L'ensemble</div>
+          <div class="h"><span class="ligne l1"><span class="in"><em>Trois</em></span></span><span class="ligne l2"><span class="in">pièces.</span></span></div>
+        </div>
+        <div class="carte" id="s4-carte">
+          <div class="zoom" id="s4-zoom">
+            <img src="assets/photos/kaki-5-a-plat.jpg" style="object-position:50% 50%" alt="" />
+            <div class="tag" id="t1" style="left:236px;top:800px"><div class="pill">Gilet réversible</div><div class="dot"></div></div>
+            <div class="tag" id="t2" style="left:812px;top:400px"><div class="pill">Haut</div><div class="dot"></div></div>
+            <div class="tag" id="t3" style="left:770px;top:840px"><div class="pill">Pantalon</div><div class="dot"></div></div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. Deux tenues. Un seul achat. -->
+      <div id="s5" class="scene clip" data-start="12.5" data-duration="3.45" data-track-index="4">
+        <div class="titre">
+          <div class="label" id="s5-label">Du S au XXL</div>
+          <div class="h"><span class="ligne l1"><span class="in">Deux tenues.</span></span><span class="ligne l2"><span class="in">Un seul <em>achat</em>.</span></span></div>
+        </div>
+        <div class="carte" id="s5-carte">
+          <img class="p5" src="assets/photos/bordeaux-1-face.jpg" style="object-position:50% 6%" alt="" />
+          <img class="p5" src="assets/photos/marine-1-face.jpg" style="object-position:50% 6%" alt="" />
+          <img class="p5" src="assets/photos/gris-2-ouvert.jpg" style="object-position:50% 6%" alt="" />
+          <img class="p5" src="assets/photos/noir-1-face.jpg" style="object-position:50% 6%" alt="" />
+          <img class="p5" src="assets/photos/marron-2-ouvert.jpg" style="object-position:50% 6%" alt="" />
+          <img class="p5" src="assets/photos/kaki-4-dos.jpg" style="object-position:50% 6%" alt="" />
+        </div>
+      </div>
+
+      <!-- 6. Fin -->
+      <div id="s6" class="scene clip" data-start="15.3" data-duration="4.7" data-track-index="5">
+        <div class="ombre" id="s6-ombre"></div>
+        <img class="gilet" id="s6-gilet" src="assets/gilets/kaki-clair.webp" alt="" />
+        <img id="logo" src="assets/logo-creme.png" alt="Vander" />
+        <div id="devise"><span class="ligne"><span class="in">Un zip. Deux <em>looks</em>.</span></span></div>
+        <div id="prix">L'ensemble 3 pièces · 119,99 €</div>
+        <div id="livraison">Livraison offerte dès 60 €</div>
+        <div id="bouton">Lien en bio</div>
+      </div>
+
+      <div id="grain" class="clip" data-start="0" data-duration="20" data-track-index="6"></div>
+
+      <audio id="musique" data-start="0" data-duration="20" data-track-index="7" data-volume="1" src="assets/musique.wav"></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const IN = (sel, t, d = 0.62) => tl.fromTo(sel, { yPercent: 112 }, { yPercent: 0, duration: d, ease: "power4.out" }, t);
+      const OUT = (sel, t, d = 0.3) => tl.to(sel, { yPercent: -112, duration: d, ease: "power3.in" }, t);
+      const FADE = (sel, t, d = 0.4, y = 16) => tl.fromTo(sel, { opacity: 0, y }, { opacity: 1, y: 0, duration: d, ease: "power2.out" }, t);
+
+      // ---------- 1. Un gilet. Deux faces. (0 – 2.75)
+      tl.set("#g1b", { scaleX: 0 }, 0);
+      tl.fromTo("#g1a", { scale: 1.22, opacity: 0, filter: "blur(22px)" }, { scale: 1, opacity: 1, filter: "blur(0px)", duration: 0.5, ease: "expo.out" }, 0);
+      tl.fromTo("#s1-ombre", { opacity: 0, scaleX: 0.6 }, { opacity: 1, scaleX: 1, duration: 0.5, ease: "expo.out" }, 0);
+      FADE("#s1-label", 0.1, 0.4);
+      IN("#s1 .l1 .in", 0.15);
+      IN("#s1 .l2 .in", 0.9);
+      const flip = (de, vers, t) => {
+        tl.to(de, { scaleX: 0, duration: 0.15, ease: "power2.in" }, t);
+        tl.fromTo(vers, { scaleX: 0 }, { scaleX: 1, duration: 0.2, ease: "power2.out" }, t + 0.15);
+        tl.to("#s1-ombre", { scaleX: 0.55, duration: 0.15, ease: "power2.in", yoyo: true, repeat: 1 }, t);
+      };
+      flip("#g1a", "#g1b", 0.8);
+      flip("#g1b", "#g1a", 1.55);
+      flip("#g1a", "#g1b", 2.05);
+      tl.to("#s1-centre, #s1-ombre", { y: -70, opacity: 0, duration: 0.3, ease: "power2.in" }, 2.4);
+      OUT("#s1 .l1 .in, #s1 .l2 .in", 2.36, 0.26);
+      tl.to("#s1-label", { opacity: 0, duration: 0.2 }, 2.36);
+
+      // ---------- 2. Un zip. Deux looks. (2.3 – 5.25)
+      tl.fromTo("#s2-carte", { yPercent: 100 }, { yPercent: 0, duration: 0.55, ease: "expo.out" }, 2.4);
+      tl.fromTo("#p2a", { scale: 1.14 }, { scale: 1, duration: 1.6, ease: "power2.out" }, 2.4);
+      FADE("#s2-label", 2.55, 0.4);
+      tl.set("#s2 .b .in", { yPercent: 112 }, 0);
+      tl.set("#s2 .b", { autoAlpha: 0 }, 0);
+      tl.set("#s2 .a", { autoAlpha: 0 }, 0);
+      tl.set("#s2 .a", { autoAlpha: 1 }, 2.59);
+      IN("#s2 .a .in", 2.6);
+      OUT("#s2 .a .in", 3.6, 0.22);
+      tl.set("#s2 .a", { autoAlpha: 0 }, 3.83);
+      tl.set("#s2 .b", { autoAlpha: 1 }, 3.79);
+      tl.to("#w2b", { clipPath: "inset(0% 0% 0% 0%)", duration: 0.5, ease: "power3.inOut" }, 3.55);
+      tl.fromTo("#p2b", { scale: 1.12, x: 60 }, { scale: 1, x: 0, duration: 1.4, ease: "power2.out" }, 3.55);
+      IN("#s2 .b .in", 3.8);
+      tl.to("#s2-carte", { yPercent: 100, duration: 0.38, ease: "power3.in" }, 4.75);
+      OUT("#s2 .b .in", 4.8, 0.25);
+      tl.to("#s2-label", { opacity: 0, duration: 0.2 }, 4.8);
+
+      // ---------- 3. Six coloris (4.85 – 9.25)
+      const gilets = gsap.utils.toArray("#s3-gilets img");
+      const noms = gsap.utils.toArray("#s3 .nom");
+      const compteur = gsap.utils.toArray("#s3-compteur span");
+      gilets.forEach((g) => tl.set(g, { opacity: 0 }, 0));
+      noms.forEach((n) => tl.set(n.querySelectorAll(".in"), { yPercent: 112 }, 0));
+      noms.forEach((n) => tl.set(n, { autoAlpha: 0 }, 0));
+      FADE("#s3-label", 5.0, 0.35);
+      tl.fromTo("#s3-ombre", { opacity: 0 }, { opacity: 1, duration: 0.3 }, 5.0);
+      gilets.forEach((g, i) => {
+        const t = 5.0 + 0.5 * i;
+        tl.fromTo(g, { opacity: 0, x: 90, scale: 1.05 }, { opacity: 1, x: 0, scale: 1, duration: 0.24, ease: "power3.out" }, t);
+        tl.set(noms[i], { autoAlpha: 1 }, t - 0.01);
+        tl.to(noms[i].querySelectorAll(".in"), { yPercent: 0, duration: 0.3, ease: "power4.out", stagger: 0.04 }, t);
+        tl.set(compteur[i], { opacity: 1 }, t);
+        if (i < 5) {
+          tl.to(g, { opacity: 0, x: -90, duration: 0.14, ease: "power2.in" }, t + 0.46);
+          tl.to(noms[i].querySelectorAll(".in"), { yPercent: -112, duration: 0.13, ease: "power2.in" }, t + 0.46);
+          tl.set(compteur[i], { opacity: 0 }, t + 0.5);
+          tl.set(noms[i], { autoAlpha: 0 }, t + 0.6);
+        }
+      });
+      tl.to(gilets[5], { opacity: 0, scale: 0.92, duration: 0.2, ease: "power2.in" }, 7.95);
+      tl.to("#s3-ombre, #s3-compteur", { opacity: 0, duration: 0.2 }, 7.95);
+      tl.to(noms[5].querySelectorAll(".in"), { yPercent: -112, duration: 0.18, ease: "power2.in" }, 7.95);
+      tl.fromTo("#six img", { opacity: 0, scale: 0.82, y: 60 }, { opacity: 1, scale: 1, y: 0, duration: 0.5, ease: "expo.out", stagger: 0.06 }, 8.02);
+      tl.set(noms[5], { autoAlpha: 0 }, 8.14);
+      tl.set("#s3-six", { autoAlpha: 1 }, 8.07);
+      tl.to("#s3-six .in", { yPercent: 0, duration: 0.5, ease: "power4.out", stagger: 0.08 }, 8.08);
+      tl.to("#six img", { y: -60, opacity: 0, duration: 0.28, ease: "power2.in", stagger: 0.02 }, 8.8);
+      OUT("#s3-six .in", 8.85, 0.25);
+      tl.to("#s3-label", { opacity: 0, duration: 0.2 }, 8.85);
+
+      // ---------- 4. L'ensemble trois pièces (8.85 – 12.5)
+      tl.fromTo("#s4-carte", { yPercent: 100 }, { yPercent: 0, duration: 0.55, ease: "expo.out" }, 8.95);
+      tl.fromTo("#s4-zoom", { scale: 1.0 }, { scale: 1.07, duration: 3.5, ease: "none" }, 9.0);
+      FADE("#s4-label", 9.05, 0.35);
+      IN("#s4 .l1 .in", 9.08);
+      IN("#s4 .l2 .in", 9.2);
+      ["#t1", "#t2", "#t3"].forEach((id, i) => {
+        tl.fromTo(id, { scale: 0, opacity: 0 }, { scale: 1, opacity: 1, duration: 0.38, ease: "back.out(2.2)" }, 9.5 + 0.5 * i);
+      });
+
+      // ---------- 5. Deux tenues. Un seul achat. (12.5 – 15.95)
+      const p5 = gsap.utils.toArray(".p5");
+      p5.forEach((p) => tl.set(p, { opacity: 0 }, 0));
+      p5.forEach((p, i) => {
+        const t = 12.5 + 0.5 * i;
+        const proche = i % 2 === 1;
+        tl.set(p, { opacity: 1 }, t);
+        tl.fromTo(p, { scale: proche ? 1.32 : 1.1 }, { scale: proche ? 1.24 : 1.0, duration: 0.6, ease: "power2.out", transformOrigin: "50% 22%" }, t);
+        if (i < 5) tl.set(p, { opacity: 0 }, t + 0.5);
+      });
+      FADE("#s5-label", 12.55, 0.3);
+      IN("#s5 .l1 .in", 12.55, 0.5);
+      IN("#s5 .l2 .in", 13.5, 0.5);
+
+      // ---------- 6. Fin (15.3 – 20)
+      tl.fromTo("#s6", { yPercent: 100 }, { yPercent: 0, duration: 0.5, ease: "power4.inOut" }, 15.3);
+      tl.fromTo("#s6-gilet", { y: 90, opacity: 0, scale: 0.9 }, { y: 0, opacity: 1, scale: 1, duration: 1.0, ease: "expo.out" }, 15.6);
+      tl.fromTo("#s6-ombre", { opacity: 0 }, { opacity: 1, duration: 0.8 }, 15.7);
+      tl.to("#s6-gilet", { y: -16, duration: 1.1, ease: "sine.inOut", yoyo: true, repeat: 2 }, 16.6);
+      tl.fromTo("#logo", { clipPath: "inset(0% 100% 0% 0%)", opacity: 1 }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.9, ease: "power3.inOut" }, 16.0);
+      tl.set("#devise .in", { yPercent: 112 }, 0);
+      IN("#devise .in", 16.6, 0.7);
+      FADE("#prix", 17.25, 0.45);
+      FADE("#livraison", 17.5, 0.45);
+      tl.fromTo("#bouton", { opacity: 0, scale: 0.85 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, 17.85);
+      tl.to("#bouton", { scale: 1.06, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 18.55);
+      tl.to("#bouton", { scale: 1.06, duration: 0.25, ease: "power2.out", yoyo: true, repeat: 1 }, 19.3);
+
+      // ---------- grain de film (déplacé toutes les 2 images, déterministe)
+      for (let f = 0; f < 300; f++) {
+        tl.set("#grain", { x: -Math.round(64 + 60 * Math.sin(f * 12.9898)), y: -Math.round(64 + 60 * Math.sin(f * 78.233)) }, f / 15);
+      }
+
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>
