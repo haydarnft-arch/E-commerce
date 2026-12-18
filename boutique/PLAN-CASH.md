@@ -466,6 +466,43 @@ Avec 15 % de commission, il nous reste encore environ 14 € par ensemble vendu 
 4. Texte : « Les détails. »
 5. Fin : la veste portée sur une face, puis sur l'autre.
 
+## 11 bis. Ce qu'on reprend de Reyes Paris (analyse du 18/12)
+
+Boutique streetwear vue par l'utilisateur, qui annonce 27 000 € de chiffre d'affaires en deux semaines et demie (non vérifié). Elle vend des vestes aux couleurs de pays à 44,90 €, avec l'offre « 2 vestes pays = 69,90 € ». Elle poste plus de 40 vidéos par jour sur TikTok, chacune vue 100 à 360 fois.
+
+**On ne copie pas le produit.** Les vestes portent les logos de Puma, Kappa ou Adidas, les écussons des fédérations, des sponsors et de fausses étiquettes GORE-TEX, pour un prix deux fois plus bas que l'officiel. C'est très probablement de la contrefaçon.
+
+**On copie la méthode :**
+- Le volume : beaucoup de vidéos simples plutôt qu'une vidéo parfaite. Chaque nouvelle vidéo est montrée à quelques centaines de personnes : plus on en poste, plus on a de chances.
+- Le format : 15 à 20 secondes, le vrai produit filmé à la main, une voix off, et le texte écrit en gros mot par mot.
+- Le déroulé : un « problème » ou un « ne prends surtout pas » au début, puis les couleurs et les tailles, puis « Mais attendez ! » avec l'offre de 2 articles, puis « Livraison offerte, lien en bio ».
+- Une offre à 2 articles, répétée dans chaque vidéo et dans le bandeau du site.
+
+Pour nous : 3 à 5 vidéos différentes par jour sur TikTok et en Reels Instagram, toutes tirées d'un seul tournage avec l'ensemble reçu. Pas 40 par jour : TikTok montre moins les vidéos qui se ressemblent trop. Les meilleures deviennent les pubs Meta.
+
+**Script 1, « le problème » (20 s)**
+1. « Les gars, on a un gros problème chez Vander. » On voit le gilet kaki en main.
+2. « Le côté kaki ou le côté crème ? Impossible de choisir. »
+3. « Alors on a fait les deux. Un zip, tu le retournes, la tenue change. » On voit le retournement.
+4. « Gilet, haut et pantalon, du S au XXL. »
+5. « Mais attendez ! Le 2e ensemble, c'est -20 %. »
+6. « Livraison offerte, lien en bio. »
+
+**Script 2, « ne prends surtout pas » (18 s)**
+1. « Ne prends surtout pas l'ensemble Vander si tu aimes porter la même tenue tous les jours. »
+2. « Le gilet a deux faces : kaki dehors, crème dedans. » On voit le retournement.
+3. « Un ensemble, deux looks. Six couleurs. »
+4. « Mais attendez ! Le 2e ensemble, c'est -20 %. »
+5. « Livraison offerte, lien en bio. »
+
+**Script 3, « le prix par look » (15 s)**
+1. « 119,99 € pour un ensemble trois pièces ? »
+2. « Sauf qu'il a deux faces. » On voit le retournement.
+3. « Donc ça fait 60 € le look. »
+4. « Mais attendez ! Le 2e ensemble, c'est -20 %. Lien en bio. »
+
+L'utilisateur filme ses plans bruts. Claude monte les vidéos avec le texte mot par mot.
+
 ## 12. Les e-mails, prêts à coller
 
 Dans Shopify : **Marketing > Automatisations**, modèles Shopify Email, gratuits jusqu'à 10 000 e-mails par mois. Les produits du panier s'ajoutent tout seuls dans les modèles de relance. On vouvoie, comme sur le site.
