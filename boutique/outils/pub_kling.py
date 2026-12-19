@@ -197,6 +197,70 @@ OMNI = {
 }
 
 
+# --- « La Maison Vander » : six hommes, six coloris, un appartement haussmannien
+TENUES = {
+    "kaki": "an olive green reversible zip vest with a cream collar and cream lining, a cream sweater, olive trousers",
+    "bordeaux": "a burgundy reversible zip vest with a cream collar and cream lining, a cream sweater, burgundy trousers",
+    "marine": "a navy blue reversible zip vest with a cream collar and cream lining, a cream sweater, navy trousers",
+    "noir": "a black reversible zip vest with a cream collar and cream lining, a cream sweater, black trousers",
+    "gris": "a charcoal grey reversible zip vest with a light grey lining, a light grey sweater, charcoal trousers",
+    "marron": "a dark brown reversible zip vest with a camel collar and camel lining, a camel sweater, dark brown trousers",
+}
+STYLE = ("Shot like a luxury fashion campaign on 35mm film: natural motivated light, gentle film grain, "
+         "warm restrained colour grade, shallow depth of field, calm confident pacing. ")
+FIDELE = ("The outfit stays exactly identical to the reference images: same colours, same collar, same silver zip, "
+          "same fit, white sneakers. Natural hands, natural walk, no text, no logo, no extra people.")
+
+
+def maison(c, scene):
+    return (f"@image_1 shows a man wearing {TENUES[c]} and white sneakers. @image_2 shows the exact same vest alone. "
+            f"{scene} {STYLE}{FIDELE}")
+
+
+OMNI.update({
+    "M1": (["kaki", 1], ["kaki", 6], 5, maison("kaki",
+           "Inside a grand Parisian Haussmann apartment, morning sun. Over-the-shoulder shot: this same man stands "
+           "in front of a tall antique gilded mirror and slowly straightens the high collar of his vest, looking at "
+           "his reflection. The camera pushes in very slowly toward the mirror, 50mm lens, the reflection sharp, "
+           "his shoulder soft in the foreground.")),
+    "M2": (["kaki", 1], ["kaki", 3], 5,
+           "@image_1 shows a man wearing an olive green reversible zip vest, a cream sweater, olive trousers and "
+           "white sneakers. @image_2 shows the same reversible vest worn inside out: cream outside with an olive "
+           "collar and olive lining. Inside a grand Parisian Haussmann apartment, a tall antique gilded mirror. "
+           "This same man stands facing the camera, wearing the vest inside out exactly like @image_2 (cream side "
+           "out, olive collar), cream sweater, olive trousers. He slowly turns from the mirror toward the camera "
+           "with a faint confident smile. Medium shot, camera static, 50mm, soft morning window light. " + STYLE +
+           "Same face as @image_1. Natural hands, no text, no logo, no extra people."),
+    "M3": (["bordeaux", 1], ["bordeaux", 6], 5, maison("bordeaux",
+           "This same man walks slowly down a grand Parisian stone spiral staircase with a black wrought-iron "
+           "railing, soft daylight falling from a skylight above. Low angle, the camera glides backward down the "
+           "stairs ahead of him, 35mm lens.")),
+    "M4": (["marine", 1], ["marine", 6], 5, maison("marine",
+           "This same man stands on a narrow Haussmann balcony with an ornate wrought-iron railing, Paris zinc "
+           "rooftops and chimneys behind him at golden hour. He rests one hand on the railing and slowly turns "
+           "his head to look into the camera. The camera arcs slowly around him, 50mm, warm backlight on his "
+           "shoulders.")),
+    "M5": (["noir", 1], ["noir", 6], 5, maison("noir",
+           "Evening in a grand Parisian salon lit by a crystal chandelier and warm table lamps, tall dark windows. "
+           "This same man walks slowly through open double doors toward the camera. The camera dollies backward "
+           "at chest height, 35mm, deep warm shadows, glowing highlights.")),
+    "M6": (["gris", 1], ["gris", 6], 5, maison("gris",
+           "A quiet Parisian private library with tall wooden bookshelves and soft north window light. This same "
+           "man walks slowly along the shelves from left to right. The camera tracks sideways with him at the "
+           "same speed, 50mm, books softly out of focus in the foreground.")),
+    "M7": (["marron", 1], ["marron", 6], 5, maison("marron",
+           "A Parisian inner courtyard with pale stone walls, ivy and wet cobblestones, soft autumn morning light, "
+           "a few golden leaves on the ground. This same man walks out through a tall wooden carriage door toward "
+           "the camera. The camera slowly tracks backward, 35mm, gentle mist in the air.")),
+    "M8": (["kaki", 6], ["kaki", 7], 5,
+           "@image_1 and @image_2 show the same olive green reversible zip vest with a cream collar and cream "
+           "lining. Still-life luxury product film: this exact vest hangs on a dark wooden valet stand beside a "
+           "tall window in a Parisian Haussmann apartment, slanted morning sunbeams with floating dust, herringbone "
+           "parquet. The camera arcs very slowly around the vest and pushes in toward the collar and silver zip, "
+           "50mm, shallow depth of field. " + STYLE + "The vest stays exactly identical to the references: same "
+           "olive colour, cream collar and lining, silver zip, same shape. No person, no text, no logo."),
+})
+
 def b64_photo(couleur, n):
     im = Image.open(photo(couleur, n)).convert("RGB")
     im.thumbnail((1400, 2100), Image.LANCZOS)

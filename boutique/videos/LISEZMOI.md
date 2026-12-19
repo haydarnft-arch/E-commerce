@@ -39,3 +39,11 @@ Vidéo : `sortie/vander-pub-kling.mp4`. Les 12 plans viennent de Kling 3.0 (1080
 
 Coût : 40 unités sur le pack de 100 (environ 3,90 $). Les clips bruts restent téléchargeables chez Kling pendant 30 jours ; ils sont gardés ici.
 Sur TikTok, active l'étiquette « Contenu généré par l'IA ».
+
+## Campagne « Deux faces » (Maison Vander) — 30 s, 15 s, 6 s
+
+- Concept, script et storyboard : `maison/CONCEPT.md`.
+- 8 nouveaux plans Kling 3.0 Omni (M1–M8, prompts dans `outils/pub_kling.py`) + plans de la pub Kling.
+- Montage : `python3 boutique/outils/montage_maison.py prep` puis `… 30`, `… 15`, `… 6` (chaque version a son propre montage et sa musique), rendu HyperFrames depuis `boutique/videos/maison`.
+- Fichiers : `sortie/vander-deux-faces-30s.mp4`, `-15s.mp4`, `-6s.mp4` (1080×1920, 30 i/s).
+- TikTok : activer « Contenu généré par l'IA ».
