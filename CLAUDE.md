@@ -8,3 +8,5 @@
   avec des chiffres ou des faits nouveaux, et dire lesquels.
 - Si c'est non, dire non clairement et donner la meilleure alternative.
 - Choisir directement, pas de liste pour/contre. Réponses courtes, en français simple.
+- Avant de dire qu'une info manque (prix fournisseur, livraison, marges, décisions passées), la chercher dans
+  `boutique/PLAN-CASH.md`, `boutique/REPRISE-BOUTIQUE-MATCHA.md` et `boutique/videos/LISEZMOI.md`.
