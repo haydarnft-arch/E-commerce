@@ -288,6 +288,31 @@ OMNI["S"] = (["kaki", 1], ["kaki", 3], 5,
              "sweater and trousers. He finishes with a slight smile. Full body, fixed camera, 35mm, motion blur during "
              "the spin. " + STYLE + "Same face, natural hands, no text, no logo.")
 
+# --- « Livraison de nuit » (go-fast parodique) : refs = photos [couleur, n], résolution libre
+NUIT = ("Cinematic night thriller look, teal and amber grade, anamorphic flares, 35mm film grain, "
+        "no text, no logos, no badges, no readable license plate. ")
+GOFAST = {
+    "G1": ([], 5, "720p",
+           "Night. A black compact sport sedan with wide arches and quad exhaust, no visible badges or logos, races "
+           "along an empty European motorway. Low tracking shot from a chase car beside the rear wheel, orange "
+           "sodium street lights streaking over the glossy paint, rain-wet asphalt reflections, strong motion blur, "
+           "then the camera slowly rises behind the car as its red tail lights pull away. " + NUIT + "No other cars."),
+    "G2": ([["kaki", 1], ["kaki", 6]], 3, "720p",
+           "@image_1 shows a man. @image_2 shows an olive green reversible zip vest with a cream collar. Night, inside a "
+           "dark sports car lit only by the dashboard glow and passing orange motorway lights: the man from @image_1, "
+           "same face, wearing exactly the vest from @image_2 over a cream sweater, drives with both hands on the "
+           "steering wheel, eyes fixed on the road, tense and focused. Medium close-up from the passenger seat, "
+           "handheld, shallow depth of field, light streaks sweeping across his face. " + NUIT + "Natural hands."),
+    "G3": ([["kaki", 5], ["bordeaux", 5], ["noir", 5]], 5, "1080p",
+           "@image_1, @image_2 and @image_3 show folded clothing sets: an olive, a burgundy and a black reversible zip "
+           "vest with a cream collar, a cream sweater and matching trousers. Underground concrete car park at night, "
+           "cold fluorescent light. Close shot behind a black sport sedan with no badges: the trunk lid slowly lifts "
+           "open by itself, revealing the trunk neatly packed with these exact folded clothing sets, olive, burgundy "
+           "and black, stacked in tidy rows. Warm light inside the trunk glows on the fabric while the camera slowly "
+           "pushes in on the clothes. The clothes keep exactly the colours, cream collars and silver zips of the "
+           "references. No people, no bags, no packages, no boxes. " + NUIT),
+}
+
 def b64_photo(couleur, n):
     im = Image.open(photo(couleur, n)).convert("RGB")
     im.thumbnail((1400, 2100), Image.LANCZOS)
@@ -322,7 +347,12 @@ def lancer(noms):
         if nom in suivi:
             print(nom, "déjà envoyé :", suivi[nom]["id"])
             continue
-        if nom in OMNI:
+        if nom in GOFAST:
+            refs, duree, res, texte = GOFAST[nom]
+            contents = [{"type": "prompt", "text": texte}] + [{"type": "refer_image", "url": b64_photo(*r)} for r in refs]
+            reglages = {"resolution": res, "duration": duree, "audio": "off", "multi_shot": False, "aspect_ratio": "9:16"}
+            chemin = "/omni-video/kling-3.0-omni"
+        elif nom in OMNI:
             r1, r2, duree, texte = OMNI[nom]
             contents = [{"type": "prompt", "text": texte},
                         {"type": "refer_image", "url": b64_photo(*r1)},

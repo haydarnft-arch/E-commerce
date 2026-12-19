@@ -322,5 +322,41 @@
     "package_type": "video"
    }
   ]
+ },
+ "G1": {
+  "id": "963314035640907868",
+  "statut": "succeeded",
+  "duree": 5,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "3",
+    "package_type": "video"
+   }
+  ]
+ },
+ "G2": {
+  "id": "963314290781078334",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "1.8",
+    "package_type": "video"
+   }
+  ]
+ },
+ "G3": {
+  "id": "963314303182977112",
+  "statut": "succeeded",
+  "duree": 5,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "4",
+    "package_type": "video"
+   }
+  ]
  }
 }

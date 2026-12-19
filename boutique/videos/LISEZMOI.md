@@ -53,3 +53,9 @@ Sur TikTok, active l'étiquette « Contenu généré par l'IA ».
 - Caméra fixe, le même homme monte l'escalator et le coloris change à chaque temps (6 coloris), puis spin : le gilet passe du kaki au crème.
 - Plans Kling Omni X-{coloris} (3 s) et S (5 s) dans `outils/pub_kling.py` ; montage `python3 boutique/outils/montage_viral.py`.
 - Fichier : `sortie/vander-escalator-15s.mp4`. TikTok : activer « Contenu généré par l'IA ».
+
+## « Livraison de nuit » (14,4 s)
+
+- Autoroute de nuit → conducteur en gilet kaki → parking, le coffre s'ouvre sur les ensembles → écran de fin.
+- Plans Kling Omni G1–G3 (`outils/pub_kling.py`, dict GOFAST). G3-flou.mp4 = logo du constructeur flouté.
+- Montage : `python3 boutique/outils/montage_nuit.py`. Fichier : `sortie/vander-livraison-de-nuit-14s.mp4`.
