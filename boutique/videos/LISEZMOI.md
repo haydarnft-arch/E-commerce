@@ -59,3 +59,11 @@ Sur TikTok, active l'étiquette « Contenu généré par l'IA ».
 - Autoroute de nuit → conducteur en gilet kaki → parking, le coffre s'ouvre sur les ensembles → écran de fin.
 - Plans Kling Omni G1–G3 (`outils/pub_kling.py`, dict GOFAST). G3-flou.mp4 = logo du constructeur flouté.
 - Montage : `python3 boutique/outils/montage_nuit.py`. Fichier : `sortie/vander-livraison-de-nuit-14s.mp4`.
+
+## Go-fast Vander (30 s, sans musique)
+
+- Amsterdam de nuit → autoroute → parking à Paris → coffre plein d'ensembles → il montre le gilet bordeaux.
+- Nouveau visage (casting K1, `pub-kling/images-depart/visage.jpg`), voiture de référence `voiture.jpg`.
+- Plans Kling Omni avec son natif (moteur, vent, portière) : C1, C2, D1–D4, D5b, D6b, D7. Logos flous : D5b-flou.
+- Montage : `python3 boutique/outils/montage_gofast.py`. Fichier : `sortie/vander-gofast-30s.mp4`.
+- Pas de musique : ajouter un son tendance dans TikTok / Instagram (son d'origine à ~30 %).

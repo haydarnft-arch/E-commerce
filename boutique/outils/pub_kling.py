@@ -313,12 +313,117 @@ GOFAST = {
            "references. No people, no bags, no packages, no boxes. " + NUIT),
 }
 
+# --- « Go-fast » 30 s : nouveau visage (casting), rendu naturel type caméra réelle
+REEL = ("Shot on a real cinema camera at night, documentary realism, natural available light only, slight "
+        "handheld micro-shake, visible film grain, real skin texture with pores and small imperfections, no "
+        "beauty filter, no CGI look, nothing glossy or plastic. No text, no logos, no badges, no readable plates. ")
+VISAGE = ("a 27 year old North African man, short black hair with a low skin fade, combed back, short well-groomed "
+          "beard, calm and slightly closed expression, natural olive skin")
+for _i, _cadre in enumerate(["standing next to a black car in a dim underground car park, cold fluorescent light",
+                             "standing at night under an orange street lamp beside a black car"]):
+    GOFAST[f"K{_i + 1}"] = ([["kaki", 6]], 3, "1080p",
+        f"@image_1 shows an olive green reversible zip vest with a cream collar. Waist-up portrait of {VISAGE}, "
+        f"wearing exactly this vest over a cream sweater, {_cadre}. He looks into the lens, breathes, barely moves. "
+        "50mm lens, eye level. " + REEL)
+
+VOITURE = ("a black compact sport hatchback with wide flared arches, large black wheels, a roof spoiler and four "
+           "oval exhaust tips, no badges or logos anywhere")
+SON = " Native sound only: real engine and environment sounds, no music, no voices, no dialogue."
+GOFAST["C1"] = ([], 5, "1080p",
+    f"Night. Low static camera at the edge of an empty motorway lit by orange sodium lamps. {VOITURE} appears far away "
+    "and blasts past the camera at very high speed, headlights flaring, a gust of wind shakes the camera, its red "
+    "tail lights disappear into the dark. " + REEL + SON + " Deep five-cylinder engine roar growing, doppler pass-by, "
+    "wind rush.", "native")
+GOFAST["C2"] = ([], 5, "1080p",
+    "Night in Amsterdam: narrow street along a canal, tall gabled brick canal houses, bicycles parked on the railing, "
+    f"warm windows reflecting in the black water, light drizzle. {VOITURE} rolls slowly along the canal toward the "
+    "camera with headlights on, then accelerates past it. Static camera at street level. " + REEL + SON +
+    " Engine burble, tyres on wet cobblestones, distant city.", "native")
+
+F, C = "boutique/videos/pub-kling/images-depart/visage.jpg", "boutique/videos/pub-kling/images-depart/voiture.jpg"
+HOMME = ("@image_1 shows the man (keep exactly his face, hair and beard). @image_2 shows the olive green reversible "
+         "zip vest with a cream collar he wears over a cream sweater, with olive trousers and white sneakers. ")
+AUTO = "@image_3 shows the black hatchback (same car, no badges, no readable plate). "
+GOFAST.update({
+    "D1": ([F, ["kaki", 6], C], 5, "1080p", HOMME + AUTO +
+           "Night, inside this car on the motorway: the man drives, both hands on the wheel, focused, jaw tight. "
+           "Orange motorway lights sweep across his face rhythmically, the dashboard glows softly. He glances once "
+           "at the rear-view mirror, then back at the road. Medium close-up from the passenger seat. " + REEL + SON +
+           " Engine hum at high speed, wind noise, tyre roar.", "native"),
+    "D2": ([F, ["kaki", 6], C], 5, "1080p", HOMME + AUTO +
+           "Night, the car speeds on an empty motorway. Tracking shot from a car driving alongside, at window level: "
+           "we see the man in profile through the open driver window, wind in the cabin, orange lights streaking "
+           "over the black bodywork and his face. " + REEL + SON + " Loud engine, wind rush.", "native"),
+    "D3": ([C], 5, "1080p", AUTO.replace("@image_3", "@image_1") +
+           "Night, empty motorway lit by orange lamps. Low chase shot from behind: this car accelerates hard, "
+           "overtakes a slow truck in the right lane, red tail lights and exhaust heat shimmer, the gap grows. "
+           + REEL + SON + " Engine downshift and roar, truck passing, wind.", "native"),
+    "D4": ([C], 5, "1080p", AUTO.replace("@image_3", "@image_1") +
+           "Night, the car turns off the street and drives down the curved concrete ramp of an underground car "
+           "park, headlights sweeping the walls, tyres squealing slightly on the painted floor, it rolls toward the "
+           "camera and stops. Static camera at the bottom of the ramp. " + REEL + SON +
+           " Engine echo in the concrete, tyre squeal, then idle.", "native"),
+    "D5": ([F, ["kaki", 1], C], 5, "1080p",
+           "@image_1 shows the man (keep exactly his face, hair and beard). @image_2 shows the exact outfit he wears: "
+           "olive green reversible zip vest with cream collar, cream sweater, olive trousers, white sneakers. "
+           + AUTO + "Underground car park at night, cold fluorescent light. The driver door opens, the man steps out "
+           "wearing exactly this outfit, closes the door and walks calmly toward the back of the car, glancing "
+           "around once. Full body, camera static at waist height. " + REEL + SON +
+           " Door opening and slam echoing, footsteps on concrete, engine ticking as it cools.", "native"),
+    "D6": ([F, ["kaki", 5], ["bordeaux", 5], ["noir", 5], ["marine", 5], C], 5, "1080p",
+           "@image_1 shows the man. @image_2, @image_3, @image_4 and @image_5 show folded clothing sets: olive, "
+           "burgundy, black and navy reversible zip vests with cream collars, cream sweaters and matching trousers. "
+           "@image_6 shows the black hatchback. Underground car park at night. Over-the-shoulder shot behind the "
+           "man: he lifts the tailgate of this car; the trunk light comes on and reveals the boot neatly packed with "
+           "these exact folded clothing sets, olive, burgundy, black and navy, flat and crisp, stacked in tidy rows. "
+           "Camera slowly pushes in past his shoulder onto the clothes. The clothes keep exactly their colours, cream "
+           "collars and silver zips, folded flat like in a shop. No bags, no boxes, no packages. " + REEL + SON +
+           " Tailgate latch click, hydraulic hiss, quiet echo.", "native"),
+    "D7": ([F, ["bordeaux", 6]], 5, "1080p",
+           "@image_1 shows the man, wearing an olive green vest with a cream collar over a cream sweater. @image_2 "
+           "shows a burgundy reversible zip vest with a cream collar. Underground car park at night, standing at the "
+           "open trunk lit from inside. He takes this exact burgundy vest from the trunk, holds it up in front of "
+           "him with both hands to show it, then lowers it and looks straight into the camera with a slight "
+           "confident half-smile. Medium shot, eye level. " + REEL + SON + " Fabric rustle, quiet car park echo.",
+           "native"),
+})
+
+GOFAST.update({
+    "D5b": ([F, ["kaki", 1], C], 5, "1080p",
+            "@image_1 shows the man (keep exactly his face, hair and beard). @image_2 shows the exact outfit he wears: "
+            "olive green reversible zip vest with cream collar, cream sweater, olive trousers, white sneakers. "
+            "@image_3 shows the car: the same small black 5-door hot hatchback. Underground car park at night, cold "
+            "fluorescent light. Camera placed behind the car, rear three-quarter view, the car is parked with its "
+            "back to us: the driver door opens, the man steps out wearing exactly this outfit, shuts the door and "
+            "walks calmly toward the camera along the side of the car to the tailgate. Full body. No logos or badges "
+            "anywhere on the car, number plate blank. " + REEL + SON +
+            " Door opening and slam echoing, footsteps on concrete, engine ticking as it cools.", "native"),
+    "D6b": ([F, ["kaki", 5], ["bordeaux", 5], ["noir", 5], ["marine", 5], ["gris", 5], ["marron", 5]], 5, "1080p",
+            "@image_1 shows the man. @image_2 to @image_7 show folded clothing sets: reversible zip vests with "
+            "contrast collars, sweaters and matching trousers in olive, burgundy, black, navy, charcoal grey and "
+            "brown. Underground car park at night. Over-the-shoulder shot behind the man standing at the back of a "
+            "small black hatchback: the tailgate is already rising, the trunk light comes on, and the whole boot is "
+            "completely full of these folded clothing sets, many of each colour, in neat flat piles side by side "
+            "like a shop shelf, vests on top showing their collars and silver zips. The camera slowly pushes in past "
+            "his shoulder onto the clothes and stops. The clothes keep exactly their colours and shapes. No bags, "
+            "no boxes, no packages, no logos. " + REEL + SON + " Hydraulic tailgate hiss, quiet echo.", "native"),
+})
+
 def b64_photo(couleur, n):
     im = Image.open(photo(couleur, n)).convert("RGB")
     im.thumbnail((1400, 2100), Image.LANCZOS)
     import io
     buf = io.BytesIO()
     im.save(buf, "JPEG", quality=92)
+    return base64.b64encode(buf.getvalue()).decode()
+
+
+def b64_fichier(chemin):
+    im = Image.open(RACINE / chemin).convert("RGB")
+    im.thumbnail((1400, 2100), Image.LANCZOS)
+    import io
+    buf = io.BytesIO()
+    im.save(buf, "JPEG", quality=93)
     return base64.b64encode(buf.getvalue()).decode()
 
 
@@ -348,9 +453,11 @@ def lancer(noms):
             print(nom, "déjà envoyé :", suivi[nom]["id"])
             continue
         if nom in GOFAST:
-            refs, duree, res, texte = GOFAST[nom]
-            contents = [{"type": "prompt", "text": texte}] + [{"type": "refer_image", "url": b64_photo(*r)} for r in refs]
-            reglages = {"resolution": res, "duration": duree, "audio": "off", "multi_shot": False, "aspect_ratio": "9:16"}
+            refs, duree, res, texte, *son = GOFAST[nom]
+            contents = [{"type": "prompt", "text": texte}] + [
+                {"type": "refer_image", "url": b64_fichier(r) if isinstance(r, str) else b64_photo(*r)} for r in refs]
+            reglages = {"resolution": res, "duration": duree, "audio": son[0] if son else "off", "multi_shot": False,
+                        "aspect_ratio": "9:16"}
             chemin = "/omni-video/kling-3.0-omni"
         elif nom in OMNI:
             r1, r2, duree, texte = OMNI[nom]
