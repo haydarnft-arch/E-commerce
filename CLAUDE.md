@@ -10,3 +10,7 @@
 - Choisir directement, pas de liste pour/contre. Réponses courtes, en français simple.
 - Avant de dire qu'une info manque (prix fournisseur, livraison, marges, décisions passées), la chercher dans
   `boutique/PLAN-CASH.md`, `boutique/REPRISE-BOUTIQUE-MATCHA.md` et `boutique/videos/LISEZMOI.md`.
+- Chaque information donnée porte son origine, avec le lien : « Officiel » (État, UE, Meta, Shopify, texte de loi),
+  « Ton fournisseur / tes notes » (devis, chiffres du projet) ou « Pas vérifié » (blogs qui vendent un outil,
+  chiffres sans méthode). Ne jamais présenter un chiffre « Pas vérifié » comme une vérité, ni en faire un conseil.
+- Ne pas employer de mot technique (agent, 3PL, DDP, CPM…) sans l'expliquer en une phrase simple.
