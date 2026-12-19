@@ -1,0 +1,4 @@
+.hyperframes/
+node_modules/
+# recréés par : python3 boutique/outils/montage_kling.py couper
+assets/clips/

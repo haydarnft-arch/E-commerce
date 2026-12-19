@@ -1,0 +1,263 @@
+<!doctype html>
+<html lang="fr" data-resolution="portrait">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=1080, height=1920" />
+    <script src="assets/vendor/gsap.min.js"></script>
+    <style>
+      @font-face { font-family: "Cormorant"; src: url("assets/fonts/Cormorant-SemiBold.woff2") format("woff2"); font-weight: 600; font-style: normal; font-display: block; }
+      @font-face { font-family: "Cormorant"; src: url("assets/fonts/Cormorant-SemiBoldItalic.woff2") format("woff2"); font-weight: 600; font-style: italic; font-display: block; }
+      @font-face { font-family: "Nunito Sans"; src: url("assets/fonts/NunitoSans.woff2") format("woff2"); font-weight: 200 1000; font-display: block; }
+      :root { --sable: #e2d8c6; --creme: #f5f0e6; --vert: #1f3329; --encre: #1c211d; --lin: #c8b99f;
+              --serif: "Cormorant", Georgia, serif; --sans: "Nunito Sans", Arial, sans-serif; }
+      * { margin: 0; padding: 0; box-sizing: border-box; }
+      html, body { width: 1080px; height: 1920px; overflow: hidden; background: var(--sable); }
+      #root { position: relative; width: 1080px; height: 1920px; overflow: hidden; background: var(--sable); color: var(--encre); }
+      .clip, .scene { position: absolute; inset: 0; }
+      video.plan { position: absolute; inset: 0; width: 1080px; height: 1920px; object-fit: cover; z-index: 1; }
+      .scene { z-index: 5; }
+
+      .titre { position: absolute; left: 120px; top: 282px; width: 800px; z-index: 1; }
+      .label { display: flex; align-items: center; gap: 18px; font: 800 26px/1 var(--sans); letter-spacing: .26em; text-transform: uppercase; margin-bottom: 24px; }
+      .label i { display: block; width: 46px; height: 2px; background: currentColor; transform-origin: 0 50%; }
+      .h { font: 600 128px/.95 var(--serif); letter-spacing: -.012em; }
+      .h em { font-style: italic; }
+      .ligne { display: block; overflow: hidden; padding-bottom: .12em; margin-bottom: -.12em; }
+      .ligne > .in { display: inline-block; }
+      .sous { margin-top: 24px; font: 700 28px/1.3 var(--sans); letter-spacing: 0; }
+      .etroit .h { font-size: 112px; }
+      #voile-o { position: absolute; left: -200px; top: 60px; width: 900px; height: 700px; z-index: 0;
+                 background: radial-gradient(closest-side, rgba(240,233,220,.72), rgba(240,233,220,0)); }
+      #fond-coloris { z-index: 0; background: radial-gradient(70% 55% at 50% 58%, rgb(228,221,206) 0%, rgb(214,206,190) 100%); }
+      #fond-produit { z-index: 0; background: radial-gradient(70% 55% at 50% 58%, rgb(226,218,195) 0%, rgb(212,204,178) 100%); }
+      #v-a, #v-b, #v-f1, #v-f2, #v-f3, #v-f4, #v-f5 { transform: scale(.86); transform-origin: 50% 100%;
+                   -webkit-mask-image: linear-gradient(to bottom, transparent 0%, #000 10%), linear-gradient(to right, transparent 0%, #000 8%, #000 92%, transparent 100%);
+                   -webkit-mask-composite: source-in; mask-composite: intersect; }
+      #v-f1, #v-f2, #v-f3, #v-f4 { transform: translateX(60px) scale(.86); }
+      #v-f5 { transform: translateX(150px) scale(.86); }
+
+      /* repère technique : point + trait + légende */
+      .repere { position: absolute; z-index: 6; }
+      .repere .pt { position: absolute; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; background: var(--creme);
+                    box-shadow: 0 0 0 2px var(--encre); }
+      .repere .anneau { opacity: 0; position: absolute; width: 18px; height: 18px; margin: -9px 0 0 -9px; border-radius: 50%; border: 2px solid var(--encre); }
+      .repere .trait { position: absolute; height: 2px; background: var(--encre); top: -1px; transform-origin: 100% 50%; }
+      .repere .txt { position: absolute; white-space: nowrap; font: 800 26px/1 var(--sans); letter-spacing: .22em; text-transform: uppercase; top: -84px; }
+      .repere .txt b { display: block; font: 600 46px/1 var(--serif); letter-spacing: 0; text-transform: none; margin-top: 10px; }
+
+      #marque { position: absolute; inset: 290px 120px auto auto; width: 150px; height: auto; z-index: 7; }
+      #compteur { position: absolute; right: 120px; top: 284px; font: 800 26px/1 var(--sans); letter-spacing: .24em; z-index: 7; white-space: nowrap; }
+      #compteur span { position: absolute; right: 0; top: 0; }
+      .nom { position: absolute; left: 120px; top: 1090px; font: 600 64px/1 var(--serif); white-space: nowrap; }
+      .nom em { font-style: italic; }
+      .nom small { display: block; margin-top: 14px; font: 800 26px/1 var(--sans); letter-spacing: .26em; text-transform: uppercase; }
+
+      #eclat { position: absolute; top: 0; left: -700px; width: 600px; height: 1920px; z-index: 8; mix-blend-mode: screen; opacity: 0;
+               background: linear-gradient(100deg, rgba(255,248,232,0) 0%, rgba(255,248,232,.55) 50%, rgba(255,248,232,0) 100%); }
+      #vignette { position: absolute; inset: 0; z-index: 9; pointer-events: none;
+                  background: radial-gradient(120% 80% at 50% 45%, rgba(0,0,0,0) 55%, rgba(28,33,29,.22) 100%); }
+
+      /* écran final */
+      #fin { z-index: 10; background: var(--vert); color: var(--creme); }
+      #arche { position: absolute; inset: auto; left: 280px; top: 118px; width: 520px; height: 700px; z-index: 11; object-fit: cover;
+               object-position: 50% 26%; border-radius: 260px 260px 0 0; }
+      #arche-cadre { position: absolute; left: 50%; top: 100px; width: 556px; height: 736px; margin-left: -278px; border: 2px solid rgba(245,240,230,.55);
+                     border-radius: 278px 278px 0 0; border-bottom: 0; }
+      #logo { position: absolute; left: 50%; top: 880px; width: 500px; margin-left: -250px; }
+      #devise { position: absolute; left: 120px; width: 840px; top: 964px; text-align: center; font: 600 60px/1 var(--serif); }
+      #prix { position: absolute; left: 120px; width: 840px; top: 1052px; text-align: center; font: 700 32px/1 var(--sans); letter-spacing: .02em; }
+      #livraison { position: absolute; left: 120px; width: 840px; top: 1100px; text-align: center; font: 800 28px/1 var(--sans);
+                   letter-spacing: .1em; text-transform: uppercase; color: var(--lin); }
+      #bouton { position: absolute; left: 50%; top: 1152px; transform: translateX(-50%); border: 2px solid var(--creme); color: var(--creme);
+                font: 900 28px/1 var(--sans); letter-spacing: .28em; text-transform: uppercase; padding: 24px 54px 23px; white-space: nowrap; }
+
+      #grain { position: absolute; left: -128px; top: -128px; width: 1336px; height: 2176px; background: url("assets/grain.png");
+               opacity: .07; mix-blend-mode: overlay; pointer-events: none; z-index: 50; }
+    </style>
+  </head>
+  <body>
+    <div id="root" data-composition-id="main" data-start="0" data-duration="21.6" data-width="1080" data-height="1920">
+      <div id="fond-produit" class="clip" data-start="4.2" data-duration="4.8"></div>
+      <div id="fond-coloris" class="clip fond" data-start="14.4" data-duration="3.0"></div>
+      <video id="v-o" class="clip plan" data-start="0.0" data-duration="2.4" src="assets/clips/o.mp4" muted playsinline></video>
+      <video id="v-c" class="clip plan" data-start="2.4" data-duration="1.8" src="assets/clips/c.mp4" muted playsinline></video>
+      <video id="v-a" class="clip plan" data-start="4.2" data-duration="3.0" src="assets/clips/a.mp4" muted playsinline></video>
+      <video id="v-b" class="clip plan" data-start="7.2" data-duration="1.8" src="assets/clips/b.mp4" muted playsinline></video>
+      <video id="v-d" class="clip plan" data-start="9.0" data-duration="3.0" src="assets/clips/d.mp4" muted playsinline></video>
+      <video id="v-e" class="clip plan" data-start="12.0" data-duration="2.4" src="assets/clips/e.mp4" muted playsinline></video>
+      <video id="v-f1" class="clip plan" data-start="14.4" data-duration="0.6" src="assets/clips/f1.mp4" muted playsinline></video>
+      <video id="v-f2" class="clip plan" data-start="15.0" data-duration="0.6" src="assets/clips/f2.mp4" muted playsinline></video>
+      <video id="v-f3" class="clip plan" data-start="15.6" data-duration="0.6" src="assets/clips/f3.mp4" muted playsinline></video>
+      <video id="v-f4" class="clip plan" data-start="16.2" data-duration="0.6" src="assets/clips/f4.mp4" muted playsinline></video>
+      <video id="v-f5" class="clip plan" data-start="16.8" data-duration="0.6" src="assets/clips/f5.mp4" muted playsinline></video>
+      <!-- O : appartement haussmannien -->
+      <div id="t-o" class="scene clip" data-start="0.0" data-duration="2.4">
+        <div id="voile-o"></div>
+        <div class="titre etroit">
+          <div class="label"><i></i>Le réversible</div>
+          <div class="h"><span class="ligne"><span class="in">Un</span></span><span class="ligne"><span class="in">gilet.</span></span></div>
+        </div>
+      </div>
+
+      <!-- C : macro du col -->
+      <div id="t-c" class="scene clip" data-start="2.4" data-duration="1.8">
+        <div class="titre">
+          <div class="label"><i></i>Col montant</div>
+          <div class="h"><span class="ligne"><span class="in">Un zip.</span></span></div>
+        </div>
+      </div>
+
+      <!-- A : le zip s'ouvre seul -->
+      <div id="t-a" class="scene clip" data-start="4.2" data-duration="3.0">
+        <div class="titre">
+          <div class="label"><i></i>Réversible</div>
+          <div class="h"><span class="ligne"><span class="in">Deux <em>faces</em>.</span></span></div>
+        </div>
+      </div>
+
+      <div class="repere clip" id="r-a1" data-start="4.2" data-duration="3.0" style="left:402px; top:1150px">
+        <div class="trait" style="left:-282px; width:264px"></div><div class="anneau"></div><div class="pt"></div>
+        <div class="txt" style="left:-282px">Face A<b>Kaki</b></div>
+      </div>
+      <div class="repere clip" id="r-a2" data-start="4.2" data-duration="4.8" style="left:626px; top:1215px">
+        <div class="trait" style="left:-506px; width:488px"></div><div class="anneau"></div><div class="pt"></div>
+        <div class="txt" style="left:-506px">Face B<b>Crème</b></div>
+      </div>
+
+      <!-- B : face crème -->
+      <div id="t-b" class="scene clip" data-start="7.2" data-duration="1.8">
+        <div class="titre">
+          <div class="label"><i></i>Côté clair</div>
+          <div class="h"><span class="ligne"><span class="in">Retourne-le.</span></span></div>
+        </div>
+      </div>
+
+      <!-- D : il ouvre son gilet -->
+      <div id="t-d" class="scene clip" data-start="9.0" data-duration="3.0">
+        <div class="titre etroit">
+          <div class="label"><i></i>Kaki &amp; crème</div>
+          <div class="h"><span class="ligne"><span class="in">Deux</span></span><span class="ligne"><span class="in"><em>looks</em>.</span></span></div>
+        </div>
+      </div>
+
+      <!-- E : demi-tour -->
+      <div id="t-e" class="scene clip" data-start="12.0" data-duration="2.4">
+        <div class="titre etroit">
+          <div class="label"><i></i>L'ensemble</div>
+          <div class="h"><span class="ligne"><span class="in">Trois</span></span><span class="ligne"><span class="in">pièces.</span></span></div>
+          <div class="sous">Gilet · haut · pantalon</div>
+        </div>
+      </div>
+
+      <!-- F : coloris -->
+      <div id="t-f" class="scene clip" data-start="14.4" data-duration="3.0">
+        <div class="titre etroit">
+          <div class="label"><i></i>Du S au XXL</div>
+          <div class="h"><span class="ligne"><span class="in">Six</span></span><span class="ligne"><span class="in"><em>coloris</em>.</span></span></div>
+        </div>
+        <div class="nom" id="n1"><em>Bordeaux</em><small>&amp; crème</small></div>
+        <div class="nom" id="n2"><em>Marine</em><small>&amp; crème</small></div>
+        <div class="nom" id="n3"><em>Noir</em><small>&amp; crème</small></div>
+        <div class="nom" id="n4"><em>Gris</em><small>&amp; gris clair</small></div>
+        <div class="nom" id="n5"><em>Marron</em><small>&amp; camel</small></div>
+        <div id="compteur"><span id="k1">02 / 06</span><span id="k2">03 / 06</span><span id="k3">04 / 06</span><span id="k4">05 / 06</span><span id="k5">06 / 06</span></div>
+      </div>
+
+      <img id="marque" class="clip" data-start="0" data-duration="14.4" src="assets/logo-encre.png" alt="Vander" />
+
+      <!-- Fin -->
+      <div id="fin" class="scene clip" data-start="17.4" data-duration="4.2">
+        <div id="arche-cadre"></div>
+        <img id="logo" src="assets/logo-creme.png" alt="Vander" />
+        <div id="devise"><span class="ligne"><span class="in">Le gilet réversible</span></span></div>
+        <div id="prix">L'ensemble 3 pièces · 119,99 €</div>
+        <div id="livraison">Livraison offerte dès 60 €</div>
+        <div id="bouton">Lien en bio</div>
+      </div>
+
+      <video id="arche" class="clip" data-start="17.4" data-duration="4.2" src="assets/clips/fin.mp4" muted playsinline></video>
+      <div id="eclat" class="clip" data-start="0" data-duration="21.6"></div>
+      <div id="vignette" class="clip" data-start="0" data-duration="21.6"></div>
+      <div id="grain" class="clip" data-start="0" data-duration="21.6"></div>
+      <audio id="musique" data-start="0" data-duration="21.6" data-volume="1" src="assets/musique.wav"></audio>
+    </div>
+
+    <script>
+      const tl = gsap.timeline({ paused: true });
+      const T = 0.6;
+      function TITRE(sel, t, fin) {
+        tl.fromTo(sel + " .label", { opacity: 0, x: -14 }, { opacity: 1, x: 0, duration: 0.45, ease: "power2.out" }, t + 0.05);
+        tl.fromTo(sel + " .label i", { scaleX: 0 }, { scaleX: 1, duration: 0.5, ease: "power3.out" }, t + 0.05);
+        tl.fromTo(sel + " .h .in", { yPercent: 115 }, { yPercent: 0, duration: 0.7, ease: "expo.out", stagger: 0.07 }, t + 0.12);
+        tl.to(sel + " .titre", { opacity: 0, duration: 0.18, ease: "power1.in" }, fin - 0.2);
+      }
+      function REPERE(sel, t, fin) {
+        tl.fromTo(sel + " .pt", { scale: 0 }, { scale: 1, duration: 0.35, ease: "back.out(3)" }, t);
+        tl.fromTo(sel + " .anneau", { scale: 1, opacity: 0.9 }, { scale: 3.2, opacity: 0, duration: 0.9, ease: "power2.out", immediateRender: false }, t + 0.05);
+        tl.fromTo(sel + " .trait", { scaleX: 0 }, { scaleX: 1, duration: 0.45, ease: "power3.out" }, t + 0.1);
+        tl.fromTo(sel + " .txt", { opacity: 0, y: 10 }, { opacity: 1, y: 0, duration: 0.4, ease: "power2.out" }, t + 0.3);
+        tl.to(sel, { opacity: 0, duration: 0.18 }, fin - 0.2);
+      }
+      function ECLAT(t) {
+        tl.fromTo("#eclat", { x: 0, opacity: 0.9 }, { x: 2400, opacity: 0.9, duration: 0.55, ease: "power2.inOut", immediateRender: false }, t - 0.3);
+        tl.set("#eclat", { opacity: 0 }, t + 0.26);
+      }
+      TITRE("#t-o", 0.0, 2.4);
+      TITRE("#t-c", 2.4, 4.2);
+      TITRE("#t-a", 4.2, 7.2);
+      TITRE("#t-b", 7.2, 9.0);
+      TITRE("#t-d", 9.0, 12.0);
+      TITRE("#t-e", 12.0, 14.4);
+      TITRE("#t-f", 14.4, 17.4);
+      REPERE("#r-a1", 4.55, 6.4);
+      REPERE("#r-a2", 6.4, 9.0);
+      tl.set("#r-a2", { opacity: 1 }, 0);
+      tl.set("#eclat", { opacity: 0, x: 0 }, 0);
+      tl.set("#r-a2", { left: 626 }, 0); tl.set("#r-a2", { left: 330 }, 7.2);
+      tl.set("#r-a2 .trait", { left: -506, width: 488 }, 0); tl.set("#r-a2 .trait", { left: -210, width: 192 }, 7.2);
+      tl.set("#r-a2 .txt", { left: -506 }, 0); tl.set("#r-a2 .txt", { left: -210 }, 7.2);
+      tl.fromTo("#n1", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 14.4);
+      tl.set("#k1", { opacity: 1 }, 14.4);
+      tl.set("#k1", { opacity: 0 }, 0);
+      tl.set("#n1", { opacity: 0 }, 15.0);
+      tl.set("#k1", { opacity: 0 }, 15.0);
+      tl.fromTo("#n2", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 15.0);
+      tl.set("#k2", { opacity: 1 }, 15.0);
+      tl.set("#k2", { opacity: 0 }, 0);
+      tl.set("#n2", { opacity: 0 }, 15.6);
+      tl.set("#k2", { opacity: 0 }, 15.6);
+      tl.fromTo("#n3", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 15.6);
+      tl.set("#k3", { opacity: 1 }, 15.6);
+      tl.set("#k3", { opacity: 0 }, 0);
+      tl.set("#n3", { opacity: 0 }, 16.2);
+      tl.set("#k3", { opacity: 0 }, 16.2);
+      tl.fromTo("#n4", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 16.2);
+      tl.set("#k4", { opacity: 1 }, 16.2);
+      tl.set("#k4", { opacity: 0 }, 0);
+      tl.set("#n4", { opacity: 0 }, 16.8);
+      tl.set("#k4", { opacity: 0 }, 16.8);
+      tl.fromTo("#n5", { opacity: 0, y: 24 }, { opacity: 1, y: 0, duration: 0.3, ease: "power3.out" }, 16.8);
+      tl.set("#k5", { opacity: 1 }, 16.8);
+      tl.set("#k5", { opacity: 0 }, 0);
+      ECLAT(2.4);
+      ECLAT(9.0);
+      ECLAT(14.4);
+      tl.fromTo("#fin", { yPercent: 100 }, { yPercent: 0, duration: 0.55, ease: "power4.inOut" }, 17.099999999999998);
+      tl.fromTo("#arche", { clipPath: "inset(100% 0% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.9, ease: "power3.inOut" }, 17.599999999999998);
+      tl.fromTo("#arche-cadre", { opacity: 0, scale: 0.97 }, { opacity: 1, scale: 1, duration: 0.9, ease: "power2.out" }, 17.9);
+      tl.fromTo("#logo", { clipPath: "inset(0% 100% 0% 0%)" }, { clipPath: "inset(0% 0% 0% 0%)", duration: 0.9, ease: "power3.inOut" }, 17.95);
+      tl.fromTo("#devise .in", { yPercent: 115 }, { yPercent: 0, duration: 0.7, ease: "expo.out" }, 18.4);
+      tl.fromTo("#prix", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 18.85);
+      tl.fromTo("#livraison", { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: "power2.out" }, 19.05);
+      tl.fromTo("#bouton", { opacity: 0, scale: 0.9 }, { opacity: 1, scale: 1, duration: 0.45, ease: "back.out(2)" }, 19.1);
+      tl.to("#bouton", { backgroundColor: "rgba(245,240,230,.16)", duration: 0.3, yoyo: true, repeat: 1 }, 20.25);
+      tl.fromTo("#marque", { opacity: 0 }, { opacity: 1, duration: 0.6 }, 0.2);
+      for (let f = 0; f < Math.ceil(21.6 * 15); f++) {
+        tl.set("#grain", { x: -Math.round(64 + 60 * Math.sin(f * 12.9898)), y: -Math.round(64 + 60 * Math.sin(f * 78.233)) }, f / 15);
+      }
+      window.__timelines = window.__timelines || {};
+      window.__timelines["main"] = tl;
+      tl.seek(0);
+    </script>
+  </body>
+</html>

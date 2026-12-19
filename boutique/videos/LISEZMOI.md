@@ -27,3 +27,15 @@ Musique faite maison (aucun service payant), -14 LUFS environ.
     npx hyperframes@0.10.46 render -q delivery -o ../sortie/vander-pub-20s.mp4
 
 Tout le montage est dans `pub-vander/index.html` (textes, minutage, animations).
+
+## Pub Kling « Réversible » (21,6 s)
+
+Vidéo : `sortie/vander-pub-kling.mp4`. Les 12 plans viennent de Kling 3.0 (1080p, sans son), animés à partir des vraies photos du produit posées sur un fond studio sable.
+
+- `outils/pub_kling.py images` : fabrique les images de départ (`pub-kling/images-depart/`).
+- `outils/pub_kling.py lancer A D …` puis `suivre` : envoie les plans à Kling et télécharge les clips (`pub-kling/clips/`). Un seul envoi par plan. Le suivi est dans `pub-kling/kling.json`.
+- `outils/montage_kling.py` : coupe et étalonne les clips, crée la musique, écrit `pub-kling/index.html`.
+- Rendu : `cd pub-kling && npm run render`, puis compression en CRF 18.
+
+Coût : 40 unités sur le pack de 100 (environ 3,90 $). Les clips bruts restent téléchargeables chez Kling pendant 30 jours ; ils sont gardés ici.
+Sur TikTok, active l'étiquette « Contenu généré par l'IA ».

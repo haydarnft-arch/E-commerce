@@ -1,0 +1,9 @@
+{
+  "name": "vander-pub-kling",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check": "npx --yes hyperframes@0.10.46 check",
+    "render": "npx --yes hyperframes@0.10.46 render -q delivery -w 4 -o ../sortie/vander-pub-kling-22s.mp4"
+  }
+}
