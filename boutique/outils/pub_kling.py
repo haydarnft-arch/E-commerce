@@ -261,6 +261,33 @@ OMNI.update({
            "olive colour, cream collar and lining, silver zip, same shape. No person, no text, no logo."),
 })
 
+# --- Format viral « escalator » : même homme, même cadre, le coloris change à chaque temps
+COULEUR_EN = {"kaki": "olive green", "bordeaux": "burgundy", "marine": "navy blue", "noir": "black",
+              "gris": "charcoal grey", "marron": "dark brown"}
+
+
+def escalator(c):
+    return (f"@image_1 shows a man. @image_2 shows a {COULEUR_EN[c]} reversible zip vest. The man from @image_1, same face, "
+            f"now wearing exactly the vest from @image_2 ({TENUES[c]}) and white sneakers, rides a long escalator up "
+            "toward the camera inside a grand Parisian department store with an ornate art nouveau glass dome and "
+            "golden balconies. Fixed camera at the top of the escalator, centred, eye level, 35mm, he stands still "
+            "with one hand on the rail and looks straight into the lens with calm confidence. Bright soft daylight "
+            "from the dome. " + STYLE + "The vest keeps exactly the colour, collar, silver zip and shape of @image_2. "
+            "Natural hands, no text, no logo, no other people in the foreground.")
+
+
+for _c in COULEUR_EN:
+    OMNI[f"X-{_c}"] = (["kaki", 1], [_c, 6], 3, escalator(_c))
+
+OMNI["S"] = (["kaki", 1], ["kaki", 3], 5,
+             "@image_1 shows a man wearing an olive green reversible zip vest with a cream collar, a cream sweater, olive "
+             "trousers and white sneakers. @image_2 shows the same vest turned inside out: cream outside with an olive "
+             "collar. In a bright Parisian Haussmann apartment with herringbone parquet and tall windows, this same man "
+             "faces the camera wearing the olive side, then does one fast confident 360 degree spin on the spot; when he "
+             "faces the camera again the vest is now cream on the outside exactly like @image_2, olive collar, same "
+             "sweater and trousers. He finishes with a slight smile. Full body, fixed camera, 35mm, motion blur during "
+             "the spin. " + STYLE + "Same face, natural hands, no text, no logo.")
+
 def b64_photo(couleur, n):
     im = Image.open(photo(couleur, n)).convert("RGB")
     im.thumbnail((1400, 2100), Image.LANCZOS)

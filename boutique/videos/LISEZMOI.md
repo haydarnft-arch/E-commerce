@@ -47,3 +47,9 @@ Sur TikTok, active l'étiquette « Contenu généré par l'IA ».
 - Montage : `python3 boutique/outils/montage_maison.py prep` puis `… 30`, `… 15`, `… 6` (chaque version a son propre montage et sa musique), rendu HyperFrames depuis `boutique/videos/maison`.
 - Fichiers : `sortie/vander-deux-faces-30s.mp4`, `-15s.mp4`, `-6s.mp4` (1080×1920, 30 i/s).
 - TikTok : activer « Contenu généré par l'IA ».
+
+## Format viral « Escalator » (15 s)
+
+- Caméra fixe, le même homme monte l'escalator et le coloris change à chaque temps (6 coloris), puis spin : le gilet passe du kaki au crème.
+- Plans Kling Omni X-{coloris} (3 s) et S (5 s) dans `outils/pub_kling.py` ; montage `python3 boutique/outils/montage_viral.py`.
+- Fichier : `sortie/vander-escalator-15s.mp4`. TikTok : activer « Contenu généré par l'IA ».

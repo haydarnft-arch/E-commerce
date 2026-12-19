@@ -238,5 +238,89 @@
     "package_type": "video"
    }
   ]
+ },
+ "X-kaki": {
+  "id": "963289920729137105",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "2.4",
+    "package_type": "video"
+   }
+  ]
+ },
+ "X-bordeaux": {
+  "id": "963290308186359437",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "2.4",
+    "package_type": "video"
+   }
+  ]
+ },
+ "X-marine": {
+  "id": "963290190666811821",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "2.4",
+    "package_type": "video"
+   }
+  ]
+ },
+ "X-noir": {
+  "id": "963289832405481843",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "2.4",
+    "package_type": "video"
+   }
+  ]
+ },
+ "X-gris": {
+  "id": "963290442702520781",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "2.4",
+    "package_type": "video"
+   }
+  ]
+ },
+ "X-marron": {
+  "id": "963290937932383954",
+  "statut": "succeeded",
+  "duree": 3,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "2.4",
+    "package_type": "video"
+   }
+  ]
+ },
+ "S": {
+  "id": "963290669454342569",
+  "statut": "succeeded",
+  "duree": 5,
+  "cout": [
+   {
+    "charge_type": "unit",
+    "amount": "4",
+    "package_type": "video"
+   }
+  ]
  }
 }
