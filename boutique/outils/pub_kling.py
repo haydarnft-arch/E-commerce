@@ -409,6 +409,78 @@ GOFAST.update({
             "no boxes, no packages, no logos. " + REEL + SON + " Hydraulic tailgate hiss, quiet echo.", "native"),
 })
 
+# --- Go-fast v2 : vraie voiture (même modèle partout), conducteur énervé, rythme rapide
+RS3 = ("a gloss black Audi RS3 Sportback, current generation, black wheels, red brake calipers, two large oval "
+       "exhaust tips, dark tinted windows")
+VITE = ("Fast, aggressive, high energy: strong camera shake, motion blur, speed light streaks. ")
+COLERE = ("He is angry and intense: jaw clenched, frown, eyes locked on the road ahead the whole time, he never "
+          "looks at the camera, never smiles. ")
+GOFAST.update({
+    "E0": ([], 5, "1080p",
+           f"Night, empty motorway with orange lamps. Low tracking shot from a chase car right behind and slightly to "
+           f"the side of {RS3}, flat out at very high speed, the exhausts crackle, lamps strobe over the glossy "
+           "bodywork, the car pulls away. " + VITE + REEL + SON + " Five-cylinder engine screaming at high revs, "
+           "exhaust crackle, wind rush.", "native"),
+    "E3": ([F, ["kaki", 6]], 5, "1080p",
+           "@image_1 shows the man (keep exactly his face, hair and beard). @image_2 shows the olive green reversible "
+           "zip vest with a cream collar he wears over a cream sweater. Night, inside a sports car at very high speed "
+           "on the motorway: he drives with both hands gripping the wheel. " + COLERE + "Orange lamps strobe fast "
+           "across his face. Side profile close-up from the passenger seat, the camera shakes with the speed. "
+           + VITE + REEL + SON + " Loud engine at high revs, wind, tyre roar.", "native"),
+    "E4": ([F, ["kaki", 6]], 3, "1080p",
+           "@image_1 shows the man. @image_2 shows the olive green vest with a cream collar he wears over a cream "
+           "sweater. Night, inside a sports car: extreme close-up of his hand slamming the gear paddle and gripping "
+           "the steering wheel, knuckles tight, cream sleeve and olive vest edge visible, then a fast tilt up to his "
+           "eyes fixed on the road, furious. " + VITE + REEL + SON + " Gear shift bang, engine revs jump.", "native"),
+})
+
+R = "boutique/videos/pub-kling/images-depart/rs3.jpg"
+AUDI = "@image_1 shows the car: " + RS3 + ". Keep exactly this car. "
+GOFAST.update({
+    "E1": ([R], 4, "1080p", AUDI + "Night, a long motorway tunnel lined with bright lamps: this car blasts through "
+           "the tunnel toward and past the camera, the lamps strobe fast over the bodywork, headlights flare into "
+           "the lens. Low camera at the side of the lane. " + VITE + REEL + SON +
+           " Engine roar echoing in the tunnel, doppler pass-by, exhaust crackle.", "native"),
+    "E2": ([R], 3, "1080p", AUDI + "Night, motorway at very high speed: extreme low close-up tracking the front "
+           "wheel of this car, black wheel spinning, red brake caliper, asphalt and lane markings streaking past in "
+           "a blur, orange lamp reflections sliding over the wheel arch. " + VITE + REEL + SON +
+           " Tyre roar, engine at high revs, wind.", "native"),
+    "E5": ([R], 3, "1080p", AUDI + "Night, aerial drone shot from high above, looking straight down, following "
+           "this car racing along an empty curved motorway, it overtakes two slower cars, its headlights and red "
+           "tail lights draw light trails. " + VITE.replace("strong camera shake, ", "") + REEL + SON +
+           " Distant engine roar, wind.", "native"),
+    "E6": ([R], 5, "1080p", AUDI + "Night, the car dives down the ramp into a concrete underground car park fast, "
+           "brakes hard, the nose dips, tyres squeal, it swings into a parking bay and stops abruptly, headlights "
+           "glaring. Static camera inside the car park. " + VITE.replace("strong camera shake, motion blur, ", "")
+           + REEL + SON + " Engine echo in concrete, hard braking, tyre squeal, engine cut.", "native"),
+})
+
+GOFAST.update({
+    "E7": ([F, ["kaki", 1], R], 5, "1080p",
+           "@image_1 shows the man (keep exactly his face, hair and beard). @image_2 shows the exact outfit he wears: "
+           "olive green reversible zip vest with cream collar, cream sweater, olive trousers, white sneakers. "
+           "@image_3 shows the car: " + RS3 + ", keep exactly this car. Underground car park at night, cold "
+           "fluorescent light. He pushes the driver door open hard, gets out fast, slams the door and strides to "
+           "the back of the car with purpose, looking around once, serious and tense, he never looks at the camera, "
+           "never smiles. Handheld camera following him, full body. " + REEL + SON +
+           " Door slam echoing, quick footsteps on concrete, engine ticking.", "native"),
+    "E7b": ([F, ["kaki", 6]], 3, "1080p",
+            "@image_1 shows the man (keep exactly his face, hair and beard, same man). @image_2 shows the olive green "
+            "reversible zip vest with a cream collar he wears over a cream sweater. Underground concrete car park at "
+            "night, cold fluorescent light, a black sports hatchback parked. He kicks the driver door open, gets out "
+            "fast, slams the door and strides past the camera. " + COLERE.replace("on the road ahead", "straight ahead")
+            + "Handheld camera, medium shot. " + REEL + SON + " Door slam echoing, fast footsteps on concrete.",
+            "native"),
+    "E8": ([R, ["kaki", 5], ["bordeaux", 5], ["noir", 5], ["marine", 5], ["gris", 5]], 5, "1080p",
+           "@image_1 shows the car: " + RS3 + ". @image_2 to @image_6 show folded clothing sets: reversible zip vests "
+           "with contrast collars, sweaters and matching trousers in olive, burgundy, black, navy and charcoal grey. "
+           "Underground car park at night. A man's arm in a cream sleeve yanks the tailgate of this exact car open, "
+           "the boot light comes on: the whole boot is packed full with these folded clothing sets, many of each "
+           "colour, in tight flat piles, vests on top showing their collars and silver zips. Fast push-in onto the "
+           "clothes. The clothes keep exactly their colours and shapes. No bags, no boxes, no packages. "
+           + REEL + SON + " Tailgate latch, hydraulic hiss, quiet echo.", "native"),
+})
+
 def b64_photo(couleur, n):
     im = Image.open(photo(couleur, n)).convert("RGB")
     im.thumbnail((1400, 2100), Image.LANCZOS)

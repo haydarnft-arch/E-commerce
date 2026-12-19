@@ -67,3 +67,9 @@ Sur TikTok, active l'étiquette « Contenu généré par l'IA ».
 - Plans Kling Omni avec son natif (moteur, vent, portière) : C1, C2, D1–D4, D5b, D6b, D7. Logos flous : D5b-flou.
 - Montage : `python3 boutique/outils/montage_gofast.py`. Fichier : `sortie/vander-gofast-30s.mp4`.
 - Pas de musique : ajouter un son tendance dans TikTok / Instagram (son d'origine à ~30 %).
+
+## Go-fast v2 (30 s) — `sortie/vander-gofast-30s.mp4`
+- Une seule voiture (RS3 noire), logos et plaques floutés (`E0-flou`, `E6-flou`, `E8-flou`).
+- Conducteur énervé, regard sur la route, aucun texte à l'écran, coupes de 0,5 à 2,5 s.
+- Son : uniquement les sons natifs Kling (moteur, pneus, portière, coffre) + impacts. Pas de musique.
+- Refaire : `python3 boutique/outils/montage_gofast2.py` puis rendu HyperFrames dans `boutique/videos/maison`.
