@@ -698,3 +698,9 @@ Ce que toi seul peux faire, parce que Shopify ne me laisse pas le faire :
 - TVA : [service-public.fr](https://www.service-public.gouv.fr/entreprendre/vosdroits/F21746)
 - Prix des créateurs : [Digitiz](https://digitiz.fr/blog/prix-partenariat-influenceur/)
 - Lien TikTok : [Metricool](https://metricool.com/fr/lien-sur-tiktok/)
+
+## Statut de la micro-entreprise
+- 21/12/2026 : formalité de création déposée sur le guichet unique (gratuite). SIREN attribué ; dossier « en attente de validation » par le greffe
+  (examen du dossier, pas encore l'immatriculation : [INPI](https://www.inpi.fr/faq/56)). Le SIRET arrive après la validation.
+- En attendant : on peut commander les échantillons et préparer la boutique. Première vente et pub : après la validation (précaution).
+- Mentions légales Shopify : à créer au lancement, avec le nom définitif de la boutique et l'adresse choisie.
