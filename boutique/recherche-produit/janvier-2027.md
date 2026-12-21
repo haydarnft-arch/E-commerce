@@ -41,3 +41,9 @@ pour tester opacité (squat), tailles et lavage.
 - Avis : boîtes en plastique qui cassent ou s'ouvrent, déverrouillage d'urgence qui rate, minuterie bloquée.
 - L'accès d'urgence existe déjà sur la plupart des modèles : pas une différence.
 - Ce qui changerait l'avis : ≥ 3 boutiques FR avec une pub Meta commencée avant le 21/11/2026 (« boîte téléphone minuteur », « détox digitale »).
+
+## Autres idées proposées le 21/12 – non
+- Réveil simulateur d'aube : électronique (CE + éco-organisme), vendu par Philips/Withings en magasins, Morphée SUN 25,97 € (Rue du Commerce), Livoo noté 1,67/5 (Nature & Découvertes). Boutique FR « 64 €, 419 avis » : introuvable.
+- Rouleau anti-poils : vendu 7,50 € (Zoomalia) à 17,99 € (Zooplus) → panier trop bas pour payer la pub.
+- Kit élastiques : ventes de matériel de sport +6,6 % en janvier 2026 (Banque de France), mais Decathlon vend 3 élastiques à 4,99 € (plus de 4 000 avis).
+- Règle tirée : pas électronique + des petites boutiques en vivent déjà + vendu 35 € ou plus. Seul le legging coche les trois.
