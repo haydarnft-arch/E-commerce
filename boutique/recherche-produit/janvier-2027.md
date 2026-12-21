@@ -33,3 +33,11 @@ Le filtre « demande Meta » reste à confirmer par l'utilisateur (pas d'accès 
 Bibliothèque Meta : « legging anti cellulite » et « legging sculptant » → compter les boutiques
 avec une pub commencée avant le 21/11/2026. Si 3 ou plus : échantillons chez 2–3 fournisseurs (Trade Assurance)
 pour tester opacité (squat), tailles et lavage.
+
+## Boîte de verrouillage de téléphone à minuterie (idée proposée le 21/12) – non pour l'instant
+- Demande FR faible à ce stade : meilleur modèle Amazon.fr (iDiskk) ≈ 377 évaluations ; une seule marque FR trouvée (Jomobox : minuteur 24,95 €, box 49,95 €).
+- « 26 % des moins de 35 ans » : source introuvable. Le plus proche : 22 % des 18-34 ans envisagent un limiteur < 2 h/jour (Ipsos bva, janvier 2026).
+- Appareil électronique avec batterie : CE + éco-organisme appareils électriques + éco-organisme batteries (identifiant unique chacun, 2–3 semaines), éco-participation affichée.
+- Avis : boîtes en plastique qui cassent ou s'ouvrent, déverrouillage d'urgence qui rate, minuterie bloquée.
+- L'accès d'urgence existe déjà sur la plupart des modèles : pas une différence.
+- Ce qui changerait l'avis : ≥ 3 boutiques FR avec une pub Meta commencée avant le 21/11/2026 (« boîte téléphone minuteur », « détox digitale »).
