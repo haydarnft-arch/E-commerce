@@ -121,3 +121,14 @@ Marge = prix de vente − prix fournisseur (annonce Alibaba) − 3 € de douane
 - Verdict : le couteau reste n° 1 (copies chinoises du couteau notées 4,6 contre 3,8 pour l'aiguiseur ; marque HORL dominante ; marge 64 € contre 52–59 €).
   L'aiguiseur devient le produit vendu avec : pack couteau + aiguiseur à 139 € → reste ≈ 82–89 € (6 € de douane, 2 catégories).
 - Échantillons : 3 couteaux + 2 aiguiseurs, chez le même fournisseur si possible. Bibliothèque Meta : ajouter « aiguiseur à rouleau ».
+
+## 21/12 : analyse approfondie du couteau santoku damas → non en l'état
+Rapport complet : `reports/Viabilité du couteau santoku damas.md` (notes dans `research_notes/Viabilité du couteau santoku damas/`).
+- Faits nouveaux qui changent le verdict « couteau n° 1 » :
+  1. Reste avant pub ≈ 32 €, pas 64 € : TVA à l'import non récupérable en franchise (16,50 € sur 99 €, service-public F21919, Officiel),
+     2 € de frais de traitement par type d'article depuis le 01/11/2026 (douane.gouv.fr, Officiel), transport ≈ 10 € (hypothèse), casse 3 €.
+  2. Maison Damas vend le même couteau 101,15 € en promo, livré en 24/48 h, et capte presque tous les avis (509 sur 12 mois) ; les autres boutiques damas ≈ rien.
+  3. « Damas 67 couches » ailleurs : Pearl 49,95 € (lu), Amazon/Kaufland 70–80 € (pas vérifié). Marché coutellerie FR stable (+2 % hors inflation 2018–2022).
+- Pack aiguiseur : +3 à 12 € seulement ; aiguiseur seul (ChatGPT) : 24–31 €. Taie soie 17–22 €, bracelet 15–20 € avec le calcul corrigé.
+- Suite : étapes gratuites d'abord (bibliothèque Meta, devis transport écrit, papiers acier). Si l'une échoue → abandon du couteau et nouvelle recherche
+  avec le calcul corrigé (compétence mise à jour : prix ≥ 100 €, reste avant pub ≥ 40 €).

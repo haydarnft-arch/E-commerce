@@ -8,8 +8,12 @@ description: Trouver un produit à vendre (dropshipping depuis la Chine, pub Met
 Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simples, avis franc et stable).
 
 ## Les cases à cocher (un candidat doit toutes les cocher)
-1. **Grosse marge** : prix fournisseur (annonce Alibaba) ≤ 25 % du prix de vente en France ; prix de vente ≥ 35 € (mieux : 45 €+).
-   Calcul affiché : prix de vente − prix fournisseur − 3 € de douane UE (colis < 150 €, depuis le 01/07/2026) ; la livraison depuis la Chine reste à demander au fournisseur.
+1. **Grosse marge** : prix de vente ≥ 100 € (sous 150 € hors TVA par colis), reste avant pub ≥ 40 €.
+   Calcul complet obligatoire (corrigé le 21/12, l'ancien oubliait la moitié des coûts) :
+   prix − TVA non récupérable (prix × 20/120 ; franchise de TVA, service-public F21919) − 14,3 % (cotisations 12,3 % + paiement 2 %)
+   − prix fournisseur (1 $ = 0,87 €) − 5 € par type d'article (3 € de droit depuis le 01/07/2026 + 2 € de frais depuis le 01/11/2026, douane.gouv.fr)
+   − transport Chine → client (≈ 10 € tant que pas de devis écrit) − 3 € de réserve casse/perte.
+   Repère : une vente via une pub Meta coûte souvent 30 à 50 $ (Pas vérifié) ; sous 40 € de reste, la pub mange tout.
 2. **Avis pas mauvais** : au moins une boutique française qui le vend a une vraie page Trustpilot
    (`fr.trustpilot.com/review/<domaine>`) avec une note ≥ 4,0 et ≥ 100 avis. Ne jamais croire le widget d'avis de la boutique (souvent gonflé).
    Relever les 2–3 plaintes qui reviennent (tailles, « vient de Chine », délai, qualité).
@@ -18,7 +22,10 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
 4. **Pas écrasé par un géant** : pas d'équivalent bien noté chez Amazon.fr, Decathlon, IKEA, Zooplus, Action… à moins de la moitié du prix.
 5. **Vente autorisée et simple** : pas électronique ni batterie (sinon marquage CE + éco-organismes DEEE et batteries + identifiants uniques),
    pas de cosmétique, pas d'alimentaire, pas de promesse santé ou minceur (dispositif médical, règles Meta), pas d'équipement de protection
-   (masque de ski, lunettes de soleil…), pas de jouet ou produit pour enfant, pas de vêtement à tailles. Léger et peu encombrant (expédié de Chine).
+   (masque de ski, lunettes de soleil…), pas de jouet ou produit pour enfant, pas de vêtement à tailles. Léger et peu encombrant (expédié de Chine), un seul type d'article par colis,
+   éviter lames et aimants (transport plus cher ou refusé, règles en plus).
+6. **Pas déjà tenu par un leader** : si une seule boutique française capte presque tous les avis Trustpilot des 12 derniers mois
+   et vend le même produit au même prix, livré plus vite depuis la France, c'est non.
 
 ## Déroulé
 1. Lire d'abord `boutique/recherche-produit/janvier-2027.md` : ne jamais reproposer un produit déjà refusé.
