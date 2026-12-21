@@ -55,3 +55,13 @@ pour tester opacité (squat), tailles et lavage.
 - Angê (marque brésilienne, useange.com.br) : pub depuis le 25/07/2023, legging « ultra sculpt ».
 - Les Bonnes Trouvailles (velyvara.com) : lancé le 21/12/2026, 1 h, < 1 000 vues, texte copié mot pour mot sur Luveon → ne compte pas.
 - Boutiques FR avec pub ≥ 30 jours vues : 1 (Luveon). Seuil de 3 pas atteint. À vérifier par nom : Leonie & Co, Neamfit, Slimove, Arlaya.
+
+## 21/12 : l'utilisateur ne veut pas vendre de legging → nouvelles pistes
+- Harnais anti-traction chien : prochaine piste (pas encore un oui).
+  Prix FR : PlattyPaws 34,90 € (barré 59,90), Elyo 44,95 € ou 2 pour 69,95 €, livraison offerte.
+  Fournisseur : environ 1 à 6 $ (annonces Alibaba). Pas électronique, léger.
+  Signaux faibles : Elyo annonce fermer le 27/12/2026 ; Trustpilot Elyo 3,0 (45 avis, 51 % à 1 étoile), PlattyPaws 3,4 (74 avis) ;
+  Maison Léonar affiche « 4,5/5 sur Trustpilot » mais 0 avis sur Trustpilot. Plaintes : vient de Chine, livraison 15 j+, taille trop petite, SAV absent.
+  À vérifier : bibliothèque Meta « harnais anti-traction » → boutiques avec pub commencée avant le 21/11/2026.
+- Sac cabine 40x20x25 : non. Cabin Max à 19,95 € avec plus de 11 000 avis ; réforme UE adoptée en juillet 2026 (objet personnel gratuit 40x30x15) qui changera le format en 2027.
+- Porte-cartes minimaliste : non. Clones à 17,50 €, intérêt du blocage RFID jugé faible, pas de boutique FR qui en vit trouvée.
