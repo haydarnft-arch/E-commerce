@@ -65,3 +65,5 @@ pour tester opacité (squat), tailles et lavage.
   À vérifier : bibliothèque Meta « harnais anti-traction » → boutiques avec pub commencée avant le 21/11/2026.
 - Sac cabine 40x20x25 : non. Cabin Max à 19,95 € avec plus de 11 000 avis ; réforme UE adoptée en juillet 2026 (objet personnel gratuit 40x30x15) qui changera le format en 2027.
 - Porte-cartes minimaliste : non. Clones à 17,50 €, intérêt du blocage RFID jugé faible, pas de boutique FR qui en vit trouvée.
+- 21/12 : harnais chien refusé par l'utilisateur. Nouvelle consigne : grosse marge + avis pas mauvais ; tant qu'il dit non, relancer avec des sous-agents
+  (compétence `.claude/skills/recherche-produit`).
