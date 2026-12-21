@@ -17,8 +17,10 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
 2. **Avis pas mauvais** : au moins une boutique française qui le vend a une vraie page Trustpilot
    (`fr.trustpilot.com/review/<domaine>`) avec une note ≥ 4,0 et ≥ 100 avis. Ne jamais croire le widget d'avis de la boutique (souvent gonflé).
    Relever les 2–3 plaintes qui reviennent (tailles, « vient de Chine », délai, qualité).
-3. **Demande prouvée** : des petites boutiques françaises en vivent (plusieurs, pas une seule) ; preuve finale = bibliothèque publicitaire Meta,
-   au moins 3 boutiques avec une pub active commencée il y a 30 jours ou plus.
+3. **Demande prouvée** : des petites boutiques françaises en vivent (plusieurs, pas une seule). La bibliothèque Meta n'est pas accessible
+   (décision de l'utilisateur, 21/12) : prouver avec au moins 2 de ces signaux — avis Trustpilot reçus sur 12 mois par plusieurs boutiques,
+   Google Trends France (demande stable ou en hausse, forte sur la période de lancement), forums/communautés FR actifs,
+   meilleures ventes Amazon.fr/Cdiscount/Fnac, presse ou étude de marché. Vérifier aussi le timing (saison du lancement).
 4. **Pas écrasé par un géant** : pas d'équivalent bien noté chez Amazon.fr, Decathlon, IKEA, Zooplus, Action… à moins de la moitié du prix.
 5. **Vente autorisée et simple** : pas électronique ni batterie (sinon marquage CE + éco-organismes DEEE et batteries + identifiants uniques),
    pas de cosmétique, pas d'alimentaire, pas de promesse santé ou minceur (dispositif médical, règles Meta), pas d'équipement de protection

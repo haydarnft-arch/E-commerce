@@ -132,3 +132,12 @@ Rapport complet : `reports/Viabilité du couteau santoku damas.md` (notes dans `
 - Pack aiguiseur : +3 à 12 € seulement ; aiguiseur seul (ChatGPT) : 24–31 €. Taie soie 17–22 €, bracelet 15–20 € avec le calcul corrigé.
 - Suite : étapes gratuites d'abord (bibliothèque Meta, devis transport écrit, papiers acier). Si l'une échoue → abandon du couteau et nouvelle recherche
   avec le calcul corrigé (compétence mise à jour : prix ≥ 100 €, reste avant pub ≥ 40 €).
+
+## 21/12 soir : tour 1 « nouvel an » (sans bibliothèque Meta) → aucun produit
+Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vélo/voyage, accessoires/cadeaux premium, nouvel an/loisirs, maison/jardin/auto/animaux.
+- Aucun produit ne coche « ≥ 100 € + < 1,5 kg + Chine + pas de géant à moitié prix ». Decathlon, Thomann, Kaufland, Cdiscount ont toujours l'équivalent à moitié prix.
+- Pistes les plus proches, refusées : déco murale métal (Harmonie Design 492 avis/12 mois, mais géants 35–52 €, encombrant),
+  carte du monde bois (Enjoy The Wood 343 avis/12 mois, 2 kg, fournisseur trop cher), harpika (139 €, Thomann 44 €), chaise ultralégère (Decathlon 54,99 €).
+- Saison (visites Wikipédia FR, janvier, 100 = moyenne) : dessin 155, calligraphie 139, tricot 136, yoga 134, échecs 123 → loisirs d'intérieur forts janvier–mars.
+- Tour 2 lancé : partir des boutiques FR qui expédient d'Asie et reçoivent ≥ 300 avis Trustpilot sur 12 mois (preuve que le modèle marche),
+  reste ≥ 25 € (lancement par vidéos gratuites d'abord).
