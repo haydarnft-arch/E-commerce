@@ -47,3 +47,11 @@ pour tester opacité (squat), tailles et lavage.
 - Rouleau anti-poils : vendu 7,50 € (Zoomalia) à 17,99 € (Zooplus) → panier trop bas pour payer la pub.
 - Kit élastiques : ventes de matériel de sport +6,6 % en janvier 2026 (Banque de France), mais Decathlon vend 3 élastiques à 4,99 € (plus de 4 000 avis).
 - Règle tirée : pas électronique + des petites boutiques en vivent déjà + vendu 35 € ou plus. Seul le legging coche les trois.
+
+## Bibliothèque Meta « legging » (vidéos du 21/12, 11h36–11h39)
+- 7 200 résultats pour « legging » en France (toutes marques).
+- Luveon : pubs actives lancées les 24/09/2025, 25/09/2025, 29/10/2025, 17/11/2025, 28/11/2025, 02/06/2026, 17–18/07/2026 → paie depuis 15 mois et lance encore de nouvelles pubs. Vend aussi un short anti-frottement.
+  Leurs promesses à NE PAS copier : « Sarah a perdu 8 cm en 21 jours », « brûle les calories », « résultats en 4 semaines même sans sport ».
+- Angê (marque brésilienne, useange.com.br) : pub depuis le 25/07/2023, legging « ultra sculpt ».
+- Les Bonnes Trouvailles (velyvara.com) : lancé le 21/12/2026, 1 h, < 1 000 vues, texte copié mot pour mot sur Luveon → ne compte pas.
+- Boutiques FR avec pub ≥ 30 jours vues : 1 (Luveon). Seuil de 3 pas atteint. À vérifier par nom : Leonie & Co, Neamfit, Slimove, Arlaya.
