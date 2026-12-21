@@ -141,3 +141,14 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - Saison (visites Wikipédia FR, janvier, 100 = moyenne) : dessin 155, calligraphie 139, tricot 136, yoga 134, échecs 123 → loisirs d'intérieur forts janvier–mars.
 - Tour 2 lancé : partir des boutiques FR qui expédient d'Asie et reçoivent ≥ 300 avis Trustpilot sur 12 mois (preuve que le modèle marche),
   reste ≥ 25 € (lancement par vidéos gratuites d'abord).
+
+## 21/12 nuit : tour 2 (partir des boutiques qui marchent) → 1 produit retenu
+- **Retenu : bracelet maille cubaine « glacée » homme (acier + zircons, 8 mm).**
+  Make It Shine : Trustpilot 4,4/5, 8 512 avis, 1 887 sur 12 mois (lu) ; bracelet 8 mm 119,99 €, 6,5 mm 99,99 €, chaîne 149,99–179,99 € ;
+  « fabriquées par nos usines partenaires en Asie », stock en France (1–3 j), offre « 1+1 offert ». Trendhim : 4,5/5, 308 avis sur 12 mois (lu).
+  AliExpress : 16,19–24,89 $ (lu par le sous-agent). Reste à 99 € : 34,69 € (fournisseur 24,89 $, transport 5 €) à 42,25 € (16,19 $).
+  Ne pas vendre sous ≈ 89 €. Plaintes Make It Shine : bijou qui ternit en 1–2 semaines, pièces qui se détachent, peau qui verdit.
+  Règles : REACH nickel/plomb/cadmium → acier 316L + rapport labo du fournisseur. Échantillons avant mi-janvier (Nouvel An chinois 06/02).
+- Pistes faibles : pack 2 masques de sommeil soie (Elen Loré 402 avis/12 mois, reste ≈ 31 €, prix fournisseur inconnu, famille taie refusée) ;
+  raquette padel sans marque (≈ 30 €, aucune preuve que ça se vend sans marque) ; bracelet titane montre (Quickz-It, 18,73 € au prix réaliste).
+- Refus tour 2 : Maison du Temps (logo de marque chinoise), Kelyoz (bagues), Mayana (lithothérapie), Maison Artsen (39,99 €, reste 2,6 €), etc.
