@@ -102,3 +102,12 @@ Marge = prix de vente − prix fournisseur (annonce Alibaba) − 3 € de douane
 - Collier prénom (petites boutiques mal notées), bracelet tennis zircons (laiton, prix cassés), bague « mythologie » (tailles), chevalière,
   écharpe cachemire (marge limite, faux cachemire), maroquinerie (Paul Marius 20–45 €), boîte à montres.
 - Tapis voiture 3D, planche « titane », support PC, bloc magnétique, pare-soleil, couteau serbe.
+
+## 21/12 : comparaison avec les pistes de ChatGPT (pickleball, rampe chien, cash stuffing)
+- Chiffres FFT confirmés (fft.fr, 07/12/2026) : 44 600 pratiquants, +70 % en un an, 900+ clubs (été 2026), 5 800 compétiteurs classés.
+- Kit pickleball duo : non pour lancer en premier. JOOLA (marque) vend 2 raquettes + 4 balles + sac à 66,95 €, livré en 1–3 jours (joola.fr) ;
+  impossible de vendre un kit chinois sans marque 79,90–89,90 €. Decathlon 39,99 € (chiffre ChatGPT, page Decathlon bloquée : pas vérifié). Marché petit, colis encombrant.
+- Rampe chien : non (commande minimum 100 × ≈ 40 € > budget de 600 €). Cash stuffing : non (17–25 €).
+- Reste avant pub et livraison (1 $ = 0,87 €, 14,3 % cotisations + frais, 3 € douane) : couteau à 99 € ≈ 64 € ; pickleball à 79,90 € ≈ 56 € (à 59,90 € ≈ 39 €) ;
+  taie soie à 69 € ≈ 43 € ; bracelet duo à 49,99 € ≈ 37 €. Coût moyen d'une vente sur Meta 30–38 $ (Influee, pas vérifié, PLAN-CASH).
+- Verdict maintenu : couteau santoku damas n° 1. Commander les échantillons avant le Nouvel An chinois (06/02/2027).
