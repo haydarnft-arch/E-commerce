@@ -67,3 +67,38 @@ pour tester opacité (squat), tailles et lavage.
 - Porte-cartes minimaliste : non. Clones à 17,50 €, intérêt du blocage RFID jugé faible, pas de boutique FR qui en vit trouvée.
 - 21/12 : harnais chien refusé par l'utilisateur. Nouvelle consigne : grosse marge + avis pas mauvais ; tant qu'il dit non, relancer avec des sous-agents
   (compétence `.claude/skills/recherche-produit`).
+
+## 21/12 : résultats des 4 sous-agents (grosse marge + avis pas mauvais)
+Marge = prix de vente − prix fournisseur (annonce Alibaba) − 3 € de douane UE ; livraison Chine non comptée.
+
+### Retenu n° 1 : couteau santoku damas 67 couches, cœur VG10, manche résine
+- Maison Damas : 119 € (101,15 € avec NOEL2026), livré en 24/48 h, « garantie à vie ». Trustpilot 4,6/5 sur 1 987 avis (86 % 5★, 4 % 1★).
+- Alibaba KEENHOPE 7" : 20,72 $ dès 2 pièces → marge ≈ 95 €.
+- Amazon.fr SHAN ZU 69,99 €, 4,6/5 sur 1 191 notes (extrait, Pas vérifié) = 59 % du prix → pas « moins de la moitié ».
+- Plaintes Maison Damas : SAV lent, manches fendus, lames ébréchées, colis perdus, un avis parle de faux damas gravé à l'acide.
+- Règles : contact alimentaire (règlement UE 1935/2004, déclaration de conformité du fournisseur) ; Meta interdit seulement les couteaux non culinaires,
+  mais aussi les « reviews » d'objets à lame et les lames pointées vers l'écran (transparency.meta.com) ; décret 2025-894 (vente d'armes aux mineurs) :
+  application aux couteaux de cuisine pas vérifiée → afficher quand même « vente interdite aux moins de 18 ans ».
+- À faire : bibliothèque Meta « couteau damas » / « couteau japonais » ; 2–3 échantillons (vrai damas forgé ou gravé ?) ; demander au fournisseur si son transporteur accepte les couteaux.
+
+### Suivant n° 2 : taie d'oreiller 100 % soie de mûrier 22 momme
+- Emily's Pillow 75 €, livré en France sous 48 h ; Trustpilot 4,9/5 sur 3 636 avis (1 241 en 12 mois, 1 % 1★). ELEN LORÉ 69 € (4,5 sur 402). Swoone 74,90 € (livré en 9–14 j, soie de Chine).
+- Alibaba Suzhou Stitch 14,52 $ → marge ≈ 58 €.
+- Défaut : Amazon Since Silk ≈ 20 € la taie (lot de 2 à 38,99–42,99 €, 4,0 sur 2 312, extrait Pas vérifié) → moins de la moitié.
+- Risques : faux « 100 % soie » (satin polyester, ou une face en Tencel), étiquette de composition UE 1007/2011, aucune promesse peau/cheveux.
+
+### Suivant n° 3 : bracelet gravé personnalisé en acier (duo couple)
+- La Boutique du Bracelet 44,99 € + 5 € gravure, « fabriqué en Asie », livré en 8–12 jours ouvrés ; Trustpilot 4,6/5 sur 5 658 avis (3 757 en 12 mois, 7 % 1★).
+- Alibaba 1,68–1,98 $ → marge ≈ 40 €. Pas de droit de rétractation sur un bijou personnalisé (art. L221-28 3°).
+- Défaut : Amazon 13–18 € (Cupimatch 4,3 sur 1 076, extrait Pas vérifié). Il faut un fournisseur qui grave à l'unité. Nickel : REACH, test EN 1811.
+
+### Refusés par les sous-agents (raison)
+- Lit tunnel « donut » en feutre pour chat (MonGrosMatou 4,4 sur 338, Alibaba 2,99 $) : carton de 60 cm, transport cher ; Zooplus 24,27 €.
+- Panier chat en corde tressée : avis négatifs visent ce produit ; Amazon 20,99 €.
+- Panier apaisant (Puppy Love 1,6 sur 6 918), panier de bureau pour chat (aucune boutique ≥ 100 avis), housse voiture chien (Zooplus 22,99 €),
+  manteau chien (tailles), kit canicross (Auchan 13,59 €), plaid imperméable chien.
+- Housse de canapé (La Maison de la Housse 1,3 sur 135), tapis galet (19,99 € ailleurs), linge de lit en lin (encombrant, tailles), oreiller ergonomique
+  (promesse santé), coussin en U (encombrant), plaid personnalisé (Shein 11,58 €), fouta (< 35 €, été).
+- Collier prénom (petites boutiques mal notées), bracelet tennis zircons (laiton, prix cassés), bague « mythologie » (tailles), chevalière,
+  écharpe cachemire (marge limite, faux cachemire), maroquinerie (Paul Marius 20–45 €), boîte à montres.
+- Tapis voiture 3D, planche « titane », support PC, bloc magnétique, pare-soleil, couteau serbe.
