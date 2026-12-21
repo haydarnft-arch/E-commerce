@@ -111,3 +111,13 @@ Marge = prix de vente − prix fournisseur (annonce Alibaba) − 3 € de douane
 - Reste avant pub et livraison (1 $ = 0,87 €, 14,3 % cotisations + frais, 3 € douane) : couteau à 99 € ≈ 64 € ; pickleball à 79,90 € ≈ 56 € (à 59,90 € ≈ 39 €) ;
   taie soie à 69 € ≈ 43 € ; bracelet duo à 49,99 € ≈ 37 €. Coût moyen d'une vente sur Meta 30–38 $ (Influee, pas vérifié, PLAN-CASH).
 - Verdict maintenu : couteau santoku damas n° 1. Commander les échantillons avant le Nouvel An chinois (06/02/2027).
+
+## 21/12 : défi de ChatGPT, l'aiguiseur à rouleau magnétique
+- Maison Damas vend aussi un aiguiseur à base aimantée : 129 € (109,65 € avec NOEL2026), 4 angles, diamant, livré en 24/48 h (page lue).
+- HORL (l'inventeur, Allemagne) sur Amazon.fr : HORL 3 Cruise 119 €, 4,4/5 sur 566 notes (extrait, pas vérifié) ; HORL 3 chêne 169 € (Nature & Découvertes).
+  Zwilling Miyabi à rouleaux 66,95 €. Copie chinoise Yabano 34,19 €, 3,8/5 sur 51 notes (extrait, pas vérifié).
+- Boutiques citées par ChatGPT (L'Aiguiseur 80,91 €, Damas Origin 99,90 €, Affûterie 69 €) : introuvables dans mes recherches.
+- Alibaba selon ChatGPT : 5,68–15,13 $ (pas vérifié). Reste à 79,90 € : 52–59 € (son calcul est juste).
+- Verdict : le couteau reste n° 1 (copies chinoises du couteau notées 4,6 contre 3,8 pour l'aiguiseur ; marque HORL dominante ; marge 64 € contre 52–59 €).
+  L'aiguiseur devient le produit vendu avec : pack couteau + aiguiseur à 139 € → reste ≈ 82–89 € (6 € de douane, 2 catégories).
+- Échantillons : 3 couteaux + 2 aiguiseurs, chez le même fournisseur si possible. Bibliothèque Meta : ajouter « aiguiseur à rouleau ».
