@@ -183,3 +183,12 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
   05-06/2026 brosse, canapé, griffoir, gamelle, jouets ; 07-08/2026 tapis de gamelle ; 09/2026 plaid zippé + recharges d'herbe à chat.
 - Donc plus d'un an avec du textile seulement. Marque portée par une personne et ses chats (« Théo », code THEO20) : audience à vérifier.
 - Plan : 1 plaid brodé, 2 tailles, 3 couleurs ; accessoires ensuite. Ne reprendre ni leur nom, ni logo, ni photos, ni textes.
+
+## 22/12 : fournisseurs du plaid pour chat brodé (notes : research_notes/Fournisseurs plaid chat/)
+- Chine à l'unité : non pour le grand (17,48 € de TVA + douane avant le plaid). Petit stock chinois : 16–18 € pièce sans broderie, pas mieux que la France.
+- N° 1 Brody Floky (Lozère) : sherpa 140×200 brodé à l'unité 24,50 € TTC (relu 22/12), une couleur (pêche), « dernières pièces », port non affiché ;
+  ≈ 35,59 € livré (port Colissimo supposé) → reste ≈ 26,60 € à 74,90 €.
+- N° 2 plaid KP431 130×160 (grossiste-tee-shirts.com, 15,48 € par 6, 12,74 € par 20) + Brode Stick (Rhône, 10–13 € le prénom) : 34,87–37,87 € livré → reste ≈ 24–27 €.
+- N° 3 Kdo-Magic (Sarthe) : pas sherpa, tarif pro annoncé dès la 1re commande.
+- Aucun ne tient les 30 € aux prix publics, aucun n'écrit « marque blanche ». Broder soi-même : machine 719 €, non avec 600 €.
+- Suite : demander tarif revendeur + colis neutre aux 3, commander un échantillon.
