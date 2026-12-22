@@ -34,6 +34,13 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
    personnalisé (Code de la consommation, art. L221-28 3°), à écrire dans les CGV.
 8. **L'utilisateur ne donne plus d'idées de produits** (22/12) : c'est à Claude de trouver, seul.
 
+## Seuils tirés de boutiques qui marchent (22/12, demande de l'utilisateur : ces règles priment sur les seuils 40 € / 25 € fixés par Claude)
+- Partir d'une boutique française qui vend déjà beaucoup : ≥ 300 avis Trustpilot sur 12 mois, note ≥ 4,3. Puis regarder ses produits et ses prix.
+- Prix catalogue médians relevés (products.json, 22/12) : Razpoukets 39,90 €, Bracelet 39,99 €, Pépouze 47,90 €, Quickz-It 58,99 €, Emily's Pillow 79 €, Elen Loré 83,30 €.
+  Viser 50–90 € par commande, avec tailles ou options qui font monter le panier.
+- Un équivalent moins cher (Shein, Amazon, Action) n'élimine pas un produit si une boutique française le vend plus cher avec beaucoup d'avis récents.
+- La marge sert à choisir comment lancer (vidéos gratuites ou pub), plus à éliminer d'office. Toujours l'afficher.
+
 ## Déroulé
 1. Lire d'abord `boutique/recherche-produit/janvier-2027.md` : ne jamais reproposer un produit déjà refusé.
 2. Lancer en parallèle 3 à 4 sous-agents (`general-purpose`, en arrière-plan), un par famille de produits pas encore explorée

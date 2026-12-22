@@ -168,3 +168,12 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
   on perd seulement la TVA du fournisseur sur l'achat. Reste = prix − 14,3 % − achat HT × 1,2 − 6 € transport − 2 €.
   À 59,90 € il suffit d'acheter ≤ 14 € HT. Idem si on importe soi-même un petit stock (TVA sur prix d'achat + transport + droits).
 - Tour 5 lancé (BRIEF4) : produits de besoin vendus 40–90 € par des boutiques FR à ≥ 100 avis/12 mois, trouvables en entrepôt UE.
+
+## 22/12 : tour 5 (entrepôt UE) → rien ; seuils revus → produit retenu : plaid pour chat brodé à son prénom
+- Seuils 40 € / 25 € fixés par Claude, sans source solide. Remplacés par les repères de boutiques qui marchent (voir compétence).
+- « Plaid perso » avait été refusé à cause de Shein à 11,58 €. Fait nouveau : Les Razpoukets, 4,6/5, 2 125 avis dont 1 765 sur 12 mois (lu),
+  plaid brodé 54,90 € (70×100), 74,90 € (150×200), 94,90 € (200×230). Les avis citent aussi le canapé : part du plaid inconnue.
+- Fournisseur AliExpress (lu, prix hors livraison France) : plaid animal brodé 7,49 $ (611 vendus, 5/5 sur 6 avis), 18,49 $ (27 vendus).
+- Reste depuis la Chine : 54,90 € → 14,38 € (7,49 $) ; 74,90 € → 18,62 € (18,49 $). Pub payante perdante au début : vidéos gratuites d'abord.
+- Printful/Printify brodé ≈ 42–47 : trop cher. À chiffrer : plaids unis en petit stock + brodeur en France (délai court, plainte n° 1 du leader = délai).
+- À prouver : une 2e boutique qui en vit, qualité de la broderie, vrai prix livré.
