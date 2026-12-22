@@ -152,3 +152,11 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - Pistes faibles : pack 2 masques de sommeil soie (Elen Loré 402 avis/12 mois, reste ≈ 31 €, prix fournisseur inconnu, famille taie refusée) ;
   raquette padel sans marque (≈ 30 €, aucune preuve que ça se vend sans marque) ; bracelet titane montre (Quickz-It, 18,73 € au prix réaliste).
 - Refus tour 2 : Maison du Temps (logo de marque chinoise), Kelyoz (bagues), Mayana (lithothérapie), Maison Artsen (39,99 €, reste 2,6 €), etc.
+
+## 22/12 : tour 3 (personnalisation demandée, animaux électroniques) → on garde le bracelet maille cubaine
+- Animaux électroniques : non (Ecologic ≥ 200 € HT/an + Batribox ≥ 200 € HT/an, Officiel ; distributeur caméra 2–2,5 kg, Electro Dépôt 59,90 €).
+- Portrait d'animal sur toile : reste 27,66 € seulement à 89,90 € ; Pépouze 4,6/5 mais 111 avis/12 mois ; prix fournisseur non trouvé.
+- Cadeaux personnalisés maison : aucune boutique ≥ 300 avis/12 mois ; portrait famille imprimé UE ≈ 28 €, demande non prouvée.
+- Bracelet gravé : CORRECTION, la plaque Make It Shine n'est pas gravable (logo). Aucune boutique FR ne vend la maille cubaine glacée gravée
+  (place libre, demande non prouvée). Modèles « strass » AliExpress souvent en cuivre → exiger acier 316L + test nickel/plomb.
+- Décision : bracelet maille cubaine (preuve 1 887 avis/12 mois), gravure proposée en option (+ 10 €) seulement si un fournisseur la confirme à l'unité.
