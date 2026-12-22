@@ -207,3 +207,6 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - Écarté : 3256813598453582 (15,01 $), recommandé trop vite : c'est une banquette en bois, pas un canapé en peluche.
 - Reste avant achat fournisseur, avec 4,90 € de port payé par le client : 37,73 € à 59,90 € ; 30,83 € à 49,90 €.
 - À vérifier : prix de M et L et port vers la France (fiche fermée sans compte).
+- KEMORELA écarté : l'utilisateur voit 5, 2 et 1 pièces restantes selon la taille.
+- Nouveau fournisseur principal : canapé en peluche lisse type Pawstrip, même modèle en photo sur deux annonces : 1005006994662368 (25,69 $, 895 vendus, 4,9/5, 151 avis, depuis 05/2024) et 1005006140425039 (24,89 $, 808 vendus, 4,6/5, 143 avis, depuis 10/2023). Stock non visible sans compte.
+- Prix conseillé 64,90 € + 4,90 € de port : 41,19 € avant achat, soit environ 19 € après achat au prix de départ. Règle : au moins 50 pièces par taille et couleur vendues.
