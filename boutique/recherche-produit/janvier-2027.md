@@ -160,3 +160,11 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - Bracelet gravé : CORRECTION, la plaque Make It Shine n'est pas gravable (logo). Aucune boutique FR ne vend la maille cubaine glacée gravée
   (place libre, demande non prouvée). Modèles « strass » AliExpress souvent en cuivre → exiger acier 316L + test nickel/plomb.
 - Décision : bracelet maille cubaine (preuve 1 887 avis/12 mois), gravure proposée en option (+ 10 €) seulement si un fournisseur la confirme à l'unité.
+
+## 22/12 : bracelet refusé par l'utilisateur (« qui va acheter ça ? ») → produit de besoin du quotidien
+- Tour 4 (BRIEF3, envoi Chine) : maison, sport, animaux, housses canapé, entrée/chambre, tendances → aucun produit.
+  Cause commune : produits de besoin vendus 5–40 € chez Action, IKEA, Decathlon, Zooplus, Amazon ; depuis la Chine il faut vendre ≥ 65 € pour garder 25 €.
+- **Fait nouveau (Officiel, impots.gouv / BOFiP / douane.gouv)** : depuis un entrepôt UE, pas de TVA à l'import sur le prix de vente ni 5 € de douane ;
+  on perd seulement la TVA du fournisseur sur l'achat. Reste = prix − 14,3 % − achat HT × 1,2 − 6 € transport − 2 €.
+  À 59,90 € il suffit d'acheter ≤ 14 € HT. Idem si on importe soi-même un petit stock (TVA sur prix d'achat + transport + droits).
+- Tour 5 lancé (BRIEF4) : produits de besoin vendus 40–90 € par des boutiques FR à ≥ 100 avis/12 mois, trouvables en entrepôt UE.
