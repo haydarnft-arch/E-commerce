@@ -29,6 +29,11 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
 6. **Pas déjà tenu par un leader** : si une seule boutique française capte presque tous les avis Trustpilot des 12 derniers mois
    et vend le même produit au même prix, livré plus vite depuis la France, c'est non.
 
+7. **Personnalisable** (demande de l'utilisateur, 22/12) : le produit doit pouvoir être personnalisé (gravure, prénom, photo, initiales)
+   par le fournisseur à l'unité, en dropshipping. Noter le surcoût et le délai. Rappel : pas de droit de rétractation sur un produit
+   personnalisé (Code de la consommation, art. L221-28 3°), à écrire dans les CGV.
+8. **L'utilisateur ne donne plus d'idées de produits** (22/12) : c'est à Claude de trouver, seul.
+
 ## Déroulé
 1. Lire d'abord `boutique/recherche-produit/janvier-2027.md` : ne jamais reproposer un produit déjà refusé.
 2. Lancer en parallèle 3 à 4 sous-agents (`general-purpose`, en arrière-plan), un par famille de produits pas encore explorée
