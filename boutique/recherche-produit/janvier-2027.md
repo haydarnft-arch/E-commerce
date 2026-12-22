@@ -192,3 +192,10 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - N° 3 Kdo-Magic (Sarthe) : pas sherpa, tarif pro annoncé dès la 1re commande.
 - Aucun ne tient les 30 € aux prix publics, aucun n'écrit « marque blanche ». Broder soi-même : machine 719 €, non avec 600 €.
 - Suite : demander tarif revendeur + colis neutre aux 3, commander un échantillon.
+
+## 22/12 : plaid brodé abandonné (trop compliqué pour l'utilisateur) → produit retenu : canapé pour chat, tout fait
+- Exigence : produit prêt à vendre, sans broderie ni atelier, expédié par le fournisseur.
+- Preuve propre au produit (lu sur la fiche) : Canapé Cocoon des Razpoukets, mis en ligne en juin 2026, 4,5/5, 780 avis, 49,90 € (45×40×20) et 59,90 € (75×55×25), port 4,90 €.
+- AliExpress (lu dans les résultats, port gratuit vu depuis les États-Unis, forme à vérifier en photo) : 15,01 $ (3256813598453582) ; 25,69 $, 895 vendus, 4,9/5 sur 151 avis (3256806808347616).
+- Reste à 59,90 € + 4,90 € de port payés par le client : 24,67 € (15,01 $) ; 15,38 € (25,69 $), si le port est aussi gratuit vers la France.
+- Moins cher ailleurs : Zooplus 35,59–43,59 € (extraits, pas vérifié). Commandes automatiques : DSers (application AliExpress pour Shopify).
