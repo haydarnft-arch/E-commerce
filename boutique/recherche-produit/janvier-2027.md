@@ -199,3 +199,11 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - AliExpress (lu dans les résultats, port gratuit vu depuis les États-Unis, forme à vérifier en photo) : 15,01 $ (3256813598453582) ; 25,69 $, 895 vendus, 4,9/5 sur 151 avis (3256806808347616).
 - Reste à 59,90 € + 4,90 € de port payés par le client : 24,67 € (15,01 $) ; 15,38 € (25,69 $), si le port est aussi gratuit vers la France.
 - Moins cher ailleurs : Zooplus 35,59–43,59 € (extraits, pas vérifié). Commandes automatiques : DSers (application AliExpress pour Shopify).
+
+## 22/12 : fournisseur du canapé pour chat (12 recherches AliExpress, photos regardées ; prix affichés pour les États-Unis)
+- Retenu : KEMORELA, 1005010707054099. 16,49 $ prix de départ, 312 vendus, 4,9/5 (23 avis), en ligne depuis le 03/01/2026, programme Choice. S 48×36×20 (< 2 kg), M 56×40×22 (< 5 kg), L 61×42×24 (< 10 kg). Gris et crème en photo. Vendre M et L seulement.
+- Même canapé, autre annonce KEMORELA (1005010313887660) : 14,75 $, 311 vendus, 4,2/5 (28 avis).
+- Secours : Pawstrip, 1005006994662368. 25,69 $, 895 vendus, 4,9/5 (151 avis), en ligne depuis mai 2024. Forme lisse, 65 cm en photo.
+- Écarté : 3256813598453582 (15,01 $), recommandé trop vite : c'est une banquette en bois, pas un canapé en peluche.
+- Reste avant achat fournisseur, avec 4,90 € de port payé par le client : 37,73 € à 59,90 € ; 30,83 € à 49,90 €.
+- À vérifier : prix de M et L et port vers la France (fiche fermée sans compte).

@@ -41,6 +41,12 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
 - Un équivalent moins cher (Shein, Amazon, Action) n'élimine pas un produit si une boutique française le vend plus cher avec beaucoup d'avis récents.
 - La marge sert à choisir comment lancer (vidéos gratuites ou pub), plus à éliminer d'office. Toujours l'afficher.
 
+## Exigence du 22/12/2026 (prime sur le reste)
+
+- Un produit simple, tout fait, expédié à l'unité par le fournisseur. Pas de broderie, d'atelier ni de stock.
+- La personnalisation n'est plus obligatoire.
+- Regarder les photos de l'annonce avant de donner un lien fournisseur.
+
 ## Déroulé
 1. Lire d'abord `boutique/recherche-produit/janvier-2027.md` : ne jamais reproposer un produit déjà refusé.
 2. Lancer en parallèle 3 à 4 sous-agents (`general-purpose`, en arrière-plan), un par famille de produits pas encore explorée
