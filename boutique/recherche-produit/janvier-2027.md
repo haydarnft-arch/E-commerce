@@ -177,3 +177,9 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - Reste depuis la Chine : 54,90 € → 14,38 € (7,49 $) ; 74,90 € → 18,62 € (18,49 $). Pub payante perdante au début : vidéos gratuites d'abord.
 - Printful/Printify brodé ≈ 42–47 : trop cher. À chiffrer : plaids unis en petit stock + brodeur en France (délai court, plainte n° 1 du leader = délai).
 - À prouver : une 2e boutique qui en vit, qualité de la broderie, vrai prix livré.
+
+## 22/12 : l'utilisateur aime les produits des Razpoukets → comment la boutique a grandi (products.json, dates de création, produits encore en ligne)
+- 04/2025 pull plaid brodé 74,90 € ; 05/2025 plaid 39,90 € ; 08/2025 plaid brodé 54,90 € ; 10-11/2025 plaid cocon + coussin ; 04/2026 plaid coton ;
+  05-06/2026 brosse, canapé, griffoir, gamelle, jouets ; 07-08/2026 tapis de gamelle ; 09/2026 plaid zippé + recharges d'herbe à chat.
+- Donc plus d'un an avec du textile seulement. Marque portée par une personne et ses chats (« Théo », code THEO20) : audience à vérifier.
+- Plan : 1 plaid brodé, 2 tailles, 3 couleurs ; accessoires ensuite. Ne reprendre ni leur nom, ni logo, ni photos, ni textes.
