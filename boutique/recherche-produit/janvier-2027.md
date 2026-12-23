@@ -225,3 +225,10 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - Prix 59,90 € + 4,90 € : environ 19 € avant pub si le port fournisseur est gratuit. Pour garder 10 € nets : pub à 9 € maximum par vente.
 - Concurrence Amazon.fr : 28 à 30 € (HYC00 : 1 513 avis, 4,6/5). Aucune pub française active 30 jours prouvée.
 - Test : vidéos gratuites d'abord, puis 150 € de pub maximum ; moins de 8 ventes = arrêt.
+
+## 23/12 : sac de sport refusé par l'utilisateur → 4 sous-agents, fournisseurs Alibaba
+Aucun produit ne passe tous les critères. Chiffres tirés d'extraits de recherche, port vers la France inconnu.
+- Sac à dos cabine sous vide : Airback, environ 450 avis Trustpilot, 4,0/5 ; Backvac 3,4/5 sur 38 avis (pompes, joints, retards). Alibaba 14,85 à 16,15 $, minimum 1. Amazon.fr dès 37 € environ. Brevet, batterie et CE non vérifiés.
+- Sac à dos chat extensible : Zoomalia 39,99 € ; Amazon.fr 37,97 à 60,99 €. Alibaba Furvorite 8,88 à 9,95 $, minimum 2.
+- Écartés : boîte à minuterie pour téléphone (Amazon.fr dès 17 €), kit élastiques (Kaufland 31 à 35 €).
+- Classement : 1. canapé pour chat ; 2. sac à dos chat extensible ; 3. sac à dos sous vide.
