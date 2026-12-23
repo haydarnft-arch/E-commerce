@@ -210,3 +210,9 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - KEMORELA écarté : l'utilisateur voit 5, 2 et 1 pièces restantes selon la taille.
 - Nouveau fournisseur principal : canapé en peluche lisse type Pawstrip, même modèle en photo sur deux annonces : 1005006994662368 (25,69 $, 895 vendus, 4,9/5, 151 avis, depuis 05/2024) et 1005006140425039 (24,89 $, 808 vendus, 4,6/5, 143 avis, depuis 10/2023). Stock non visible sans compte.
 - Prix conseillé 64,90 € + 4,90 € de port : 41,19 € avant achat, soit environ 19 € après achat au prix de départ. Règle : au moins 50 pièces par taille et couleur vendues.
+
+## 23/12 : captures Brandsearch (essai gratuit : pas d'accès aux données par l'outil, captures seulement)
+- Écartés : fond de teint, pantalon MorphoFit, châle chauffant, masseur de nuque, colliers, nuisette, sweat, FitSleeps, robes et trenchs (tailles, retours).
+- À vérifier : sac de sport femme (1005008373721016, 21,72 $, 401 vendus, 4,9/5), environ 19 € restants à 59,90 € + 4,90 € de port. Aucune preuve de demande en France.
+- Bracelet cadeau « À mon fils » : vraie demande (Danemark 249 DKK, 34 pubs ; Pologne 149,99 affiché en €, sans doute des zlotys). En France : Orelia 34,90 €, ou 44,90 € avec boîte bois LED ; Marilou 30 € (Trustpilot 4,9, 563 avis, 52 en 12 mois) ; Rayon d'Amour 24 €.
+- Reste avant fournisseur : 12,09 € à 34,90 € port offert ; 22,38 € à 44,90 € + 4,90 €. Non pour janvier ; à revoir pour la fête des pères.
