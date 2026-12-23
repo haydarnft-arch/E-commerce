@@ -232,3 +232,12 @@ Aucun produit ne passe tous les critères. Chiffres tirés d'extraits de recherc
 - Sac à dos chat extensible : Zoomalia 39,99 € ; Amazon.fr 37,97 à 60,99 €. Alibaba Furvorite 8,88 à 9,95 $, minimum 2.
 - Écartés : boîte à minuterie pour téléphone (Amazon.fr dès 17 €), kit élastiques (Kaufland 31 à 35 €).
 - Classement : 1. canapé pour chat ; 2. sac à dos chat extensible ; 3. sac à dos sous vide.
+
+## 23/12 : niche voyage vérifiée → le sac à dos cabine sous vide passe n° 1
+- Fait nouveau : sac-cabine.com (contact en France) : Trustpilot 4,4/5, 405 avis dont 389 sur 12 mois, avis presque chaque jour en décembre. Sacs 99 à 129 €, plusieurs en rupture.
+- Plaintes : cadeau (trousse) non reçu, retards, ruptures, service client muet.
+- Concurrence : sac cabine simple Puslom 29,99 € ; sacs avec pompe sur Amazon.fr dès 37 € environ (extrait).
+- Alibaba : 8,67 à 21,25 $, minimum 1 (extrait). Port, poids et brevets non vérifiés. Un modèle de sac-cabine.com pèse environ 2 kg.
+- Prix visé 89,90 € livraison offerte : 55,06 € avant fournisseur et transport ; à 30 € livré, il reste environ 25 €. Pub à 15 € maximum pour garder 10 €.
+- Choisir une pompe manuelle (pas de batterie). Oreiller de voyage écarté : dès 17 €.
+- Le canapé pour chat devient le secours.
