@@ -216,3 +216,12 @@ Notes : `research_notes/Recherche produit nouvel an/`. Familles : plein air/vél
 - À vérifier : sac de sport femme (1005008373721016, 21,72 $, 401 vendus, 4,9/5), environ 19 € restants à 59,90 € + 4,90 € de port. Aucune preuve de demande en France.
 - Bracelet cadeau « À mon fils » : vraie demande (Danemark 249 DKK, 34 pubs ; Pologne 149,99 affiché en €, sans doute des zlotys). En France : Orelia 34,90 €, ou 44,90 € avec boîte bois LED ; Marilou 30 € (Trustpilot 4,9, 563 avis, 52 en 12 mois) ; Rayon d'Amour 24 €.
 - Reste avant fournisseur : 12,09 € à 34,90 € port offert ; 22,38 € à 44,90 € + 4,90 €. Non pour janvier ; à revoir pour la fête des pères.
+
+## 23/12 (suite) : produit du nouvel an
+- L'utilisateur accepte une livraison longue et vise 10 € nets par vente, pub payée.
+- Résolutions 2026 : bouger plus 46 %, perdre du poids 44 % (Withings x Novo, sondage commandé par des marques, Pas vérifié).
+- Planche de pilates : écartée. Pilatella la vend 79,99 € livrée en 2-3 jours ; Cdiscount dès 37,97 € ; 3 à 4 vendues sur les annonces AliExpress vues (39,89 à 44,49 $) ; 4 à 5 kg.
+- Retenu pour un test : sac de sport femme, compartiment chaussures + poche humide. 1005008373721016 (21,72 $, 401 vendus, 4,9/5), secours 1005010759600275 (24,49 $, 1 000+ vendus, 4,9/5).
+- Prix 59,90 € + 4,90 € : environ 19 € avant pub si le port fournisseur est gratuit. Pour garder 10 € nets : pub à 9 € maximum par vente.
+- Concurrence Amazon.fr : 28 à 30 € (HYC00 : 1 513 avis, 4,6/5). Aucune pub française active 30 jours prouvée.
+- Test : vidéos gratuites d'abord, puis 150 € de pub maximum ; moins de 8 ventes = arrêt.
