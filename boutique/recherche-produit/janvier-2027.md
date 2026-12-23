@@ -258,3 +258,8 @@ Mesure : avis Trustpilot des 12 derniers mois, lus sur la page sauf mention.
 - Alibaba : 9,99 à 15,50 $ (minimum 20), 15,35 à 18,74 $ (minimum 500). Envoi à l'unité à obtenir.
 - Défauts : fuites d'air, pompe faible, fermeture dure, lourd à vide. Brevet US11805877 aux États-Unis ; EUIPO et INPI non consultés.
 - Tailles gratuites (sites officiels, extraits) : Ryanair, Transavia, Vueling 40x30x20 ; easyJet 45x36x20.
+
+### 23/12 : premier fournisseur du sac sous vide (captures Alibaba de l'utilisateur) → non
+- BANGE (Guangzhou Leiying Leather), boutique 4,9/5 (243). 30 $ pièce, minimum 2, port 97,91 $ pour 2 vers la France, livraison garantie le 8 janvier.
+- Revient à environ 79 $ le sac, soit 69 €. À 79,90 € de vente : perte d'environ 21 € par sac, avant la pub.
+- Marque BANGE imprimée sur le sac ; type de pompe et dimensions extérieures non visibles.
