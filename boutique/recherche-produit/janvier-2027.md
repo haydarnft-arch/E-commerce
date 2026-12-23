@@ -241,3 +241,20 @@ Aucun produit ne passe tous les critères. Chiffres tirés d'extraits de recherc
 - Prix visé 89,90 € livraison offerte : 55,06 € avant fournisseur et transport ; à 30 € livré, il reste environ 25 €. Pub à 15 € maximum pour garder 10 €.
 - Choisir une pompe manuelle (pas de batterie). Oreiller de voyage écarté : dès 17 €.
 - Le canapé pour chat devient le secours.
+
+## 23/12 : balayage de toutes les niches (8 sous-agents, 1 à 2 recherches par niche, donc pas exhaustif)
+Mesure : avis Trustpilot des 12 derniers mois, lus sur la page sauf mention.
+- Sac cabine sous vide : airback.store 559 (931 au total, 4,4 ; corrige les « 450 » notés avant), sac-cabine.com 389 (4,4), celims.com 239 (4,7, vend aussi des valises), mybackvac.com 31 (3,4).
+- Zelesta, housses/couettes imprimées : 2 232 (4,1). Écarté : jusqu'à 4 tailles, volumineux.
+- Lénappy, sac à langer : 392 (4,2), 76 à 120 €. Écarté : motifs à eux, marques connues au même prix. Adorable : 199 (4,6).
+- Titanoxfrance, poêles : 420 (3,5, 32 % d'une étoile). Écarté. Teppana, tapis : 309. Écarté (45 variantes, jusqu'à 26 kg).
+- Nomalero, sacoche homme : 308 (extrait), 59,90 à 74,90 €. À creuser si le sac cabine tombe.
+- Satyn, bonnets satin : 277 (3,9). Atelier Cohen Dubois, montres : 191 (4,1). Puricat, fontaine à chat : 148 (4,7). Tryhard Gear : 145. Lumixia, appliques : 140 (4,5). Badawin, sac vélo : 41 (4,9).
+- Rien trouvé : jardin, auto, moto, bricolage, pêche, golf, camping, course, déco, cadeaux, couple, mariage, seniors, musique. Scolaire non cherché.
+
+### Sac sous vide : correction du prix
+- 89,90 € ne tient pas : Celims est à ce prix chez Carrefour (extrait) ; Amazon.fr 48,73 à 56,99 € (extraits).
+- Prix visé 79,90 € port offert : 48,15 € avant fournisseur. Livré à 25 € : environ 23 € restants, pub à 13 € maximum pour garder 10 €.
+- Alibaba : 9,99 à 15,50 $ (minimum 20), 15,35 à 18,74 $ (minimum 500). Envoi à l'unité à obtenir.
+- Défauts : fuites d'air, pompe faible, fermeture dure, lourd à vide. Brevet US11805877 aux États-Unis ; EUIPO et INPI non consultés.
+- Tailles gratuites (sites officiels, extraits) : Ryanair, Transavia, Vueling 40x30x20 ; easyJet 45x36x20.
