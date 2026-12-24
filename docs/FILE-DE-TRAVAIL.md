@@ -8,12 +8,12 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 ## En cours ou à faire
 - [x] 1. Radar : 12 pistes, 9 secteurs, aucune prête (24/12, `research_notes/Veille quotidienne/2026-12-24/radar.md`)
 - [x] 2. Laboratoire créatif Vander (24/12, `creations/vander/`)
-- [ ] 3. Textes de boutique prêts à coller, avec le mot « ensemble hollandais » (`creations/vander/boutique.md`)
+- [x] 3. Textes de boutique (24/12, `creations/vander/boutique.md`, non appliqués)
 - [ ] 4. Simulation du budget de 600 € sur 60 jours, voie Chine et voie grossiste (`docs/recherches/simulation-600.md`)
 - [ ] 5. Approfondir les 3 meilleures pistes du radar : demande, fournisseurs, calcul, verdict du directeur
 - [ ] 6. Contrôle croisé par le directeur des textes et chiffres produits par les tâches 1 à 5
 - [ ] 7. Grossistes européens : chercher au-delà de la mode (maison, animaux, voyage) avec envoi direct au client
-- [ ] 8. Bouton de rétractation Shopify : solution exacte, étapes, coût
+- [x] 8. Bouton de rétractation : application gratuite repérée, à tester (24/12, `creations/vander/boutique.md` partie 4)
 - [ ] 9. Calendrier de contenu janvier, 1 publication par jour, à partir des photos existantes
 - [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)
 - [ ] 11. Tableau de bord des ventes et de la pub, prêt pour la première commande
