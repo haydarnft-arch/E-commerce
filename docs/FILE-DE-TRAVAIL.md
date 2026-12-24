@@ -15,7 +15,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 7. Fournisseurs européens à envoi direct (24/12, `docs/recherches/fournisseurs-europe-direct.md`)
 - [ ] 14. Avec le SIRET : ouvrir AW Dropship et Globiz (gratuits, par l'utilisateur), relever les prix
 - [x] 8. Bouton de rétractation : application gratuite repérée, à tester (24/12, `creations/vander/boutique.md` partie 4)
-- [ ] 9. Calendrier de contenu janvier, 1 publication par jour, à partir des photos existantes
+- [x] 9. Trois carrousels fabriqués et calendrier (24/12, `creations/vander/carrousels/`)
 - [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)
 - [x] 11. Suivi des ventes et alertes (24/12, `systeme/suivi.py`, `donnees/ventes.csv`)
 - [x] 12. Guide des captures de pubs (24/12, `docs/GUIDE-CAPTURES.md`)
@@ -23,6 +23,10 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 13. Calcul si les 14 pièces existent (24/12, `docs/recherches/stock-14-pieces.md`)
 
 - [x] 15. Recherche à l'envers : aucun produit ne passe (24/12, `docs/recherches/recherche-inversee.md`)
+
+- [ ] 16. Un Kbis est-il possible en micro-entreprise de vente ? (demandé par Globiz et eFashion), source officielle
+- [ ] 17. Pistes À SURVEILLER plus anciennes : contrôler chaque prix d'achat avec la règle des 20 € HT et trier
+- [ ] 18. Vente locale ou en direct des ensembles (marchés, clubs, Vinted Pro) : règles et coût
 
 ## Attend l'utilisateur
 - Réponses de IKAO, Frilivin et du fournisseur chinois
