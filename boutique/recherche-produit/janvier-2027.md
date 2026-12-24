@@ -270,3 +270,15 @@ Mesure : avis Trustpilot des 12 derniers mois, lus sur la page sauf mention.
 - Stock lu le 24/12 : sac-cabine.com en rupture sur les 3 fiches lues (129, 129, 99 €). En vente : Nomalero 112 € (49x32x15 cm, livré en 4 à 9 jours ouvrables), Monsacoche 161,99 €, Celims 74,99 € (40x30x20), Pearl 49,99 €. Veebag 150,90 € (à confirmer).
 - Décision : viable à 109 € en grand format haut de gamme, si sac sans logo, taxes claires et exemplaire testé. Ne pas le présenter comme bagage gratuit tant que la taille n'est pas connue.
 - Plan B, sacoche : Nomalero 377 avis dont 346 sur 12 mois, 4,1/5, 49,90 à 59,90 €. Alibaba 5,49 à 9,33 $ (extraits).
+
+## 24/12 soir : première veille quotidienne (5 sous-agents) → aucun nouveau produit, sac sous vide mis de côté
+Rapports : `research_notes/Veille quotidienne/2026-12-24/`. Presque tout vient d'extraits de recherche : les pages étaient bloquées par le réseau de la session.
+- **Sac sous vide : n'est plus n° 1.** Fait nouveau : Action vend un sac à dos sous vide avec pompe incluse, 30×17×42 cm, 18,95 € sur la fiche belge
+  (extrait vu deux fois), 19,95 € en France selon un article (extrait, page non lue). Reste chez l'agent à 109 € : 23 €, sous le coût courant d'une vente par pub (26 à 33 €, Pas vérifié).
+  À rouvrir si : 50,77 $ taxes comprises prouvé par écrit (reste ≈ 46 €), sac sans logo testé, brevet EP4175885 contrôlé.
+- Jeu d'échecs métal, plateau bois : 26 € à 109,90 €, port et poids inconnus, preuve de demande faible. À creuser, pas à lancer.
+- Kit sac en cuir à coudre : 36,51 € à 99 € mais minimum 50 kits (≈ 692 €) ; déjà refusé, pas de fait qui lève le refus.
+- Sac épaule homme imitation daim : 29,28 € à 79,90 € ; Mango en vrai cuir suédé à 30,99 €. Recherches « sac à main homme » +637 % en un an (FashionUnited, 07/2026).
+- Refusés : boîte-chevalet (marque MEEDEN, 12 € à 99 €), station à café (19 € à 79 €), tapis de mahjong (< 25 €), cabas suédé (Zalando 49,99 €),
+  sac-housse à costume (Amazon 33 €), support de broderie (49,99 €), table à puzzle (Action 24,95 €), backgammon (22,95 €).
+- **Conséquence : Vander repasse devant** (3 pièces : environ 38 € avant pub, livraison taxes comprises selon le devis, boutique prête). Point faible : tailles, donc retours ; demande en France pas prouvée.
