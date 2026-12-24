@@ -9,7 +9,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 1. Radar : 12 pistes, 9 secteurs, aucune prête (24/12, `research_notes/Veille quotidienne/2026-12-24/radar.md`)
 - [x] 2. Laboratoire créatif Vander (24/12, `creations/vander/`)
 - [x] 3. Textes de boutique (24/12, `creations/vander/boutique.md`, non appliqués)
-- [ ] 4. Simulation du budget de 600 € sur 60 jours, voie Chine et voie grossiste (`docs/recherches/simulation-600.md`)
+- [x] 4. Simulation 600 € (24/12, `docs/recherches/simulation-600.md`)
 - [ ] 5. Approfondir les 3 meilleures pistes du radar : demande, fournisseurs, calcul, verdict du directeur
 - [ ] 6. Contrôle croisé par le directeur des textes et chiffres produits par les tâches 1 à 5
 - [ ] 7. Grossistes européens : chercher au-delà de la mode (maison, animaux, voyage) avec envoi direct au client
@@ -18,6 +18,8 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)
 - [ ] 11. Tableau de bord des ventes et de la pub, prêt pour la première commande
 - [ ] 12. Accès officiel aux données publicitaires : guide pas à pas pour l'utilisateur
+
+- [ ] 13. Refaire la simulation si les 14 pièces affichées en stock existent vraiment (attend la réponse)
 
 ## Attend l'utilisateur
 - Réponses de IKAO, Frilivin et du fournisseur chinois

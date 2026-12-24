@@ -53,7 +53,7 @@ Autres pistes, moins bonnes :
 
 Vente à 89,99 €, 5 € de port vers le client. Le prix HT est augmenté de 20 % de TVA, car en franchise de TVA tu ne la récupères pas : **26 € HT = 31,20 € payés**. Les ports et les 15 % de retours sont des hypothèses, pas des devis.
 
-| Prix d'achat HT | Reste avant pub | Avec 10 € de port au total | Avec 15 % de retours perdus |
+| Prix d'achat HT | Reste avant pub | Avec 10 € de port au total | Avec 15 % de retours perdus (5 € de port ; à 10 €, retirer 5 €) |
 |---|---|---|---|
 | 20 € | 45,12 € | 40,12 € | 33,28 € |
 | **26 €** | **37,92 €** | 32,92 € | 26,08 € |
