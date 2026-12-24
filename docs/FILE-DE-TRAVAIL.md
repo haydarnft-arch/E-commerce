@@ -12,7 +12,8 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 4. Simulation 600 € (24/12, `docs/recherches/simulation-600.md`)
 - [ ] 5. Approfondir les 3 meilleures pistes du radar : demande, fournisseurs, calcul, verdict du directeur
 - [x] 6. Contrôle croisé du directeur (24/12, `docs/DECISION-VANDER.md`, 35/100, À SURVEILLER)
-- [ ] 7. Grossistes européens : chercher au-delà de la mode (maison, animaux, voyage) avec envoi direct au client
+- [x] 7. Fournisseurs européens à envoi direct (24/12, `docs/recherches/fournisseurs-europe-direct.md`)
+- [ ] 14. Avec le SIRET : ouvrir AW Dropship et Globiz (gratuits, par l'utilisateur), relever les prix
 - [x] 8. Bouton de rétractation : application gratuite repérée, à tester (24/12, `creations/vander/boutique.md` partie 4)
 - [ ] 9. Calendrier de contenu janvier, 1 publication par jour, à partir des photos existantes
 - [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)

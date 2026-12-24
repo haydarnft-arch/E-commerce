@@ -118,6 +118,23 @@
   "premiere_detection": "2026-12-22",
   "statut": "A_SURVEILLER"
  },
+ "carte-du-ciel": {
+  "categorie": "cadeaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Printful 19,10 € HT, vendue 64 € ; environ 20 € avant pub, perte à 30 € de pub ; Amazon dès 15,99 € (extrait)",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Carte du ciel personnalisée encadrée 21x30",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
  "carte-monde-bois": {
   "categorie": "déco",
   "concurrents": [],
@@ -395,6 +412,23 @@
   "premiere_detection": "2026-12-24",
   "statut": "A_SURVEILLER"
  },
+ "plan-ville-encadre": {
+  "categorie": "déco",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Reste 3,69 € avant pub à 54 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Plan de ville encadré 30x40",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
  "planche-pilates": {
   "categorie": "sport",
   "concurrents": [],
@@ -612,6 +646,23 @@
    }
   ],
   "nom": "Tapis de mahjong",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "vase-3d": {
+  "categorie": "déco",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Achat 20,59 € HT, vendu 17,50 à 33,50 € ailleurs",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Vase imprimé en 3D",
   "note": null,
   "premiere_detection": "2026-12-24",
   "statut": "REJET"
