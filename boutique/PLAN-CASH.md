@@ -114,7 +114,7 @@ Ce qu'on trouve en France aujourd'hui (relevé de la nuit du 16/12) :
 
 Ce que ça veut dire pour nous :
 
-- **Personne ne vend « un ensemble, deux looks ».** C'est notre place, et on la prend en premier.
+- **[FAUX depuis le 23/11/2026, voir docs/recherches/demande-vander.md : Frilivin le vend à 120 €] Personne ne vend « un ensemble, deux looks ».** C'est notre place, et on la prend en premier.
 - **Notre prix tient la route.** 119,99 € pour 3 pièces dont un gilet réversible, quand COS vend le gilet réversible seul entre 129 et 150 €. On est en haut de la fourchette des petites boutiques old money, donc on doit **avoir l'air d'une vraie marque** : vraies vidéos, vrais visages, vrais avis, un seul style.
 - **Les 10 premiers avis sont notre avance.** Aucun concurrent n'en montre. Dès les premières commandes, on demande un avis avec photo (voir la partie 6).
 - **On ne copie pas leurs « -69 % » ni leurs « 10 000 clients ».** C'est interdit si c'est faux, et c'est ce qui les fait passer pour des sites douteux.

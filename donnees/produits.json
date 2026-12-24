@@ -155,12 +155,17 @@
  "ensemble-reversible-homme": {
   "categorie": "mode homme",
   "concurrents": [],
-  "derniere_observation": "2026-12-14",
+  "derniere_observation": "2026-12-24",
   "fournisseurs": [],
   "historique": [
    {
     "date": "2026-12-14",
     "raison": "37 € avant pub, boutique presque prête ; demande en France pas prouvée, tailles",
+    "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Concurrents français à 70-120 € livrés en 2 à 5 jours. Fournisseur chinois : 20 € avant pub à 99,99 €, insuffisant. Piste : grossiste en Europe à 26 € HT maximum, vendu 89,99 € (38 € avant pub)",
     "statut": "A_SURVEILLER"
    }
   ],

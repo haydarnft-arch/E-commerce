@@ -2,6 +2,20 @@
 
 Détails, liens et étiquettes : `recherches/obligations-lancement.md`, `recherches/facons-de-vendre.md`. Sources lues en extraits, pas en entier.
 
+## Mise à jour du 24/12 au soir : on change de fournisseur avant de lancer
+Preuves : `recherches/demande-vander.md`. Des boutiques françaises vendent déjà ce style (« ensemble hollandais ») entre 70 et 120 €, livré en 2 à 5 jours.
+Frilivin a un coffret réversible 3 pièces à 120 € depuis le 23/11/2026. Vander, sans avis et livré en 10 à 15 jours, devrait donc être vers 99,99 €.
+
+| Voie | Prix | Reste avant pub |
+|---|---|---|
+| Fournisseur chinois, taxes vraiment comprises | 99,99 € | ≈ 20 € : trop peu |
+| **Grossiste en Europe à 26 € HT maximum + 5 € de port (objectif, pas un devis)** | 89,99 € | **≈ 38 €** |
+
+**Voie choisie : la même boutique Vander, avec un grossiste en France ou en Europe.** Pas de TVA à l'import ni de douane à gérer, livraison rapide.
+À vérifier : prix de gros, retours, droit d'utiliser les photos, étiquettes, qui paie Refashion, revente sous la marque Vander.
+Piste : IKAO chez Paris Fashion Shops, minimum 100 € HT (Pas vérifié). Le message au fournisseur chinois reste utile comme plan B.
+Les tableaux ci-dessous concernent la voie chinoise à 119,99 €.
+
 ## Décision
 **Vander est le candidat à lancer, à une condition : la réponse écrite du fournisseur sur la TVA et la douane.** Elle décide de tout.
 
