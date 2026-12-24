@@ -14,3 +14,10 @@
   « Ton fournisseur / tes notes » (devis, chiffres du projet) ou « Pas vérifié » (blogs qui vendent un outil,
   chiffres sans méthode). Ne jamais présenter un chiffre « Pas vérifié » comme une vérité, ni en faire un conseil.
 - Ne pas employer de mot technique (agent, 3PL, DDP, CPM…) sans l'expliquer en une phrase simple.
+
+# Point de repère
+
+- `docs/MISSION.md` est la mission donnée par l'utilisateur. Elle prime sur les anciens critères de produit. Les règles d'honnêteté et de sources ci-dessus restent valables.
+- Chaque soir : compétence `veille-du-soir`. Le dimanche : `bilan-semaine`. Agents : `.claude/agents/`.
+- Mémoire des produits : `systeme/base.py` (données dans `donnees/`). Calculs : `systeme/finance.py`, jamais de tête. Tests : `python3 systeme/test_systeme.py`.
+- Bibliothèque publicitaire Meta : pas de lecture automatique de facebook.com. Passer par l'accès officiel ou par les captures de l'utilisateur.

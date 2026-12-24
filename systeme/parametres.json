@@ -1,0 +1,13 @@
+{
+  "maj": "2026-12-24",
+  "usd_eur": {"valeur": 0.87, "source": "taux des notes du 21/12, à revoir chaque semaine", "etiquette": "Tes notes"},
+  "cotisations": {"valeur": 0.123, "source": "https://entreprendre.service-public.gouv.fr/vosdroits/F36232", "etiquette": "Officiel", "a_confirmer": "régime réel à l'immatriculation (Acre, versement libératoire)"},
+  "paiement": {"valeur": 0.02, "source": "estimation, frais réels à lire dans Shopify Payments", "etiquette": "Pas vérifié"},
+  "tva_import": {"valeur": 0.20, "source": "https://entreprendre.service-public.gouv.fr/vosdroits/F21746", "etiquette": "Officiel", "a_confirmer": "assiette : prix de vente ou prix d'achat"},
+  "douane_par_article": {"valeur": 5.0, "source": "https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne", "etiquette": "Officiel"},
+  "reserve_casse": {"valeur": 3.0, "source": "hypothèse", "etiquette": "Pas vérifié"},
+  "transport_chine_defaut": {"valeur": 10.0, "source": "hypothèse tant qu'il n'y a pas de devis", "etiquette": "Pas vérifié"},
+  "benefice_net_vise": {"valeur": 10.0, "source": "objectif de l'utilisateur, 23/12", "etiquette": "Tes notes"},
+  "cac_testes": [15, 30, 45],
+  "budget_total": 600
+}

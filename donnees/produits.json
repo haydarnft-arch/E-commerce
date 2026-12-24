@@ -1,0 +1,444 @@
+{
+ "backgammon": {
+  "categorie": "loisirs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "22,95 à 29,99 € en magasin",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Backgammon",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "boite-chevalet": {
+  "categorie": "loisirs créatifs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "12 € à 99 €, produit de marque",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Boîte-chevalet de peinture",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "boite-telephone": {
+  "categorie": "électronique",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "électronique, dès 17 € ailleurs",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Boîte minuterie téléphone",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "bracelet-cubain": {
+  "categorie": "bijoux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "refusé par l'utilisateur",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Bracelet maille cubaine homme",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "bracelet-grave": {
+  "categorie": "bijoux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "12 à 22 € avant fournisseur ; à revoir pour la fête des pères",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Bracelet gravé cadeau",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "cabas-suede": {
+  "categorie": "maroquinerie",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Zalando 49,99 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Cabas en cuir suédé",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "canape-chat": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-22",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-22",
+    "raison": "environ 19 € avant pub à 64,90 € + 4,90 € ; port vers la France non vérifié",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Canapé pour chat (Ronronde)",
+  "note": null,
+  "premiere_detection": "2026-12-22",
+  "statut": "A_SURVEILLER"
+ },
+ "couteau-santoku": {
+  "categorie": "cuisine",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "32 € avant pub, leader Maison Damas",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Couteau santoku damas",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "echecs-metal": {
+  "categorie": "loisirs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "26 € à 109,90 € ; poids et port inconnus",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Jeu d'échecs métal, plateau bois",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
+ "ensemble-reversible-homme": {
+  "categorie": "mode homme",
+  "concurrents": [],
+  "derniere_observation": "2026-12-14",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-14",
+    "raison": "37 € avant pub, boutique presque prête ; demande en France pas prouvée, tailles",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Ensemble réversible homme 3 pièces (Vander)",
+  "note": null,
+  "premiere_detection": "2026-12-14",
+  "statut": "A_SURVEILLER"
+ },
+ "harnais-chien": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "refusé par l'utilisateur",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Harnais anti-traction chien",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "kit-pickleball": {
+  "categorie": "sport",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "JOOLA à 66,95 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Kit pickleball",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "kit-sac-cuir-a-coudre": {
+  "categorie": "loisirs créatifs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-21",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-21",
+    "raison": "36 € à 99 € mais minimum 50 kits ; refus du 21/12 non levé",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Kit pour coudre un sac en cuir",
+  "note": null,
+  "premiere_detection": "2026-12-21",
+  "statut": "A_SURVEILLER"
+ },
+ "legging-sculptant": {
+  "categorie": "sport",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "refusé par l'utilisateur",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Legging sculptant",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "plaid-chat-brode": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "trop compliqué, abandonné par l'utilisateur",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Plaid chat brodé",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "planche-pilates": {
+  "categorie": "sport",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "lourde, Cdiscount dès 37,97 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Planche de pilates",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "sac-cabine-sous-vide": {
+  "categorie": "voyage",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "Action vers 19 € avec pompe ; 23 € avant pub à 109 €. À rouvrir si taxes comprises prouvées par écrit",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sac à dos cabine sous vide",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "A_SURVEILLER"
+ },
+ "sac-dos-chat-extensible": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "fournisseur 8,88 à 9,95 $ ; Amazon 37,97 à 60,99 €",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sac à dos chat extensible",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "A_SURVEILLER"
+ },
+ "sac-epaule-homme-daim": {
+  "categorie": "accessoires homme",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "29 € à 79,90 € ; Mango en cuir suédé à 30,99 €",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sac épaule homme imitation daim",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
+ "sac-housse-costume": {
+  "categorie": "voyage",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Amazon 33 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Sac de voyage housse à costume",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "sac-sport-femme": {
+  "categorie": "sport",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "refusé par l'utilisateur",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Sac de sport femme",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "sacoche-homme": {
+  "categorie": "accessoires homme",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "plan B du 24/12 ; prix fournisseur 5,49 à 9,33 $ en extraits",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sacoche homme (type Nomalero)",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "A_SURVEILLER"
+ },
+ "station-cafe": {
+  "categorie": "cuisine",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "19 € à 79 €, ManoMano 48,99 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Station de rangement espresso",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "table-puzzle": {
+  "categorie": "loisirs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Action 24,95 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Table à puzzle",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "taie-soie": {
+  "categorie": "maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-23",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-23",
+    "raison": "17 à 22 € avant pub",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Taie d'oreiller en soie",
+  "note": null,
+  "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "tapis-mahjong": {
+  "categorie": "loisirs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "moins de 25 €, aucun chiffre français",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Tapis de mahjong",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ }
+}
