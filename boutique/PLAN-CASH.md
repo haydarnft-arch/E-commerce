@@ -42,6 +42,7 @@ Classés du plus rentable au moins rentable, pour l'effort demandé.
    - En échange, une vidéo, plus un code perso à -10 % pour leurs abonnés, plus 15 % de commission sur leurs ventes (message prêt dans la partie 10).
    - Commence par 5 créateurs (≈ 315 €). Garde ceux qui vendent.
 
+[Remplacé par le budget de 600 € de docs/DECISION-VANDER.md]
 **Budget de départ conseillé : ≈ 750 €.** Ça fait 15 € pour l'ouverture, 120 € d'échantillons, 315 € pour 5 créateurs, et 300 € de pub au maximum, seulement plus tard, sur une vidéo qui a déjà prouvé qu'elle marche.
 
 ## 1. Les chiffres qui décident tout
@@ -50,7 +51,7 @@ Calculs avec 1 $ = 0,87 €, cotisations micro-entreprise ≈ 12,3 % et frais de
 
 | Produit | Prix de vente | Coût livré | Reste avant pub | Avec le code -10 % | Pub max par vente pour ne pas perdre |
 |---|---|---|---|---|---|
-| Ensemble 3 pièces (gilet + haut + pantalon) | 119,99 € | ≈ 62,60 € | **≈ 40 €** | ≈ 30 € | 30 à 40 € |
+| Ensemble 3 pièces (gilet + haut + pantalon) | 119,99 € | ≈ 62,60 € | **≈ 37 €** | ≈ 30 € | 30 à 40 € |
 | Ensemble 3 pièces marron | 114,99 € | ≈ 62,60 € | ≈ 36 € | ≈ 26 € | 26 à 36 € |
 | Ensemble 2 pièces (veste + pantalon) | 99,99 € | ≈ 56,50 € | **≈ 29 €** | ≈ 21 € | 21 à 29 € |
 | Gilet seul (+ 4,90 € de port) | 54,99 € | ≈ 39 € | ≈ 12 € | — | ne pas en faire la pub |
@@ -172,7 +173,7 @@ Calculs comme dans la partie 1 : environ 14,3 % de cotisations et de frais de pa
 
 | Offre | Le client paie | Il nous reste | Mon choix |
 |---|---|---|---|
-| 1 ensemble 3 pièces | 119,99 € | ≈ 40 € | la base |
+| 1 ensemble 3 pièces | 119,99 € | ≈ 37 € | la base |
 | 1 ensemble 3 pièces avec BIENVENUE10 | 107,99 € | ≈ 30 € | on garde, ça remplit la liste e-mail |
 | **2 ensembles 3 pièces, le 2e à -20 %** | 215,98 € | **≈ 60 €** (plus si le fournisseur met les 2 dans un colis) | **✅ notre offre principale, dès l'ouverture et pour janvier** |
 | 1 ensemble 3 pièces + 1 ensemble 2 pièces, le 2e à -20 % | 199,98 € | ≈ 52 € | ✅ compris dans la même offre |

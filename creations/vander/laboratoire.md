@@ -41,7 +41,7 @@ La « vue du milieu » : range tes 10 vidéos par nombre de vues, prends celle d
 5. Clics mais aucun panier : le problème est la fiche, le prix ou le délai, pas la vidéo.
 6. Une idée passe l'étage 2 : on la refait dans 2 autres couleurs. L'étage 3 : on en fait 3 variantes.
 7. Après 20 vidéos gratuites sans une seule à plus de 1 000 vues ni une vente, on change d'angle (Tes notes, `docs/recherches/facons-de-vendre.md`).
-8. **Pas de pub payante avec le fournisseur actuel** : c'est la décision de `docs/recherches/demande-vander.md`. Une vidéo qui marche se garde pour le jour où l'ensemble sera livré depuis l'Europe.
+8. **Pas de pub payante avec le fournisseur actuel** : c'est la décision de `docs/recherches/demande-vander.md`. Une vidéo qui marche se garde pour le jour où l'ensemble sera livré depuis l'Europe. Budget et seuils : `docs/DECISION-VANDER.md`.
 
 **Pour savoir quelle vidéo amène les clics :** un seul lien en bio ne le dit pas. Change la fin du lien chaque jour (`?utm_source=tiktok&utm_campaign=poteau`) et note la date. En cas de doute : « source inconnue ».
 
@@ -205,10 +205,10 @@ Coûts, Tes notes : 42,60 € d'achat pour le 3 pièces, 36,53 € pour le 2 pi�
 | Ensemble 3 pièces | 119,99 € | 37,23 € | 21,45 € | L'offre de base |
 | Ensemble 3 pièces avec BIENVENUE10 | 107,99 € | 26,95 € | 12,74 € | Seulement par e-mail |
 | Ensemble 2 pièces | 99,99 € | 26,16 € | 13,01 € | Pour qui veut des manches |
-| **« Deux ensembles »** : 2 × 3 pièces, le 2e à -20 % | 215,98 € | 56,89 € | 28,48 € | L'offre à deux |
-| **« Gilet et veste »** : 3 pièces + 2 pièces, le moins cher à -20 % | 199,98 € | 49,25 € | 22,95 € | Deux saisons, deux formes |
+| **« Deux ensembles »** : 2 × 3 pièces, le 2e à -20 % | 215,98 € | 53,89 € | 25,48 € | L'offre à deux |
+| **« Gilet et veste »** : 3 pièces + 2 pièces, le moins cher à -20 % | 199,98 € | 46,25 € | 19,95 € | Deux saisons, deux formes |
 
-**Ces deux lignes à deux ensembles sont provisoires.** Elles comptent 2 ports et les taxes comprises. Mais au-dessus de 150 €, le colis relève d'une autre procédure et de droits de douane normaux ([Officiel, douane](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne), extrait lu le 24/12/2026, voir `docs/recherches/obligations-lancement.md`). Le vrai coût est inconnu. **Ne pas activer l'offre avant la réponse écrite du fournisseur.**
+**Ces deux lignes à deux ensembles sont provisoires.** Elles comptent 2 ports, 2 fois la réserve casse de 3 € et les taxes comprises. Mais au-dessus de 150 €, le colis relève d'une autre procédure et de droits de douane normaux ([Officiel, douane](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne), extrait lu le 24/12/2026, voir `docs/recherches/obligations-lancement.md`). Le vrai coût est inconnu. **Ne pas activer l'offre avant la réponse écrite du fournisseur.**
 
 Idées de lots, non chiffrées parce qu'un prix manque :
 

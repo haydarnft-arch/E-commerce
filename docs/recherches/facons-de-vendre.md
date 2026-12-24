@@ -2,11 +2,13 @@
 
 Recherche du 24/12/2026, 25 recherches. **Limite importante : aucune page n'a été lue en entier.** Les deux sites essayés (Vinted, Superads) étaient bloqués par le réseau ; tout le reste vient des extraits du moteur de recherche. Même un lien « Officiel » est donc à rouvrir avant de décider.
 
+**Mise à jour du 24/12 au soir.** Les parties « Le plan à 600 € », « Calendrier », « Règles d'arrêt » et « Décision au jour 30 » ci-dessous (240 € de pub, 215 € de réserve) sont **remplacées** par `docs/DECISION-VANDER.md` et `docs/LANCEMENT-7-JOURS.md` : les frais obligatoires d'environ 270 € n'y étaient pas comptés.
+
 Étiquettes : **Officiel** (État, UE, règle de la plateforme) · **Tes notes** (devis et chiffres du projet) · **Pas vérifié** (blogs, vendeurs d'outils, chiffres sans méthode) · **Mon calcul** · **Mon avis**.
 
 ## La réponse
 
-**Garder Vander. Vidéos gratuites tous les jours, plus une petite pub Meta (Facebook et Instagram) plafonnée à 240 €, plus vente directe autour de toi des ensembles que tu as en main.**
+**Garder Vander. Vidéos gratuites tous les jours, plus vente directe autour de toi des ensembles que tu as en main. Pub Meta (Facebook et Instagram) : 0 € au départ, 90 € maximum ensuite.**
 
 - La pub achète des visites tout de suite : c'est la voie la plus sûre pour avoir **une première vente**. Ce n'est pas la plus sûre pour **gagner de l'argent**.
 - Au coût moyen trouvé, une vente par pub coûte à peu près toute la marge de Vander. Le test sert à savoir si tes vidéos font mieux que la moyenne. Si non, on arrête.
@@ -19,25 +21,25 @@ Recherche du 24/12/2026, 25 recherches. **Limite importante : aucune page n'a é
 
 Repères trouvés, tous **Pas vérifié** : environ 24 % de retours tous produits en France (Fevad citée par d'autres), 30 % dans la mode en ligne ([LSA](https://www.lsa-conso.fr/e-commerce-les-retours-gratuits-en-sursis,439161)). D'autres études vont de 19 % ([Wisepim](https://wisepim.com/fr/ecommerce-return-rate-statistics), données américaines) à 46 %.
 
-**Mon calcul**, avec tes chiffres (38 € avant pub, 62,60 € de coût livré). Une commande retournée coûte environ 65 € si la pièce n'est pas revendue : 62,60 € de produit et environ 2,40 € de frais de paiement.
+**Mon calcul**, avec tes chiffres (37,23 € avant pub, 62,60 € de coût livré), refait avec `systeme/finance.py`. Une commande retournée coûte environ 68 € si la pièce n'est pas revendue : 62,60 € de produit, 2,40 € de frais de paiement et 3 € de réserve casse.
 
 | Retours | Reste moyen par commande, avant pub |
 |---|---|
-| 0 % | 38 € |
-| 10 % | ≈ 28 € |
-| 20 % | ≈ 17 € |
-| 30 % | ≈ 7 € |
+| 0 % | 37 € |
+| 10 % | ≈ 27 € |
+| 20 % | ≈ 16 € |
+| 30 % | ≈ 6 € |
 
-C'est le cas défavorable : un ensemble revenu en bon état peut être revendu. Mais la règle « pub à 30 € maximum » est trop large. **Vise 20 €, et 25 € au plus.** Le guide des tailles en centimètres est obligatoire avant la pub.
+C'est le cas défavorable : un ensemble revenu en bon état peut être revendu. Mais la règle « pub à 30 € maximum » est trop large. **Reste sous 21 €** (seuil à 15 % de retours, `simulation-600.md`). Le guide des tailles en centimètres est obligatoire avant la pub.
 
 ### 2. Un risque de TVA à vérifier avant la première vente
 
 - La franchise de TVA (tu ne factures pas de TVA) **ne dispense pas de la TVA à l'importation** : [Officiel, BOFiP](https://bofip.impots.gouv.fr/bofip/1079-PGP.html/identifiant=BOI-TVA-DECLA-40-10-20-20260701) (extrait).
 - Pour le dropshipping sans guichet IOSS (guichet européen de TVA pour les colis jusqu'à 150 €), si la valeur déclarée en douane n'est pas celle payée par ton client, c'est le vendeur, donc toi, qui devient redevable : [Officiel, BOFiP](https://bofip.impots.gouv.fr/bofip/14482-PGP.html/identifiant=BOI-RES-TVA-000184-20260304) (extrait).
-- Ton fournisseur livre « taxes payées », mais sans doute sur son prix (≈ 44 €), pas sur 119,99 €. **Mon calcul** : jusqu'à environ 11 € de TVA en plus par ensemble (20 € moins 9 €). Il resterait 27 € au lieu de 38 €, avant retours.
+- Ton fournisseur livre « taxes payées », mais sans doute sur son prix (≈ 44 €), pas sur 119,99 €. **Mon calcul** : jusqu'à environ 11 € de TVA en plus par ensemble (20 € moins 9 €). Il resterait 26 € au lieu de 37 €, avant retours.
 - À faire : demander au fournisseur quelle valeur il déclare et sous quel régime, puis poser la question par écrit au service des impôts des entreprises. Je ne tranche pas ce point.
 
-Droits de douane : 3 € par catégorie d'article dans les colis de 150 € ou moins depuis le 1er juillet 2026 ([Officiel, info.gouv](https://www.info.gouv.fr/actualite/taxe-sur-les-petits-colis-ce-qui-change)), et des frais de traitement de 2 € depuis le 1er novembre 2026 ([Officiel, Douane](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne)). Un ensemble gilet + haut + pantalon peut compter 3 catégories, donc 9 €. Fais écrire que les 23 $ de port les comprennent.
+Droits de douane : 3 € par catégorie d'article dans les colis de 150 € ou moins depuis le 1er juillet 2026 ([Officiel, info.gouv](https://www.info.gouv.fr/actualite/taxe-sur-les-petits-colis-ce-qui-change)), et des frais de traitement de 2 € depuis le 1er novembre 2026 ([Officiel, Douane](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne)). Un ensemble gilet + haut + pantalon peut compter 3 catégories, donc 15 € (9 € de droits et 6 € de traitement). Fais écrire que les 23 $ de port les comprennent.
 
 ### 3. Le Nouvel An chinois tombe pendant le test
 
@@ -87,7 +89,7 @@ Classement selon **la chance d'avoir une vente en 30 jours, pour toi, avec 600 �
 
 ### 2. Vente directe et locale
 
-- Tu montres les ensembles à 20 personnes, tu les fais essayer, tu vends en main propre. Aucune pub : tu gardes environ 38 €, et tu apprends ce que les gens pensent du prix, de la matière et de la taille.
+- Tu montres les ensembles à 20 personnes, tu les fais essayer, tu vends en main propre. Aucune pub : tu gardes environ 37 €, et tu apprends ce que les gens pensent du prix, de la matière et de la taille.
 - **Échec** : ne pas oser demander, vendre à prix cassé par gentillesse.
 - **Règles** : micro-entreprise ouverte, vente déclarée.
 
@@ -151,7 +153,7 @@ Classement selon **la chance d'avoir une vente en 30 jours, pour toi, avec 600 �
 - Aucune statistique sérieuse trouvée sur les débutants français. Les « 50 à 60 % de réussite » des blogs n'ont pas de méthode : à ignorer.
 - **À retenir** : même ceux qui vendent la méthode annoncent un premier mois proche de zéro. Le but des 30 jours est d'apprendre, pas de gagner un salaire.
 
-## Le plan à 600 €
+## Le plan à 600 € (remplacé, gardé pour mémoire)
 
 | Poste | Montant |
 |---|---|
@@ -181,7 +183,7 @@ Perte maximale sans aucune vente : 385 €, avec 2 ensembles encore à vendre.
 
 Si le fournisseur ne peut plus expédier fin janvier, on garde les vidéos et la vente directe, et **la pub attend la reprise**.
 
-### Règles d'arrêt
+### Règles d'arrêt (remplacées)
 
 | Moment | On continue si | Sinon |
 |---|---|---|
@@ -196,7 +198,7 @@ Si le fournisseur ne peut plus expédier fin janvier, on garde les vidéos et la
 
 Si la TVA à l'importation est confirmée à ta charge, le plafond passe de 25 à **15 € par vente**, ou le prix doit monter.
 
-### Décision au jour 30 (toutes ventes confondues)
+### Décision au jour 30 (remplacée)
 
 - **0 à 2 ventes** : on arrête d'investir dans Vander. La réserve sert au produit suivant.
 - **3 à 9 ventes** : ça intéresse, mais ce n'est pas rentable en pub. Vidéos, vente directe et 2 créateurs. Pas un euro de pub en plus.

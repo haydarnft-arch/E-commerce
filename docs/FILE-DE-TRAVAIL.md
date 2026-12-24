@@ -11,19 +11,21 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 3. Textes de boutique (24/12, `creations/vander/boutique.md`, non appliqués)
 - [x] 4. Simulation 600 € (24/12, `docs/recherches/simulation-600.md`)
 - [ ] 5. Approfondir les 3 meilleures pistes du radar : demande, fournisseurs, calcul, verdict du directeur
-- [ ] 6. Contrôle croisé par le directeur des textes et chiffres produits par les tâches 1 à 5
+- [x] 6. Contrôle croisé du directeur (24/12, `docs/DECISION-VANDER.md`, 35/100, À SURVEILLER)
 - [ ] 7. Grossistes européens : chercher au-delà de la mode (maison, animaux, voyage) avec envoi direct au client
 - [x] 8. Bouton de rétractation : application gratuite repérée, à tester (24/12, `creations/vander/boutique.md` partie 4)
 - [ ] 9. Calendrier de contenu janvier, 1 publication par jour, à partir des photos existantes
 - [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)
 - [ ] 11. Tableau de bord des ventes et de la pub, prêt pour la première commande
-- [ ] 12. Accès officiel aux données publicitaires : guide pas à pas pour l'utilisateur
+- [x] 12. Guide des captures de pubs (24/12, `docs/GUIDE-CAPTURES.md`)
 
-- [ ] 13. Refaire la simulation si les 14 pièces affichées en stock existent vraiment (attend la réponse)
+- [x] 13. Calcul si les 14 pièces existent (24/12, `docs/recherches/stock-14-pieces.md`)
 
 ## Attend l'utilisateur
 - Réponses de IKAO, Frilivin et du fournisseur chinois
 - SIRET, puis `LANCEMENT-7-JOURS.md`
+- Les 14 pièces affichées en stock existent-elles ?
+- Captures : `GUIDE-CAPTURES.md`
 
 ## Interdit
 Boutique en ligne (dont les prix barrés), achats, dépenses, crédits payants, messages, publications, pubs. facebook.com.

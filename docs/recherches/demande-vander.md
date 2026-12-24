@@ -3,7 +3,7 @@
 **Verdict**
 - **Demande pour ce style : moyenne.** Des boutiques françaises en vendent, entre 70 et 120 €, avec des tailles épuisées.
 - **Demande pour Vander tel quel (119,99 €, 10 à 15 jours ouvrés, aucun avis) : pas prouvée.** Je la juge faible.
-- **Bon prix : 99,99 €** pour un client qui compare. À ce prix, il reste 20,09 € avant pub : trop peu pour payer de la pub.
+- **Prix crédible pour l'offre actuelle : 99,99 €**, pour un client qui compare. Ce n'est pas le prix de lancement (voir `docs/DECISION-VANDER.md`). À ce prix, il reste 20,09 € avant pub : trop peu pour payer de la pub.
 - **Décision : pas de pub payante avec le fournisseur actuel.** Il faut d'abord un ensemble acheté moins cher et livré depuis l'Europe.
 
 **Le fait qui change tout :** Frilivin, marque parisienne, vend depuis le 23/11/2026 un « Coffret ensemble réversible (3 pièces) » à **120 €**, livré en 2 à 5 jours.
@@ -102,8 +102,8 @@ Coût : 42,60 € d'achat + 20 € de port, taxes comprises (Tes notes). Les 15 
 Pourquoi 99,99 € et pas 119,99 € : Frilivin est à 120 €, avec une vraie veste à la place du simple haut, 2 à 5 jours de livraison et 938 avis. Vander doit coûter moins cher pour compenser. C'est mon jugement ; aucun test de prix n'a été fait.
 
 **Meilleure alternative : le même style, acheté chez un grossiste en France ou en Europe.**
-- À 89,99 €, avec un achat à **26 € hors taxe maximum** et 5 € de port, il reste **37,92 €** avant pub. C'est autant qu'aujourd'hui à 119,99 €, avec une livraison rapide.
-- Ces 26 € et 5 € sont des objectifs, pas des devis.
+- À 89,99 €, avec un achat à **26 € hors taxe maximum** et 5 € de port, il reste **37,92 €** avant pub. **Corrigé le 24/12 :** il faut compter aussi le port du grossiste jusqu'à toi. Avec 10 € de port au total, il reste **32,92 €**, soit 4 € de moins que la voie chinoise à 119,99 € (37,23 €), mais avec une livraison rapide.
+- Ces 26 €, 5 € et 10 € sont des objectifs ou des hypothèses, pas des devis.
 - Piste : [Paris Fashion Shops](https://parisfashionshops.com/fr/homme/grossiste/carcer-ikao) vend IKAO en gros. Commande minimum de 100 € hors taxe et fabrication en Turquie vues sur une autre fiche (Pas vérifié, extrait). Prix de gros de cet ensemble : inconnu.
 
 **Ce qui ferait changer cet avis :**

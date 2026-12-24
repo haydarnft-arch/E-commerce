@@ -2,6 +2,8 @@
 
 Lu dans Shopify le 24/12/2026, en lecture seule. **Rien n'a été modifié.** Les textes ci-dessous sont des propositions à coller toi-même ou à valider.
 
+**Ces textes valent pour la voie chinoise à 119,99 €.** Avec un grossiste européen, il faut refaire le prix, le délai, le pays d'envoi, le contenu de l'ensemble et le mot « réversible » (`docs/DECISION-VANDER.md`).
+
 **Origine des infos**
 - **Boutique** : lu dans Shopify ou vu sur une capture mobile du thème en ligne, le 24/12/2026.
 - **Tes notes** : fichiers du dossier `boutique/`.
@@ -22,7 +24,7 @@ Lu dans Shopify le 24/12/2026, en lecture seule. **Rien n'a été modifié.** Le
 |---|---|---|---|
 | 1 | **Pas de tailles en cm, et la taille S est cochée d'avance** | Le bloc « Guide des tailles » n'a aucun tableau : le lien dit seulement « Trouver ma taille ». Sur les deux fiches capturées, S est déjà choisi. Un client pressé peut commander S sans le vouloir. | Remplir la page 2.7. Dans le thème, ne cocher aucune taille et écrire « Choisissez votre taille ». |
 | 2 | **Stock affiché alors que tes notes disent « pas de stock »** | Ensemble 2 pièces gris : S 3, M 4, L 5 en suivi, et la fiche affiche « Plus que 3 en stock ». Gilet kaki XL : 2. Les autres articles affichent « En stock » sans suivi. | As-tu ces 14 pièces chez toi ? Si oui, garder. Sinon, enlever le suivi. Remplacer « En stock » par « Disponible, expédié à la commande ». |
-| 3 | **Aucune preuve que le produit est réel** | 160 images sur 26 articles, 0 vidéo. Aucun avis sur les pages capturées. | Filmer un vrai ensemble que l'on retourne, vidéo en 2e position. Demander un avis après chaque livraison. Jamais de faux avis. |
+| 3 | **Aucune preuve visible du produit réel** | 160 images sur 26 articles, 0 vidéo. Aucun avis sur les pages capturées. | Filmer un vrai ensemble que l'on retourne, vidéo en 2e position. Demander un avis après chaque livraison. Jamais de faux avis. |
 | 4 | **Pages légales avec des trous visibles** | Mentions légales : « [PRÉNOM NOM] », « [SIRET] », « [ADRESSE] ». Mentions et CGV : « [NOM DU MÉDIATEUR, SITE] ». Les pages sont publiées. | Compléter dès le SIRET et le contrat du médiateur, avant d'ouvrir. |
 | 5 | **Retours flous et délai de remboursement inexact** | Page Retours : adresse « que nous vous indiquons » ; remboursement « sous 14 jours après réception du colis » ; demande par e-mail seulement. | Coller le texte 2.5. La loi compte 14 jours **à partir de la demande du client**, avec le droit d'attendre le colis ou sa preuve d'envoi ([Officiel, extrait](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000032226828)). Ajouter le bouton (partie 4). |
 | 6 | **Moyens de paiement promis, pas encore prouvés** | Accueil et CGV : Apple Pay, PayPal en plusieurs fois. Or la liste des portefeuilles numériques actifs est vide, et la fiche ne montre aucun logo de paiement. | Activer puis tester chaque moyen. Effacer ceux qui ne marchent pas. |

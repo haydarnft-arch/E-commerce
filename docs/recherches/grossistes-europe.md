@@ -61,9 +61,9 @@ Vente à 89,99 €, 5 € de port vers le client. Le prix HT est augmenté de 20
 | 35 € | 27,12 € | 22,12 € | 15,28 € |
 
 - La colonne à 10 € compte aussi le port du grossiste jusqu'à toi, que l'objectif de 5 € oubliait.
-- Avec une pub à 30 € par vente et un achat à 26 € HT, il reste seulement 7,92 €. Commencer par les vidéos gratuites reste la bonne voie.
+- Avec une pub à 30 € par vente et un achat à 26 € HT, il reste seulement 2,92 € avec 10 € de port au total, sans aucun retour (7,92 € avec 5 €). Avec 15 % de retours, on perd 8,92 €. Commencer par les vidéos gratuites reste la bonne voie.
 - **À 35 € HT ou plus, je laisse tomber** : on n'a plus de marge pour les retours et la pub.
-- Argent bloqué, si le prix est bien de 26 € HT : un lot de 4 coûte 124,80 € TTC, un lot de 6 coûte 187,20 € TTC, plus le port. Le budget de `LANCEMENT-7-JOURS.md` prévoit 65 € pour un échantillon : un lot obligatoire oblige à le refaire.
+- Argent bloqué, si le prix est bien de 26 € HT : un lot de 4 coûte 124,80 € TTC, un lot de 6 coûte 187,20 € TTC, plus le port. Le budget de `LANCEMENT-7-JOURS.md` a été refait avec un lot de 4.
 
 ## 4. Mon choix
 
@@ -76,7 +76,7 @@ Vente à 89,99 €, 5 € de port vers le client. Le prix HT est augmenté de 20
 
 **Kenzarro et Dylan Star : secours seulement.** Aucun ne propose un gilet dans son ensemble.
 
-**La règle :** un seul ensemble acheté comme échantillon si la vente à l'unité existe. Aucun lot avant de l'avoir porté, lavé et photographié.
+**La règle :** un seul ensemble acheté comme échantillon si la vente à l'unité existe, et aucun lot avant de l'avoir porté, lavé et photographié. Si le lot est obligatoire, une pièce du plus petit lot (4 ou 5) sert d'échantillon : on ne vend rien avant ce contrôle.
 
 ## 5. Ce qu'on peut faire sans SIRET
 
@@ -117,6 +117,6 @@ Détails et liens officiels dans `obligations-lancement.md`.
 6. Droit de vendre sous le nom Vander.
 7. La qualité réelle et les photos : rien n'a été vu.
 
-**Prochaine étape :** toi, regarder les deux pages Paris Fashion Shops et envoyer des captures ; dès le SIRET, s'inscrire et lire les prix. À 26 € HT ou moins avec un échantillon correct, on continue. Entre 26 et 35 €, on refait le calcul. Au-dessus, on arrête cette voie.
+**Prochaine étape :** toi, regarder les deux pages Paris Fashion Shops et envoyer des captures ; dès le SIRET, s'inscrire et lire les prix. À 26 € HT ou moins avec un échantillon correct, on continue. Au-dessus de 26 €, on ne commande pas : on négocie ou on cherche ailleurs. À 35 € ou plus, on arrête cette voie.
 
 Moyens : 20 recherches. Aucun achat, message, inscription ni contournement ; facebook.com jamais ouvert.

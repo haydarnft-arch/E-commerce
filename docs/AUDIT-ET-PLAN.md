@@ -5,7 +5,7 @@
 |---|---|---|
 | Recherche chaque soir | oui, 19 h 37, 4 recherches générales | gardée, une seule tâche ; elle suit `veille-du-soir` et les 7 agents |
 | Au moins 10 pistes, 3 retenues | non | écrit dans la routine, premier passage le 25/12 |
-| Mémoire des produits | notes dans un long texte | base `donnees/`, 26 produits repris de nos notes |
+| Mémoire des produits | notes dans un long texte | base `donnees/`, 36 produits le 24/12 au soir |
 | Détection d'une accélération | non | `base.py evolution` : 3 relevés sur 14 jours au moins, donc **rien à conclure avant le 7 janvier** |
 | Calcul complet, 15/30/45 € | à la main | `finance.py`, testé |
 | Note sur 100 | non | `base.py noter` : sans preuve datée, 0 point |
@@ -34,8 +34,8 @@ Détail des accès aux données : `recherches/acces-aux-donnees.md`.
 Bloquant avant d'ouvrir :
 1. Mentions légales : nom, SIRET, adresse ; médiateur aussi dans les CGV.
 2. Forfait Shopify et mot de passe.
-3. **Prix barrés** (14 articles sur 26, ex. 139,99 € → 119,99 €) alors que la boutique n'a rien vendu : à retirer, sauf prix réellement pratiqué.
-4. « Préparée sur mesure » (page Livraison) : faux, l'article est standard. Écrire « expédiée à la commande ».
+3. **Prix barrés** (14 articles sur 26, ex. 139,99 € → 119,99 €) alors que la boutique n'a rien vendu : risque signalé. **L'utilisateur a dit le 24/12 de ne pas y toucher : on n'y touche pas.**
+4. « Préparée sur mesure » (page Livraison) : l'article est standard, risque signalé. Même décision de l'utilisateur : ne pas y toucher.
 5. Composition du haut manches longues absente des ensembles 3 pièces.
 À corriger ensuite :
 6. **Guide des tailles vide** : la fenêtre existe dans le thème, mais aucun tableau en cm n'est rempli (thème en ligne lu le 24/12). Première cause de retour probable. Il faut les mesures du fournisseur.

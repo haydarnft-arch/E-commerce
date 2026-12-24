@@ -32,7 +32,7 @@ Les sites officiels sont bloqués depuis cette session. **Je n'ai lu aucune page
 | Bouton de commande et e-mail de confirmation | **Oui** | 0 € | 15 min de test | Oui | Officiel |
 | Médiateur | **Oui** | 48 à 150 € pour 3 ans environ | Non confirmé | Choix oui, adhésion sans doute après | Obligation : Officiel. Prix : Pas vérifié |
 | Bouton de rétractation | **Oui** | Outil Shopify, prix d'une appli non confirmé | 1 h | Oui | Officiel |
-| Prix barrés | **Oui** : les enlever à l'ouverture | 0 € | 15 min | Oui | Officiel |
+| Prix barrés | **Oui** : règle à connaître. L'utilisateur garde ses prix barrés (24/12) | 0 € | 15 min | Oui | Officiel |
 | Cookies | **Oui**, avant d'allumer les pixels | Non confirmé | 1 h | Oui | Officiel |
 | Page confidentialité et registre RGPD | **Oui** | 0 € | 1 h | Oui | Non confirmé aujourd'hui |
 | Sécurité des produits (RSGP) | **Oui** | 0 € si tu es la personne responsable | Réponse du fournisseur | Oui | Officiel |
@@ -84,7 +84,7 @@ C'est une personne neutre que le client peut saisir gratuitement en cas de litig
 ### Prix barrés
 - Le prix barré doit être **le plus bas pratiqué pendant les 30 jours avant la promotion**. Officiel : [DGCCRF](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/annonces-de-reduction-de-prix-ce-que-vous-devez-savoir)
 - La boutique n'a encore rien vendu. Un nouveau produit n'a pas de prix antérieur ([avocat](https://www.victorisavocat.com/blog/annonce-reduction-prix-regle-30-jours-prix-barre), Pas vérifié).
-- **À corriger dans le plan : pas de 129,99 € ni de 104,99 € barrés à l'ouverture.** Risque de pratique commerciale trompeuse.
+- **Risque de pratique commerciale trompeuse** pour un prix barré jamais pratiqué. Risque signalé ; l'utilisateur a dit le 24/12 de ne pas toucher aux prix barrés.
 - L'offre « 2e ensemble à -20 % » reste possible si le prix de départ est réel.
 
 ### Cookies et données clients
@@ -139,7 +139,7 @@ La « REP » oblige celui qui met un produit sur le marché à payer son recycla
 - Valeur déclarée = prix de vente, colis de 150 € ou moins, pas de place de marché, pas d'IOSS : le client est redevable.
 - **Valeur déclarée différente du prix de vente : c'est toi le redevable.** C'est le cas classique quand le fournisseur déclare son prix, ou moins.
 
-Exemple, **mon calcul, pas une source** : pour un ensemble à 119,99 €, la TVA serait d'environ 20 € si elle est comprise dans le prix, et 24 € si elle s'ajoute. Sur le prix fournisseur d'environ 43 €, elle ne serait que d'environ 8,50 €. L'écart possible est donc de **11 à 15 € par ensemble**, sur 40 € de marge avant pub.
+Exemple, **mon calcul, pas une source** : pour un ensemble à 119,99 €, la TVA serait d'environ 20 € si elle est comprise dans le prix, et 24 € si elle s'ajoute. Sur le prix fournisseur d'environ 43 €, elle ne serait que d'environ 8,50 €. L'écart possible est donc de **11 à 15 € par ensemble**, sur 37 € de marge avant pub.
 
 ### IOSS
 C'est un guichet européen pour payer la TVA à la vente, pour les colis de 150 € ou moins.
@@ -216,7 +216,6 @@ Message aux impôts (messagerie professionnelle, après le SIRET) : « Je suis e
 
 ### Maintenant, sans SIRET
 - [ ] Envoyer le message au fournisseur (douane, TVA, étiquettes, fabricant).
-- [ ] Enlever les prix barrés.
 - [ ] Installer et tester le bouton de rétractation, sans être connecté à un compte.
 - [ ] Régler le bandeau cookies et vérifier que les pixels attendent l'accord.
 - [ ] Écrire mentions légales, CGV, retours et confidentialité.

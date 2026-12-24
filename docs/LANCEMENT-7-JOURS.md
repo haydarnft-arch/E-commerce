@@ -2,38 +2,39 @@
 
 Détails, liens et étiquettes : `recherches/obligations-lancement.md`, `recherches/facons-de-vendre.md`. Sources lues en extraits, pas en entier.
 
-## Mise à jour du 24/12 au soir : on change de fournisseur avant de lancer
-Preuves : `recherches/demande-vander.md`. Des boutiques françaises vendent déjà ce style (« ensemble hollandais ») entre 70 et 120 €, livré en 2 à 5 jours.
-Frilivin a un coffret réversible 3 pièces à 120 € depuis le 23/11/2026. Vander, sans avis et livré en 10 à 15 jours, devrait donc être vers 99,99 €.
+**Décision, prix, budget et conditions : `DECISION-VANDER.md`. En cas d'écart entre documents, c'est elle qui compte.**
 
-| Voie | Prix | Reste avant pub |
+## Deux voies
+Preuves : `recherches/demande-vander.md`, `recherches/grossistes-europe.md`, `recherches/simulation-600.md`. Calculs : `systeme/finance.py`.
+
+| | A. Grossiste en Europe (premier choix) | B. Fournisseur chinois (secours) |
 |---|---|---|
-| Fournisseur chinois, taxes vraiment comprises | 99,99 € | ≈ 20 € : trop peu |
-| **Grossiste en Europe à 26 € HT maximum + 5 € de port (objectif, pas un devis)** | 89,99 € | **≈ 38 €** |
+| Prix de vente | 89,99 € | 119,99 €, jamais 99,99 € (il ne resterait que ≈ 20 €) |
+| Achat | 26 € HT maximum : **objectif, aucun devis** | 42,60 € + 20 € de port (tes notes) |
+| Reste avant pub, sans retour | ≈ 33 €, avec 10 € de port au total (hypothèse) | ≈ 37 €, **seulement si toutes les taxes sont vraiment payées** |
+| Avec 15 % de retours perdus (hypothèse) | ≈ 21 € | ≈ 21 € |
+| Condition pour commander | Prix écrit de 26 € HT ou moins | Preuve écrite sur la TVA et la douane |
 
-**Voie choisie : la même boutique Vander, avec un grossiste en France ou en Europe.** Pas de TVA à l'import ni de douane à gérer, livraison rapide.
-À vérifier : prix de gros, retours, droit d'utiliser les photos, étiquettes, qui paie Refashion, revente sous la marque Vander.
-**Limite trouvée ensuite (`recherches/grossistes-europe.md`) :** pas d'envoi direct au client sur Paris Fashion Shops ni eFashion. Il faut un petit stock et expédier soi-même. Un lot de 4 coûterait ≈ 125 €, un lot de 6 ≈ 187 € à 26 € HT.
-Avec 10 € de port au total, reste ≈ 33 €. Prix de gros toujours inconnu. À 35 € HT ou plus, on abandonne.
-Piste : IKAO chez Paris Fashion Shops, minimum 100 € HT (Pas vérifié). Le message au fournisseur chinois reste utile comme plan B.
-Les tableaux ci-dessous concernent la voie chinoise à 119,99 €.
+- Voie A : pas d'envoi direct au client chez Paris Fashion Shops ni eFashion (extraits, Pas vérifié). Il faut un petit stock et expédier soi-même : lot de 4 ou 5, pas 6. Un lot de 4 à 26 € HT coûte ≈ 125 € TTC, ≈ 145 € avec le port.
+- Piste : IKAO chez Paris Fashion Shops, minimum 100 € HT (Pas vérifié). Son ensemble n'a pas de haut, n'est pas indiqué réversible et se trouve déjà à 70 € : 89,99 € n'est pas acquis.
+- À vérifier : prix de gros, retours, photos, étiquettes, qui paie Refashion, revente sous la marque Vander.
 
-## Décision
-**Vander est le candidat à lancer, à une condition : la réponse écrite du fournisseur sur la TVA et la douane.** Elle décide de tout.
+### Voie B : ce que change la réponse du fournisseur (3 pièces à 119,99 €)
 
-| Ce que répond le fournisseur (3 pièces à 119,99 €) | Reste avant pub |
-|---|---|
-| Tout est payé sur la bonne valeur | ≈ 37 € |
-| TVA payée sur son prix seulement, écart à notre charge (11 à 15 €) | ≈ 22 à 26 € |
-| TVA à notre charge en plus des 20 € de port, une catégorie de douane | ≈ 12 € |
-| Pareil, trois catégories de douane | ≈ 2 € |
+| Réponse | Reste avant pub, sans retour | On lance ? |
+|---|---|---|
+| Tout est payé sur la bonne valeur, avec preuve | ≈ 37 € | Possible |
+| TVA payée sur son prix seulement, écart à notre charge (11 à 15 €) | ≈ 22 à 26 € | Non : il ne reste que 6 à 10 € avec 15 % de retours |
+| TVA à notre charge en plus des 20 € de port, une catégorie de douane | ≈ 12 € | Non |
+| Pareil, trois catégories de douane | ≈ 2 € | Non |
 
-Avec 20 % de retours perdus, le meilleur cas tombe à ≈ 16 €. Feu vert à 22 € ou plus, avec vidéos gratuites. Sous 22 € : pas de lancement tel quel.
+Avec 20 % de retours perdus, le meilleur cas tombe à ≈ 16 €.
 
 ## Avant le SIRET
 Utilisateur :
 - [ ] Envoyer le message ci-dessous au fournisseur Vander. Demander aussi ses dates de fermeture (Nouvel An chinois le 06/02/2027).
-- [ ] Commander 1 ou 2 ensembles seulement si la réponse est bonne.
+- [ ] Envoyer la question aux grossistes (`recherches/grossistes-europe.md`, partie 5).
+- [ ] Commander **1** ensemble chinois seulement si la preuve est bonne et si la voie A est fermée.
 - [ ] Vérifier la date de début d'activité et le droit à l'Acre. Viser une demande avant le 4 février 2027.
 - [ ] Ouvrir un compte bancaire séparé ; préparer pièce d'identité, justificatif de domicile, RIB.
 Claude, en brouillon, à publier après accord :
@@ -69,17 +70,19 @@ Ne rien vendre avant le 1er janvier 2027 (sinon la procédure simple de Refashio
 ## Budget 600 €
 Les frais obligatoires (220 à 320 €) n'étaient pas dans l'ancien plan. Ils réduisent fortement la pub.
 
-| Poste | Montant |
-|---|---|
-| Médiateur, Refashion, emballages (estimation, en partie Pas vérifié) | 270 € |
-| Ouverture Shopify et domaine | 25 € |
-| 1 ensemble pour les vidéos et le contrôle qualité | 65 € |
-| Pub, seulement sur une vidéo qui marche déjà | 90 € maximum |
-| Réserve bloquée : avancer les commandes, rembourser | 150 € |
-| **Total** | **600 €** |
+| Poste | A. Grossiste, lot de 4 à 26 € HT | B. Chine |
+|---|---|---|
+| Médiateur, Refashion, emballages (estimation, en partie Pas vérifié) | 270 € | 270 € |
+| Ouverture Shopify et domaine | 25 € | 25 € |
+| Produit : lot de 4 dont 1 pièce pour les vidéos, ou 1 ensemble | 145 € | 63 € |
+| Pub au départ | 0 € | 0 € |
+| **Réserve : avancer les commandes, rembourser** | **160 €** | **242 €** |
+| **Total** | **600 €** | **600 €** |
+
+La pub, 90 € maximum en tout, vient plus tard, sur la voie A seulement (`recherches/demande-vander.md` : pas de pub payante avec le fournisseur chinois), et si la caisse reste à 90 € ou plus après la dépense.
 
 ## Règles d'arrêt
-- Vidéos gratuites pendant 2 semaines avant tout euro de pub.
-- Une vidéo à 45 € sans vente : coupée. 90 € sans vente : arrêt total de la pub.
+- Vidéos gratuites pendant 2 semaines, puis pub seulement sur une vidéo qui a **déjà vendu**.
+- Une vidéo à 45 € sans vente : coupée. 90 € sans vente : arrêt total. Au bout des 90 €, il faut au moins 5 ventes (moins de 21 € de pub par vente), sinon on ne remet rien.
 - Plus de 2 retours sur 10 commandes : pause, on corrige les tailles.
-- Jour 30 : 0 à 2 ventes, on arrête d'investir ; 3 à 9, gratuit et vente directe ; 10 ou plus, on continue.
+- Jour 30 : 0 à 2 ventes, on arrête d'investir ; 3 à 7, gratuit et vente directe ; 8 ou plus, on continue. Il faut 16 à 17 ventes pour retrouver la mise (`recherches/simulation-600.md`, 15 % de retours).
