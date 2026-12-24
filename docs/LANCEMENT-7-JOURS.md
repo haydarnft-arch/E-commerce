@@ -35,7 +35,7 @@ Utilisateur :
 - [ ] Vérifier la date de début d'activité et le droit à l'Acre. Viser une demande avant le 4 février 2027.
 - [ ] Ouvrir un compte bancaire séparé ; préparer pièce d'identité, justificatif de domicile, RIB.
 Claude, en brouillon, à publier après accord :
-- [ ] Enlever les prix barrés (14 articles) et la phrase « préparée sur mesure ».
+- [x] Prix barrés et phrase « préparée sur mesure » : **l'utilisateur a dit le 24/12 de ne pas y toucher.** Ne pas les modifier ni reposer la question ; risque déjà signalé.
 - [ ] CGV, retours, confidentialité, fabricant et responsable dans l'UE, composition, guide des tailles.
 - [ ] Bouton de rétractation en ligne : trouver ce que Shopify propose, tester.
 - [ ] 10 vidéos ou carrousels gratuits.
