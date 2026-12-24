@@ -8,7 +8,7 @@ P = json.loads((pathlib.Path(__file__).parent / "parametres.json").read_text())
 v = lambda k: P[k]["valeur"]
 MODES = ("chine_tva_vente", "chine_tva_achat", "taxes_comprises", "entrepot_ue")
 
-def calcul(prix, achat, transport=None, mode="chine_tva_vente", port_client=0.0, retours=0.0, emballage=0.0):
+def calcul(prix, achat, transport=None, mode="chine_tva_vente", port_client=0.0, retours=0.0, emballage=0.0, categories=1):
     """Montants en euros. retours = part des commandes remboursées dont le produit est perdu (0 à 1)."""
     if mode not in MODES: raise ValueError(f"mode inconnu : {mode}")
     if prix <= 0 or achat < 0 or not 0 <= retours < 1: raise ValueError("prix > 0, achat >= 0, 0 <= retours < 1")
@@ -18,7 +18,7 @@ def calcul(prix, achat, transport=None, mode="chine_tva_vente", port_client=0.0,
     t = v("tva_import")
     tva = {"chine_tva_vente": encaisse * t / (1 + t), "chine_tva_achat": (achat + transport) * t,
            "taxes_comprises": 0.0, "entrepot_ue": achat * t}[mode]
-    douane = v("douane_par_article") if mode.startswith("chine") else 0.0
+    douane = v("douane_par_article") * categories if mode.startswith("chine") else 0.0
     couts = {"achat": achat, "transport": transport, "tva": tva, "douane": douane, "emballage": emballage,
              "cotisations": encaisse * v("cotisations"), "paiement": encaisse * v("paiement"),
              "reserve_casse": v("reserve_casse"),
@@ -48,5 +48,6 @@ if __name__ == "__main__":
     g.add_argument("--achat", type=float, help="en euros"); g.add_argument("--achat-usd", type=float)
     a.add_argument("--mode", choices=MODES, default=MODES[0]); a.add_argument("--port-client", type=float, default=0)
     a.add_argument("--retours", type=float, default=0); a.add_argument("--emballage", type=float, default=0)
+    a.add_argument("--categories", type=int, default=1, help="nombre de catégories douanières dans le colis")
     x = a.parse_args()
-    print(texte(calcul(x.prix, x.achat if x.achat is not None else x.achat_usd * v("usd_eur"), x.transport, x.mode, x.port_client, x.retours, x.emballage)))
+    print(texte(calcul(x.prix, x.achat if x.achat is not None else x.achat_usd * v("usd_eur"), x.transport, x.mode, x.port_client, x.retours, x.emballage, x.categories)))

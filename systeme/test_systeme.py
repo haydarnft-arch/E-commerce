@@ -8,6 +8,8 @@ class T(unittest.TestCase):
     def test_vander(self):
         r = calcul(119.99, 42.60, 20, "taxes_comprises"); self.assertAlmostEqual(r["reste_avant_pub"], 37.23, delta=0.02)
         self.assertAlmostEqual(r["benefice_par_cac"][45], -7.77, delta=0.02)
+    def test_trois_categories(self):
+        self.assertAlmostEqual(calcul(119.99, 42.60, 20, categories=3)["reste_avant_pub"], 2.23, delta=0.02)
     def test_perte(self): self.assertIsNone(calcul(20, 30)["roas_rentabilite"])
     def test_mode_faux(self): self.assertRaises(ValueError, calcul, 50, 5, 5, "magie")
     def test_bareme(self): self.assertEqual(sum(BAREME.values()), 100)
