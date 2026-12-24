@@ -21,3 +21,4 @@
 - Chaque soir : compétence `veille-du-soir`. Le dimanche : `bilan-semaine`. Agents : `.claude/agents/`.
 - Mémoire des produits : `systeme/base.py` (données dans `donnees/`). Calculs : `systeme/finance.py`, jamais de tête. Tests : `python3 systeme/test_systeme.py`.
 - Bibliothèque publicitaire Meta : pas de lecture automatique de facebook.com. Passer par l'accès officiel ou par les captures de l'utilisateur.
+- Reprise depuis un autre compte : lire `docs/REPRISE.md`. Le mettre à jour, puis commit et push, à chaque étape finie (demande de l'utilisateur, 24/12/2026).

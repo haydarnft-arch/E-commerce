@@ -1,0 +1,24 @@
+# Reprendre le travail depuis un autre compte
+
+**Tout est sur la branche `claude/sweet-wright-23wptw`** du dépôt haydarnft-arch/E-commerce. À mettre à jour à chaque étape finie.
+
+## Message à coller dans une nouvelle session
+> Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
+
+## Où on en est (24/12/2026, 22 h 50)
+- **Quête en cours : un pack noté 8/10 par l'expert ; sinon un produit seul à 8/10.** Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande. Note jamais gonflée, 3 tours au maximum.
+- Trois équipes au travail. Leurs rapports arrivent sur les branches `claude/quete-cadeaux`, `claude/quete-passions`, `claude/quete-maison` : les récupérer, les fusionner, puis faire noter par l'agent `expert-ecommerce`. Si une branche manque, refaire ce territoire.
+- Meilleur pack avant la quête : valise de maternité, 5/10 (`DECISION-EXPERT.md`). Puis chien (`PACK-FINAL.md`), sacoche (`PRODUIT-CHOISI.md`), Vander (`DECISION-VANDER.md`).
+
+## Décisions de l'utilisateur
+- Ne pas toucher à la boutique Vander ni à ses prix barrés. Pas de créatifs ou vidéos pour le moment. Il ajoute lui-même la mention « photo retouchée ».
+- Il veut du concret : une seule réponse, pas des listes. Idéal : environ 10 € d'objets, vendu 60 € ou plus.
+- Aucun achat, message à un tiers, publication ou dépense sans son accord. Lancement dans la semaine après réception du SIRET.
+
+## Ce qui attend l'utilisateur
+SIRET ; les 14 pièces Vander affichées en stock existent-elles ? ; captures de pubs (`GUIDE-CAPTURES.md`).
+
+## En changeant de compte
+- Le nouveau compte doit avoir accès à ce dépôt GitHub.
+- Le réveil de chaque heure et le point de 19 h 37 appartiennent à l'ancien compte : ils ne suivent pas. Les recréer sur le nouveau, et les couper sur l'ancien pour éviter que les deux travaillent en double.
+- Les connecteurs (Shopify, Alibaba, etc.) sont à reconnecter.
