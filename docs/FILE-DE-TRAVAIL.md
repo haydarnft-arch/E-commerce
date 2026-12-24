@@ -5,6 +5,13 @@ Demandée par l'utilisateur le 24/12/2026 : « continue de travailler jusqu'à l
 S'il reste moins de 3 tâches, en ajouter d'utiles : celles qui rapprochent d'une première vente rentable, jamais du remplissage.
 Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en bas avec la raison.
 
+## Priorité depuis le 24/12 au soir : du concret
+L'utilisateur ne veut plus de recherche ouverte. Produit choisi : `PRODUIT-CHOISI.md`. Plan B : Vander.
+Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements (hypothèse), 15 % pour les vêtements.
+- [ ] A. Fiche produit, page et offre du pack (brouillon dans `creations/sacoche/`, sans promesse non prouvée)
+- [ ] B. 5 scripts vidéo sacoche, tournables au téléphone
+- [ ] C. Comparer les réponses des vendeurs dès que l'utilisateur les envoie
+
 ## En cours ou à faire
 - [x] 1. Radar : 12 pistes, 9 secteurs, aucune prête (24/12, `research_notes/Veille quotidienne/2026-12-24/radar.md`)
 - [x] 2. Laboratoire créatif Vander (24/12, `creations/vander/`)

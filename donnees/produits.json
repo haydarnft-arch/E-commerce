@@ -627,6 +627,11 @@
     "date": "2026-12-23",
     "raison": "plan B du 24/12 ; prix fournisseur 5,49 à 9,33 $ en extraits",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "PRODUIT CHOISI le 24/12, à tester par échantillon : pack sacoche + portefeuille à 79,90 €, 41 € avant pub si 21 € rendu taxes comprises. Nomalero : 346 avis sur 12 mois. Voir docs/PRODUIT-CHOISI.md",
+    "statut": "A_SURVEILLER"
    }
   ],
   "nom": "Sacoche homme (type Nomalero)",
