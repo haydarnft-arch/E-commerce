@@ -413,9 +413,31 @@
     "date": "2026-12-24",
     "raison": "PRODUIT À TESTER : 69,90 €, 31 € avant pub si 23 € rendu taxes comprises. docs/PACK-FINAL.md",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Plan B du pack Valise Jour J. docs/PACK-FINAL.md",
+    "statut": "A_SURVEILLER"
    }
   ],
   "nom": "Pack Mains Libres, balade du chien",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
+ "pack-valise-maternite": {
+  "categorie": "bagagerie, naissance",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "PRODUIT À TESTER : 69,90 €, 33 € avant pub si 20,50 € rendu taxes comprises. Concurrent Sweet Birth, 282 avis. docs/DECISION-EXPERT.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Pack Valise Jour J (rangement valise de maternité)",
   "note": null,
   "premiere_detection": "2026-12-24",
   "statut": "A_SURVEILLER"

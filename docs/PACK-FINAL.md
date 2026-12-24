@@ -1,5 +1,7 @@
 # Pack final : « Pack Mains Libres », la balade du chien (24/12/2026)
 
+**Remplacé le 24/12 au soir par « Valise Jour J » (`DECISION-EXPERT.md`). Ce pack devient le plan B.**
+
 **Décision : c'est notre produit à tester. Plan B : sacoche + portefeuille (`PRODUIT-CHOISI.md`).** Pas encore un GO : devis et échantillon d'abord.
 
 ## Le pack
