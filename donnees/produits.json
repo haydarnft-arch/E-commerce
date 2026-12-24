@@ -456,6 +456,23 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "pouf-marocain": {
+  "categorie": "maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Prix d'achat contradictoires (13 à 65 $) ; concurrent garni à 107,50 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Pouf marocain en cuir",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
  "sac-cabine-sous-vide": {
   "categorie": "voyage",
   "concurrents": [],
@@ -631,6 +648,23 @@
   "premiere_detection": "2026-12-24",
   "statut": "REJET"
  },
+ "tablier-cuir-grave": {
+  "categorie": "cadeaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Achat 14 $ affiché, vente 99,90 € vue en Belgique ; +3,78 € après 30 € de pub sans retour, -9,36 € avec 15 %. Port inconnu, tout en extraits",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Tablier en cuir gravé",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
  "taie-soie": {
   "categorie": "maison",
   "concurrents": [],
@@ -661,6 +695,23 @@
    }
   ],
   "nom": "Tapis de mahjong",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "trousse-cuir": {
+  "categorie": "voyage",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Amazon 18,88 € (extrait)",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Trousse de toilette en cuir",
   "note": null,
   "premiere_detection": "2026-12-24",
   "statut": "REJET"

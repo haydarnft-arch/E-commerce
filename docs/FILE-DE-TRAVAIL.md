@@ -22,7 +22,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 
 - [x] 13. Calcul si les 14 pièces existent (24/12, `docs/recherches/stock-14-pieces.md`)
 
-- [ ] 15. Chercher à l'envers : partir de catalogues avec prix d'achat visibles (26 € HT ou moins), puis vérifier le prix de vente en France
+- [x] 15. Recherche à l'envers : aucun produit ne passe (24/12, `docs/recherches/recherche-inversee.md`)
 
 ## Attend l'utilisateur
 - Réponses de IKAO, Frilivin et du fournisseur chinois
@@ -38,3 +38,4 @@ Boutique en ligne (dont les prix barrés), achats, dépenses, crédits payants, 
 
 ## Leçon du 24/12
 Les prix européens visibles tournent autour de 50 à 70 % du prix de vente : trop cher pour payer de la pub. Avant d'approfondir une piste, exiger un prix d'achat visible ou écrit de 26 € HT ou moins. Un prix caché ne suffit pas pour la garder dans les 3 retenues.
+Règle chiffrée (hypothèse 15 % de retours et 30 € de pub par vente, port 8 €, achat en Europe) : à 89,90 €, acheter à 20 € HT maximum ; à 69,90 €, à 8 € HT maximum. Au-dessus : rejet immédiat, sans dépenser d'autres recherches.
