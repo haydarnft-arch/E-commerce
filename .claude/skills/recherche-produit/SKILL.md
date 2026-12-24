@@ -37,6 +37,7 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
 ## Seuils tirés de boutiques qui marchent (22/12, demande de l'utilisateur : ces règles priment sur les seuils 40 € / 25 € fixés par Claude)
 - Partir d'une boutique française qui vend déjà beaucoup : ≥ 300 avis Trustpilot sur 12 mois, note ≥ 4,3. Puis regarder ses produits et ses prix.
 - Prix catalogue médians relevés (products.json, 22/12) : Razpoukets 39,90 €, Bracelet 39,99 €, Pépouze 47,90 €, Quickz-It 58,99 €, Emily's Pillow 79 €, Elen Loré 83,30 €.
+  Ne plus lire ces fichiers par robot : les conditions de Shopify interdisent la collecte automatique sans accord (voir docs/recherches/acces-aux-donnees.md).
   Viser 50–90 € par commande, avec tailles ou options qui font monter le panier.
 - Un équivalent moins cher (Shein, Amazon, Action) n'élimine pas un produit si une boutique française le vend plus cher avec beaucoup d'avis récents.
 - La marge sert à choisir comment lancer (vidéos gratuites ou pub), plus à éliminer d'office. Toujours l'afficher.
