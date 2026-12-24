@@ -13,6 +13,8 @@ Frilivin a un coffret réversible 3 pièces à 120 € depuis le 23/11/2026. Van
 
 **Voie choisie : la même boutique Vander, avec un grossiste en France ou en Europe.** Pas de TVA à l'import ni de douane à gérer, livraison rapide.
 À vérifier : prix de gros, retours, droit d'utiliser les photos, étiquettes, qui paie Refashion, revente sous la marque Vander.
+**Limite trouvée ensuite (`recherches/grossistes-europe.md`) :** pas d'envoi direct au client sur Paris Fashion Shops ni eFashion. Il faut un petit stock et expédier soi-même. Un lot de 4 coûterait ≈ 125 €, un lot de 6 ≈ 187 € à 26 € HT.
+Avec 10 € de port au total, reste ≈ 33 €. Prix de gros toujours inconnu. À 35 € HT ou plus, on abandonne.
 Piste : IKAO chez Paris Fashion Shops, minimum 100 € HT (Pas vérifié). Le message au fournisseur chinois reste utile comme plan B.
 Les tableaux ci-dessous concernent la voie chinoise à 119,99 €.
 
