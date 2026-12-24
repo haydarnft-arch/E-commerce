@@ -42,3 +42,15 @@ Ne pas copier leurs photos, textes ou nom. Écrire « antivol » ou « RFID » s
 > Thank you.
 
 Recherche à taper sur Alibaba : `men crossbody sling bag no logo` puis `rfid pop up wallet no logo`.
+
+## Le pack à construire (objectif de l'utilisateur, 24/12 : 60 € vendu, 10 € d'objets)
+| Dans la boîte | Coût visé |
+|---|---|
+| Sacoche homme sans logo | 6 € |
+| Portefeuille fin en métal | 2,50 € |
+| Boîte ou pochette cadeau, carte « comment ranger ta sacoche » | 1,50 € |
+| **Total objets** | **10 €** (objectif, pas un devis) |
+
+Le port (9 € supposés) s'ajoute : 19 € rendu. Objets x6 à 59,90 €, mais x3,2 tout compris.
+Demander les deux objets au **même vendeur** : un seul colis. Deux vendeurs = deux ports, le pack perd son intérêt.
+Offre : sacoche seule 49,90 €, **pack 69,90 €** mis en avant. Pas de faux prix barré.
