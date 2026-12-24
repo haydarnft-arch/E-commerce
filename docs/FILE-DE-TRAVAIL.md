@@ -5,6 +5,13 @@ Demandée par l'utilisateur le 24/12/2026 : « continue de travailler jusqu'à l
 S'il reste moins de 3 tâches, en ajouter d'utiles : celles qui rapprochent d'une première vente rentable, jamais du remplissage.
 Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en bas avec la raison.
 
+## PRIORITÉ N° 1 : quête d'un pack à 8/10 (demande de l'utilisateur, 24/12, 22 h 45)
+Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande.
+- [ ] Q1. Trois sessions en cours : claude/quete-cadeaux, claude/quete-passions, claude/quete-maison. Fusionner leurs rapports.
+- [ ] Q2. Agent `expert-ecommerce` : noter les 6 finalistes et le pack valise avec le barème, refaire les calculs, attaquer chaque preuve.
+- [ ] Q3. Si aucun n'atteint 8 : lister les points manquants, relancer une recherche ciblée sur les 2 meilleurs ou de nouveaux territoires, puis renoter. 3 tours au maximum, note jamais gonflée.
+- [ ] Q4. Donner UN pack à l'utilisateur : contenu, prix, marge, note, message fournisseur.
+
 ## Priorité depuis le 24/12 au soir : du concret
 L'utilisateur ne veut plus de recherche ouverte. Produit à tester : `DECISION-EXPERT.md` (Valise Jour J). Plan B : `PACK-FINAL.md` (chien), puis sacoche, puis Vander. Pas de créatifs pour le moment (demande de l'utilisateur).
 Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements (hypothèse), 15 % pour les vêtements.
