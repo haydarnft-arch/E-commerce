@@ -77,3 +77,8 @@ Envoyer ce message à Shenzhen Quicktrip et à Shenzhen Makeway sur Alibaba, ava
 > 5. Do you replace defective items? Neutral parcel? Closing dates for Chinese New Year?
 
 « Valise Jour J » est un nom de travail : vérifier qu'il est libre. Recherches : 25 sur 25.
+
+## Fait nouveau du 24/12 au soir : Zara
+Zara vend un [ensemble de maternité assorti à 69,95 €](https://www.zara.com/be/fr/ensemble-de-maternite-a-rayures-p11550730.html) (extrait, Belgique) : sac 32 x 40 x 12 cm, trousse, matelas à langer. En Finlande, [39,95 € annoncés en solde dès le 25/12](https://www.zara.com/fi/en/pack-of-striped-maternity-bags-p11567530.html) (extrait).
+Pour : le prix de 69,90 € et l'idée du lot assorti sont crédibles. Contre : une marque connue est au même prix.
+Notre seule différence : un grand sac de 40 L, 6 pochettes étiquetées par moment et la liste prête. **Sans ces trois points, pas de lancement.** Confiance : 5/10 (jugement), au lieu de 6.
