@@ -6,7 +6,7 @@ S'il reste moins de 3 tâches, en ajouter d'utiles : celles qui rapprochent d'un
 Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en bas avec la raison.
 
 ## En cours ou à faire
-- [ ] 1. Premier passage complet du radar : 10 pistes, 5 secteurs, notées dans la base (24/12)
+- [x] 1. Radar : 12 pistes, 9 secteurs, aucune prête (24/12, `research_notes/Veille quotidienne/2026-12-24/radar.md`)
 - [ ] 2. Laboratoire créatif Vander : angles, accroches, scripts, storyboards (`creations/vander/`)
 - [ ] 3. Textes de boutique prêts à coller, avec le mot « ensemble hollandais » (`creations/vander/boutique.md`)
 - [ ] 4. Simulation du budget de 600 € sur 60 jours, voie Chine et voie grossiste (`docs/recherches/simulation-600.md`)

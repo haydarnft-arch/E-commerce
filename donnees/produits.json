@@ -118,6 +118,57 @@
   "premiere_detection": "2026-12-22",
   "statut": "A_SURVEILLER"
  },
+ "carte-monde-bois": {
+  "categorie": "déco",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Fournisseur trop cher, déjà refusé le 21/12",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Carte du monde en bois",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "chaise-hamac": {
+  "categorie": "jardin, balcon",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Vendue 60 à 130 € ; Hamac Détente (Dordogne) annonce l'envoi direct au client ; prix d'achat inconnu, demande non prouvée",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Chaise-hamac",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
+ "coffret-bois-grave": {
+  "categorie": "cadeaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Prix de gros inconnu",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Coffret en bois gravé (Jura)",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
  "couteau-santoku": {
   "categorie": "cuisine",
   "concurrents": [],
@@ -191,6 +242,23 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "kit-broderie-aiguille": {
+  "categorie": "loisirs créatifs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Vendu seul sous 50 €",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Kit de broderie à l'aiguille",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
  "kit-pickleball": {
   "categorie": "sport",
   "concurrents": [],
@@ -242,6 +310,57 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "linge-table-lin": {
+  "categorie": "cuisine, table",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Linen Tales sans minimum annoncé ; prix de gros et envoi direct inconnus",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Linge de table en lin lavé",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
+ "marmite-norvegienne": {
+  "categorie": "cuisine",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Aucun fabricant européen trouvé",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Marmite norvégienne",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
+ "module-mural-chat": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Lourd, prix de gros inconnu",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Module mural pour chat",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
  "plaid-chat-brode": {
   "categorie": "animaux",
   "concurrents": [],
@@ -258,6 +377,23 @@
   "note": null,
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
+ },
+ "plaid-laine": {
+  "categorie": "maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Produit d'hiver, à revoir en août",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Plaid en laine (Lituanie, Pologne)",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
  },
  "planche-pilates": {
   "categorie": "sport",
@@ -344,6 +480,23 @@
   "premiere_detection": "2026-12-24",
   "statut": "REJET"
  },
+ "sac-liege": {
+  "categorie": "voyage",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Prix conseillé trouvé vers 47 €, trop bas ; il faut 79,90 € ou plus",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sac en liège du Portugal",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
  "sac-sport-femme": {
   "categorie": "sport",
   "concurrents": [],
@@ -360,6 +513,23 @@
   "note": null,
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
+ },
+ "sacoche-cabas-velo": {
+  "categorie": "vélo",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "Fabriquée au Portugal, prix de gros inconnu",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sacoche-cabas vélo Belle en Selle",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
  },
  "sacoche-homme": {
   "categorie": "accessoires homme",
