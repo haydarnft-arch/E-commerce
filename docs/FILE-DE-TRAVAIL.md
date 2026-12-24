@@ -10,7 +10,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 2. Laboratoire créatif Vander (24/12, `creations/vander/`)
 - [x] 3. Textes de boutique (24/12, `creations/vander/boutique.md`, non appliqués)
 - [x] 4. Simulation 600 € (24/12, `docs/recherches/simulation-600.md`)
-- [ ] 5. Approfondir les 3 meilleures pistes du radar : demande, fournisseurs, calcul, verdict du directeur
+- [x] 5. Trois pistes du radar approfondies : chaise-hamac, lin, liège, toutes REJET (24/12)
 - [x] 6. Contrôle croisé du directeur (24/12, `docs/DECISION-VANDER.md`, 35/100, À SURVEILLER)
 - [x] 7. Fournisseurs européens à envoi direct (24/12, `docs/recherches/fournisseurs-europe-direct.md`)
 - [ ] 14. Avec le SIRET : ouvrir AW Dropship et Globiz (gratuits, par l'utilisateur), relever les prix
@@ -21,6 +21,8 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 12. Guide des captures de pubs (24/12, `docs/GUIDE-CAPTURES.md`)
 
 - [x] 13. Calcul si les 14 pièces existent (24/12, `docs/recherches/stock-14-pieces.md`)
+
+- [ ] 15. Chercher à l'envers : partir de catalogues avec prix d'achat visibles (26 € HT ou moins), puis vérifier le prix de vente en France
 
 ## Attend l'utilisateur
 - Réponses de IKAO, Frilivin et du fournisseur chinois
@@ -33,3 +35,6 @@ Boutique en ligne (dont les prix barrés), achats, dépenses, crédits payants, 
 
 ## Fait
 - 24/12 : système, audit, plan de lancement, demande Vander, grossistes mode
+
+## Leçon du 24/12
+Les prix européens visibles tournent autour de 50 à 70 % du prix de vente : trop cher pour payer de la pub. Avant d'approfondir une piste, exiger un prix d'achat visible ou écrit de 26 € HT ou moins. Un prix caché ne suffit pas pour la garder dans les 3 retenues.

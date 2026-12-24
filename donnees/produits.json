@@ -162,12 +162,17 @@
     "date": "2026-12-24",
     "raison": "Vendue 60 à 130 € ; Hamac Détente (Dordogne) annonce l'envoi direct au client ; prix d'achat inconnu, demande non prouvée",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Hamac Détente : aucune remise revendeur affichée, 56,60 € HT ; reste 1,84 € avant pub à 84,90 €, sans le port. À rouvrir avec un prix écrit sous 26 € HT",
+    "statut": "REJET"
    }
   ],
   "nom": "Chaise-hamac",
   "note": null,
   "premiere_detection": "2026-12-24",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "coffret-bois-grave": {
   "categorie": "cadeaux",
@@ -337,12 +342,17 @@
     "date": "2026-12-24",
     "raison": "Linen Tales sans minimum annoncé ; prix de gros et envoi direct inconnus",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Linen Tales : pas d'envoi direct mentionné, prix cachés, minimum contradictoire (0 ou 300 €)",
+    "statut": "REJET"
    }
   ],
   "nom": "Linge de table en lin lavé",
   "note": null,
   "premiere_detection": "2026-12-24",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "marmite-norvegienne": {
   "categorie": "cuisine",
@@ -524,12 +534,17 @@
     "date": "2026-12-24",
     "raison": "Prix conseillé trouvé vers 47 €, trop bas ; il faut 79,90 € ou plus",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Vendu 79,90 à 89 €, mais achat 46,61 € HT ; reste 9,54 € avant pub, hors port. À rouvrir sous 26 € HT",
+    "statut": "REJET"
    }
   ],
   "nom": "Sac en liège du Portugal",
   "note": null,
   "premiere_detection": "2026-12-24",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "sac-sport-femme": {
   "categorie": "sport",
