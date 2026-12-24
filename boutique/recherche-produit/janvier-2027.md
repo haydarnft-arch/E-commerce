@@ -263,3 +263,10 @@ Mesure : avis Trustpilot des 12 derniers mois, lus sur la page sauf mention.
 - BANGE (Guangzhou Leiying Leather), boutique 4,9/5 (243). 30 $ pièce, minimum 2, port 97,91 $ pour 2 vers la France, livraison garantie le 8 janvier.
 - Revient à environ 79 $ le sac, soit 69 €. À 79,90 € de vente : perte d'environ 21 € par sac, avant la pub.
 - Marque BANGE imprimée sur le sac ; type de pompe et dimensions extérieures non visibles.
+
+## 24/12 : prix de l'agent pour le sac sous vide BANGE, et hausse du prix de vente
+- Agent : 29,85 $ + 20,92 $ de port = 50,77 $ (environ 44,17 €) pour 1 pièce, 7 à 12 jours ouvrés. Taxes incluses ou non : à demander. Sacoche pas encore chiffrée.
+- Reste avant pub : 4 € à 79,90 € ; 17 € à 99 € ; 24 € à 109 €. À 109 €, pub à 14 € maximum pour garder 10 €.
+- Stock lu le 24/12 : sac-cabine.com en rupture sur les 3 fiches lues (129, 129, 99 €). En vente : Nomalero 112 € (49x32x15 cm, livré en 4 à 9 jours ouvrables), Monsacoche 161,99 €, Celims 74,99 € (40x30x20), Pearl 49,99 €. Veebag 150,90 € (à confirmer).
+- Décision : viable à 109 € en grand format haut de gamme, si sac sans logo, taxes claires et exemplaire testé. Ne pas le présenter comme bagage gratuit tant que la taille n'est pas connue.
+- Plan B, sacoche : Nomalero 377 avis dont 346 sur 12 mois, 4,1/5, 49,90 à 59,90 €. Alibaba 5,49 à 9,33 $ (extraits).
