@@ -25,7 +25,10 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 15. Recherche à l'envers : aucun produit ne passe (24/12, `docs/recherches/recherche-inversee.md`)
 
 - [x] 16. Kbis : possible en principe, extrait K gratuit (24/12, `docs/recherches/vente-directe.md`)
-- [ ] 17. Pistes À SURVEILLER plus anciennes : contrôler chaque prix d'achat avec la règle des 20 € HT et trier
+- [x] 17. Tri des pistes : 3 rejets de plus, jeu d'échecs gardé sous condition (24/12)
+- [ ] 19. Mesurer enfin les pistes sans prix d'achat : sacoche homme, sac à dos chat, canapé pour chat ; coût rendu France ou rejet
+- [ ] 20. Message fournisseur pour le jeu d'échecs (brouillon) : poids, port, taxes, matière, échantillon
+- [ ] 21. Comment valider un produit sans pub payante : méthode et seuils
 - [x] 18. Marchés possibles avec une carte à 30 €, Vinted non pour du neuf en quantité (24/12)
 
 ## Attend l'utilisateur

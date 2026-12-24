@@ -128,12 +128,17 @@
     "date": "2026-12-24",
     "raison": "Printful 19,10 € HT, vendue 64 € ; environ 20 € avant pub, perte à 30 € de pub ; Amazon dès 15,99 € (extrait)",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Perte de 18,84 € par vente avec 30 € de pub et 15 % de retours ; Amazon dès 15,99 € (extrait)",
+    "statut": "REJET"
    }
   ],
   "nom": "Carte du ciel personnalisée encadrée 21x30",
   "note": null,
   "premiere_detection": "2026-12-24",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "carte-monde-bois": {
   "categorie": "déco",
@@ -217,6 +222,11 @@
    {
     "date": "2026-12-24",
     "raison": "26 € à 109,90 € ; poids et port inconnus",
+    "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Prix d'achat à confirmer (26 € noté, 36 $ vu ailleurs). Avec 15 % de retours et 30 € de pub : +0,73 € si port 20 € et taxes comprises, perte si TVA à notre charge. Poids inconnu. Conserver seulement si rendu France ≤ 46 € prouvé par écrit",
     "statut": "A_SURVEILLER"
    }
   ],
@@ -308,12 +318,17 @@
     "date": "2026-12-21",
     "raison": "36 € à 99 € mais minimum 50 kits ; refus du 21/12 non levé",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Reste 2,82 € après pub avant même le port et les taxes ; minimum 50 kits",
+    "statut": "REJET"
    }
   ],
   "nom": "Kit pour coudre un sac en cuir",
   "note": null,
   "premiere_detection": "2026-12-21",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "legging-sculptant": {
   "categorie": "sport",
@@ -517,12 +532,17 @@
     "date": "2026-12-24",
     "raison": "29 € à 79,90 € ; Mango en cuir suédé à 30,99 €",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Perte de 4 € par vente avec 30 € de pub et 15 % de retours, même sans compter port ni taxes ; Mango en cuir à 30,99 €",
+    "statut": "REJET"
    }
   ],
   "nom": "Sac épaule homme imitation daim",
   "note": null,
   "premiere_detection": "2026-12-24",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "sac-housse-costume": {
   "categorie": "voyage",
