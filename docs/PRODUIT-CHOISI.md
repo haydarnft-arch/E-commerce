@@ -1,6 +1,6 @@
 # Produit choisi : la sacoche homme antivol (24/12/2026)
 
-**Décision : on arrête la recherche ouverte. On teste ce produit, échantillon d'abord.**
+**Devenu le plan B le 24/12 au soir : le produit à tester est `PACK-FINAL.md`.**
 
 ## Pourquoi lui
 - **Une boutique indépendante en vit :** Nomalero, 377 avis dont 346 sur 12 mois, 4,1/5 (relevé du projet, 24/12). Colis partant de Chine, plaintes sur les délais.

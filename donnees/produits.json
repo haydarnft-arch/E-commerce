@@ -403,6 +403,23 @@
   "premiere_detection": "2026-12-24",
   "statut": "A_SURVEILLER"
  },
+ "pack-balade-chien": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-24",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-24",
+    "raison": "PRODUIT À TESTER : 69,90 €, 31 € avant pub si 23 € rendu taxes comprises. docs/PACK-FINAL.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Pack Mains Libres, balade du chien",
+  "note": null,
+  "premiere_detection": "2026-12-24",
+  "statut": "A_SURVEILLER"
+ },
  "plaid-chat-brode": {
   "categorie": "animaux",
   "concurrents": [],
@@ -631,6 +648,11 @@
    {
     "date": "2026-12-24",
     "raison": "PRODUIT CHOISI le 24/12, à tester par échantillon : pack sacoche + portefeuille à 79,90 €, 41 € avant pub si 21 € rendu taxes comprises. Nomalero : 346 avis sur 12 mois. Voir docs/PRODUIT-CHOISI.md",
+    "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-24",
+    "raison": "Plan B du pack chien. docs/PRODUIT-CHOISI.md",
     "statut": "A_SURVEILLER"
    }
   ],

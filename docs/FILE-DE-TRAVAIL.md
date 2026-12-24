@@ -6,10 +6,10 @@ S'il reste moins de 3 tâches, en ajouter d'utiles : celles qui rapprochent d'un
 Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en bas avec la raison.
 
 ## Priorité depuis le 24/12 au soir : du concret
-L'utilisateur ne veut plus de recherche ouverte. Produit choisi : `PRODUIT-CHOISI.md`. Plan B : Vander.
+L'utilisateur ne veut plus de recherche ouverte. Produit à tester : `PACK-FINAL.md` (chien). Plan B : `PRODUIT-CHOISI.md` (sacoche), puis Vander.
 Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements (hypothèse), 15 % pour les vêtements.
-- [ ] A. Fiche produit, page et offre du pack (brouillon dans `creations/sacoche/`, sans promesse non prouvée)
-- [ ] B. 5 scripts vidéo sacoche, tournables au téléphone
+- [ ] A. Fiche et page du Pack Mains Libres (brouillon dans `creations/pack-chien/`)
+- [ ] B. 5 scripts vidéo du pack chien
 - [ ] C. Comparer les réponses des vendeurs dès que l'utilisateur les envoie
 
 ## En cours ou à faire
