@@ -23,3 +23,6 @@ Un point non vérifiable = 0, et on le dit. Ne jamais gonfler une note. Les pubs
 
 ## Règles
 Une tentative par site qui refuse, aucun contournement. Trustpilot, Meta, Alibaba : si la page se ferme au robot, passer aux résultats de recherche. Jamais facebook.com. Pas de lecture de `products.json`. Aucun achat, message à un tiers, inscription, changement de boutique. Étiquettes : Lu sur la page / Extrait / Pas vérifié.
+
+## Ajout de l'utilisateur (24/12)
+Si aucun pack n'atteint 8, un **produit seul** convient, avec le même barème. Noter donc aussi les produits seuls prometteurs croisés en route (60 € ou plus, 600 g maximum).

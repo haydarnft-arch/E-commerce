@@ -10,7 +10,8 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [ ] Q1. Trois sessions en cours : claude/quete-cadeaux, claude/quete-passions, claude/quete-maison. Fusionner leurs rapports.
 - [ ] Q2. Agent `expert-ecommerce` : noter les 6 finalistes et le pack valise avec le barème, refaire les calculs, attaquer chaque preuve.
 - [ ] Q3. Si aucun n'atteint 8 : lister les points manquants, relancer une recherche ciblée sur les 2 meilleurs ou de nouveaux territoires, puis renoter. 3 tours au maximum, note jamais gonflée.
-- [ ] Q4. Donner UN pack à l'utilisateur : contenu, prix, marge, note, message fournisseur.
+- [ ] Q3 bis. Demande de l'utilisateur : si aucun pack n'atteint 8, chercher un **produit seul** à 8/10. Même barème ; point 3 = des clients paient déjà 60 € ou plus pour ce produit ; point 10 = un vrai plus (qualité, modèle, guide, service).
+- [ ] Q4. Donner UN pack ou UN produit à l'utilisateur : contenu, prix, marge, note, message fournisseur.
 
 ## Priorité depuis le 24/12 au soir : du concret
 L'utilisateur ne veut plus de recherche ouverte. Produit à tester : `DECISION-EXPERT.md` (Valise Jour J). Plan B : `PACK-FINAL.md` (chien), puis sacoche, puis Vander. Pas de créatifs pour le moment (demande de l'utilisateur).
