@@ -9,7 +9,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 L'utilisateur ne veut plus de recherche ouverte. Produit à tester : `DECISION-EXPERT.md` (Valise Jour J). Plan B : `PACK-FINAL.md` (chien), puis sacoche, puis Vander. Pas de créatifs pour le moment (demande de l'utilisateur).
 Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements (hypothèse), 15 % pour les vêtements.
 - [x] A. Poids et port du pack valise : 9 € trop optimiste, limite 1 kg (24/12, `docs/recherches/valise-poids-port.md`)
-- [ ] D. Trouver 3 autres vendeurs du pack valise (sac léger + pochettes + trousse assortis), minimum 1 à 2
+- [x] D. Vendeurs du pack valise : Quicktrip d'abord, puis Duoyang et Hexin (24/12, `docs/recherches/vendeurs-valise.md`)
 - [ ] E. Règles : étiquetage des sacs, personne responsable dans l'UE, Refashion ou emballages pour un sac
 - [ ] F. Demande et concurrents : Sweet Birth et 5 marques proches, prix et avis récents
 - [ ] C. Comparer les réponses des vendeurs dès que l'utilisateur les envoie
