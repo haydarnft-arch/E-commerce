@@ -17,7 +17,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [x] 8. Bouton de rétractation : application gratuite repérée, à tester (24/12, `creations/vander/boutique.md` partie 4)
 - [ ] 9. Calendrier de contenu janvier, 1 publication par jour, à partir des photos existantes
 - [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)
-- [ ] 11. Tableau de bord des ventes et de la pub, prêt pour la première commande
+- [x] 11. Suivi des ventes et alertes (24/12, `systeme/suivi.py`, `donnees/ventes.csv`)
 - [x] 12. Guide des captures de pubs (24/12, `docs/GUIDE-CAPTURES.md`)
 
 - [x] 13. Calcul si les 14 pièces existent (24/12, `docs/recherches/stock-14-pieces.md`)
