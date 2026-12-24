@@ -24,9 +24,9 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 
 - [x] 15. Recherche à l'envers : aucun produit ne passe (24/12, `docs/recherches/recherche-inversee.md`)
 
-- [ ] 16. Un Kbis est-il possible en micro-entreprise de vente ? (demandé par Globiz et eFashion), source officielle
+- [x] 16. Kbis : possible en principe, extrait K gratuit (24/12, `docs/recherches/vente-directe.md`)
 - [ ] 17. Pistes À SURVEILLER plus anciennes : contrôler chaque prix d'achat avec la règle des 20 € HT et trier
-- [ ] 18. Vente locale ou en direct des ensembles (marchés, clubs, Vinted Pro) : règles et coût
+- [x] 18. Marchés possibles avec une carte à 30 €, Vinted non pour du neuf en quantité (24/12)
 
 ## Attend l'utilisateur
 - Réponses de IKAO, Frilivin et du fournisseur chinois
