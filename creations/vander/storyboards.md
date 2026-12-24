@@ -120,7 +120,7 @@ Le prix se lit sur le site le jour de la publication. Il n'est pas écrit d'avan
 # Cinq carrousels avec les photos existantes
 
 Format 1080 × 1350 (4:5) ou 1080 × 1920. Une phrase par image. Les originaux font 2048 × 3072 : place pour recadrer.
-**Écris en petit sur la première image : « Photos de présentation retouchées. »** Les notes du projet confirment des retouches sur le gris (`boutique/REPRISE-BOUTIQUE-MATCHA.md`). Si une image a été créée par IA, active aussi l'étiquette IA ; pour les autres, l'origine exacte est inconnue.
+**Mention « photos retouchées » : l'utilisateur la met lui-même.** Les notes du projet confirment des retouches sur le gris (`boutique/REPRISE-BOUTIQUE-MATCHA.md`). Si une image a été créée par IA, active aussi l'étiquette IA ; pour les autres, l'origine exacte est inconnue.
 **N'utilise pas `photos/ensemble-veste-reversible/ensemble-veste-reversible-noir-5-a-plat.jpg` pour le 2 pièces :** elle montre un haut, alors que cet ensemble n'en contient pas.
 Dossier abrégé : `GILET/` = `photos/ensemble-gilet-reversible/` et `VESTE/` = `photos/ensemble-veste-reversible/`.
 

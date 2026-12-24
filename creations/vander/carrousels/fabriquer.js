@@ -9,7 +9,7 @@ C:[[T+'vander-ensemble-kaki-porte.jpg','4 moments où un costume fait trop.'],[G
 const src=f=>{const p=path.join(R,f);if(!fs.existsSync(p))throw Error('Photo absente : '+f);return 'data:image/'+(p.endsWith('png')?'png':'jpeg')+';base64,'+fs.readFileSync(p).toString('base64')};
 (async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1080,height:1350}});
 for(const[k,L]of Object.entries(C)){fs.mkdirSync(path.join(__dirname,k),{recursive:true});
-for(const[i,[f,t,s0]]of L.entries()){const s=i?s0:'Photos de présentation retouchées.';const im=[].concat(f);
+for(const[i,[f,t,s0]]of L.entries()){const s=s0;const im=[].concat(f);
 await p.setContent(`<style>*{margin:0;box-sizing:border-box}body{width:1080px;height:1350px;background:#f3efe8;font-family:Georgia,'DejaVu Serif',serif;color:#1d1b18;display:flex;flex-direction:column}
 .i{flex:1;min-height:0;display:flex;gap:12px}.i img{flex:1;min-width:0;height:100%;object-fit:cover;object-position:${/collection|6-couleurs/.test(im[0])?'50% 50%':/1-face|porte|2-ouvert/.test(im[0])?'50% 0':'50% 30%'}}
 .t{padding:44px 64px 120px}h1{font-size:62px;line-height:1.12;font-weight:600;text-wrap:balance}h2{font:400 36px/1.3 'DejaVu Sans',sans-serif;margin-top:16px;color:#5b554c}</style>
