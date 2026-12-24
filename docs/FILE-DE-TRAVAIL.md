@@ -8,7 +8,10 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 ## Priorité depuis le 24/12 au soir : du concret
 L'utilisateur ne veut plus de recherche ouverte. Produit à tester : `DECISION-EXPERT.md` (Valise Jour J). Plan B : `PACK-FINAL.md` (chien), puis sacoche, puis Vander. Pas de créatifs pour le moment (demande de l'utilisateur).
 Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements (hypothèse), 15 % pour les vêtements.
-- [ ] A. Vérifier le poids, le port et les règles d'étiquetage du pack Valise Jour J
+- [x] A. Poids et port du pack valise : 9 € trop optimiste, limite 1 kg (24/12, `docs/recherches/valise-poids-port.md`)
+- [ ] D. Trouver 3 autres vendeurs du pack valise (sac léger + pochettes + trousse assortis), minimum 1 à 2
+- [ ] E. Règles : étiquetage des sacs, personne responsable dans l'UE, Refashion ou emballages pour un sac
+- [ ] F. Demande et concurrents : Sweet Birth et 5 marques proches, prix et avis récents
 - [ ] C. Comparer les réponses des vendeurs dès que l'utilisateur les envoie
 
 ## En cours ou à faire
