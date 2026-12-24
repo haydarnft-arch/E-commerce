@@ -1,0 +1,31 @@
+# Suivi : où on en est
+
+Fichier de passage de relais entre les deux comptes Claude. À lire en premier, à mettre à jour avant chaque fin de travail.
+Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
+
+**Dernière mise à jour :** 24/12/2026, regroupement de toutes les branches dans `main`.
+
+## Projet en cours
+**Pack sacoche + portefeuille homme** (`docs/PRODUIT-CHOISI.md`). Décision du 24/12 : plus de recherche ouverte, échantillon d'abord.
+
+## Prochaines tâches pour Claude
+1. Fiche produit, page et offre du pack, en brouillon dans `creations/sacoche/`
+2. 5 scripts vidéo tournables au téléphone
+3. Comparer les réponses des vendeurs dès qu'elles arrivent
+
+## Attend l'utilisateur
+- Envoyer le message de `docs/PRODUIT-CHOISI.md` à 5 vendeurs Alibaba
+- Réponses de IKAO, Frilivin et du fournisseur chinois (Vander)
+- SIRET
+- Dire si les 14 pièces Vander affichées en stock existent
+
+## Les autres projets du dépôt
+| Projet | État | Où |
+|---|---|---|
+| Vander (ensembles réversibles homme) | Plan B, note 35/100, à surveiller | `docs/DECISION-VANDER.md`, `boutique/`, `creations/vander/` |
+| Ronronde (canapé pour chat) | Boutique préparée, dernier travail le 22/12 | `ronronde/` |
+| OMBRE (matcha) | Ancien projet, boutique transformée en Vander ; dernier suivi fournisseurs le 15/12 | `docs/01-` à `docs/05-`, `brand/`, `prospection/`, `shopify/`, `finance/` |
+| Ecommerce OS (premier audit) | Ancien, 22/11 | `TASKS.md`, `docs/PROJECT_OVERVIEW.md`, `docs/archives/` |
+
+## Journal
+- 24/12/2026 : les 8 branches de travail sont regroupées dans `main`. Aucune branche supprimée.

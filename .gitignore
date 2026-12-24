@@ -1,1 +1,9 @@
 __pycache__/
+.env
+.env.*
+!.env.example
+node_modules/
+.next/
+*.sqlite
+*.db
+.DS_Store

@@ -1,3 +1,17 @@
+# Relais entre les deux comptes Claude
+
+L'utilisateur travaille avec deux comptes Claude sur ce dépôt. Aucun ne voit les conversations de l'autre : seul ce qui est poussé sur GitHub est partagé. `main` est la version commune.
+
+**Au début de chaque session**
+1. `git fetch origin`, puis fusionner `origin/main` dans la branche de travail.
+2. Regarder si une branche `claude/...` a des commits absents de `main` (`git branch -r --no-merged origin/main`). Si oui, les fusionner aussi : c'est du travail pas encore regroupé.
+3. Lire `SUIVI.md`, puis `docs/FILE-DE-TRAVAIL.md`.
+
+**Après chaque tâche finie, sans attendre la fin** (la limite peut tomber à tout moment)
+1. Mettre à jour `SUIVI.md` : fait, à faire, attend l'utilisateur, une ligne de journal datée.
+2. Commit, fusionner `origin/main`, puis pousser sur la branche de travail et sur `main` (`git push origin HEAD:main`). L'utilisateur l'a autorisé le 24/12/2026.
+3. Jamais de force-push sur `main`. Si le push est refusé, refaire fetch et fusion. Si l'environnement interdit `main`, pousser sur la branche et le dire.
+
 # Règles de travail
 
 - Avant de construire quoi que ce soit (boutique, produit, pub, achat d'outil), juger d'abord si l'idée tient :
