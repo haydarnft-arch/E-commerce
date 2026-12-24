@@ -15,7 +15,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 - [ ] 7. Grossistes européens : chercher au-delà de la mode (maison, animaux, voyage) avec envoi direct au client
 - [ ] 8. Bouton de rétractation Shopify : solution exacte, étapes, coût
 - [ ] 9. Calendrier de contenu janvier, 1 publication par jour, à partir des photos existantes
-- [ ] 10. Modèles de réponses clients : taille, délai, retour, remboursement
+- [x] 10. Réponses clients (24/12, `creations/vander/reponses-clients.md`)
 - [ ] 11. Tableau de bord des ventes et de la pub, prêt pour la première commande
 - [ ] 12. Accès officiel aux données publicitaires : guide pas à pas pour l'utilisateur
 
