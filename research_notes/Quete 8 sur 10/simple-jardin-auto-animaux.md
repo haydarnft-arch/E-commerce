@@ -1,98 +1,74 @@
-# Recherche simple : jardin, plein air, auto et moto, outils, animaux (25/12/2026)
+# Recherche simple, version 2 : jardin, plein air, auto et moto, outils, animaux (25/12/2026)
 
-**Verdict : trois objets passent les critères du brief, aucun ne mérite 8/10. Le meilleur est le couvre-volant en cuir et daim à coudre (4/10).**
-Très vendu sur AliExpress, oui. Mais il reste 15 à 19 € avant pub : une pub à 30 € par vente fait perdre 11 à 15 €.
+Reclassé **par demande seulement**, sur décision de l'utilisateur. Les prix des concurrents ne comptent plus et ont été retirés. Les objets écartés pour cette raison sont revenus.
 
-## Ce qui a pu être lu, et ce qui ne l'a pas été
-- **Lu** : listes AliExpress triées par ventes, et une liste Alibaba. Prix en dollars, catalogue **américain**. Le prix livré en France est **inconnu**. « 10K+ » = plus de 10 000 ventes affichées par la plateforme, invérifiable.
-- **Extrait** : prix vu dans un résultat de moteur de recherche, page non ouverte (réseau fermé). À relire.
-- **Pas vu** : fiches produit, photos, port réel, matière, délai, remplacement en cas de défaut. **Aucune recommandation d'achat avant photos et échantillon.**
-- Ventes = popularité sur la plateforme. Cela ne prouve ni une pub rentable, ni une demande à 64,90 € en France.
-- Aucun prix Amazon.fr lu directement. Temu non regardé.
+**Choix : le sécateur droit en inox (80K+ ventes), vendu en coffret de taille. Confiance 4/10.**
+La clé universelle est encore plus vendue (100K+). Je lui préfère le sécateur : la saison de taille arrive, le geste se filme bien, et il se présente mieux en cadeau. C'est mon avis, pas une mesure.
 
-## Les 3 meilleurs
-Calcul `systeme/finance.py` à 64,90 €, **port 7 € supposé**, retours 10 %.
+## Ce que valent ces chiffres
+- « 80K+ » = plus de 80 000 ventes affichées par AliExpress, tous pays confondus à notre connaissance. Invérifiable. **Ventes en France : inconnues.**
+- Prix du catalogue **américain**. Livré en France : **inconnu**. Port de 7 € **supposé**.
+- **Prix L** = lien ou prix de type « lot promo » (souvent finissant par ,33 $) : le vrai prix à l'unité peut être plus haut.
+- Non vus : photos, fiches, matière, délai, dates des avis, nombre de boutiques. **Aucun achat avant de les voir.**
+- Popularité sur AliExpress ne veut dire ni demande à 64,90 €, ni pub rentable.
 
-| | 1. Couvre-volant cuir et daim à coudre | 2. Sac ventral pour petit chien | 3. Manchons moto et scooter doublés |
-|---|---|---|---|
-| Ventes affichées | **10K+**, 4,9 (1K+ avis) | **2K+**, 4,9 (396 avis) ; voisin à **3K+**, 4,9 (476 avis) | **10K+**, 4,9 (1K+ avis) |
-| Source, 25/12/2026 | [liste AliExpress](https://www.aliexpress.com/w/wholesale-steering-wheel-cover-leather.html?SortType=total_tranpro_desc), [fiche non ouverte](https://www.aliexpress.us/item/3256810386531338.html) | [liste AliExpress](https://www.aliexpress.com/w/wholesale-front-dog-carrier-backpack-legs-out.html?SortType=total_tranpro_desc) | [liste AliExpress](https://www.aliexpress.com/w/wholesale-motorcycle-handlebar-muffs.html?SortType=total_tranpro_desc), [fiche non ouverte](https://www.aliexpress.us/item/3256810099203647.html) |
-| Achat affiché | 9,49 $ | 8,33 $ (voisin en bandoulière 6,75 $) | 5,15 $ |
-| Vendu cher ailleurs (extraits) | Wheelskins, cuir à coudre : [59,95 $, soldé 56,95 $](https://autobarn.net/wheelgenleat.html) ; Mewant, daim et cuir : 64,90 à 69,99 $ ([boutique eBay](https://www.ebay.com/str/mewantofficialstore)) | K9 Sport Sack : [54,99 $](https://www.chewy.com/k9-sport-sack-air-2-forward-facing/dp/164177) et [78,50 £](https://www.vetsend.co.uk/k9-sport-sack-air-2) | Tucano Urbano chez Dafy : [64,99 € conseillé](https://www.dafy-moto.com/manchons-eva-tucano-urbano.html), [49,39 €](https://www.dafy-moto.com/manchons-neoprene-tucano-urbano.html) |
-| Reste avant pub | **15,24 €** | **16,32 €** | **19,30 €** |
-| Après pub à 15 € / 30 € | 0,24 € / -14,76 € | 1,32 € / -13,68 € | 4,30 € / -10,70 € |
-| Pas cher ailleurs (extraits) | Microfibre 11,99 à 21,99 €, vendeurs Amazon vus sur [Touslesprix](https://www.touslesprix.com/achat,couvre-volant-en-cuir-en-d.html) ; cuir à enfiler [18,99 €](https://www.camping-car-plus.com/equipement-interieur/amenagements-rangements/housses-de-sieges/couvre-volant-cuir-veritable-ducato-a-partir-de-2007-36,5-a-38-cm-6410.html) ; Action [3,99 €](https://www.action.com/fr-fr/p/3207112/couvre-volant/) | Zoomalia, sac ventral Yuma [dès 24,99 €](https://www.zoomalia.com/animalerie/sac-kangourou-ventral-yuma-p-115394.html). Amazon : inconnu | Givi [42,40 €](https://www.dafy-moto.com/manchons-universels-tm418-givi.html), une vraie marque. Amazon : inconnu |
-| Risque principal | Le client coud lui-même. Mal posé, il glisse au volant. Diamètre à respecter | Tailles, solidité, chien qui tombe. K9 est plus solide et vendu au même prix | Saison presque finie. L'annonce vise surtout trottinettes et vélos |
-| Confiance | **4/10** | **4/10** | **3/10** |
+## Classement par ventes : objets de 1 à 10 $
+Reste avant pub : `systeme/finance.py`, vente 64,90 €, port supposé 7 €, retours 10 %.
 
-**Port :** si le port du couvre-volant coûte 12 € au lieu de 7, il reste 10,24 €. Le critère des 15 € saute.
+| Rang | Objet | Ventes, note (avis) | Achat | Reste avant pub | Source du 25/12/2026 |
+|---|---|---|---|---|---|
+| 1 | Clé universelle réglable 3 à 17 mm | **100K+**, 4,9 (20K+) | 2,49 $ | 21,78 € | [outils](https://www.aliexpress.com/w/wholesale-hand-tools.html?SortType=total_tranpro_desc), [fiche](https://www.aliexpress.us/item/3256809857801656.html) |
+| 2 | **Sécateur droit inox 190 mm** | **80K+**, 4,9 (5K+) | 3,33 $ L | 21,00 € | [jardin](https://www.aliexpress.com/w/wholesale-gardening-supplies.html?SortType=total_tranpro_desc), [fiche](https://www.aliexpress.us/item/3256809857759381.html) |
+| 3 | Outils pour démonter les garnitures auto | 70K+, 4,9 (10K+) | 2,33 $ L | non calculé | [outils](https://www.aliexpress.com/w/wholesale-hand-tools.html?SortType=total_tranpro_desc) |
+| 4 | Jeu de douilles 16 en 1 | 70K+, 4,9 (9K+) | 3,99 $ | 20,38 € | même liste |
+| 5 | Gant ramasse-poils | 40K+, 4,9 (5K+) | 1,88 $ | non calculé | [chat](https://www.aliexpress.com/w/wholesale-cat-supplies.html?SortType=total_tranpro_desc) |
+| 6 | Pare-soleil de pare-brise pliable | 30K+, 4,5 (3K+) ; autre 20K+, 4,9 (1K+) | 5,79 $ ; 5,33 $ L | 19,13 € à 5,33 $ | [pare-soleil](https://www.aliexpress.com/w/wholesale-windshield-sunshade-umbrella.html?SortType=total_tranpro_desc) |
+| 7 | **Housse de moto imperméable** | 20K+, 4,9 (2K+) | 7,33 $ L | 17,26 € ; 12,26 € si port 12 € | [moto](https://www.aliexpress.com/w/wholesale-motorcycle-accessories.html?SortType=total_tranpro_desc) |
+| 8 | Couvre-volant cuir et daim à coudre | 10K+, 4,9 (1K+) | 9,49 $ | 15,24 € | [volant](https://www.aliexpress.com/w/wholesale-steering-wheel-cover-leather.html?SortType=total_tranpro_desc) |
+| 8 | Rangement de dos de siège | 10K+, 4,9 (1K+) | 5,29 $ | 19,16 € | [siège](https://www.aliexpress.com/w/wholesale-car-seat-back-organizer.html?SortType=total_tranpro_desc) |
+| 8 | Manchons doublés | 10K+, 4,9 (1K+) | 5,15 $ | 19,30 € | [manchons](https://www.aliexpress.com/w/wholesale-motorcycle-handlebar-muffs.html?SortType=total_tranpro_desc) |
+| 8 | Griffoir en sisal sur pied | 10K+, 4,9 (1K+) | 7,19 $ | 17,39 €, port sans doute plus cher | [chat](https://www.aliexpress.com/w/wholesale-cat-supplies.html?SortType=total_tranpro_desc) |
+| 12 | Coussin de selle moto en mousse | 8K+, 4,9 (1K+) | 3,99 $ L | 20,38 € | [selle](https://www.aliexpress.com/w/wholesale-motorcycle-seat-cushion.html?SortType=total_tranpro_desc) |
+| 13 | Tapis de fouille pour chien | 4K+, 4,9 (344) | 4,33 $ L | non calculé | [tapis](https://www.aliexpress.com/w/wholesale-dog-snuffle-mat.html?SortType=total_tranpro_desc) |
+| 14 | Sac chien porté bandoulière | 3K+, 4,9 (476) | 6,75 $ | 17,80 € | [sac chien](https://www.aliexpress.com/w/wholesale-front-dog-carrier-backpack-legs-out.html?SortType=total_tranpro_desc) |
+| 15 | Sac chien ventral | 2K+, 4,9 (396) | 8,33 $ L | 16,32 € | même liste |
+| 16 | Cadre souvenir empreinte de patte | 1K+, 4,9 (38) | 8,33 $ L | 16,32 € | [empreinte](https://www.aliexpress.com/w/wholesale-pet-paw-print-keepsake-frame-kit.html?SortType=total_tranpro_desc) |
+| 17 | Sac à outils en toile | 1K+, 4,7 (197) | 3,69 $ | non calculé | [toile](https://www.aliexpress.com/w/wholesale-canvas-tool-bag.html?SortType=total_tranpro_desc) |
+| 18 | Sac à bûches (Alibaba) | 495, 4,9 (77), 25 lots minimum | 2,59 $ | non calculé | [bûches](https://www.alibaba.com/showroom/firewood-carrier.html) |
+| 19 | Éolienne de jardin | 286, 4,4 (58) | 8,79 $ L | non calculé | [éolienne](https://www.aliexpress.com/w/wholesale-metal-wind-spinner-garden.html?SortType=total_tranpro_desc) |
 
-**Pourquoi le couvre-volant d'abord :** l'un des plus vendus, il rentre dans une petite enveloppe (à confirmer), l'avant/après se filme bien, et des boutiques vendent un équivalent à coudre vers 60 $. Mais Wheelskins et Mewant proposent un vrai cuir ou du sur-mesure. Un modèle universel à 9,49 $ ne vaut pas forcément leur prix.
+**Hors budget de 10 $ :** boîte de coffre en simili-cuir (12,79 $, 7K+ ; reste 12,15 €), jeu de 46 douilles (10,89 $, 100K+), coussin de selle en gel, housse de voiture pour chien, sac à dos transparent pour chat, hamac, chaîne de pluie.
+**Écartés :** lampes et chargeurs (électronique) ; rallonge de ceinture (dangereux) ; pince-couteau (lame à vérifier) ; parfums de voiture (étiquetage chimique).
 
-## Autres vendeurs possibles
-Port France, délai, taxes, minimum, logo et remplacement : **inconnus** pour tous.
+## Demande vue en France (extraits, pages non ouvertes)
+- **Housse de moto : la meilleure preuve.** Bering Kover chez Dafy, [167 avis](https://www.dafy-moto.com/housse-moto-kover-bering.html) ; Ixon Blanky, [57 avis](https://www.dafy-moto.com/housse-moto-blanky-ixon.html). Vendue aussi chez Speedway et Mr Bricolage.
+- **Sécateur :** vendu chez Leroy Merlin, ManoMano, Mr Bricolage et Bricomarché. Aucun nombre d'avis français fiable trouvé pour ce modèle droit.
+- **Pare-soleil :** [113 avis](https://www.kaufland.fr/product/499483623/) annoncés chez Kaufland pour le modèle Shadeshella (lien exact à confirmer), note 4,0.
+- **Clé universelle :** non cherché.
 
-| Objet | Vendeur | Prix | Ventes et note |
-|---|---|---|---|
-| Volant | [Nappa perforé](https://www.aliexpress.us/item/3256807619336515.html) (reste 15,05 €) | 9,69 $ | 10K+, 4,9 |
-| Volant | Daim à coudre, n° 1005008406527185, même liste | 4,33 $, prix de lot promo | 10K+, 4,9 |
-| Volant | Cuir à coudre, n° 1005007227879164, même liste | 2,79 $, prix de lot promo | 10K+, 4,4 |
-| Chien | [Porté bandoulière](https://www.aliexpress.us/item/3256807158681127.html) | 6,75 $ | 3K+, 4,9 |
-| Chien | [Double épaule](https://www.aliexpress.us/item/3256806674353324.html) | 5,11 $ | 2K+, 4,5 |
-| Chien | [Maille mains libres](https://www.aliexpress.us/item/3256811414695377.html) | 6,42 $ | 645, 4,7 |
-| Manchons | [Grand modèle moto](https://www.aliexpress.us/item/3256807670734952.html), au-dessus de 10 $ | 14,15 $ | 6K+, 4,9 |
-| Manchons | [Avec protège-poignée](https://www.aliexpress.us/item/3256810336341227.html) | 4,33 $ | 5K+, 4,3 |
-| Manchons | [Paire épaisse](https://www.aliexpress.us/item/3256809551854866.html) | 8,05 $ | 4K+, 4,9 |
+## Mes 3 choix
+1. **Sécateur, 4/10.** Offre : coffret avec l'affûteur vendu séparément (30K+, 0,33 $ L, même liste jardin), étui et guide de taille imprimable. Coût des ajouts à compter. Risques : fine lame droite, pour fleurs et petites tiges, pas pour grosses branches ; acier et coupe à tester.
+2. **Housse de moto, 4/10.** Offre : housse, sac et sangle anti-vent, selon le type de moto. Risques : plusieurs tailles, colis plus lourd, étanchéité réelle inconnue.
+3. **Clé universelle, 3/10.** Offre : trousse garage ou cadeau. Risques : petit objet, solidité inconnue, aucune preuve française cherchée.
 
-Les prix « de lot promo » supposent d'acheter plusieurs articles : ne pas compter dessus. Aucun fournisseur Alibaba, européen ou français lu pour ces trois objets (pages vides ou retirées).
+Rester vrai en montant la valeur : pas de « acier japonais », de « fabriqué en France », de faux prix barré ni de faux avis.
 
-## Les 20 types d'objets regardés
-Sources : listes AliExpress triées par ventes, 25/12/2026, sauf mention.
-
-| Objet | Prix et ventes | Verdict |
-|---|---|---|
-| Couvre-volant cuir et daim | 9,49 $, 10K+ | **n° 1** |
-| Sac ventral chien | 8,33 $, 2K+ | **n° 2** |
-| Manchons moto | 5,15 $, 10K+ | **n° 3** |
-| [Boîte de coffre en simili-cuir](https://www.aliexpress.com/w/wholesale-foldable-leather-trunk-storage-box-car.html?SortType=total_tranpro_desc) | 12,79 $, 7K+ ; 15,79 $, 9K+ | Trop cher à l'achat ; reste 7,15 € avec port supposé à 12 € ; aucune boutique à 45 € trouvée |
-| [Rangement dos de siège](https://www.aliexpress.com/w/wholesale-car-seat-back-organizer.html?SortType=total_tranpro_desc) | 5,29 $, 10K+ | Très vendu, aucune boutique à 45 € cherchée |
-| Pochette de siège en simili-cuir, même liste | 9,65 $, 3K+ | Idem |
-| [Coussin de selle moto en mousse](https://www.aliexpress.com/w/wholesale-motorcycle-seat-cushion.html?SortType=total_tranpro_desc) | 3,99 $, 8K+ | Tucano [44,99 €](https://www.dafy-moto.com/couvre-selle-cool-fresh-seat-cover-scootermoto-tucano-urbano.html), Harisson [29,90 €](https://www.dafy-moto.com/coussin-de-selle-mesh-3d-harisson.html) : sous 45 € |
-| Coussin de selle en gel, même liste | 18,52 $, 3K+ | Trop cher |
-| [Housse de voiture pour chien](https://www.aliexpress.com/w/wholesale-dog-car-seat-cover.html?SortType=total_tranpro_desc) | 16,75 $, 5K+ | Trop cher |
-| Housse chien fine, même liste | 5,33 $, 2K+ (lot promo) | 4,4 de note |
-| Housse de siège en éponge, même liste | 3,33 $, 10K+ (lot promo) | Aucune valeur visible à 60 € |
-| [Tapis de fouille pour chien](https://www.aliexpress.com/w/wholesale-dog-snuffle-mat.html?SortType=total_tranpro_desc) | 6,39 $, 3K+ | Intenable à 60 €, à notre avis |
-| [Sac à dos transparent pour chat](https://www.aliexpress.com/w/wholesale-cat-backpack-carrier.html?SortType=total_tranpro_desc) | 31,49 $, 2K+ | Trop cher |
-| [Sac à bûches en toile cirée](https://www.alibaba.com/showroom/firewood-carrier.html) (Alibaba) | 1,30 à 15,67 $, dès 1 pièce ; au mieux 495 vendus | Peu vendu ; cuir et toile cirée [19,99 €](https://www.neozone.org/bon-plan/indispensable-ce-sac-pour-transporter-les-buches-de-bois-en-promotion-est-note-48-5-sur-plus-2300-evaluations) |
-| [Sac à outils en toile](https://www.aliexpress.com/w/wholesale-canvas-tool-bag.html?SortType=total_tranpro_desc) | 3,69 $, 1K+ | Aucune valeur visible à 60 € |
-| Trousse à clés roulée, même liste | 4,09 $, 121 | Peu vendu |
-| [Chaîne de pluie](https://www.aliexpress.com/w/wholesale-rain-chain.html?SortType=total_tranpro_desc) | 13,89 $, 109 | Peu vendu |
-| [Girouette avion](https://www.aliexpress.com/w/wholesale-metal-wind-spinner-garden.html?SortType=total_tranpro_desc) | 10,33 $, 907 | Au-dessus de 10 $ |
-| Éolienne de jardin, même liste | 8,79 $, 286 | Peu vendu, 4,4 |
-| [Hamac avec moustiquaire](https://www.aliexpress.com/w/wholesale-hammock-with-mosquito-net.html?SortType=total_tranpro_desc) | 20,19 $, 984 | Trop cher |
-
-## Papiers à demander (liste de travail, textes non relus ce soir)
-- **Tous** : responsable établi dans l'UE, fabricant et référence sur l'étiquette, notice et avertissements en français (règlement européen sur la sécurité des produits, 2023/988).
-- **Couvre-volant** : preuve que c'est du cuir (sinon le mot « cuir » est interdit), test chrome VI, diamètre exact, notice de pose. Ne pas gêner l'airbag ni les commandes.
-- **Sac chien** : poids maximum testé, solidité des coutures et boucles.
-- **Manchons** : photos du passage des leviers. Ne jamais promettre « adapté à toutes les motos ».
+## Papiers à demander (liste de travail, textes non relus)
+Responsable établi dans l'UE, fabricant et référence, notice et avertissements en français (règlement 2023/988 sur la sécurité des produits). Sécateur : protège-lame, blocage, type d'acier. Housse : tenue à la chaleur du pot, test des traitements imperméables (PFAS).
 
 ## Question au fournisseur (non envoyée)
-> Hello. I sell in France, one order at a time, shipped to my customer. For this item (link), please confirm in writing:
-> 1. Unit price for 1 piece and for 10 pieces.
-> 2. Shipping cost and delivery time to France, tracked. Are VAT and customs duty included?
-> 3. Exact material. If leather, which part is real leather? Please send the test report (REACH, chromium VI).
-> 4. Exact size, packed weight, real photos and one unedited video.
-> 5. Is there any logo on the product or parcel? Can you ship without invoice or advertising?
-> 6. If it arrives defective, do you refund or resend, and who pays?
-> 7. Name of your EU responsible person.
+> Hello. I sell in France, one order at a time, shipped directly to my customer. For this item (link), please confirm in writing:
+> 1. Real unit price for 1 piece (not a bundle price) and for 10 pieces.
+> 2. Tracked shipping cost and delivery time to France. Are VAT and customs duty included?
+> 3. Exact material (steel grade, or fabric and coating), size and packed weight.
+> 4. Real photos and one unedited video of the product in use.
+> 5. Any logo on the product or parcel? Can you ship without invoice or advertising?
+> 6. If defective, do you refund or resend, and who pays?
+> 7. Name of your EU responsible person and test reports.
 
-Pour le sac, ajouter le poids maximum testé. Pour les manchons, la liste des guidons compatibles.
+## Avant de lancer
+1. Ouvrir la fiche du sécateur avec livraison en France : photos, prix à l'unité, port, délai, avis français récents.
+2. Stop si achat plus port dépasse environ 16 € : il resterait moins de 15 €.
+3. Un seul échantillon, testé et filmé. Aucune grosse commande.
 
-## Avant d'aller plus loin
-1. Ouvrir la fiche du couvre-volant avec livraison en France : noter prix, port, délai, matière.
-2. Stop si achat plus port dépasse environ 16 €.
-3. Commander **un seul** échantillon après ces réponses, le poser et le filmer. Aucune grosse commande.
-
-18 recherches faites, plafond atteint. Rien envoyé, rien acheté.
+21 recherches au total : 18 au premier passage, 3 après le changement de règle. Rien envoyé, rien acheté.

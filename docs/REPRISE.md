@@ -8,6 +8,8 @@
 ## RÈGLE LA PLUS RÉCENTE (25/12, 12 h 50) : simple
 Objet à 1-10 $, très vendu sur AliExpress ou Alibaba, revendu 60-70 €, dropshipping. `research_notes/Quete 8 sur 10/BRIEF-SIMPLE.md`. Six experts en cours, fichiers `simple-*.md`, puis cfo, contradicteur, directeur.
 
+**Finalistes au 25/12, en contre-expertise (`simple-contradicteur.md`) :** toile diamant photo 50x70 (favori, seule demande française prouvée), lunettes polarisées, sac sous vide (hors limite de 10 $). Outsider : oreiller de voyage. Ceinture magnétique tombée (458 ventes au mieux sur AliExpress).
+
 ## Modèle : dropshipping (rappel de l'utilisateur, 25/12)
 Le client commande, une appli (DSers) commande chez AliExpress ou Alibaba, le fournisseur livre. Pas de stock ni de lot de 10. Règles : `research_notes/Quete 8 sur 10/BRIEF-DROPSHIPPING.md`. Le plan Soirée Charms en lot de 10 est donc abandonné sous cette forme. Recherche en cours : branche `claude/dropshipping-pur`.
 

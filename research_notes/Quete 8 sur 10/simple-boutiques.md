@@ -3,11 +3,11 @@
 **Mon choix : l'oreiller de voyage à mémoire de forme, forme « escargot ». Confiance 5,5/10. C'est le premier à commander en échantillon.**
 
 **Ce qui change par rapport à la version 1**
-- Décision de l'utilisateur (25/12) : le prix des concurrents ne compte plus. Aucune note ne baisse pour ça. L'oreiller, écarté le mois dernier « dès 17 € » (`boutique/recherche-produit/janvier-2027.md`), revient donc.
+- Décision de l'utilisateur (25/12) : le prix des concurrents ne compte plus. Aucune note ne baisse pour ça. L'oreiller, déjà écarté « dès 17 € » (`boutique/recherche-produit/janvier-2027.md`), revient donc.
 - Les ventes AliExpress sont maintenant lisibles. **Ma ceinture à boucle magnétique tombe : 458 ventes au mieux**, sous le seuil de 1 000 que j'avais fixé.
 
 **Lu** = page de liste ouverte le 25/12, triée par ventes. **Extrait** = résultat de recherche, page non ouverte. **Supposé** = sans source. « 30K+ » = plus de 30 000, cumul arrondi, tous pays : ce n'est ni un chiffre français, ni un bénéfice. Prix AliExpress affichés pour les États-Unis, souvent en offre groupée : **le prix à l'unité pour la France est à relire**.
-18 recherches web sur 18, plus environ 28 pages de liste ou de boutique : si on compte les pages, je dépasse le plafond.
+18 recherches web sur 18, plus 41 pages essayées, dont 13 bloquées : si on compte les pages, je dépasse le plafond.
 
 ## Les trois meilleurs (64,90 €, `finance.py`, retours 10 %, port 7 € supposé)
 
