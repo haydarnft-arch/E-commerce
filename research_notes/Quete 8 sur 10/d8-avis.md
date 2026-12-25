@@ -8,6 +8,7 @@ Les bretelles donnent la meilleure preuve de ventes, mais leurs avis baissent et
 
 **Comment lire.** « Lu » = page ouverte. « Extrait » = résumé de moteur de recherche, 0 point. « Hypothèse » = supposé par moi, 0 point. 45 recherches sur 45 utilisées, aucun sous-agent.
 Calculs : `systeme/devis.py`, lot de 10 reçu chez nous puis renvoyé au client, 10 % de retours, taxes comprises.
+**Marges refaites le 25/12/2026** avec les outils corrigés de la branche `claude/sweet-wright-23wptw` : 1 $ = 0,935 €, dossier 21 €, envoi Colissimo au poids (tarifs 2027), selon [d8-couts-reels.md](https://github.com/haydarnft-arch/E-commerce/blob/claude/sweet-wright-23wptw/research_notes/Quete%208%20sur%2010/d8-couts-reels.md). Droit de douane de 12 % : hypothèse prudente pour du textile, codes exacts non lus. Les notes ne changent pas.
 
 ## Grille
 
@@ -30,14 +31,14 @@ Calculs : `systeme/devis.py`, lot de 10 reçu chez nous puis renvoyé au client,
 ## 1. Bretelles : 4/10
 - **Prix en France** : 25 € la paire chez Mes-bretelles.com (Lu). Prix de Léon non lu : son site refuse la lecture.
 - **Alibaba** ([liste lue](https://www.alibaba.com/wholesale/mens-suspenders-leather-button-clips.html)) : Shenzhen SSJP 2,99 $, minimum 5, note 4,7 ; Zhengzhou Weiying 1,99 à 4,99 $, minimum 1, note 4,9 ; Shengzhou Bante 6,29 $, minimum 1, note 4,7.
-- **Port** : [tarif EMS d'un transitaire](https://goodhopefreight.com/ems/france.html), 115 yuans les 500 premiers grammes, puis 27 par 500 g (Lu). Le site vend ce service : **Pas vérifié**. Poids supposé : 2 kg pour 10 paires, soit environ 28 $.
+- **Port** : [tarif EMS d'un transitaire](https://goodhopefreight.com/ems/france.html), 115 yuans les 500 premiers grammes, puis 27 par 500 g (Lu). Le site vend ce service : **Pas vérifié**. Poids supposé : 2 kg pour 10 paires, soit environ 27 €.
 - **Marge** :
 
 | Offre | Coût chez le client | Reste avant pub | Reste après 25 € de pub |
 |---|---|---|---|
-| 1 paire à 25 €, achat 2,99 $ | 17,69 € | -1,45 € | -26,45 € |
-| 3 paires à 69,90 €, achat 8,97 $, port du lot supposé 55 $ | 27,11 € | 23,66 € | **-1,34 €** |
-| 3 paires à 75 €, mêmes coûts | 27,11 € | 27,59 € | **2,59 €** |
+| 1 paire à 25 €, achat 2,99 $ | 16,83 € | -0,60 € | -25,60 € |
+| 3 paires à 69,90 €, achat 8,97 $, lot supposé de 6 kg | 32,42 € | 18,36 € | **-6,64 €** |
+| 3 paires à 75 €, mêmes coûts | 32,42 € | 22,28 € | **-2,72 €** |
 
 - **Plaintes réparables lues** : clips trop étroits pour un jean (10/12/2026), clips durs à ouvrir (30/04 et 21/09/2026), boutons non fournis et mal expliqués (09/11/2026), longueur réelle plus courte qu'annoncée (29/06/2026), délai de plus d'un mois (16/11/2026).
 - **Pourquoi 0 au point 10** : ces plaintes sont rares, les notes sont de 4,8 et 4,9 sur 5, et rien ne prouve qu'une paire d'Alibaba ferait mieux.
@@ -45,8 +46,8 @@ Calculs : `systeme/devis.py`, lot de 10 reçu chez nous puis renvoyé au client,
 ## 2. Hamac en toile : 3/10
 - **Prix en France** : 64,90 à 104,90 € chez Tropical Hamac, 79,90 à 120 € pour les doubles de hamac.fr (Lu).
 - **Alibaba** ([liste lue](https://www.alibaba.com/wholesale/hammock-double-cotton-canvas-tassel.html)) : Taizhou Xinyi 10,62 $, minimum 2, note 5,0 sur 11 avis ; Shanghai Hoogen 18 $, minimum 2, note 5,0 sur 4 avis seulement.
-- **Port** : un hamac à barres fabriqué en Chine et vendu en France pèse [2,40 kg](https://www.hamac.fr/hamac-a-barres/1030-hamac-a-barres-aruba-cayenne-4030454001014.html), un [XL 3,60 kg](https://www.hamac.fr/hamac-a-barres/1217-hamac-a-barres-xl-natural.html) (Lu). Dix pièces de 24 kg à 55 yuans le kilo : environ 186 $ (taux du yuan supposé).
-- **Marge à 84,90 €** : coût 43,13 €, soit x2,0 tout juste ; reste 19,19 € avant pub, **-5,81 € après 25 € de pub**. Lot : 342 €, au-dessus des 300 €. Le XL, plus lourd, fait pire.
+- **Port** : un hamac à barres fabriqué en Chine et vendu en France pèse [2,40 kg](https://www.hamac.fr/hamac-a-barres/1030-hamac-a-barres-aruba-cayenne-4030454001014.html), un [XL 3,60 kg](https://www.hamac.fr/hamac-a-barres/1217-hamac-a-barres-xl-natural.html) (Lu). Dix pièces de 24 kg à 55 yuans le kilo : environ 185 € (1 yuan = 0,140 €).
+- **Marge à 84,90 €** : coût 53,57 €, soit x1,6 ; reste 8,75 € avant pub, **-16,25 € après 25 € de pub**. L'envoi est compté au tarif 2 kg, donc un peu bas. Lot : 408 €, au-dessus des 300 €. Le XL, plus lourd, fait pire.
 - **Plaintes réparables lues** : sangles sans notice (29/07/2025), colis abîmé (19/09/2025), « un peu petit » (16/09/2025), pas de sac de rangement (14/05/2025). Une fois chacune : pas assez répétées.
 - **Frein de plus** : il porte une personne. Il faudrait un essai de charge.
 
@@ -54,7 +55,7 @@ Calculs : `systeme/devis.py`, lot de 10 reçu chez nous puis renvoyé au client,
 - **Prix en France** : Sujud Care, 54,90 € l'un, 99,90 € les deux (Lu).
 - **Alibaba** ([liste lue](https://www.alibaba.com/wholesale/memory-foam-prayer-mat-orthopedic.html)) : Yiwu Amber 6,50 à 7 $, minimum 10, note 4,7 ; Nanjing Huirong 10,18 à 11,25 $, minimum 1, note 4,9.
 - **Port** : non lu. Colis de 70×110×10 cm pour 1 kg (Extrait) : le transporteur peut facturer le volume, bien au-delà du kilo.
-- **Marge avec un port supposé, sans le volume** : un tapis à 54,90 € laisse -13,99 € après 25 € de pub ; les deux à 99,90 € laissent 3,79 €.
+- **Marge avec un port supposé, sans le volume** : un tapis à 54,90 € laisse -21,24 € après 25 € de pub ; les deux à 99,90 € laissent -5,96 €.
 - **Interdit** : toute promesse sur les genoux ou le dos.
 
 ## Ce qui manque pour 8
@@ -93,7 +94,7 @@ Source : première page d'avis de chaque boutique sur la [Société des Avis Gar
 
 Autres boutiques examinées :
 - **Housses de canapé** : La Maison des Housses, La Maison de la Housse, Housse Concept, Maxihousses, Housse Moderne. Sur une fiche à 4 542 avis, les avis datés affichés passent de 143 en 2021 à 6 en 2026 (Lu) : demande en chute.
-- **Broderie diamant d'après photo** : LETERNEL, Trendy, iBroderieDiamant, iDiamond, Figured'Art. À 79,90 €, il reste 9 à 19 € avant pub. Chez iDiamond, des avis datés de décembre 2026 parlent de commandes de 2020 et 2021 : non comptés.
+- **Broderie diamant d'après photo** : LETERNEL, Trendy, iBroderieDiamant, iDiamond, Figured'Art. À 79,90 €, il restait 9 à 19 € avant pub avec l'ancien cours du dollar, donc moins aujourd'hui. Chez iDiamond, des avis datés de décembre 2026 parlent de commandes de 2020 et 2021 : non comptés.
 - **Tongue drum (tambour à lames)** : Zenapan, ZenaDrum, Handpan France, Atelier du Handpan, Handpan-Store. Avis datés insuffisants.
 - **Boîtes à montres** : Royaume de la Boîte (94 avis), Rotation Horlogère, Maison Gousset. Sous 100 avis.
 - **Divers** : Poncho Crew, All-in, Book Nook France, France Moustiquaire, La Boutique du Parasol, Le Voile Ombrage.
