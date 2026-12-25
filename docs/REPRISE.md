@@ -7,7 +7,8 @@
 
 ## Où on en est (25/12/2026, 02 h 25, heure de Paris)
 - **Quête en cours : un pack noté 8/10 par l'expert ; sinon un produit seul à 8/10.** Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande. Note jamais gonflée, 3 tours au maximum.
-- Trois équipes coupées le 24/12 à 22 h 49 par la limite d'usage, relancées le 25/12 à 02 h 25. Leurs rapports arrivent sur les branches `claude/quete-cadeaux`, `claude/quete-passions`, `claude/quete-maison` : les récupérer, les fusionner, puis faire noter par l'agent `expert-ecommerce`. Si une branche manque, refaire ce territoire.
+- Les trois rapports sont fusionnés dans `research_notes/Quete 8 sur 10/`. Notes des équipes : pack Mariée 9/10 (confiance réelle 6,5), voile long en dentelle 8/10, Soirée Charms 8/10, trois turbans 8/10, Nous Deux 7/10.
+- L'agent `expert-ecommerce` tranche : résultat attendu dans `docs/DECISION-FINALE.md`. S'il n'existe pas, relancer l'expert (tâche Q2). Question clé : TVA sur le prix de vente ou d'achat, et petit lot importé ou envoi direct.
 - Meilleur pack avant la quête : valise de maternité, 5/10 (`DECISION-EXPERT.md`). Puis chien (`PACK-FINAL.md`), sacoche (`PRODUIT-CHOISI.md`), Vander (`DECISION-VANDER.md`).
 
 ## Décisions de l'utilisateur

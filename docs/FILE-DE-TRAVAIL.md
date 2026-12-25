@@ -7,7 +7,7 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 
 ## PRIORITÉ N° 1 : quête d'un pack à 8/10 (demande de l'utilisateur, 24/12, 22 h 45)
 Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande.
-- [ ] Q1. Trois sessions en cours : claude/quete-cadeaux, claude/quete-passions, claude/quete-maison. Fusionner leurs rapports.
+- [x] Q1. Fait le 25/12, rapports fusionnés : claude/quete-cadeaux, claude/quete-passions, claude/quete-maison. Fusionner leurs rapports.
 - [ ] Q2. Agent `expert-ecommerce` : noter les 6 finalistes et le pack valise avec le barème, refaire les calculs, attaquer chaque preuve.
 - [ ] Q3. Si aucun n'atteint 8 : lister les points manquants, relancer une recherche ciblée sur les 2 meilleurs ou de nouveaux territoires, puis renoter. 3 tours au maximum, note jamais gonflée.
 - [ ] Q3 bis. Demande de l'utilisateur : si aucun pack n'atteint 8, chercher un **produit seul** à 8/10. Même barème ; point 3 = des clients paient déjà 60 € ou plus pour ce produit ; point 10 = un vrai plus (qualité, modèle, guide, service).
