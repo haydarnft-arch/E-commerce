@@ -1,3 +1,5 @@
+**Duo et trio REFUSÉS par l'utilisateur le 25/12. Message à ne pas envoyer.**
+
 # Packs de bracelets homme (brouillon, 25/12/2026)
 
 Idée de l'utilisateur : vendre en packs. Bracelet : acier tressé double rang, fermoir aimanté.

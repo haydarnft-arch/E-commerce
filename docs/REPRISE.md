@@ -12,6 +12,8 @@ Fournisseur : PrintKK (`creations/toile-photo/fournisseurs.md`), échantillon à
 
 **DERNIER ÉTAT : toile photo refusée par l'utilisateur. Recherche « waouh » en cours, six experts, `BRIEF-WAOUH.md`, fichiers `waouh-*.md` et branches `claude/waouh-*`. Ce qui suit sur la toile est périmé.**
 
+**DERNIÈRE CONSIGNE, 25/12 : un produit qui s'achète naturellement par DEUX, avec émotion, un seul port. x15 plus exigé. Duo de bracelets homme refusé.** `BRIEF-PAR-DEUX.md`, fichiers `par-deux-*.md`, branche `claude/par-deux`. Le bracelet ci-dessous est en attente.
+
 **DÉCISION DE L'UTILISATEUR, 25/12 à 16 h : on part sur les BRACELETS.** Précision : **bracelet HOMME, parmi les plus vendus sur AliExpress ou Alibaba, pas cher, x15.** Maillons composés et photo cachée abandonnés. **Gagnant : acier tressé double rang, fermoir aimanté, 69,90 €**, 5,5/10, Alibaba Resoul 0,74-1,76 $ ou Wujie 3,24 $, port France inconnu. Secours : cuir 3 rangs EPROLO 3,65 $ + port 5,71 $ (Lu), 25,37 €. Détails : `bracelets.md`. Test nickel EN 1811 obligatoire. Cheveux mis de côté.
 
 Avant cette décision : les six experts ont rendu. Favori : chevelure synthétique sur fil invisible, EPROLO 3,85 $ + port 6,84 $ (Lu), 69,90 €, x19, marge 24,57 €, preuve 6/10. Contre-expertise arrêtée. Bracelet photo cachée (preuve 6/10) : brevet à vérifier, accord de l'utilisateur sur les bijoux photo attendu.
