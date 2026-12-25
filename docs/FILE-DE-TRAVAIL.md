@@ -15,6 +15,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q8. Calculateur de devis pour un lot importé (`systeme/devis.py`, testé)
 - [x] Q9. Plan B recalculé en petit lot : pack Mariée gardé, voile long seul écarté (`docs/recherches/plan-b-mariee.md`)
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
+- [ ] X2. Nouvelle règle de l'utilisateur : demande + Alibaba + x2 minimum (`BRIEF-X2.md`). En cours : claude/x2-boutiques, claude/x2-alibaba, réexamen local des refusés (`x2-refuses.md`). Puis l'expert choisit UN produit.
 - [ ] Q3 ter. Attend l'utilisateur : captures Meta et Etsy, accord pour envoyer le message à Zuoyikaili et DoreenBeads.
 - [x] Q5. (fait le 25/12 : rien trouvé en vigueur, INPI à confirmer) Brevets Nomination sur les maillons : numéros et validité (Google Patents)
 - [x] Q3 bis (fini le 25/12 : 17 produits seuls, aucun à 8 ; Soirée Charms reste devant ; tour 3, session lancée le 25/12 à 11 h 25, branche claude/quete-produit-seul, brief `BRIEF-PRODUIT-SEUL.md`). Demande de l'utilisateur : si aucun pack n'atteint 8, chercher un **produit seul** à 8/10. Même barème ; point 3 = des clients paient déjà 60 € ou plus pour ce produit ; point 10 = un vrai plus (qualité, modèle, guide, service).

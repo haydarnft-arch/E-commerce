@@ -5,6 +5,9 @@
 ## Message à coller dans une nouvelle session
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
+## Règle actuelle (25/12, matin) : demande prouvée, trouvable sur Alibaba, x2 minimum
+Voir `research_notes/Quete 8 sur 10/BRIEF-X2.md` et la tâche X2 de la file.
+
 ## Où on en est (25/12/2026, 02 h 25, heure de Paris)
 - **Quête en cours : un pack noté 8/10 par l'expert ; sinon un produit seul à 8/10.** Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande. Note jamais gonflée, 3 tours au maximum.
 - Les trois rapports sont fusionnés dans `research_notes/Quete 8 sur 10/`. Notes des équipes : pack Mariée 9/10 (confiance réelle 6,5), voile long en dentelle 8/10, Soirée Charms 8/10, trois turbans 8/10, Nous Deux 7/10.
