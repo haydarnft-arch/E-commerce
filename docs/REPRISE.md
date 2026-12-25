@@ -21,6 +21,8 @@ Le client commande, une appli (DSers) commande chez AliExpress ou Alibaba, le fo
 Voir `research_notes/Quete 8 sur 10/BRIEF-X2.md` et la tâche X2 de la file.
 **Coffret nuit en soie : refusé par l'utilisateur (25/12). Il veut le double 8/10 (barème et confiance).** Tour 4 fini : aucun produit à 8. Résultat et suite : `docs/DECISION-DOUBLE-8.md`. Soirée Charms reste devant ; attend une capture Etsy de l'utilisateur.
 
+**Toile diamant photo, fournisseur comparé (25/12) : PrintKK 5:7**, coût livré 31,80 €, reste 18,98 € avant pub à 69,90 €, photo encore à mettre à la main. Attend l'accord pour un échantillon (21 à 24 €). Détail : `creations/toile-photo/fournisseurs.md`.
+
 **Attention, dollar corrigé le 25/12 : 1 $ = 0,935 € (BCE), pas 0,87.** Les marges écrites avant sont trop hautes : les refaire avec `systeme/devis.py` avant de décider.
 
 ## Où on en est (25/12/2026, 02 h 25, heure de Paris)
