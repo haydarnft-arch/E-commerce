@@ -7,3 +7,5 @@ Tout est en **extraits de recherche**, pages Shopify non lisibles ici.
 - Aperçu avant achat : [Shopaw Diamondify](https://apps.shopify.com/shopaw-diamondify), [Instant Art Kit](https://apps.shopify.com/instant-art-kit) (9,95 $ par mois). Ils préparent les fichiers, l'envoi au fournisseur n'est pas prouvé.
 
 Suite : lire le port France de Pixelmade avant de choisir entre lui et PrintKK pour l'échantillon.
+
+**Ajout, 25/12, 14 h 25 (extrait) :** [Pixelmade](https://www.pixelmade.ai/) annonce une fabrication en Chine de 2 à 3 jours et une livraison de 7 à 14 jours dans le monde. Port vers la France toujours inconnu. Comparaison en cours, branche `claude/toile-fournisseurs`.
