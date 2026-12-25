@@ -15,6 +15,11 @@
   chiffres sans méthode). Ne jamais présenter un chiffre « Pas vérifié » comme une vérité, ni en faire un conseil.
 - Ne pas employer de mot technique (agent, 3PL, DDP, CPM…) sans l'expliquer en une phrase simple.
 
+# Choix d'un produit (décisions de l'utilisateur, 25/12/2026)
+
+- Dropshipping : aucun stock. Objet à 1-10 $, très vendu sur AliExpress ou Alibaba, revendu 60-70 €.
+- Le prix des concurrents ne sert pas à éliminer un produit ni à baisser sa note. La concurrence sert seulement à prouver la demande. L'utilisateur se charge de vendre et de faire monter la valeur, par des moyens honnêtes.
+
 # Point de repère
 
 - `docs/MISSION.md` est la mission donnée par l'utilisateur. Elle prime sur les anciens critères de produit. Les règles d'honnêteté et de sources ci-dessus restent valables.
