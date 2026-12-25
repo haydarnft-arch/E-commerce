@@ -90,3 +90,4 @@ Limites : aucune pub vérifiée, aucun devis, sites officiels lus seulement en e
 - Nouvelle limite d'arrêt : **38 € rendu client**. À 89,90 €, il reste alors environ 32 € avant pub.
 - Acier argenté sans dorure, 2 charms de secours (environ 1 € de plus, non compté), vidéo de montage.
 - La recherche sur internet ne peut plus faire monter la confiance. Il faut : pubs Meta actives, réponse des vendeurs avec test nickel, échantillon porté 14 jours.
+- **Budget et règles de pub plus haut remplacés par `LANCEMENT-CHARMS.md`** : les frais obligatoires (205 à 307 €) avaient été oubliés.
