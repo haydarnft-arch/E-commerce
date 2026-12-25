@@ -8,7 +8,7 @@
 ## RÈGLE LA PLUS RÉCENTE (25/12, 12 h 50) : simple
 Objet à 1-10 $, très vendu sur AliExpress ou Alibaba, revendu 60-70 €, dropshipping. `research_notes/Quete 8 sur 10/BRIEF-SIMPLE.md`. Six experts en cours, fichiers `simple-*.md`, puis cfo, contradicteur, directeur.
 
-Fournisseur : PrintKK (`creations/toile-photo/fournisseurs.md`), échantillon à 21-24 € à faire commander par l'utilisateur. Brouillons de la toile : `creations/toile-photo/`. Vander en pause, intacte ; ne pas mélanger les deux.
+Fournisseur : PrintKK (`creations/toile-photo/fournisseurs.md`), échantillon à 21-24 € à faire commander par l'utilisateur. Remplaçant : peinture par numéros photo d'abord (fiche de sécurité à obtenir), oreiller en U ensuite (3,5/10). Brouillons de la toile : `creations/toile-photo/`. Vander en pause, intacte ; ne pas mélanger les deux.
 
 **CHOIX PROPOSÉ : toile diamant photo 50x70 à 69,90 €, voir `docs/DECISION-PRODUIT.md`. Attend le oui de l'utilisateur et un échantillon.**
 

@@ -20,3 +20,7 @@ Rapports : `research_notes/Quete 8 sur 10/simple-*.md` et `dropshipping-pur.md`.
 - Correction : les 195 avis Figured'Art ne sont pas tous français, **113 sont écrits en français**.
 - Rival oublié avec les nouvelles règles : **peinture par numéros d'après photo**, 40 x 50. Figured'Art : 491 avis sur 12 mois, dont 305 en français (Lu). PrintKK 3,54 $ + port 10,11 $ : 21,36 € avant pub à 69,90 €, contre 18,98 €. Reste derrière car une seule boutique forte et fiche de sécurité de la peinture non vue. À mettre en deuxième produit de la même boutique.
 - Avis en hausse chez les deux boutiques, mais peut-être un effet de leur collecte d'avis. Lancement après Noël : viser Saint-Valentin puis fête des Mères.
+
+## Remplaçant mesuré (25/12, 15 h 35), `research_notes/Quete 8 sur 10/remplacant.md`
+
+Oreiller de voyage en U avec étui, EPROLO : 4,30 $ + port 9,36 $, 18,34 € avant pub à 64,90 €. Confiance 3,5/10 : environ 33 avis en français sur 12 mois. La forme escargot est écartée : dessin d'Ostrichpillow déposé en Europe, validité non vérifiée. Plan de secours seulement : si la toile échoue, tester d'abord la peinture par numéros d'après photo, demande bien plus forte.
