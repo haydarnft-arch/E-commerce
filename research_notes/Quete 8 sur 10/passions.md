@@ -1,10 +1,10 @@
 # Passions et sorties : rapport (24-25/12/2026)
 
-**Verdict : aucun pack à 8/10. Le meilleur, « Nous Deux », fait 7/10 : à surveiller, pas à lancer.**
-40 recherches réussies sur 40 (plus 3 refusées par la limite d'usage), aucun sous-agent.
+**Verdict : « Nous Deux » atteint 8/10 après la reprise du 25/12 (demande prouvée). La marge reste son point à 0 : à tester avec un échantillon, pas encore à lancer en pub payante.**
+40 recherches au premier tour, 10 de plus à la reprise demandée par l'utilisateur, aucun sous-agent.
 Étiquettes : **Lu** (page ouverte), **Extrait** (résumé d'un moteur de recherche), **Pas vérifié**.
 
-## Pack 1 : « Nous Deux », deux photos à peindre à deux (7/10)
+## Pack 1 : « Nous Deux », deux photos à peindre à deux (8/10)
 Deux toiles 40x50 cm à numéros tirées des photos du client, ou une photo coupée en deux. Peinture et pinceaux compris. Guide numérique : choisir la bonne photo, peindre un visage, accrocher les deux toiles.
 
 | Objet | Prix | Poids emballé | Source |
@@ -19,13 +19,14 @@ Taxes en plus : PrintKK facture la [TVA aux clients de l'UE](https://printkk.com
 | 79,90 € | taxes supposées comprises (mode du barème) | 20,31 € (x3,9) | 41,66 € | +16,66 € |
 | **79,90 €** | **taxes ajoutées (le cas réel de PrintKK)** | **29,97 € (x2,7)** | **32,00 €** | **+7,00 €** |
 | 79,90 € | TVA sur le prix de vente (cas prudent) | | 23,34 € | -1,66 € |
+| 84,90 € | taxes ajoutées | 29,97 € (x2,8) | 36,06 € | +11,06 € |
 | 69,90 € | taxes ajoutées | 29,97 € (x2,3) | 23,87 € | -1,13 € |
 
 Calculs : `finance.py`, 5 % de retours.
 
 | Point | Note | Preuve |
 |---|---|---|
-| 1. Boutique à 100 avis sur 12 mois | **0** | Presque prouvé. [Figured'Art](https://figuredart.com/products/kit-photo-personnalisee-commandez-votre-kit-sur-mesure) : 1 082 avis, 4,9, sur le kit photo (Lu), environ 2 764 sur Trustpilot (Extrait). Un avis du 28/09/2026 apparaît en [page 4](https://uk.trustpilot.com/review/figuredart.com?page=4) (Extrait), signe d'un rythme élevé. Le total sur 12 mois n'est pas lu. Chez Maison Artsen, environ 50 avis distincts datés du 08/02 au 22/11/2026 (Lu) : pas 100 |
+| 1. Boutique à 100 avis sur 12 mois | 1 | [Figured'Art](https://figuredart.com/products/kit-photo-personnalisee-commandez-votre-kit-sur-mesure) : **153 avis distincts, marqués « vérifiés », datés du 25/12/2025 au 25/12/2026, dont 121 en français** (Lu le 25/12/2026 dans le code de 11 fiches de peinture par numéros). Sur ces 153, 40 portent sur le kit photo, tous des 30 derniers jours. C'est un minimum : chaque fiche ne montre qu'une partie de ses avis. Réserve : avis affichés par la boutique elle-même |
 | 2. Deuxième boutique | 1 | [Maison Artsen](https://maison-artsen.com/fr/products/peinture-par-numero-photo-personnalisee) : 308 avis affichés sur son site, dont des avis de septembre à novembre 2026 (Lu) |
 | 3. 60 € déjà payés | 1 | Deux kits photo 40x50 : 85,80 € chez Figured'Art (36 couleurs), 107,98 € chez Maison Artsen (48 couleurs) (Lu) |
 | 4. Désir compris en 5 secondes | 1 | « Votre photo, peinte par vous deux ». Mon jugement, appuyé par les avis sur les photos d'animaux et de famille |
@@ -42,8 +43,8 @@ Calculs : `finance.py`, 5 % de retours.
 - Des avis signalent des photos trop sombres et des délais (Extrait).
 - Produit personnalisé : pas de remboursement chez Figured'Art, donc un raté se paie en renvoi.
 
-**Pour passer à 8** : lire les dates d'avis de Figured'Art sur Trustpilot (point 1), ou obtenir un rendu toutes taxes de 26,60 € au plus (point 8).
-**Premier geste** : l'utilisateur ouvre [Trustpilot Figured'Art](https://fr.trustpilot.com/review/figuredart.com) et regarde la date du 100e avis.
+**Pour passer à 9** : un rendu toutes taxes de 26,60 € au plus à 79,90 € (point 8). C'est le port qu'il faut faire baisser.
+**Premier geste** : demander à PrintKK, et à un deuxième fabricant comme [ORFON](https://paintingbynumbersfactory.com/product/your-premier-paint-by-numbers-dropshipping-partner-orfon/) (1 pièce minimum pour un motif personnalisé, Lu ; aucun prix affiché), le prix écrit de deux kits photo 40x50 livrés en France, taxes comprises. Puis commander un échantillon avec un visage.
 
 ## Pack 2 : « Ouverture », la boîte du pêcheur de carnassiers (5/10)
 
@@ -71,10 +72,10 @@ Calculs : `finance.py`, 5 % de retours.
 
 Autre risque : deux fournisseurs, donc quelqu'un doit réunir les objets.
 
-## Meilleur produit seul : la grande photo à peindre, 50x60 cm (5/10)
+## Meilleur produit seul : la grande photo à peindre, 50x60 cm (6/10)
 Toile roulée, 48 couleurs, vendue **69,99 €** chez [Maison Artsen](https://maison-artsen.com/fr/products/peinture-par-numero-photo-personnalisee) (Lu).
-- Points acquis : 2, 3, 4, 5, 9.
-- Points à 0 : 1 (même raison que le pack 1) ; 6, 7 et 8 (aucun prix ni poids fournisseur trouvé dans cette taille) ; 10 (rien de nouveau).
+- Points acquis : 1, 2, 3, 4, 5, 9.
+- Points à 0 : 6, 7 et 8 (aucun prix ni poids fournisseur trouvé dans cette taille) ; 10 (rien de nouveau).
 - La version 40x50 sur cadre se vend 85,99 €, mais elle pèse [900 g chez PrintKK](https://www.printkk.com/fr/product/info/paint-by-numbers-diy-canvas-painting) (9,28 $) : hors limite.
 
 ## Les autres packs regardés
@@ -93,6 +94,8 @@ Note = points prouvés seulement. Une seule recherche par piste : une note basse
 | Duo de serviettes anti-sable | 4, 9 | 2 | [9,95 € en promotion chez Decathlon](https://www.decathlon.fr/brands/le-comptoir-de-la-plage) (Extrait) |
 
 Pistes sans résultat utile : van aménagé, randonnée légère, kit de sac à coudre, carnet de souvenirs, cartes à gratter.
+
+Reprise du 25/12, une recherche par piste : housses de club de golf, sangles photo, sangles de guitare, trousses à crochets ou pinceaux, accessoires vélo, moto et équitation. Aucune boutique indépendante française avec assez d'avis trouvée, donc rien à noter. Aucun fournisseur de kits photo expédiant pour un revendeur depuis l'Europe n'a été trouvé non plus.
 
 ## Limites
 - Trustpilot refuse la lecture automatique (403, une tentative). Ses chiffres sont des extraits, parfois contradictoires.
