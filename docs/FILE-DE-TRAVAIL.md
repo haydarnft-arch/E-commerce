@@ -15,7 +15,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q8. Calculateur de devis pour un lot importé (`systeme/devis.py`, testé)
 - [x] Q9. Plan B recalculé en petit lot : pack Mariée gardé, voile long seul écarté (`docs/recherches/plan-b-mariee.md`)
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
-- [ ] D8. Double 8/10 (`BRIEF-DOUBLE-8.md`) : 4 sessions lancées le 25/12, puis contre-vérification du meilleur par l'expert.
+- [ ] D8. Double 8/10 (`BRIEF-DOUBLE-8.md`) : 5 sessions lancées le 25/12, puis attaque du meilleur par `contradicteur`.
 - [x] X2. Trois recherches finies, choix : coffret nuit en soie, 89,90 €, 6/10 (`docs/DECISION-X2.md`). Refusé par l'utilisateur.
 - [ ] Q3 ter. Attend l'utilisateur : captures Meta et Etsy, accord pour envoyer le message à Zuoyikaili et DoreenBeads.
 - [x] Q5. (fait le 25/12 : rien trouvé en vigueur, INPI à confirmer) Brevets Nomination sur les maillons : numéros et validité (Google Patents)
