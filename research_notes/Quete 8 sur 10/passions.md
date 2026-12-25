@@ -25,7 +25,7 @@ Calculs : `finance.py`, 5 % de retours.
 
 | Point | Note | Preuve |
 |---|---|---|
-| 1. Boutique à 100 avis sur 12 mois | **0** | Presque prouvé. [Figured'Art](https://figuredart.com/products/kit-photo-personnalisee-commandez-votre-kit-sur-mesure) : 1 082 avis, 4,9, sur le kit photo (Lu), environ 2 764 sur Trustpilot (Extrait). Un avis du 28/09/2026 apparaît en [page 4](https://uk.trustpilot.com/review/figuredart.com?page=4) (Extrait), signe d'un rythme élevé. Le total sur 12 mois n'est pas lu |
+| 1. Boutique à 100 avis sur 12 mois | **0** | Presque prouvé. [Figured'Art](https://figuredart.com/products/kit-photo-personnalisee-commandez-votre-kit-sur-mesure) : 1 082 avis, 4,9, sur le kit photo (Lu), environ 2 764 sur Trustpilot (Extrait). Un avis du 28/09/2026 apparaît en [page 4](https://uk.trustpilot.com/review/figuredart.com?page=4) (Extrait), signe d'un rythme élevé. Le total sur 12 mois n'est pas lu. Chez Maison Artsen, environ 50 avis distincts datés du 08/02 au 22/11/2026 (Lu) : pas 100 |
 | 2. Deuxième boutique | 1 | [Maison Artsen](https://maison-artsen.com/fr/products/peinture-par-numero-photo-personnalisee) : 308 avis affichés sur son site, dont des avis de septembre à novembre 2026 (Lu) |
 | 3. 60 € déjà payés | 1 | Deux kits photo 40x50 : 85,80 € chez Figured'Art (36 couleurs), 107,98 € chez Maison Artsen (48 couleurs) (Lu) |
 | 4. Désir compris en 5 secondes | 1 | « Votre photo, peinte par vous deux ». Mon jugement, appuyé par les avis sur les photos d'animaux et de famille |
