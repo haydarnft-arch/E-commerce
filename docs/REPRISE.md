@@ -10,6 +10,7 @@
 - Les trois rapports sont fusionnés dans `research_notes/Quete 8 sur 10/`. Notes des équipes : pack Mariée 9/10 (confiance réelle 6,5), voile long en dentelle 8/10, Soirée Charms 8/10, trois turbans 8/10, Nous Deux 7/10.
 - **Choix de l'expert (25/12) : « Soirée Charms », prix à tester 89,90 € (79,90 € au départ)**, coffret pour faire 4 bracelets italiens entre amies. Barème 8/10 en petit lot importé, confiance réelle 6/10 : devis et échantillon seulement. Détail : `docs/DECISION-FINALE.md`. Replis : pack Mariée, voile long.
 - Attend l'utilisateur : captures de pubs Meta « bracelet charms », capture de l'annonce Etsy, accord ou envoi du message à Zuoyikaili et DoreenBeads (`docs/recherches/fournisseurs-charms.md`).
+- Règles, marque Nomination et test sans pub : `docs/recherches/regles-et-test-charms.md`. La suite dépend de l'utilisateur ; ne pas relancer de grande recherche tant que Soirée Charms n'est pas tombée.
 - Meilleur pack avant la quête : valise de maternité, 5/10 (`DECISION-EXPERT.md`). Puis chien (`PACK-FINAL.md`), sacoche (`PRODUIT-CHOISI.md`), Vander (`DECISION-VANDER.md`).
 
 ## Décisions de l'utilisateur

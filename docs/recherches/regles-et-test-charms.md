@@ -25,3 +25,6 @@
 3. **Après le SIRET et 10 packs en stock :** vendre aux premières personnes intéressées. **5 ventes à des inconnues au prix plein** avant de mettre 150 € de pub.
 
 Pas de prévente avant le SIRET et avant d'avoir un échantillon validé : on ne prend pas d'argent pour un produit jamais vu.
+
+## 4. Brevets : recherche rapide du 25/12
+Aucun brevet Nomination en vigueur trouvé en 2 recherches, **ce qui ne prouve pas qu'il n'y en a pas**. Le principe des maillons à ressort démontables est ancien : [brevet américain US3342030A](https://patents.google.com/patent/US3342030A/en) (Extrait). Un brevet dure 20 ans au plus en général. Un dessin précis de charm peut aussi être protégé : ne prendre que des formes simples. Confirmation à demander à l'INPI avant le premier lot.
