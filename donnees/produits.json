@@ -196,6 +196,23 @@
   "premiere_detection": "2026-12-24",
   "statut": "A_SURVEILLER"
  },
+ "coffret-nuit-soie": {
+  "categorie": "maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "Choix de la règle x2 : 89,90 €, confiance 6/10, attend l'avis de l'utilisateur. docs/DECISION-X2.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Coffret nuit en soie (taie + masque)",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "A_SURVEILLER"
+ },
  "couteau-santoku": {
   "categorie": "cuisine",
   "concurrents": [],
