@@ -11,6 +11,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q2. Agent `expert-ecommerce` : noter les 6 finalistes et le pack valise avec le barème, refaire les calculs, attaquer chaque preuve.
 - [x] Q3 (tour 2, fait le 25/12 : demande plausible, fournisseurs trouvés, prix passé à 89,90 €). Confiance réelle 6/10 pour Soirée Charms, voir `docs/DECISION-FINALE.md` : prouver que l'offre « coffret pour un groupe » se vend, trouver un fournisseur unique avec test nickel, vérifier droit de douane et port du lot. Consigne d'origine : Si aucun n'atteint 8 : lister les points manquants, relancer une recherche ciblée sur les 2 meilleurs ou de nouveaux territoires, puis renoter. 3 tours au maximum, note jamais gonflée.
 - [ ] Q3 ter. Attend l'utilisateur : captures Meta et Etsy, accord pour envoyer le message à Zuoyikaili et DoreenBeads.
+- [ ] Q5. Brevets Nomination sur les maillons : numéros et validité (Google Patents)
 - [ ] Q3 bis (à faire si Soirée Charms tombe). Demande de l'utilisateur : si aucun pack n'atteint 8, chercher un **produit seul** à 8/10. Même barème ; point 3 = des clients paient déjà 60 € ou plus pour ce produit ; point 10 = un vrai plus (qualité, modèle, guide, service).
 - [x] Q4. Donner UN pack ou UN produit à l'utilisateur : contenu, prix, marge, note, message fournisseur.
 
@@ -19,8 +20,8 @@ L'utilisateur ne veut plus de recherche ouverte. Produit à tester : `DECISION-E
 Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements (hypothèse), 15 % pour les vêtements.
 - [x] A. Poids et port du pack valise : 9 € trop optimiste, limite 1 kg (24/12, `docs/recherches/valise-poids-port.md`)
 - [x] D. Vendeurs du pack valise : Quicktrip d'abord, puis Duoyang et Hexin (24/12, `docs/recherches/vendeurs-valise.md`)
-- [ ] E. Règles : étiquetage des sacs, personne responsable dans l'UE, Refashion ou emballages pour un sac
-- [ ] F. Demande et concurrents : Sweet Birth et 5 marques proches, prix et avis récents
+- [x] E. (remplacée le 25/12 par les règles du pack charms, `docs/recherches/regles-et-test-charms.md`) Règles : étiquetage des sacs, personne responsable dans l'UE, Refashion ou emballages pour un sac
+- [x] F. (abandonnée : produit changé) Demande et concurrents : Sweet Birth et 5 marques proches, prix et avis récents
 - [ ] C. Comparer les réponses des vendeurs dès que l'utilisateur les envoie
 
 ## En cours ou à faire
@@ -46,7 +47,7 @@ Règle : coût rendu client x3 minimum. Retours comptés à 5 % hors vêtements 
 - [x] 17. Tri des pistes : 3 rejets de plus, jeu d'échecs gardé sous condition (24/12)
 - [ ] 19. Mesurer enfin les pistes sans prix d'achat : sacoche homme, sac à dos chat, canapé pour chat ; coût rendu France ou rejet
 - [ ] 20. Message fournisseur pour le jeu d'échecs (brouillon) : poids, port, taxes, matière, échantillon
-- [ ] 21. Comment valider un produit sans pub payante : méthode et seuils
+- [x] 21. (fait le 25/12, même fichier) Comment valider un produit sans pub payante : méthode et seuils
 - [x] 18. Marchés possibles avec une carte à 30 €, Vinted non pour du neuf en quantité (24/12)
 
 ## Attend l'utilisateur

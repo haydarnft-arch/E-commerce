@@ -81,6 +81,7 @@ Même méthode que la décision : objets + guide 0,50 + port + droit 4 % + TVA d
 > 1. Can you supply everything in one parcel? Price for 1 sample kit, 10 kits and 20 kits? Is the minimum per design, or can designs be mixed?
 > 2. Exact steel grade (304 or 316L) of bracelet, charms and springs? Any brass, zinc alloy, plating or glue?
 > 3. Please send the EN 1811:2023 nickel release report and REACH report for these exact item numbers: lab name, date, photo of the tested item.
+> Please also send lead and cadmium test results (REACH Annex XVII) for these items. Are the links free of any third-party patent or trademark in the EU?
 > 4. Packed weight and size? Shipping to France for 1 kit and 10 kits: price, days, taxes included or not? HS code used?
 > 5. Do you replace defective or tarnished items? Closing dates for Chinese New Year?
 
