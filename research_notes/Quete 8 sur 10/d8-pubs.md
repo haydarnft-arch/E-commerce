@@ -65,16 +65,15 @@ Je n'ai pas repris les échecs : déjà jugés dans `x2-boutiques.md`.
 
 **Achat (Lu)** : [14 cm, 598 g, 29,40 €](https://healingsingingbowls.com/singing-bowls/1-60-7-metal-singing-bowls#/5-size-14_cm) ; [15 cm, 733 g, 35,20 €](https://healingsingingbowls.com/singing-bowls/1-61-7-metal-singing-bowls#/13-size-15_cm). [Commande minimum 200 €](https://healingsingingbowls.com/content/10-wholesale-singing-bowls-from-nepal). Le grossiste dit que la France ne paie ni taxe ni douane à l'arrivée : **c'est sa parole, à faire confirmer par écrit**.
 
-**Calcul** (`finance.py`, 10 % de retours, lot de 7 bols de 14 cm, 293 €) :
+**Calcul refait le 25/12 avec `d8-couts-reels.md`** (`finance.py` et `devis.py`, 10 % de retours, lot de 7 bols de 14 cm, envoi client 10,09 €). L'achat est en euros, donc le dollar n'y change rien.
 
-| Prix de vente | Coût rendu client | Multiple | Avant pub | Après 25 € de pub |
-|---|---|---|---|---|
-| 80 € | 53,83 € | x1,5 | 4,72 € | -20,28 € |
-| 115 € | 53,83 € | x2,1 | 31,64 € | 6,64 € |
-| 129 € | 53,83 € | x2,4 | 42,41 € | **17,41 €** |
-| 129 €, si 20 % de TVA et 20 € de dossier s'ajoutent | 65,07 € | x1,98 | 31,17 € | 6,17 € |
+| Prix de vente | Taxes comprises, comme l'annonce le grossiste (rendu 56,02 €, lot 314 €) | Si droit de 3,2 %, TVA et 21 € de dossier s'ajoutent (rendu 69,73 €, lot 410 €) |
+|---|---|---|
+| 80 € | x1,4 ; -22,47 € après 25 € de pub | x1,1 ; -36,19 € |
+| 115 € | x2,1 ; 4,45 € | x1,6 ; -9,26 € |
+| 129 € | x2,3 ; **15,22 €** | x1,85 ; 1,51 € |
 
-Dans ce dernier cas, le lot coûte 372 €, au-dessus de la limite de 300 €. **Hypothèses** : 5 kg emballé, 3 € d'accessoires, 7,90 € d'envoi et 1 € de carton.
+Dans les deux cas, le lot dépasse la limite de 300 €. **Hypothèses** : 5 kg emballé, 3 € d'accessoires par bol, 1 € de carton, colis client d'1 kg. Le droit de 3,2 % est celui de la Chine ; celui du Népal n'est pas vérifié.
 
 **Prix vus (Lu)** : Instruments du Monde 129 € en 13 cm et 169 € en 15 cm ; Bols-Tibetain.fr 110 à 159 € autour de 14 cm ; [Nature & Découvertes 80 € en 15 cm, 590 g, fait main au Népal](https://www.natureetdecouvertes.com/bien-etre/yoga-gym-douce/bol-accessoires-relaxation/bol-chantant-tibetain-mat-15cm-handmade-nepal-93213390).
 **À ne jamais écrire** : « soigne » ou « thérapeutique ». Ni « 7 métaux, or et argent » : le grossiste annonce environ 80 % de cuivre et 20 % d'étain, le reste en traces.
@@ -87,7 +86,7 @@ Dans ce dernier cas, le lot coûte 372 €, au-dessus de la limite de 300 €. *
 5. **0.** Google Trends bloqué.
 6. **0.** [Shenzhen OJR, dès 17,84 $, minimum 2](https://www.alibaba.com/product-detail/Wholesale-In-Stock-Fast-Ship-Leather_1600217466240.html) (Extrait) : annonce vieille d'environ 7 ans, sans note.
 7. **0.** Port jamais lu.
-8. **0.** Avec un port **supposé** de 60 $ pour 10 : rendu 37,28 €, x3,5 à 129 €, 33,96 € après 25 € de pub. À 80 €, perte de 3,74 €.
+8. **0.** Refait avec 1 $ = 0,935 €, port **supposé** de 67,90 € pour 10 (5 kg, grille de `d8-couts-reels.md`), droit supposé de 3,7 %, envoi 10,09 € : rendu 42,90 €, x3,0 à 129 €, 28,34 € après 25 € de pub. À 80 €, perte de 9,35 €. Lot de 318 €, au-dessus de 300 €.
 9. **1.** Cuir : moins de 3 mg/kg de chrome VI, un métal qui provoque des allergies ([règlement 301/2014](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32014R0301), Officiel, Lu). Il existe un test normalisé, à demander au fournisseur. Nom et adresse de l'importateur obligatoires ([règlement 2023/988, article 11](https://eur-lex.europa.eu/legal-content/FR/TXT/HTML/?uri=CELEX:32023R0988), Officiel, Lu).
 10. **0.** Peu de plaintes : coussins à renforcer, pressions visibles sous le cuir. Pas une raison assez forte.
 
@@ -101,7 +100,7 @@ Dans ce dernier cas, le lot coûte 372 €, au-dessus de la limite de 300 €. *
 5. **0.** Google Trends bloqué.
 6. **0.** [9,60 à 10,45 $ dès 2](https://www.alibaba.com/wholesale/waterproof-bicycle-pannier-backpack-convertible.html) (Tes notes, un seul prix, non relu).
 7. **0.** Port jamais lu.
-8. **0.** Avec un port **supposé** de 60 $ pour 10 : rendu 28,34 €, 12,86 € après 25 € de pub à 89,95 €, mais 1,32 € à 74,95 €.
+8. **0.** Refait avec 1 $ = 0,935 €, port **supposé** de 113,95 € pour 10 (10 kg), droit de 2,7 %, envoi 11,79 € : rendu 40,50 €, 0,70 € après 25 € de pub à 89,95 €, perte de 10,84 € à 74,95 €.
 9. **0.** Règles sur le textile imperméable (PFAS, des produits déperlants) non vérifiées.
 10. **0.** [Decathlon a un modèle de 27 L à 74,99 €](https://www.cleanrider.com/essais/accessoires/test-decathlon-sac-a-dos-porte-bagages-double-27l/) (Extrait).
 
