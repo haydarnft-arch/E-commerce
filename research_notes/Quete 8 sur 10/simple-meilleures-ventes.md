@@ -18,7 +18,7 @@ Les ventes affichées sont un cumul, arrondi, tous pays : ni des ventes en Franc
 | Confiance | **4/10** | 3/10 | 2/10, bloqué par la loi |
 
 ## Pourquoi les lunettes
-- Le plus vendu des trois sur AliExpress : 5 modèles de la même liste dépassent 8 000 ventes.
+- Demande large : 6 modèles de lunettes de la même liste AliExpress affichent 8 000 ventes ou plus.
 - Taille unique, petit colis, pas d'électronique, pas de métal précieux.
 - « CP » veut probablement dire cellulose propionate (Hypothèse). C'est la matière que l'extrait de Simons donne à la monture Meller Shipo, vendue 98 $ canadiens. Même famille de matière ne prouve pas même qualité.
 - Phrase : « La monture épaisse et les verres polarisés des grandes marques, sans payer leur nom. » À utiliser seulement si l'échantillon est vraiment polarisé.
