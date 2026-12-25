@@ -18,6 +18,7 @@
 - Meilleur pack avant la quête : valise de maternité, 5/10 (`DECISION-EXPERT.md`). Puis chien (`PACK-FINAL.md`), sacoche (`PRODUIT-CHOISI.md`), Vander (`DECISION-VANDER.md`).
 
 ## Décisions de l'utilisateur
+- Foulard, même en soie : refusé (25/12). Ne plus le proposer.
 - Ne pas toucher à la boutique Vander ni à ses prix barrés. Pas de créatifs ou vidéos pour le moment. Il ajoute lui-même la mention « photo retouchée ».
 - Il veut du concret : une seule réponse, pas des listes. Idéal : environ 10 € d'objets, vendu 60 € ou plus.
 - Aucun achat, message à un tiers, publication ou dépense sans son accord. Lancement dans la semaine après réception du SIRET.

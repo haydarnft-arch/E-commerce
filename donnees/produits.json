@@ -257,6 +257,23 @@
   "premiere_detection": "2026-12-14",
   "statut": "A_SURVEILLER"
  },
+ "foulard-soie": {
+  "categorie": "accessoire femme",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "Refusé par l'utilisateur le 25/12/2026",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Foulard carré en soie 90x90",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "REJET"
+ },
  "harnais-chien": {
   "categorie": "animaux",
   "concurrents": [],
