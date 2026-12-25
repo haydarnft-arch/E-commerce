@@ -21,3 +21,7 @@ Demande prouvée en France, trouvable sur Alibaba, x2 minimum tout compris (`pyt
 
 8 ou plus = double 8. **Ne jamais arrondir ni donner un point « presque ».** Si une source refuse la lecture : une tentative, le dire, 0 point. Aucun contournement, achat, message à un tiers ou inscription.
 Un 8 sur cette grille reste une confiance avant échantillon : le dire.
+
+## Précision (25/12, 12 h 11)
+- Point 4 : une capture de la bibliothèque Meta envoyée par l'utilisateur compte. Point 5 : une capture Google Trends aussi.
+- Session port réel : Google Ads 429, TikTok 403 ou anti-robot, Google Trends 429. Si les autres sessions sont bloquées pareil, ces deux points ne peuvent venir que de l'utilisateur ; un produit à 6 ou plus sur les huit autres points mérite alors ses captures.
