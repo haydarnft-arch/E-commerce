@@ -22,7 +22,7 @@ Envoyez-nous une photo que vous aimez : votre chien, vos enfants, votre mariage.
 - Lumière du jour, fond simple, photo d'origine et non une capture d'écran.
 - De loin l'image est nette ; de près on voit les perles. Les petits détails se simplifient et les couleurs peuvent varier un peu.
 
-**Livraison :** [2 à 4 semaines, à confirmer sur l'échantillon], fabrication comprise.
+**Livraison :** [3 à 4 semaines, à confirmer sur l'échantillon], fabrication comprise.
 **Retour :** toile fabriquée d'après votre photo, donc pas de rétractation (article L221-28 du Code de la consommation). Défaut, erreur ou casse : nous la remplaçons ou nous vous remboursons.
 **Public :** loisir pour adultes. Petites pièces, ne convient pas aux jeunes enfants.
 

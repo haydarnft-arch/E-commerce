@@ -6,8 +6,8 @@ Statut : **choix proposé à l'utilisateur, à tester sur échantillon.** Rien c
 - Coût lu : 7,74 $ + port France 8,46 $ ([PrintKK](https://www.printkk.com/fr/product/info/diy-diamond-painting-five-seven)). Reste avant pub : 18,98 € (10 % de retours) ; 11,95 € si port +50 % et 15 % de retours.
 - Demande : 223 avis sur 12 mois chez Diamond Faction, 195 chez Figured'Art (Lu, `d8-cadeaux-perso.md`).
 - Pub : couper au-dessus de 18 € par vente. À 30 € par vente, c'est une perte.
-- **Photo pas transmise automatiquement** : à remplacer à la main dans chaque commande ([aide PrintKK](https://www.printkk.com/help/products/1821347686071087132)). Piste d'appli : Shopaw Diamondify (aperçu client).
-- Délai à annoncer : 2 à 4 semaines (estimation). Rétractation : exception pour objet nettement personnalisé (L221-28), à annoncer avant l'achat.
+- **Photo pas transmise automatiquement** : à remplacer à la main dans chaque commande ([aide PrintKK](https://www.printkk.com/help/products/1821347686071087132)). Aperçu client : Instant Art Kit, 9,95 $ par mois + 1,15 $ par commande. Automatisation possible par un programme sur l'API PrintKK, rien de testé. Détails : `creations/toile-photo/fournisseurs.md`.
+- Délai à annoncer : 3 à 4 semaines, jusqu'à 5 au pire (chiffres PrintKK). Rétractation : exception pour objet nettement personnalisé (L221-28), à annoncer avant l'achat.
 
 Test avant lancement : 1) cinq photos difficiles dans l'aperçu, gratuit ; 2) une toile livrée en France, environ 23 € (estimation), avec accord. Arrêt si visage méconnaissable, couleurs fausses ou plus de 4 semaines.
 

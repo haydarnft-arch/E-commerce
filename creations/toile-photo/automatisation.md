@@ -1,3 +1,5 @@
+**Remplacé le 25/12 par `fournisseurs.md` : PrintKK choisi, Pixelmade écarté, Shopaw Diamondify retiré de Shopify.**
+
 # Envoyer la photo sans le faire à la main (25/12/2026)
 
 Tout est en **extraits de recherche**, pages Shopify non lisibles ici.
