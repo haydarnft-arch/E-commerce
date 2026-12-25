@@ -20,3 +20,9 @@ Lu le 25/12 : 1,50 $ la paire, 60 g, port France 4,72 €, 6 à 10 jours. À 79,
 4. Taille : va à un poignet d'homme et de femme.
 Abandon si l'aimant est faible, si 3 personnes sur 5 le trouvent bon marché, ou s'il n'y a pas de test nickel.
 À prévoir sur la fiche : mise en garde aimant (pacemaker), à tenir loin des enfants. Texte exact à vérifier avant vente.
+
+## Preuve en France, 3 recherches de plus (25/12, 18 h 40 UTC, extraits seulement)
+- Aucun avis français de 2026 trouvé qui parle d'un duo aimanté. Preuve maintenue à 4/10.
+- La Boutique du Bracelet a publié un [guide d'achat « bracelets couple pour la Saint-Valentin 2026 »](https://laboutiquedubracelet.fr/en-ca/blogs/le-blog-du-bracelet/guide-dachat-bracelets-couple-pour-la-saint-valentin-2026) : elle mise sur ce moment, ce n'est pas une preuve de ventes.
+- [Topito](https://www.topito.com/top-shopping-meilleurs-bracelets-pour-couples) cite des bracelets de couple aimantés vendus sur Amazon. Nombre d'évaluations Amazon : non accessible ici.
+- À lire par l'utilisateur, 2 minutes : amazon.fr, « bracelet couple aimant », nombre d'évaluations et mention « achetés au cours du mois dernier » des 3 premiers.
