@@ -73,7 +73,7 @@ Envoi direct depuis la Chine, cas prudent de `finance.py` : 19,92 € avant pub 
 | [Odin's Hall](https://fr.trustpilot.com/review/www.odins-hall.com?page=3), bijoux vikings | Avis positifs, nombre non vu (Extrait) | Petits prix, bagues à tailles |
 | [Bonsoirs](https://fr.trustpilot.com/review/bonsoirs.com?page=3), linge de lit | 1 670 avis, 4,4 (Extrait) | Lourd, tailles, fait en Europe |
 
-Total : 24 boutiques, dont 9 pour les trois produits classés.
+Total : 27 boutiques, dont 11 pour les trois produits classés.
 
 ## Premier geste
 1. Demander à l'utilisateur si la taie en soie est exclue par son refus de la soie.
