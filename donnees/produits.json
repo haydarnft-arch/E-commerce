@@ -235,6 +235,23 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "duo-diamant-photo": {
+  "categorie": "loisirs créatifs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "Demande forte, mais -1,71 € après 25 € de pub. À rouvrir si duo livré à 40,40 € tout compris ou moins. docs/DECISION-DOUBLE-8.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Duo broderie diamant d'après photo",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "A_SURVEILLER"
+ },
  "echecs-metal": {
   "categorie": "loisirs",
   "concurrents": [],

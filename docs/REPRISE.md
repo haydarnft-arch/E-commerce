@@ -7,7 +7,7 @@
 
 ## Règle actuelle (25/12, matin) : demande prouvée, trouvable sur Alibaba, x2 minimum
 Voir `research_notes/Quete 8 sur 10/BRIEF-X2.md` et la tâche X2 de la file.
-**Coffret nuit en soie : refusé par l'utilisateur (25/12). Il veut le double 8/10 (barème et confiance).** Tour 4 en cours, `research_notes/Quete 8 sur 10/BRIEF-DOUBLE-8.md`, branches claude/d8-pubs, d8-port-reel, d8-avis, d8-tendances, d8-cadeaux-perso, et d8-couts-reels (soutien : douane, port, papiers). Ensuite l'agent `contradicteur` attaque le meilleur.
+**Coffret nuit en soie : refusé par l'utilisateur (25/12). Il veut le double 8/10 (barème et confiance).** Tour 4 fini : aucun produit à 8. Résultat et suite : `docs/DECISION-DOUBLE-8.md`. Soirée Charms reste devant ; attend une capture Etsy de l'utilisateur.
 
 **Attention, dollar corrigé le 25/12 : 1 $ = 0,935 € (BCE), pas 0,87.** Les marges écrites avant sont trop hautes : les refaire avec `systeme/devis.py` avant de décider.
 
