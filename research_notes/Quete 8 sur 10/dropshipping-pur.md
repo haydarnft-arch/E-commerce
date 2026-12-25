@@ -6,6 +6,21 @@
 
 Calcul unique : `finance.py --mode chine_tva_vente --retours 0.10`. Il compte la TVA sur le prix de vente, 5 € de droits par colis, les cotisations, le paiement et 3 € de casse.
 
+## Mise à jour : nouvelle règle transmise par la session principale
+
+Règle : objet acheté 1 à 10 $, très vendu sur Alibaba, revendu 60 à 70 €, 15 € ou plus avant pub. Classement par la demande seule ; le prix des concurrents et d'Amazon ne compte plus. Les notes sur 10 plus bas suivent l'ancienne grille. Aucune recherche de plus, seulement des pages ouvertes.
+
+| Rang | Produit | Ventes affichées (Alibaba, Lu) | Demande en France | Achat et port (Lu) | Avant pub, 64,90 € / 69,90 € |
+|---|---|---|---|---|---|
+| 1 | **Toile diamant d'après photo, 50 x 70 cm** | 2 804 (Yiwu Yuzhong, 3,11 à 14,17 $ dès 1 pièce, note 4,7) | La plus forte : 223 avis sur 12 mois chez Diamond Faction, 195 chez Figured'Art | PrintKK 7,74 $ + 8,46 $ | **15,96 € / 18,98 €** |
+| 2 | **Puces d'oreilles moissanite, argent 925** | 1 156 (Saidiwei, 9,90 $ dès 1 paire, 4,7) ; 707 (Zanlong, 3,30 à 5,70 $ dès 1, 4,8) | Faible : Argintéa 46 avis, Estrée 340 avis tous bijoux | EPROLO 10,04 $ + 5,27 $ | 16,79 € / 19,81 € |
+| 3 | Montre en bois | 1 596, mais à 22,03 $ ; les moins chères : 37 au plus | Non prouvée | EPROLO 10,40 $ + 6,48 $ | 15,33 € / 18,34 € |
+
+- **Mon choix avec cette règle : la toile diamant 50 x 70.** C'est la seule des trois dont la demande est vraiment prouvée. À 64,90 €, la marge avant pub dépasse le seuil de 0,96 € seulement.
+- Les puces dépassent un peu 10 $ chez EPROLO, et le poinçon de l'importateur bloque toujours (voir plus bas).
+- Le sac sous vide coûte 15,73 $ : hors règle.
+- Les ventes affichées sont mondiales, pas françaises.
+
 ## Ce qui est nouveau et utile
 
 [EPROLO](https://eprolo.com) est un fournisseur chinois d'envoi direct relié à Shopify. Il affiche sans compte le prix à la pièce, le poids, le port et le délai vers la France (Lu). C'est la preuve qui manquait dans les rapports précédents. Limites :
