@@ -1,16 +1,34 @@
 # Waouh, angle catalogue EPROLO (25/12/2026)
 
-**Verdict : aucun produit ne passe toutes les conditions.** Le meilleur est le tableau de sable mouvant 30 cm : scène forte, x28, port vers la France lu, 22 € avant pub. Mais la preuve de demande 2026 est faible : un seul avis crédible daté. À vérifier, pas à lancer.
+**Verdict : aucun produit ne passe toutes les conditions.** Après l'ajout de deux pistes d'autres experts, le meilleur candidat devient le **chignon postiche flou** : x27, 23,64 € avant pub à 64,90 €, léger et incassable. Il passe devant le tableau de sable mouvant grâce à trois faits nouveaux : port de 5,10 € au lieu de 15,16 €, pas de verre à casser, et une boutique française spécialisée avec plusieurs fiches notées. Mais aucun avis daté de 2026 n'a été trouvé : à vérifier, pas à lancer.
 
 EPROLO est un fournisseur chinois qui envoie à la pièce. « JS » est son transport marqué taxes comprises.
 **Lu** = page ouverte par moi. **Extrait** = résumé d'un moteur de recherche, page non ouverte. Taux du projet : 1 $ = 0,9336 €.
 
 ## Méthode
 - Plan du site EPROLO : 287 104 adresses de fiches, triées par mots-clés. Environ 60 fiches ouvertes, avec prix, poids et port France (Lu). Ce n'est donc pas une lecture de tout le catalogue.
-- 17 recherches web. Fnac, Encensoria, Not On The High Street, eBay et Magneto-watch ont refusé ; AliExpress a renvoyé une page vide ; Petits Soins n'a pas répondu. Une tentative chacun.
+- 20 recherches web, le maximum du brief. Fnac, Cdiscount, Frossia, Encensoria, Not On The High Street, eBay et Magneto-watch ont refusé ; AliExpress a renvoyé une page vide ; Petits Soins n'a pas répondu. Une tentative chacun.
 - Outil de pubs Brandsearch : le compte n'a pas de crédits. Aucune pub active n'a donc été vérifiée.
 
-## Meilleur candidat : tableau de sable mouvant, « 12 pouces » (environ 30 cm)
+## Candidat n° 1 : chignon postiche flou (piste d'un autre expert)
+- **Scène des 3 secondes :** une femme aux cheveux fins attache le postiche, et sa petite queue-de-cheval devient un gros chignon flou.
+- **Acheteuse :** une femme aux cheveux fins qui n'arrive pas à se faire un beau chignon.
+- **Fournisseur (Lu) :** [seule fiche trouvée chez EPROLO](https://eprolo.com/app/product/synthetic-messy-curly-claw-hair-bun-chignon-hair-extensions-scrunchy-fake-false-hair-with-tail-for-women-hairpieces) : 2,54 $, 70 g, 12 teintes, stock affiché 324 à 793 par teinte, fibre synthétique. Port France JS 5,46 $ (5,10 €), 8 à 15 jours.
+- **Attention :** la photo montre une **pince**, pas l'élastique demandé. Aucun modèle à élastique trouvé dans les adresses du catalogue.
+- **Calcul :** 64,90 €, x27, reste **23,64 €** avant pub ; 59,90 €, x25, 20,62 €. Avec 20 % de retours, le 64,90 € tombe à 17,94 €. À 15 € de pub par vente il reste 8,64 €.
+- **Demande :** plus de 6 000 ventes AliExpress pour le modèle à élastique, chiffre transmis par un autre expert et non relu ici. En France, Frossia vend plusieurs modèles à élastique : [17 avis](https://frossia.com/products/chignon-effet-decoiffe-lisse), [34 avis](https://frossia.com/products/faux-chignon-noir-chouchou-cheveux-tendance), [10 avis](https://frossia.com/products/postiche-chignon-elastique) (Extraits, avis de la boutique elle-même). **Aucun avis daté de 2026 trouvé** en deux recherches.
+- **Ce qui peut le tuer :** teinte différente des cheveux de la cliente, donc retours ; rendu « perruque » ; photo du fournisseur trop belle, à refaire avec le vrai objet.
+- **Notes : waouh 8/10, preuve 4/10.**
+
+## Piste écartée : kit pour tirer les bosses de voiture
+- **EPROLO :** aucun kit trouvé dans les adresses du catalogue. Prix à la pièce, port et délai France : **inconnus**.
+- Le prix de 2,79 à 3,33 $ transmis est un prix **en lot** : il ne respecte pas la règle du prix à l'unité.
+- Calcul indicatif à 3,33 $ avec 7 € de port **supposés** : 17,98 € à 59,90 € (raté), 24,01 € à 69,90 €.
+- **Avis 2026 :** un seul, du 13/08/2026 sur [Cdiscount](https://www.cdiscount.com/auto/outillage-auto/kit-dbosselage-sans-peinture/f-13399-aacvp38819.html), 1/5 : colle et pistolet manquants, « inutilisable » (Extrait).
+- **Risque :** un kit complet demande souvent un pistolet à colle, donc un appareil électrique, et l'effet n'est pas garanti sur toutes les bosses.
+- **Notes : waouh 8/10, preuve 4/10.** Écarté faute de prix à la pièce et de port lu.
+
+## Candidat n° 2 : tableau de sable mouvant, « 12 pouces » (environ 30 cm)
 - **Scène des 3 secondes :** une main retourne le cercle de verre, le sable bleu coule en filets et dessine des montagnes sous nos yeux.
 - **Acheteur :** quelqu'un qui cherche un cadeau « qui ne ressemble à rien » pour un bureau ou un salon.
 - **Fournisseur (Lu) :** [fiche EPROLO](https://eprolo.com/app/product/3d-quicksand-painting-decompression-art-hourglass-ornament) : 3,01 $, 820 g, stock affiché 522, verre trempé, bleu à cadre noir. Port France JS 16,24 $ (15,16 €), 8 à 15 jours.
@@ -40,7 +58,7 @@ Le calcul compte la TVA et la douane même si JS les annonce comprises : c'est l
 
 **Notes : waouh 8/10, preuve 4/10.**
 
-## Remplaçant : collier trèfle à quatre cœurs aimantés, en coffret
+## Candidat n° 3 : collier trèfle à quatre cœurs aimantés, en coffret
 - **Scène :** les doigts ouvrent le trèfle, il devient quatre cœurs en ligne, puis se referme d'un clic.
 - **Acheteur :** un homme qui cherche un cadeau de Saint-Valentin, le 14 février.
 - **Fournisseur (Lu) :** [fiche EPROLO](https://eprolo.com/app/product/four-leaf-clover-necklace-dainty-magnetic-heart-necklace-for-her-with--rose-box-for-mother's-day-gift-conjuntos-de-joyas) : 3,01 $, 100 g, stock 193 à 197 par couleur, cuivre plaqué. La photo montre le coffret avec six roses, son contenu exact est à confirmer. Port JS 5,81 $ (5,42 €), 8 à 15 jours.
@@ -76,4 +94,4 @@ Le calcul compte la TVA et la douane même si JS les annonce comprises : c'est l
 | Sable mouvant 7 pouces | 1,67 $ | 450 g | 11,47 $ | Petit, 10 € avant pub à 49,90 € |
 
 ## Premier geste
-Commander un seul tableau 12 pouces, le mesurer, le retourner vingt fois devant la caméra. S'il coule mal ou arrive cassé, on arrête là. L'achat est à décider par l'utilisateur.
+Commander un seul chignon, le poser sur de vrais cheveux fins et filmer sans filtre. Si la teinte ou la tenue déçoit, on arrête là. Demander aussi à EPROLO un modèle à élastique. L'achat est à décider par l'utilisateur.
