@@ -12,4 +12,4 @@ Statut : **choix proposé à l'utilisateur, à tester sur échantillon.** Rien c
 Test avant lancement : 1) cinq photos difficiles dans l'aperçu, gratuit ; 2) une toile livrée en France, environ 23 € (estimation), avec accord. Arrêt si visage méconnaissable, couleurs fausses ou plus de 4 semaines.
 
 Éliminés : ceinture (peu de ventes), sac sous vide (5,77 € à 64,90 €, au-dessus de 10 $), lunettes tant que CE et test UV manquent. Remplaçant : oreiller de voyage (30 000+ ventes, port réel à lire).
-Rapports : `research_notes/Quete 8 sur 10/simple-*.md` et `dropshipping-pur.md`. L'expert maison n'a pas encore rendu le sien.
+Rapports : `research_notes/Quete 8 sur 10/simple-*.md` et `dropshipping-pur.md`. Expert maison rendu : plaque en métal personnalisée, 5/10, 20 000+ ventes AliExpress, demande française non prouvée ; choix inchangé.
