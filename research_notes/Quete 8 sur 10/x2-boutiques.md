@@ -67,13 +67,15 @@ Envoi direct depuis la Chine, cas prudent de `finance.py` : 19,92 € avant pub 
 | [VeeBag](https://veebag.com/), sacs cabine | 27 avis au plus, 46,90 à 122,90 € (Lu) | Peu d'avis, sac sous vide déjà étudié |
 | [Bokabas](https://bokabas.com/), sacs matelassés | 29 € (Lu) | Trop peu cher |
 | [La Boutique du Bracelet](https://fr.trustpilot.com/review/laboutiquedubracelet.fr?page=2) | 2 434 avis ou plus (Extrait) | Déjà jugée ; gravure à l'unité, impossible en petit lot |
-| [Cachet de cire](https://fr.trustpilot.com/review/www.cachetdecire.com?page=2) | 318 avis, 4,5 (Extrait) | Créatif, refusé |
+| [Cachet de cire](https://fr.trustpilot.com/review/www.cachetdecire.com?page=2) | 318 avis, 4,5 (Extrait) ; sceau [dès 21,90 €](https://www.cachetdecire.com/) (Lu) | Trop peu cher ; gravé en Isère à la demande |
 | [Tout pour le jeu](https://toutpourlejeu.com/), tapis | Avis de décembre 2026 (Extrait) | Petits prix |
 | [La Maison du Chapeau](https://fr-be.trustpilot.com/review/lamaisonduchapeau.com?page=6) | 528 avis, 2,6 (Extrait) | Tailles, clients mécontents |
 | [Odin's Hall](https://fr.trustpilot.com/review/www.odins-hall.com?page=3), bijoux vikings | Avis positifs, nombre non vu (Extrait) | Petits prix, bagues à tailles |
 | [Bonsoirs](https://fr.trustpilot.com/review/bonsoirs.com?page=3), linge de lit | 1 670 avis, 4,4 (Extrait) | Lourd, tailles, fait en Europe |
 
 Total : 27 boutiques, dont 11 pour les trois produits classés.
+
+Précisions reçues le 25/12 de la session principale : le pack Mariée est refusé (aucun accessoire de mariée ici) ; « créatifs » visait les visuels de pub, donc les loisirs créatifs restent possibles. Je ne les ai pas cherchés exprès. Le classement ne change pas.
 
 ## Premier geste
 1. Demander à l'utilisateur si la taie en soie est exclue par son refus de la soie.
