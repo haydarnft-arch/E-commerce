@@ -1,11 +1,11 @@
 # Un produit « de malade » (demande de l'utilisateur, 25/12/2026). Prime sur les autres briefs.
 
-L'utilisateur refuse la toile photo : « j'aime pas ce business ». Il veut un produit qui frappe, x10 à x15 sur le prix d'achat.
+L'utilisateur refuse la toile photo : « j'aime pas ce business ». Il veut un produit qui frappe, x15 sur le prix d'achat.
 
 **Obligatoire**
 1. **Waouh en 3 secondes** : on filme l'objet et on comprend, sans texte. Décrire la scène exacte en une phrase. Pas de scène forte = éliminé, même très vendu.
 2. **Quelqu'un le veut vraiment** : un problème qui énerve, une passion ou une fierté. Dire qui, en une phrase.
-3. Achat **1 à 10 $** à la pièce, vendu **50 à 90 €**, x10 visé. Dropshipping, aucun stock, un seul vendeur.
+3. **x15 obligatoire** sur le prix de l'objet, hors port (demande de l'utilisateur). Vendu 50 € : achat 3,56 $ au plus ; 60 € : 4,27 $ ; 70 € : 4,99 $ ; 80 € : 5,70 $ ; 90 € : 6,41 $. Dropshipping, aucun stock, un seul vendeur. Prix à l'unité, pas un prix de lot promo.
 4. **Demande prouvée** : ventes AliExpress ou Alibaba lues, ET un signe récent en France ou en Europe (avis datés de 2026, pub Google active dans adstransparency.google.com, plusieurs boutiques).
 5. `cd systeme && python3 finance.py --prix P --achat-usd X --transport T --mode chine_tva_vente --retours 0.10` : 20 € ou plus avant pub. Port vers la France lu si possible (fiches eprolo.com), sinon 7 € supposés, à dire.
 
