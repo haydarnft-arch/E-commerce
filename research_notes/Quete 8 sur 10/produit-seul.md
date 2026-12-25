@@ -39,7 +39,7 @@
 | 10. Apport nouveau | 0 | Motifs à nous possibles dès 2 pièces, mais non créés ni testés |
 
 ### Pourquoi 5,5 et pas 8
-1. **[Paronae](https://paronae.com/), boutique française, vend ses carrés de soie 39 €**, le troisième offert (Lu). Trustpilot : [15 avis sur 12 mois](https://fr-be.trustpilot.com/review/paronae.com) (Extrait).
+1. **[Paronae](https://paronae.com/products/carre-100-soie-65-champagne-ivoire), boutique en français, vend un carré de soie 39 €**, le troisième offert (Lu). Il est plus petit (65x65) et plus fin (12 mommes, l'unité de poids de la soie), donc pas équivalent, mais le client verra surtout l'écart de prix. Trustpilot : [15 avis sur 12 mois](https://fr-be.trustpilot.com/review/paronae.com) (Extrait).
 2. Les avis se répartissent sur beaucoup de motifs : 10 au maximum sur un modèle de 90 cm. C'est la collection qui vend, pas un carré.
 3. **Risque de fausse soie** : des annonces « 100 % soie » coûtent 1 à 5 $. Chez [Foulard Frenchy](https://fr-be.trustpilot.com/review/foulard-frenchy.com) (2,5/5), un client dit avoir reçu du polyester (Extrait).
 4. Aucune pub française vérifiée.
@@ -89,7 +89,7 @@ Total : 17 produits, dont 3 chiffrés.
 1. **Pubs** : l'utilisateur cherche « carré de soie » et « foulard soie » dans la bibliothèque Meta, France, pubs actives depuis 30 jours ou plus. Il en faut deux, à 70 € ou plus.
 2. **Devis écrit** : 18 $ maximum la pièce à 10 pièces, bord roulé à la main, port compris à part, code douanier.
 3. **Preuve de la soie** : rapport de composition du fabricant, puis un échantillon testé.
-4. **Une raison de payer 99,90 € au lieu de 39 €** : une série de motifs à nous. Sans elle, c'est non.
+4. **Une raison de payer 99,90 € au lieu de 39 €** : grand format, bord roulé à la main, et une série de motifs à nous. Sans elle, c'est non.
 
 ## Limites
 - Trustpilot refuse la lecture (403, une tentative) : ses chiffres sont des extraits. Les fiches détaillées Alibaba demandent un contrôle anti-robot : seules les listes ont été lues.
