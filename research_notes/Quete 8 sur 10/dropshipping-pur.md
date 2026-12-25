@@ -2,7 +2,7 @@
 
 **Verdict : rien à lancer. Le meilleur, le sac à dos cabine sous vide, fait 8/10 sur la grille, mais je dis non à 119-129 €.** Pearl France vend le même usage, avec pompe, à 49,99 €, et les avis du leader ralentissent fort en 2026. La marge est bonne, le prix de vente ne tient pas.
 
-« Lu » = page ouverte et lue. « Extrait » = vu seulement dans un résultat de recherche, donc 0 point. « Hypothèse » = déduit. 1 $ = 0,935 €. 44 recherches sur 45, 32 produits regardés, aucun achat, message ou inscription.
+« Lu » = page ouverte et lue. « Extrait » = vu seulement dans un résultat de recherche, donc 0 point. « Hypothèse » = déduit. 1 $ = 0,935 €. 44 recherches sur 45, 33 produits regardés, aucun achat, message ou inscription.
 
 Calcul unique : `finance.py --mode chine_tva_vente --retours 0.10`. Il compte la TVA sur le prix de vente, 5 € de droits par colis, les cotisations, le paiement et 3 € de casse.
 
