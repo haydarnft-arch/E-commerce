@@ -97,6 +97,29 @@ Pistes sans résultat utile : van aménagé, randonnée légère, kit de sac à 
 
 Reprise du 25/12, une recherche par piste : housses de club de golf, sangles photo, sangles de guitare, trousses à crochets ou pinceaux, accessoires vélo, moto et équitation. Aucune boutique indépendante française avec assez d'avis trouvée, donc rien à noter. Aucun fournisseur de kits photo expédiant pour un revendeur depuis l'Europe n'a été trouvé non plus.
 
+## Suite du 25/12 : le bijou souvenir d'animal (4/10 au barème, pas une pépite)
+Idée : un médaillon gravé que le client remplit chez lui avec une mèche de son chien, de son chat ou de son cheval. Rien à envoyer par la poste.
+
+**Le besoin est réel, la saison ne compte pas, mais le produit ne passe pas.**
+
+| Point | Note | Preuve |
+|---|---|---|
+| 1 | 0 | [Milkies](https://milkies.fr/bijoux-souvenir-animaux/) : 545 avis lus sur 36 fiches, **tous de mars à octobre 2024**, aucun sur 12 mois. [La Floranthel](https://lafloranthel.com/reviews.html) : 46 avis datés sur 12 mois (Lu) |
+| 2 | 1 | [La Floranthel](https://lafloranthel.com/) : 189 avis affichés, dernier daté du 12/12/2026 (Lu) |
+| 3 | 1 | Colliers à 119-129 € chez La Floranthel, [79 à 149 €](https://www.etreinte-eternelle.com/) chez Étreinte Éternelle (67 avis), 149 à 249 € chez Milkies (Lu) |
+| 4 | 1 | Garder une trace de son animal (mon jugement) |
+| 5 | 1 | Avis de La Floranthel répartis sur 11 des 12 mois de 2026 (Lu) |
+| 6 | 0 | Acier gravé qui s'ouvre : [5,75 à 6,88 $](https://www.alibaba.com/wholesale/pet-hair-keepsake-necklace.html) (Lu). Mais en argent, aucun modèle à la fois gravé, ouvrant et vendu à la pièce n'a été trouvé sous 14 € |
+| 7 | 0 | Sûrement très léger, mais aucun poids lu |
+| 8 | 0 | Port supposé à 8 €. Argent acheté 17,40 €, vendu 99,90 €, taxes ajoutées : reste 42,15 € avant pub (33,39 € avec 15 % de retours) |
+| 9 | 0 | Nickel à tester. En argent : [obligations de la garantie](https://www.douane.gouv.fr/professionnels/autres-demarches/metaux-precieux) (déclaration d'existence, livre de police ; Officiel, Extrait) |
+| 10 | 0 | Le kit à faire chez soi existe : [Moments, 108 à 125 €](https://moments-diy.fr/product/pets_circle_of_life_necklace_12mm_with_whiskers/) (Lu) |
+
+- **En acier : non.** Produits proches à [14,99 €](https://inmypocket.shop/produit/pendentif-funeraire/), [21,99 €](https://bijoux-femmes.com/products/pendentif-urne-collier-pour-cendres), [34,90 €](https://www.urnepourchien.fr/souvenir-pour-chiens/collier-urne-funeraire-pour-cendres-de-chien-rond-personnalise-bijou-commemoratif-avec-nom-empreinte-de-patte-graves-117.html) et [39,90 €](https://petitscompagnons.com/funeraires/bijoux-cineraires/pendentif-urne-personnalise.html) (Lu). Impossible à défendre à 79,90 €.
+- **En argent : à surveiller** seulement si un fabricant fournit le modèle exact, le port et un rapport nickel par écrit.
+- **Cendres humaines : interdit.** Le partage des cendres d'une personne est exclu par la loi ([réponse du ministère à l'Assemblée](https://www.assemblee-nationale.fr/dyn/13/questions/QANR5L13QE55580.pdf), Officiel, Lu). Ne jamais vendre ce bijou pour un proche.
+- Écartés aussi : bijou au lait maternel et bijou à empreinte (une recherche chacun, aucune preuve suffisante).
+
 ## Limites
 - Trustpilot refuse la lecture automatique (403, une tentative). Ses chiffres sont des extraits, parfois contradictoires.
 - Brandsearch, l'outil de pubs connecté, a un quota à zéro : aucune pub vérifiée.
