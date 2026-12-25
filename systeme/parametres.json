@@ -1,6 +1,6 @@
 {
-  "maj": "2026-12-24",
-  "usd_eur": {"valeur": 0.87, "source": "taux des notes du 21/12, à revoir chaque semaine", "etiquette": "Tes notes"},
+  "maj": "2026-12-25",
+  "usd_eur": {"valeur": 0.935, "source": "https://www.ecb.europa.eu/stats/policy_and_exchange_rates/euro_reference_exchange_rates/html/index.en.html (1 € = 1,0695 $ le 24/12/2026), à revoir chaque semaine", "etiquette": "Officiel"},
   "cotisations": {"valeur": 0.123, "source": "https://entreprendre.service-public.gouv.fr/vosdroits/F36232", "etiquette": "Officiel", "a_confirmer": "régime réel à l'immatriculation (Acre, versement libératoire)"},
   "paiement": {"valeur": 0.02, "source": "estimation, frais réels à lire dans Shopify Payments", "etiquette": "Pas vérifié"},
   "tva_import": {"valeur": 0.20, "source": "https://entreprendre.service-public.gouv.fr/vosdroits/F21746", "etiquette": "Officiel", "a_confirmer": "assiette : prix de vente ou prix d'achat"},

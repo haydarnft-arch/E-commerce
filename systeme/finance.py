@@ -16,7 +16,7 @@ def calcul(prix, achat, transport=None, mode="chine_tva_vente", port_client=0.0,
     transport = v("transport_chine_defaut") if suppose else transport
     encaisse = prix + port_client
     t = v("tva_import")
-    tva = {"chine_tva_vente": encaisse * t / (1 + t), "chine_tva_achat": (achat + transport + 3 * categories) * t,  # les 3 € de droit entrent dans la base (à confirmer)
+    tva = {"chine_tva_vente": encaisse * t / (1 + t), "chine_tva_achat": (achat + transport + v("douane_par_article") * categories) * t,  # 3 € + 2 € dans la base sans IOSS (BOD 7712, d8-couts-reels.md)
            "taxes_comprises": 0.0, "entrepot_ue": achat * t}[mode]
     douane = v("douane_par_article") * categories if mode.startswith("chine") else 0.0
     couts = {"achat": achat, "transport": transport, "tva": tva, "douane": douane, "emballage": emballage,
