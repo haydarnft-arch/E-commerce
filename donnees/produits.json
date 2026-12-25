@@ -561,6 +561,23 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "poncho-velo": {
+  "categorie": "vélo",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "Demande française prouvée (Flotte 129 avis), mais Decathlon 24,99 € et PFAS à prouver. Confiance 4/10",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Poncho de pluie vélo taille unique",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "A_SURVEILLER"
+ },
  "pouf-marocain": {
   "categorie": "maison",
   "concurrents": [],
