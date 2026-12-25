@@ -76,3 +76,17 @@
 4. Après le SIRET : demander aux impôts le numéro de TVA.
 
 Limites : aucune pub vérifiée, aucun devis, sites officiels lus seulement en extraits (réseau fermé). 20 recherches sur 20, plus des pages Trustpilot ouvertes.
+
+## Mise à jour après le tour 2 (25/12/2026) : ceci remplace le prix et les fournisseurs plus haut
+- **Prix à tester : 89,90 €**, soit 22,50 € par personne, sous l'atelier à 27 €. À 79,90 €, le coût réel des fournisseurs ne laisse presque rien.
+- Coffret de groupe : **plausible, pas prouvé** (`docs/recherches/demande-coffret-charms.md`). Confiance : 6/10, inchangée.
+- Fournisseurs (`docs/recherches/fournisseurs-charms.md`) : **Zuoyikaili** d'abord (presque tout au même endroit), **DoreenBeads** ensuite (acier 304, rapport citant EN 1811, mais pas sur nos articles).
+
+| Petit lot de 10, port de 6 € par pack (Hypothèse) | Rendu client | Avant pub à 79,90 € | Avant pub à 89,90 € | Après 25 € de pub à 89,90 € |
+|---|---|---|---|---|
+| Zuoyikaili, si son bracelet est complet | 33,98 € | 27,99 € | **36,12 €** | **11,12 €** |
+| DoreenBeads | 37,06 € | 24,91 € | 33,04 € | 8,04 € |
+
+- Nouvelle limite d'arrêt : **38 € rendu client**. À 89,90 €, il reste alors environ 32 € avant pub.
+- Acier argenté sans dorure, 2 charms de secours (environ 1 € de plus, non compté), vidéo de montage.
+- La recherche sur internet ne peut plus faire monter la confiance. Il faut : pubs Meta actives, réponse des vendeurs avec test nickel, échantillon porté 14 jours.

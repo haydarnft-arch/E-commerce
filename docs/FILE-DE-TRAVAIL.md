@@ -9,8 +9,9 @@ Ne pas refaire ce qui est coché sans fait nouveau. Une tâche bloquée va en ba
 Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande.
 - [x] Q1. Fait le 25/12, rapports fusionnés : claude/quete-cadeaux, claude/quete-passions, claude/quete-maison. Fusionner leurs rapports.
 - [x] Q2. Agent `expert-ecommerce` : noter les 6 finalistes et le pack valise avec le barème, refaire les calculs, attaquer chaque preuve.
-- [ ] Q3 (tour 2). Confiance réelle 6/10 pour Soirée Charms, voir `docs/DECISION-FINALE.md` : prouver que l'offre « coffret pour un groupe » se vend, trouver un fournisseur unique avec test nickel, vérifier droit de douane et port du lot. Consigne d'origine : Si aucun n'atteint 8 : lister les points manquants, relancer une recherche ciblée sur les 2 meilleurs ou de nouveaux territoires, puis renoter. 3 tours au maximum, note jamais gonflée.
-- [ ] Q3 bis. Demande de l'utilisateur : si aucun pack n'atteint 8, chercher un **produit seul** à 8/10. Même barème ; point 3 = des clients paient déjà 60 € ou plus pour ce produit ; point 10 = un vrai plus (qualité, modèle, guide, service).
+- [x] Q3 (tour 2, fait le 25/12 : demande plausible, fournisseurs trouvés, prix passé à 89,90 €). Confiance réelle 6/10 pour Soirée Charms, voir `docs/DECISION-FINALE.md` : prouver que l'offre « coffret pour un groupe » se vend, trouver un fournisseur unique avec test nickel, vérifier droit de douane et port du lot. Consigne d'origine : Si aucun n'atteint 8 : lister les points manquants, relancer une recherche ciblée sur les 2 meilleurs ou de nouveaux territoires, puis renoter. 3 tours au maximum, note jamais gonflée.
+- [ ] Q3 ter. Attend l'utilisateur : captures Meta et Etsy, accord pour envoyer le message à Zuoyikaili et DoreenBeads.
+- [ ] Q3 bis (à faire si Soirée Charms tombe). Demande de l'utilisateur : si aucun pack n'atteint 8, chercher un **produit seul** à 8/10. Même barème ; point 3 = des clients paient déjà 60 € ou plus pour ce produit ; point 10 = un vrai plus (qualité, modèle, guide, service).
 - [x] Q4. Donner UN pack ou UN produit à l'utilisateur : contenu, prix, marge, note, message fournisseur.
 
 ## Priorité depuis le 24/12 au soir : du concret

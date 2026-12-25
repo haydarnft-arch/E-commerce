@@ -8,8 +8,8 @@
 ## Où on en est (25/12/2026, 02 h 25, heure de Paris)
 - **Quête en cours : un pack noté 8/10 par l'expert ; sinon un produit seul à 8/10.** Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande. Note jamais gonflée, 3 tours au maximum.
 - Les trois rapports sont fusionnés dans `research_notes/Quete 8 sur 10/`. Notes des équipes : pack Mariée 9/10 (confiance réelle 6,5), voile long en dentelle 8/10, Soirée Charms 8/10, trois turbans 8/10, Nous Deux 7/10.
-- **Choix de l'expert (25/12) : « Soirée Charms », 79,90 €**, coffret pour faire 4 bracelets italiens entre amies. Barème 8/10 en petit lot importé, confiance réelle 6/10 : devis et échantillon seulement. Détail : `docs/DECISION-FINALE.md`. Replis : pack Mariée, voile long.
-- Attend l'utilisateur : captures de pubs Meta « bracelet charms », accord ou envoi du message fournisseur.
+- **Choix de l'expert (25/12) : « Soirée Charms », prix à tester 89,90 € (79,90 € au départ)**, coffret pour faire 4 bracelets italiens entre amies. Barème 8/10 en petit lot importé, confiance réelle 6/10 : devis et échantillon seulement. Détail : `docs/DECISION-FINALE.md`. Replis : pack Mariée, voile long.
+- Attend l'utilisateur : captures de pubs Meta « bracelet charms », capture de l'annonce Etsy, accord ou envoi du message à Zuoyikaili et DoreenBeads (`docs/recherches/fournisseurs-charms.md`).
 - Meilleur pack avant la quête : valise de maternité, 5/10 (`DECISION-EXPERT.md`). Puis chien (`PACK-FINAL.md`), sacoche (`PRODUIT-CHOISI.md`), Vander (`DECISION-VANDER.md`).
 
 ## Décisions de l'utilisateur
