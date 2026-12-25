@@ -846,11 +846,16 @@
     "date": "2026-12-25",
     "raison": "84,90 €, mais concurrents à 59,90 et 70 €, confiance 5/10",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-25",
+    "raison": "En petit lot à 69,90 €, -3,35 € après 25 € de pub (port supposé). docs/recherches/plan-b-mariee.md",
+    "statut": "REJET"
    }
   ],
   "nom": "Voile long en dentelle 3,5 m",
   "note": null,
   "premiere_detection": "2026-12-25",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  }
 }
