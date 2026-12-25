@@ -425,6 +425,40 @@
   "premiere_detection": "2026-12-24",
   "statut": "A_SURVEILLER"
  },
+ "pack-mariee": {
+  "categorie": "mariage",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "Repli : 89,90 €, confiance 5,5/10, nickel et taxes à prouver",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Pack Mariée (voile court, peigne, parure, guide)",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "A_SURVEILLER"
+ },
+ "pack-soiree-charms": {
+  "categorie": "bijoux, cadeau de groupe",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "CHOIX DE L'EXPERT : 79,90 €, 27,30 € avant pub en petit lot (port supposé), confiance 6/10. docs/DECISION-FINALE.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Soirée Charms (4 bracelets italiens à composer)",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "A_SURVEILLER"
+ },
  "pack-valise-maternite": {
   "categorie": "bagagerie, naissance",
   "concurrents": [],
@@ -801,5 +835,22 @@
   "note": null,
   "premiere_detection": "2026-12-24",
   "statut": "REJET"
+ },
+ "voile-long-dentelle": {
+  "categorie": "mariage",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "84,90 €, mais concurrents à 59,90 et 70 €, confiance 5/10",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Voile long en dentelle 3,5 m",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "A_SURVEILLER"
  }
 }
