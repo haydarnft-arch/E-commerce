@@ -1,4 +1,99 @@
-# Deux bracelets, un gagnant (25/12/2026)
+# Le bracelet homme : un gagnant (25/12/2026)
+
+**Gagnant : le bracelet en acier tressé double rang, fermoir aimanté, vendu 69,90 €. Confiance 5,5/10.**
+On commande un échantillon, on n'ouvre pas la boutique : le port vers la France, le métal du fermoir et le nickel ne sont pas connus.
+**Secours : le cuir 3 rangs d'EPROLO**, seul modèle dont le prix, le stock et le port sont tous lus.
+
+28 recherches sur 30. Aucun sous-agent, achat, compte ni message. **Lu** = page ouverte le 25/12. **Extrait** = résumé d'un moteur, page non ouverte. **Rapporté** = transmis par la session principale, non revérifié : les deux pages AliExpress sont revenues vides chez moi. **Supposé** = sans source. 1 $ = 0,935 € (`systeme/parametres.json`).
+
+## Le match
+
+| Point | Acier double rang (gagnant) | Cuir 3 rangs EPROLO (secours) |
+|---|---|---|
+| Ventes AliExpress (Rapporté) | [20 000+, 4,7/5, 3 000+ avis](https://www.aliexpress.com/item/1005006839287603.html) | Pas ce modèle exact. Un cuir multi-rangs voisin : [10 000+, 4,9/5](https://www.aliexpress.com/item/1005009460534255.html) |
+| Prix à la pièce | 0,74 à 3,24 $ selon le vendeur Alibaba (Lu en liste) | [3,65 $](https://eprolo.com/app/product/new-3-layers-black-gold-punk-style-design-genuine-leather-bracelet-for-men-steel-magnetic-button-birthday-gift-male-bracelets) (Lu) |
+| x15 à 69,90 € | x23 à 3,24 $ | x20 |
+| Stock | Inconnu | 4 158 à 5 499 par version (Lu) |
+| Matière annoncée | Acier inoxydable. Fermoir : aimanté, métal non précisé | Cuir véritable et acier inoxydable |
+| Tailles | 19 à 23 cm chez un vendeur | 19 et 21 cm seulement |
+| Port et délai France | **Inconnus** | 5,71 $, taxes annoncées comprises, 8 à 15 jours (Lu) |
+| Rendu photo (mon avis) | Le plus haut de gamme : proche d'un bracelet de montre | Assez haut de gamme, plus « rock » |
+| Test nickel | Aucun trouvé | Aucun trouvé |
+
+**Pourquoi l'acier gagne.** Il a le plus de ventes annoncées des deux, il est le moins cher et c'est lui qui rend le mieux en photo. Il n'a pas non plus de cuir à justifier. Son défaut : on ne sait pas encore qui l'envoie en France, à quel prix.
+
+## Marge par vente (`systeme/finance.py`, avant pub)
+
+Après objet, port, TVA, douane, cotisations, casse et retours. Le port de l'acier est **Supposé** à 5,76 € (barème EPROLO d'un colis de 110 g).
+
+| Modèle et prix | 10 % de retours | 20 % de retours |
+|---|---|---|
+| Acier à 3,24 $, vendu 59,90 € | 19,31 € | 14,06 € |
+| **Acier à 3,24 $, vendu 69,90 €** | **25,33 €** | 19,20 € |
+| Acier à 1,76 $, vendu 69,90 € | 26,72 € | 20,59 € |
+| Cuir à 3,65 $, vendu 59,90 € | 19,34 € | 14,09 € |
+| Cuir à 3,65 $, vendu 69,90 € | 25,37 € | 19,24 € |
+
+- **À 59,90 €, aucun ne laisse 20 €.** Il faut 69,90 €.
+- Payer l'objet moins cher change peu : passer de 3,24 à 1,76 $ rapporte 1,39 € par vente. Les retours coûtent bien plus : environ 6 €.
+
+## Où acheter l'acier double rang
+
+Listes Alibaba lues, photos regardées, fiches non ouvertes (elles refusent).
+
+| Vendeur | Prix, minimum | Ventes et note affichées | À savoir |
+|---|---|---|---|
+| **[Guangzhou Resoul](https://www.alibaba.com/product-detail/For-European-American-Men-s-Stainless_1601996606266.html)** | 0,74 à 1,76 $, 1 pièce | 8 vendus, 4,9/5 sur 92 avis | **À demander en premier** : 19 à 23 cm ; noir, doré, argenté |
+| [Wujie](https://www.alibaba.com/product-detail/Men-s-Stainless-Steel-Woven-Double_1601206116705.html) | 3,24 $, 1 pièce | 11 vendus, 4,9/5 sur 15 avis | Annoncé « titanium steel », nom commercial de l'acier |
+| [Guangzhou Joyyo](https://www.alibaba.com/product-detail/316L-Stainless-Steel-Chain-Bracelet-for_1600878021164.html) | 4,93 à 6,49 $, 1 pièce | 10 vendus, 4,8/5 sur 81 avis | Acier 316L annoncé, 14 mm de large, 22 cm. Seule la version à 4,93 $ passe le x15 à 69,90 € |
+| [Yiwu Rinhoo](https://www.alibaba.com/product-detail/RINHOO-Stainless-Steel-Braided-Double-Row_1601765698989.html) | 0,85 à 1,44 $, 6 pièces | 128 vendus | **À éviter** : le titre annonce un fermoir en **alliage**, donc un métal inconnu |
+
+**Sur EPROLO, je n'ai pas trouvé ce modèle** en filtrant ses 287 104 adresses par mots-clés. Il peut exister sous un autre nom.
+
+## Les plus vendus d'Alibaba, tous modèles homme
+
+Ventes affichées dans les listes lues, à des revendeurs du monde entier. Ce ne sont pas des ventes en France.
+
+| Modèle | Ventes affichées | Pourquoi il ne gagne pas |
+|---|---|---|
+| Manchette en cuir, Changsha Mylongingcharm | 22 038 | Minimum 30 pièces |
+| Perles de lave, Yiwu Feiya | 10 360 | Minimum 10 pièces |
+| Chaîne cubaine, Yiwu Nuanyan | 6 098 | Minimum 2 pièces |
+| [Jonc en acier eManco](https://www.alibaba.com/product-detail/EMANCO-Mens-Stainless-Steel-Cuff-Bracelet_1602025750218.html), 2,49 à 2,88 $ | 2 901 | **Le plus vendu à la pièce**, mais trop simple pour 70 € |
+| [Mailles et croix](https://www.alibaba.com/product-detail/Wholesale-Fashion-New-Design-Mens-Adjustable_1601581703542.html), 0,92 à 1,13 $ | 1 360 | Fait bon marché |
+| [Acier et pierre](https://www.alibaba.com/product-detail/2025-New-Popular-Men-s-Bracelet_1601581646743.html), 2,92 à 3,50 $ | 885 | Beau et réglable (19 + 3 cm) : troisième choix |
+| [Cuir tressé multi-rangs](https://www.alibaba.com/product-detail/Men-s-Charm-Woven-Rope-Bracelet_1601408151805.html), 1,40 à 1,94 $ | 702 | Perles et croix, style plus daté |
+
+**Point faible du gagnant :** sur Alibaba, le double rang vendu à la pièce n'affiche que 8 à 11 ventes. Sa preuve de vente vient seulement d'AliExpress.
+
+## Demande en France : le bracelet homme oui, ce modèle non prouvé
+
+- **La Boutique du Bracelet** : son centre de transparence Google montre des annonces, dont une vers sa page homme, avec une note de 4,8 sur 2 707 avis (Lu, [Google](https://adstransparency.google.com/?region=FR&domain=laboutiquedubracelet.fr), dates non lues). Un avis de septembre 2026 parle de retards (Extrait, [Trustpilot](https://fr.trustpilot.com/review/laboutiquedubracelet.fr)). Peu d'avis portent sur les modèles homme.
+- **Trendhim**, spécialiste des accessoires homme : une annonce cite les bijoux homme (Lu, [Google](https://adstransparency.google.com/?region=FR&domain=trendhim.fr)). Je n'ai trouvé aucun avis français de 2026.
+- **Bijoux Vikings** : aucune annonce Google (Lu, [Google](https://adstransparency.google.com/?region=FR&domain=bijouxvikings.fr)). Des avis disent le fermoir faible et un modèle trop petit pour une main d'homme (Extrait).
+- **Aucune boutique française trouvée avec ce modèle exact.** Le nombre d'avis sur 12 mois reste inconnu : Trustpilot refuse l'accès.
+
+## Ce qui peut le tuer
+
+1. **La taille.** La longueur est fixe, et « trop grand » ou « trop petit » est la plainte qui revient pour les hommes. À 20 % de retours, la marge passe sous 20 €. Il faut proposer plusieurs longueurs et un guide de mesure.
+2. **Le nickel.** La limite européenne est de 0,5 µg/cm²/semaine pour un objet porté longtemps sur la peau. Aucun rapport EN 1811 (le test officiel du nickel) trouvé. Le fermoir aimanté est la pièce la plus douteuse. Les autorités britanniques ont déjà classé [un bracelet à breloques en risque « sérieux »](https://assets.publishing.service.gov.uk/media/689dbd7e07f2cc15c9357246/2508-0047-product-safety-report-bracelet-and-pendant.pdf) pour cette raison (Officiel).
+3. **L'aimant.** Il peut gêner un stimulateur cardiaque : prévoir un avertissement (Supposé, à vérifier). Aucune promesse de santé.
+4. **Pour le cuir de secours seulement :** le chrome VI, une substance du tannage, doit rester sous 3 mg/kg (Officiel, [règlement 301/2014](https://eur-lex.europa.eu/eli/reg/2014/301/oj), Extrait). Rapport à demander, comme une preuve que le cuir est vrai.
+5. **La taxe EPROLO.** Ses pages annoncent « au moins 6 $ » de taxe par commande vers l'Europe. On ne sait pas si le port « taxes comprises » l'inclut.
+
+## À faire avant d'ouvrir
+
+1. Demander à Resoul et à Wujie : prix d'une pièce par longueur, port et délai vers la France taxes comprises, métal du fermoir, rapport EN 1811 du bracelet **et** du fermoir.
+2. Commander un échantillon de l'acier et un du cuir EPROLO. Vérifier la force de l'aimant, la couleur et les poils pris dans les mailles.
+3. **Abandonner l'acier si** aucun vendeur ne donne le test nickel, ou si le port dépasse 8 € : prendre alors le cuir EPROLO, à condition d'avoir ses propres rapports.
+
+**Interdits :** copie de marque, « argent », « sans nickel », « hypoallergénique », « magnétique qui soigne ».
+
+---
+
+# Historique : l'ancienne comparaison, abandonnée le 25/12/2026
+
+## Deux bracelets, un gagnant (25/12/2026)
 
 **Gagnant : B, le bracelet à photo cachée, vendu 69,90 € au lieu de 62,95 €. Confiance 6,5/10. Le bracelet à maillons déjà composé (A) : 4,5/10.**
 On peut commander un échantillon, pas encore ouvrir la boutique : aucun test nickel, et la netteté de la photo n'est pas prouvée.
