@@ -1,6 +1,6 @@
 # Alibaba d'abord (25/12/2026) : EN COURS
 
-13 recherches sur 40 (10 listes Alibaba, 3 sur la demande). Prix lus sur les listes publiques, minimum de 20 pièces ou moins, vendeur noté.
+31 recherches sur 40 (21 listes Alibaba, 10 sur la demande). Prix lus sur les listes publiques, minimum de 20 pièces ou moins, vendeur noté.
 
 | Objet | Prix lu | Minimum | Demande française |
 |---|---|---|---|
@@ -14,3 +14,5 @@
 | [Boîte à musique 30 notes](https://www.alibaba.com/wholesale/manual-mechanical-music-box-wooden-30-note.html) | 15 à 20 $ | 1 à 10 | à prouver |
 | [Tapis de yoga liège et caoutchouc](https://www.alibaba.com/wholesale/natural-rubber-cork-yoga-mat.html) | 9 à 20 $ | 1 à 10 | à prouver |
 | [Sac à dos à langer](https://www.alibaba.com/wholesale/diaper-bag-backpack.html) | 6 à 11 $ | 1 à 10 | à prouver |
+
+Point d'étape : tambour à langues 20 cm en tête (Alibaba 13 à 15 $ ; [Instruments du Monde](https://instruments-du-monde.com/collections/tongue-drum) 119 €, « meilleure vente », boutique à 688 avis jusqu'au 19/12/2026 ; [Tongue Drum France](https://tonguedrumfrance.fr/) 159 €). Deuxième : coffret de couteaux damas (Maison Damas, Sumisu). Reste à vérifier.
