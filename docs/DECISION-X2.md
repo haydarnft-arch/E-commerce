@@ -1,5 +1,7 @@
 # Choix avec la règle « demande + Alibaba + x2 » (25/12/2026)
 
+**REFUSÉ par l'utilisateur le 25/12/2026.**
+
 **Coffret nuit en soie : 1 taie 22 momme + 1 masque + boîte, 89,90 €. Confiance 6/10.** À accepter ou refuser par l'utilisateur (il a refusé le foulard en soie, pas la taie). Rien n'est commandé ni envoyé.
 
 - **Demande (Lu)** : [Emily's Pillow](https://fr.trustpilot.com/review/emilyspillow.com) 1 261 avis sur 12 mois ; [Elen Loré](https://fr.trustpilot.com/review/elenlore.com) 410, surtout des masques ; [Chillsilk](https://chillsilk.fr/) 661 avis affichés sur la taie, 72 €.

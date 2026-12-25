@@ -206,12 +206,17 @@
     "date": "2026-12-25",
     "raison": "Choix de la règle x2 : 89,90 €, confiance 6/10, attend l'avis de l'utilisateur. docs/DECISION-X2.md",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-25",
+    "raison": "Refusé par l'utilisateur le 25/12/2026",
+    "statut": "REJET"
    }
   ],
   "nom": "Coffret nuit en soie (taie + masque)",
   "note": null,
   "premiere_detection": "2026-12-25",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "couteau-santoku": {
   "categorie": "cuisine",

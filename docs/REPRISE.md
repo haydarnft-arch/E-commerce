@@ -7,7 +7,7 @@
 
 ## Règle actuelle (25/12, matin) : demande prouvée, trouvable sur Alibaba, x2 minimum
 Voir `research_notes/Quete 8 sur 10/BRIEF-X2.md` et la tâche X2 de la file.
-**Choix proposé : coffret nuit en soie, 89,90 €, 6/10 (`docs/DECISION-X2.md`). Attend le oui ou non de l'utilisateur.** S'il dit non : bracelet à charms déjà composé, puis Soirée Charms.
+**Coffret nuit en soie : refusé par l'utilisateur (25/12). Il veut le double 8/10 (barème et confiance).** Tour 4 en cours, `research_notes/Quete 8 sur 10/BRIEF-DOUBLE-8.md`, branches claude/d8-pubs, d8-port-reel, d8-avis, d8-tendances. Ensuite l'expert vérifie le meilleur.
 
 ## Où on en est (25/12/2026, 02 h 25, heure de Paris)
 - **Quête en cours : un pack noté 8/10 par l'expert ; sinon un produit seul à 8/10.** Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulement à prouver la demande. Note jamais gonflée, 3 tours au maximum.
