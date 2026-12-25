@@ -12,7 +12,9 @@ Fournisseur : PrintKK (`creations/toile-photo/fournisseurs.md`), échantillon à
 
 **DERNIER ÉTAT : toile photo refusée par l'utilisateur. Recherche « waouh » en cours, six experts, `BRIEF-WAOUH.md`, fichiers `waouh-*.md` et branches `claude/waouh-*`. Ce qui suit sur la toile est périmé.**
 
-Favori provisoire, non validé : chignon postiche à pince, EPROLO 2,54 $ + port 5,46 $ (Lu), 64,90 €, marge 23,64 € par vente. Manque : avis français de 2026. Attendus : `claude/waouh-pubs`, `claude/waouh-etranger`, puis contradicteur.
+Les six experts ont rendu. Favori : chevelure synthétique sur fil invisible, EPROLO 3,85 $ + port 6,84 $ (Lu), 69,90 €, x19, marge 24,57 €, preuve 6/10. Contre-expertise en cours, branche `claude/waouh-contre`. Bracelet photo cachée (preuve 6/10) : brevet à vérifier, accord de l'utilisateur sur les bijoux photo attendu.
+
+Deuxième : chignon postiche à pince, EPROLO 2,54 $ + port 5,46 $ (Lu), 64,90 €, marge 23,64 € par vente. Manque : avis français de 2026. Attendus : `claude/waouh-pubs`, `claude/waouh-etranger`, puis contradicteur.
 
 **CHOIX PROPOSÉ : toile diamant photo 50x70 à 69,90 €, voir `docs/DECISION-PRODUIT.md`. Attend le oui de l'utilisateur et un échantillon.**
 
