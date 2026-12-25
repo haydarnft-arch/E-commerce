@@ -25,3 +25,4 @@ Un 8 sur cette grille reste une confiance avant échantillon : le dire.
 ## Précision (25/12, 12 h 11)
 - Point 4 : une capture de la bibliothèque Meta envoyée par l'utilisateur compte. Point 5 : une capture Google Trends aussi.
 - Session port réel : Google Ads 429, TikTok 403 ou anti-robot, Google Trends 429. Si les autres sessions sont bloquées pareil, ces deux points ne peuvent venir que de l'utilisateur ; un produit à 6 ou plus sur les huit autres points mérite alors ses captures.
+- **Outils corrigés (25/12, 12 h 20) :** 1 $ = 0,935 € (BCE), `devis.py --droit --envoi`. Tous les calculs antérieurs en dollars sont trop optimistes d'environ 7,5 % sur l'achat et le port. Droits, port et papiers : `d8-couts-reels.md`.
