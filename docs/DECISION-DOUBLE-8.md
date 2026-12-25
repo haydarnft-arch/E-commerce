@@ -14,3 +14,5 @@
 **Règle retenue :** colis direct de Chine = calcul avec TVA sur le prix de vente (mode par défaut de `finance.py`). Lot importé en stock = `devis.py`.
 **Suite :** plus de recherche en vrac. La confiance monte par des preuves de l'utilisateur : capture Etsy, capture Meta, réponse du vendeur, puis 5 ventes sans pub.
 Rapports : `research_notes/Quete 8 sur 10/d8-*.md`.
+
+**Correction du 25/12, 12 h 40 :** l'utilisateur rappelle qu'on est en dropshipping. En envoi direct (port de 10 € supposé), Soirée Charms laisse 23,18 € avant pub à 89,90 € : perte de 1,82 € après 25 € de pub. Le lot de 10 ne correspond pas à son modèle.

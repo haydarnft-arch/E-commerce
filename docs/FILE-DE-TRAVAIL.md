@@ -15,6 +15,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q8. Calculateur de devis pour un lot importé (`systeme/devis.py`, testé)
 - [x] Q9. Plan B recalculé en petit lot : pack Mariée gardé, voile long seul écarté (`docs/recherches/plan-b-mariee.md`)
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
+- [ ] DS. Dropshipping pur (`BRIEF-DROPSHIPPING.md`), branche claude/dropshipping-pur, puis `contradicteur`.
 - [x] D8. (Fini : aucun à 8, `docs/DECISION-DOUBLE-8.md`.) Double 8/10 (`BRIEF-DOUBLE-8.md`) : 5 sessions lancées le 25/12, duo broderie diamant photo annoncé 9/10, attaque par `contradicteur` et vérification de l'étui à montres en cours.
 - [x] X2. Trois recherches finies, choix : coffret nuit en soie, 89,90 €, 6/10 (`docs/DECISION-X2.md`). Refusé par l'utilisateur.
 - [ ] Q3 ter. Attend l'utilisateur : captures Meta et Etsy, accord pour envoyer le message à Zuoyikaili et DoreenBeads.

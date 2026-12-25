@@ -5,6 +5,9 @@
 ## Message à coller dans une nouvelle session
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
+## Modèle : dropshipping (rappel de l'utilisateur, 25/12)
+Le client commande, une appli (DSers) commande chez AliExpress ou Alibaba, le fournisseur livre. Pas de stock ni de lot de 10. Règles : `research_notes/Quete 8 sur 10/BRIEF-DROPSHIPPING.md`. Le plan Soirée Charms en lot de 10 est donc abandonné sous cette forme. Recherche en cours : branche `claude/dropshipping-pur`.
+
 ## Règle actuelle (25/12, matin) : demande prouvée, trouvable sur Alibaba, x2 minimum
 Voir `research_notes/Quete 8 sur 10/BRIEF-X2.md` et la tâche X2 de la file.
 **Coffret nuit en soie : refusé par l'utilisateur (25/12). Il veut le double 8/10 (barème et confiance).** Tour 4 fini : aucun produit à 8. Résultat et suite : `docs/DECISION-DOUBLE-8.md`. Soirée Charms reste devant ; attend une capture Etsy de l'utilisateur.
