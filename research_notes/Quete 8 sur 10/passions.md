@@ -1,0 +1,101 @@
+# Passions et sorties : rapport (24-25/12/2026)
+
+**Verdict : aucun pack à 8/10. Le meilleur, « Nous Deux », fait 7/10 : à surveiller, pas à lancer.**
+40 recherches réussies sur 40 (plus 3 refusées par la limite d'usage), aucun sous-agent.
+Étiquettes : **Lu** (page ouverte), **Extrait** (résumé d'un moteur de recherche), **Pas vérifié**.
+
+## Pack 1 : « Nous Deux », deux photos à peindre à deux (7/10)
+Deux toiles 40x50 cm à numéros tirées des photos du client, ou une photo coupée en deux. Peinture et pinceaux compris. Guide numérique : choisir la bonne photo, peindre un visage, accrocher les deux toiles.
+
+| Objet | Prix | Poids emballé | Source |
+|---|---|---|---|
+| Kit 40x50 sans cadre, jusqu'à 48 couleurs, x2 | 3,54 $ x 2 = 7,08 $ (6,16 €) | 270 g x 2 = 540 g | Lu, [PrintKK](https://www.printkk.com/fr/product/info/oil-painting) (prix et poids dans le code de la page) |
+| Port vers la France | 10,11 $ + 6,16 $ = 16,27 $ (14,15 €) | | Lu, même page |
+
+Taxes en plus : PrintKK facture la [TVA aux clients de l'UE](https://printkk.com/help/billing-taxes/1777869928256110596) (Extrait) et [3 € de droit](https://www.printkk.com/help/billing-taxes/1821347686071095071) (Lu). La [douane](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne) ajoute 2 € de frais (Officiel, Lu).
+
+| Prix de vente | Calcul | Rendu client | Reste avant pub | Après 25 € de pub |
+|---|---|---|---|---|
+| 79,90 € | taxes supposées comprises (mode du barème) | 20,31 € (x3,9) | 41,66 € | +16,66 € |
+| **79,90 €** | **taxes ajoutées (le cas réel de PrintKK)** | **29,97 € (x2,7)** | **32,00 €** | **+7,00 €** |
+| 79,90 € | TVA sur le prix de vente (cas prudent) | | 23,34 € | -1,66 € |
+| 69,90 € | taxes ajoutées | 29,97 € (x2,3) | 23,87 € | -1,13 € |
+
+Calculs : `finance.py`, 5 % de retours.
+
+| Point | Note | Preuve |
+|---|---|---|
+| 1. Boutique à 100 avis sur 12 mois | **0** | Presque prouvé. [Figured'Art](https://figuredart.com/products/kit-photo-personnalisee-commandez-votre-kit-sur-mesure) : 1 082 avis, 4,9, sur le kit photo (Lu), environ 2 764 sur Trustpilot (Extrait). Un avis du 28/09/2026 apparaît en [page 4](https://uk.trustpilot.com/review/figuredart.com?page=4) (Extrait), signe d'un rythme élevé. Le total sur 12 mois n'est pas lu. Chez Maison Artsen, environ 50 avis distincts datés du 08/02 au 22/11/2026 (Lu) : pas 100 |
+| 2. Deuxième boutique | 1 | [Maison Artsen](https://maison-artsen.com/fr/products/peinture-par-numero-photo-personnalisee) : 308 avis affichés sur son site, dont des avis de septembre à novembre 2026 (Lu) |
+| 3. 60 € déjà payés | 1 | Deux kits photo 40x50 : 85,80 € chez Figured'Art (36 couleurs), 107,98 € chez Maison Artsen (48 couleurs) (Lu) |
+| 4. Désir compris en 5 secondes | 1 | « Votre photo, peinte par vous deux ». Mon jugement, appuyé par les avis sur les photos d'animaux et de famille |
+| 5. Février à juin | 1 | Usages cités par les vendeurs : anniversaire, mariage, naissance, retraite (Lu) |
+| 6. Objets à 14 € maximum | 1 | 6,16 €, sans minimum de commande (Lu) |
+| 7. 600 g maximum | 1 | 540 g (Lu) |
+| 8. x3 et bénéfice | **0** | Bénéfice oui, x3 non : x2,7 avec les vraies taxes |
+| 9. Autorisé et simple | 1 | Aucune catégorie interdite du barème. À demander : fiche de sécurité de la peinture, responsable dans l'UE |
+| 10. Quelque chose en plus | 1 | Duo pour couple : aucun trouvé en une recherche. Avantage facile à copier |
+
+**Ce qui peut le tuer**
+- Maison Artsen offre le 3e kit : trois toiles photo pour 107,98 €. Figured'Art démarre à 29,90 €.
+- Le rendu des visages en 40x50 n'est pas testé. La page PrintKK ne montre pas comment la photo devient une toile numérotée.
+- Des avis signalent des photos trop sombres et des délais (Extrait).
+- Produit personnalisé : pas de remboursement chez Figured'Art, donc un raté se paie en renvoi.
+
+**Pour passer à 8** : lire les dates d'avis de Figured'Art sur Trustpilot (point 1), ou obtenir un rendu toutes taxes de 26,60 € au plus (point 8).
+**Premier geste** : l'utilisateur ouvre [Trustpilot Figured'Art](https://fr.trustpilot.com/review/figuredart.com) et regarde la date du 100e avis.
+
+## Pack 2 : « Ouverture », la boîte du pêcheur de carnassiers (5/10)
+
+| Objet | Prix | Poids brut | Source |
+|---|---|---|---|
+| Kit 69 pièces en boîte | 4,43 $ dès 2 | 352 g | Lu, [Lushazer](https://www.alibaba.it/product-detail/LUSHAZER-69pcs-Fishing-Lure-Kit-VIB_1601496743453.html) |
+| 10 leurres durs de 9 cm | 0,42 $ x 10 = 4,20 $ | 11 g x 10 = 110 g | Lu, [Hengjia](https://wholesaler.alibaba.com/product-detail/10pcs-set-9cm-8g-Fishing-Lures_60395258031.html) |
+| Guide « quel leurre, quel mois, quel poisson » (numérique) | 0 | 0 | à créer |
+| **Total** | **8,63 $ (7,51 €)** | **462 g** | port **supposé** à 10 € |
+
+À 69,90 €. Taxes comprises : rendu 17,51 €, reste 36,33 €. Taxes ajoutées : rendu 26,61 € (x2,6), reste 27,23 €, soit +2,23 € après 25 € de pub.
+
+| Point | Note | Preuve |
+|---|---|---|
+| 1 | 0 | [Delphinpeche](https://ca.trustpilot.com/review/delphinpeche.fr) : 2 206 avis (Extrait), total sur 12 mois non lu |
+| 2 | 0 | [Leurre de la Pêche](https://www.leurredelapeche.fr/) : 299 avis, 4,7 (Lu), dates non lues |
+| 3 | 0 | La [Box Brochet](https://www.leurredelapeche.fr/18293-coffret-bar-d-ecume-la-box-brochet-3002691800575.html) se vend 69 € (2 avis), mais avec des marques connues. Cinq kits SRT de 5 leurres font 71,50 € réunis, sans preuve d'achat |
+| 4 | 1 | Passion claire, cadeau évident (mon jugement) |
+| 5 | 1 | Vendu toute l'année ; avis de juin 2026 sur la Box Brochet (Lu) |
+| 6 | 1 | 7,51 € (Lu) |
+| 7 | 1 | 462 g (Lu), avant le carton d'envoi |
+| 8 | 0 | x2,6 avec les taxes, et port non lu |
+| 9 | 0 | Teneur en plomb inconnue. L'UE [interdit la vente des leurres à 1 % de plomb ou plus](https://single-market-economy.ec.europa.eu/news/commission-restricts-lead-fishing-weights-and-lures-protect-people-and-environment-2026-11-12_en) : dès le 03/12/2029 pour ceux de 50 g ou moins (Officiel, Lu). Pas bloquant en 2027. Objets aussi marqués Lushazer et Hengjia |
+| 10 | 1 | Guide mois par mois, absent des fiches lues |
+
+Autre risque : deux fournisseurs, donc quelqu'un doit réunir les objets.
+
+## Meilleur produit seul : la grande photo à peindre, 50x60 cm (5/10)
+Toile roulée, 48 couleurs, vendue **69,99 €** chez [Maison Artsen](https://maison-artsen.com/fr/products/peinture-par-numero-photo-personnalisee) (Lu).
+- Points acquis : 2, 3, 4, 5, 9.
+- Points à 0 : 1 (même raison que le pack 1) ; 6, 7 et 8 (aucun prix ni poids fournisseur trouvé dans cette taille) ; 10 (rien de nouveau).
+- La version 40x50 sur cadre se vend 85,99 €, mais elle pèse [900 g chez PrintKK](https://www.printkk.com/fr/product/info/paint-by-numbers-diy-canvas-painting) (9,28 $) : hors limite.
+
+## Les autres packs regardés
+Note = points prouvés seulement. Une seule recherche par piste : une note basse veut souvent dire « pas prouvé », pas « mauvais ».
+
+| Pack | Points acquis | Note | Pourquoi il s'arrête |
+|---|---|---|---|
+| Aquarelle de voyage | 3, 4, 5 | 3 | [Coffret Nature & Découvertes à 69 €](https://www.natureetdecouvertes.com/livres-loisirs/loisirs-creatifs/beaux-arts/coffret-initiation-a-l-aquarelle-10258530) (Extrait), mais aucun indépendant trouvé |
+| Balles de golf personnalisées | 2, 3, 4, 5 | 4 | [MesBallesdeGolf](https://www.mesballesdegolf.com/) : 278 avis (Extrait), packs de 2 boîtes à 60 € et plus (Lu). Produits de marque |
+| Cubes de voyage à compression | 3, 4, 5, 9 | 4 | [Quince, 70 €](https://www.quince.com/fr-ca/unisex/unisex-recycled-nylon-compression-packing-cubes), marque américaine (Extrait). Proche du pack Valise Jour J |
+| Point de croix d'après photo | 4, 5, 9 | 3 | Déjà [dès 10,59 € chez Shein](https://m.shein.com/fr/Customized-Cross-Stitch-c-11148.html) (Extrait) |
+| Trio de kits crochet | 4, 5 | 2 | Kits à [23,99-29,99 €](https://www.natureetdecouvertes.com/livres-loisirs/loisirs-creatifs/kits-materiel-creatifs/gaston-l-ours-blanc-kit-crochet-debutant-avec-videos-accessible-a-tous-93459520) (Extrait), avis d'indépendants non trouvés |
+| Boîte de mouches pour la truite | 4, 5 | 2 | [168 mouches avec boîte à 11,71 €](https://www.ebay.fr/itm/128002549460) (Extrait) |
+| Coffret du lecteur | 4, 5, 9 | 3 | Aucun prix de 60 € prouvé hors [abonnement à 55 €](https://touteslesbox.fr/ma-box-lire-zen/) (Extrait) |
+| Kit sashiko (couture japonaise) | 5, 9 | 2 | Kits à 17-30 $, aucune boutique française trouvée (Extrait) |
+| Duo de serviettes anti-sable | 4, 9 | 2 | [9,95 € en promotion chez Decathlon](https://www.decathlon.fr/brands/le-comptoir-de-la-plage) (Extrait) |
+
+Pistes sans résultat utile : van aménagé, randonnée légère, kit de sac à coudre, carnet de souvenirs, cartes à gratter.
+
+## Limites
+- Trustpilot refuse la lecture automatique (403, une tentative). Ses chiffres sont des extraits, parfois contradictoires.
+- Brandsearch, l'outil de pubs connecté, a un quota à zéro : aucune pub vérifiée.
+- Aucun échantillon, aucun devis écrit. Les prix fournisseurs sont des prix affichés.
+- Taux utilisé : 1 $ = 0,87 € (notes du projet).
