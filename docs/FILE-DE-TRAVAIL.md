@@ -16,7 +16,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q9. Plan B recalculé en petit lot : pack Mariée gardé, voile long seul écarté (`docs/recherches/plan-b-mariee.md`)
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
 - [x] Toile photo : page produit et test d'échantillon en brouillon (`creations/toile-photo/`).
-- [ ] Toile photo : trouver comment envoyer la photo au fournisseur sans le faire à la main.
+- [ ] Toile photo : piste Pixelmade (`creations/toile-photo/automatisation.md`), port et délai vers la France à lire.
 - [x] SIMPLE. `BRIEF-SIMPLE.md` : 6 experts lancés le 25/12 (fichiers `simple-*.md`), puis cfo, contradicteur et directeur, puis un seul choix.
 - [x] DS. Dropshipping pur (`BRIEF-DROPSHIPPING.md`), branche claude/dropshipping-pur, puis `contradicteur`.
 - [x] D8. (Fini : aucun à 8, `docs/DECISION-DOUBLE-8.md`.) Double 8/10 (`BRIEF-DOUBLE-8.md`) : 5 sessions lancées le 25/12, duo broderie diamant photo annoncé 9/10, attaque par `contradicteur` et vérification de l'étui à montres en cours.
