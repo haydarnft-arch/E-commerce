@@ -5,6 +5,9 @@
 ## Message à coller dans une nouvelle session
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
+## RÈGLE LA PLUS RÉCENTE (25/12, 12 h 50) : simple
+Objet à 1-10 $, très vendu sur AliExpress ou Alibaba, revendu 60-70 €, dropshipping. `research_notes/Quete 8 sur 10/BRIEF-SIMPLE.md`. Six experts en cours, fichiers `simple-*.md`, puis cfo, contradicteur, directeur.
+
 ## Modèle : dropshipping (rappel de l'utilisateur, 25/12)
 Le client commande, une appli (DSers) commande chez AliExpress ou Alibaba, le fournisseur livre. Pas de stock ni de lot de 10. Règles : `research_notes/Quete 8 sur 10/BRIEF-DROPSHIPPING.md`. Le plan Soirée Charms en lot de 10 est donc abandonné sous cette forme. Recherche en cours : branche `claude/dropshipping-pur`.
 
