@@ -1,71 +1,73 @@
-# À l'envers : partir des boutiques à un seul produit (25/12/2026)
+# À l'envers : partir des boutiques, prouver la demande (25/12/2026, version 2)
 
-**Mon choix : la ceinture élastique à boucle magnétique, confiance 4,5/10. À tester, pas à lancer les yeux fermés.** Les trois premiers passent les 15 € avant pub. Aucun ne supporte 25 € de pub par vente.
+**Mon choix : l'oreiller de voyage à mémoire de forme, forme « escargot ». Confiance 5,5/10. C'est le premier à commander en échantillon.**
 
-**Lu** = page ouverte le 25/12. **Extrait** = résultat de recherche, page non ouverte. **Supposé** = pas de source. 18 recherches sur 18. Aucun achat, message ou inscription.
+**Ce qui change par rapport à la version 1**
+- Décision de l'utilisateur (25/12) : le prix des concurrents ne compte plus. Aucune note ne baisse pour ça. L'oreiller, écarté le mois dernier « dès 17 € » (`boutique/recherche-produit/janvier-2027.md`), revient donc.
+- Les ventes AliExpress sont maintenant lisibles. **Ma ceinture à boucle magnétique tombe : 458 ventes au mieux**, sous le seuil de 1 000 que j'avais fixé.
 
-**Trois limites à connaître avant de lire**
-- « Vendus » = pièces affichées sur l'annonce **Alibaba**, donc du gros. L'oreiller aux 22 531 ventes vient d'un vendeur à 11 avis : quelques grosses commandes peuvent suffire. Ce n'est pas la preuve que des particuliers l'achètent.
-- **Ventes AliExpress : inconnues.** Deux recherches, aucune annonce AliExpress trouvée.
-- Les 12 sites de boutiques essayés sont bloqués par le réseau de la session. Leurs prix sont donc des **Extraits**.
+**Lu** = page de liste ouverte le 25/12, triée par ventes. **Extrait** = résultat de recherche, page non ouverte. **Supposé** = sans source. « 30K+ » = plus de 30 000, cumul arrondi, tous pays : ce n'est ni un chiffre français, ni un bénéfice. Prix AliExpress affichés pour les États-Unis, souvent en offre groupée : **le prix à l'unité pour la France est à relire**.
+18 recherches web sur 18, plus environ 28 pages de liste ou de boutique : si on compte les pages, je dépasse le plafond.
 
-## Les trois meilleurs
+## Les trois meilleurs (64,90 €, `finance.py`, retours 10 %, port 7 € supposé)
 
-| | 1. Ceinture à boucle magnétique | 2. Oreiller de voyage à mémoire de forme | 3. Organisateur de sac en feutre |
+| | 1. Oreiller de voyage « escargot » | 2. Support d'ordinateur pliable en aluminium | 3. Ceinture homme en cuir, cran automatique |
 |---|---|---|---|
-| Ventes affichées (Lu) | [5 010](https://www.alibaba.com/product-detail/Alfa-No-Hole-Men-s-Custom_1600566666588.html), dès 2 pièces ; [2 090](https://www.alibaba.com/product-detail/Gina-Life-New-Arrival-Men-s_1600824135022.html), dès 1 | [22 531](https://www.alibaba.com/product-detail/Soft-Lightweight-Memory-Foam-Travel-Pillow_1600160945444.html), dès 1 | [79 860](https://www.alibaba.com/product-detail/2025-Hot-Selling-Felt-Purse-Insert_1601204632222.html), mais dès 10 |
-| Achat (Lu) | 4,20 à 5 $ ; 4,50 $ à l'unité | 3,28 $ | 1,95 $ |
-| Boutique qui le vend cher (Extrait) | [Groove Life](https://groovelife.com/em-cgi/btag/products/groove-belt-black-black) : 55 $, barré 64,95 $, 8 630 avis | [Ostrichpillow Go](https://ostrichpillow.com/products/go-neck-pillow-cover) : 69 $, 855 avis ; [69 £ chez John Lewis](https://www.johnlewis.com/ostrichpillow-go-neck-travel-pillow/meadow/p115235182) | [Zoomoni](https://www.ebay.com/str/zoomoni) : 56,90 $ pour un Neverfull |
-| Reste avant pub à 64,90 € | **19,90 €** | **21,04 €** | **22,29 €** |
-| Après 15 € de pub | 4,90 € | 6,04 € | 7,29 € |
-| Prix bas ailleurs (Extrait) | Voisines à [5 à 14 $ sur eBay](https://www.ebay.com/itm/405791847504) ; Amazon : inconnu | Amazon 10,95 à 69,99 € ([comparatif](https://meilleurtest.fr/comparatif-coussin-de-voyage/)) ; [17,95 € chez Nature & Découvertes](https://www.natureetdecouvertes.com/mode/accessoires-voyage/coussins-confort/coussin-de-voyage-avec-memoire-de-forme-92253980) | [Dès 4,14 € chez Shein](https://m.shein.com/fr/Bag-Inserts-c-4270.html) ; Amazon : inconnu |
-| **Confiance** | **4,5/10** | **3,5/10** | **2,5/10** |
+| Ventes affichées (Lu) | [30K+, 4,9/5, 2K+ avis](https://www.aliexpress.com/w/wholesale-memory-foam-travel-neck-pillow.html?SortType=total_tranpro_desc) ; deux voisins à [9K+](https://www.aliexpress.us/item/3256809857865773.html) et [4K+](https://www.aliexpress.us/item/3256807343290504.html) | [20K+, 4,9/5, 2K+ avis](https://www.aliexpress.com/w/wholesale-foldable-laptop-stand.html?SortType=total_tranpro_desc), sur trois annonces | [6K+, 4,7/5, 944 avis](https://www.aliexpress.us/item/3256806823079936.html) ; une autre à [7K+, 1K+ avis](https://www.aliexpress.us/item/3256807619250076.html) |
+| Alibaba (Lu) | [22 531 vendus](https://www.alibaba.com/product-detail/Soft-Lightweight-Memory-Foam-Travel-Pillow_1600160945444.html), modèle en U, 3,28 $ dès 1 | [3 153 vendus](https://www.alibaba.com/product-detail/Portable-Ergonomic-Height-Adjustable-Laptop-Stand_1601640663446.html), 3,57 $ dès 1 | [6 164 vendues](https://www.alibaba.com/product-detail/Wholesale-Classic-Automatic-Buckle-Custom-Design_1601909233820.html), 3,22 $ dès 2 |
+| Achat | 7,79 $ | 3,33 à 7,19 $ | 5,79 $ |
+| Reste avant pub | **16,83 €** | **17,39 à 21,00 €** | **18,70 €** |
+| Après 15 € / 30 € de pub | 1,83 € / -13,17 € | 2,39 à 6,00 € / -12,61 à -9,00 € | 3,70 € / -11,30 € |
+| Demande, côté boutiques (Extraits) | Forte, voir dessous | [Roost](https://packhacker.com/blog/general/laptop-stand-showdown-the-roost-2-0-vs-the-nextstand-k2/) et Nexstand vivent de cet objet ; France : inconnue | [Maison de la Ceinture](https://fr.trustpilot.com/review/maisondelaceinture.com) vend ce type en France, mais 7 avis seulement |
+| **Confiance** | **5,5/10** | **4,5/10** | **4/10** |
 
-Listes lues : [ceintures](https://www.alibaba.com/wholesale/magnetic-buckle-stretch-nylon-belt-men.html), [oreillers](https://www.alibaba.com/wholesale/travel-neck-pillow-memory-foam.html), [organisateurs](https://www.alibaba.com/wholesale/felt-purse-organizer-insert.html).
-Calcul : `finance.py --prix 64.90 --achat-usd X --transport 7 --retours 0.10`. **Port de 7 € supposé** partout, TVA et 5 € de douane compris.
+### 1. Oreiller de voyage : pourquoi il est premier
+**Des boutiques et marques vivent de cet objet (Extraits)**
+- [Trtl](https://eu.trtltravel.com/products/trtl-pillow-plus) a une boutique européenne et une [britannique](https://uk.trtltravel.com/products/trtl-pillow-plus) : 614 avis sur le Pillow Plus.
+- [Ostrichpillow](https://ostrichpillow.com/products/go-neck-pillow-cover) : 855 avis.
+- Cabeau, vendu chez [Target](https://www.target.com/p/-/A-89140399) et d'autres grandes chaînes américaines.
 
-### Pourquoi la ceinture passe devant, avec moins de ventes
-- C'est le seul des trois où une boutique spécialisée montre des milliers d'avis sur le même genre d'objet, autour de 55 à 65 $.
-- Petite, réglable, une seule longueur à vérifier : port de 7 € plus crédible que pour un oreiller en mousse.
-- Une démonstration facile à filmer : elle s'ouvre d'une main et s'étire.
-- Le vrai risque : la demande prouvée est **américaine**. En France : inconnue.
-- À vérifier : longueur utile (jusqu'à quel tour de taille), force de l'aimant, nickel, dessin différent de Groove Life. Un [test](https://the-gadgeteer.com/2024/04/19/groove-life-ultra-belt-review-it-holds-my-pants-up/) prévient que l'aimant peut gêner un pacemaker (Extrait) : à écrire sur la fiche. Brevet Groove Life : non trouvé, donc inconnu.
-- À 49,90 €, il ne reste que 10,86 € : le prix de 64,90 € est obligatoire.
+**Il se vend en France (Extraits)** : au moins six enseignes en proposent, dont [La Redoute](https://www.laredoute.fr/pplp/cat-299854.aspx), [Boulanger](https://www.boulanger.com/c/coussin-de-voyage), [Nature & Découvertes](https://www.natureetdecouvertes.com/mode/accessoires-voyage/coussins-confort/coussin-de-voyage-avec-memoire-de-forme-92253980), [Pearl](https://www.pearl.fr/article/NX8715/coussin-de-voyage-a-memoire-de-forme), [Auchan](https://www.auchan.fr/toilinux-coussin-de-voyage-a-memoire-de-forme-enroulable-gris/pr-9a0f4707-5722-4203-99db-06fbdb53a1e8) et Rue du Commerce. Un [comparatif français](https://meilleurtest.fr/comparatif-coussin-de-voyage/) affiche 5 359 avis pour son premier choix (pays et dates des avis inconnus). Nombre d'acheteurs français : inconnu.
 
-### Oreiller : beaucoup vendu, mais prix difficile à tenir
-- [Trtl Pillow Plus](https://eu.trtltravel.com/products/trtl-pillow-plus) : 89,99 € en Europe (Extrait). La catégorie accepte donc des prix élevés, mais pour des formes de marque.
-- Le modèle aux 22 531 ventes est le « U » banal à 18 € en magasin. Le modèle enveloppant, proche du haut de gamme, coûte [4,26 $ dès 1 pièce, mais n'affiche que 25 ventes](https://www.alibaba.com/product-detail/Luxury-Modal-Travel-Wrap-Pillow-360_1601590579915.html) (Lu) : 20,13 € avant pub.
-- La mousse prend de la place. À 12 € de port et 4,45 $ d'achat : 14,95 €, sous le minimum.
-- Ne rien promettre sur les cervicales ou la douleur (santé).
+**Comment monter la valeur**
+- Vendre « le kit vol long-courrier », pas un oreiller : oreiller, housse lavable, pochette, bouchons et masque simple si le vendeur les fournit. Pas de masque en soie (refusé).
+- Vidéo avant / après : la tête qui tombe, puis la tête tenue.
+- Moment : départs d'hiver, puis ponts de mai et été.
 
-### Organisateur : le plus vendu, mais je le déconseille
-- Il faut une taille par modèle de sac, et le vendre cher demande d'écrire « Neverfull » ou « Speedy », des marques protégées.
-- 10 pièces minimum. À l'unité : [3,40 $](https://www.alibaba.com/product-detail/Fashion-Organizer-Medium-Size-Felt-Handbag_1601607254711.html), ventes non affichées (Lu).
+**Risques**
+- **Le port décide de tout** : à 9 € de port, il reste 14,83 € ; à 12 €, 11,83 €. La mousse est légère mais prend de la place. Port vers la France : non lu.
+- La forme « escargot » peut ressembler à un modèle protégé : non vérifié.
+- Interdit d'écrire « cervicales », « douleur » ou « orthopédique » : promesse de santé.
+- Mousse trop ferme ou odeur à l'ouverture : seul un échantillon le dira.
 
-## Les autres objets regardés
+### 2. Support d'ordinateur
+- Ce n'est pas un appareil électrique. Petit et plat : port de 7 € plus crédible. Ouverture à vérifier avec l'utilisateur, qui refuse « l'électronique ».
+- Monter la valeur : « le bureau qui tient dans le sac », avec housse, pour le télétravail.
+- Risque : objet très répandu, donc peu surprenant en vidéo. L'annonce à 30K+ de la liste est une paire de petits pieds à 1,04 $, pas ce modèle.
 
-| Objet | Vendu cher par (Extrait) | Alibaba (Lu) | Pourquoi il s'arrête |
+### 3. Ceinture en cuir
+- Sans trou, elle se coupe à la bonne longueur : une seule taille à vérifier. Bon cadeau, surtout en juin (fête des Pères).
+- Monter la valeur : coffret, « réglage au demi-centimètre », deux boucles.
+- Risque : « cuir véritable » à prouver sur échantillon. Éviter les annonces « Famous Brand », possibles copies.
+
+## Les autres objets, reclassés par ventes AliExpress
+
+| Objet | Ventes affichées (Lu) | Reste avant pub | Pourquoi il n'est pas dans les trois |
 |---|---|---|---|
-| Portefeuille en métal | [Ridge, 94,99 $](https://www.bestbuy.com/site/6562663.p) | [1,75 à 1,98 $ dès 1, 2 999 vendus](https://www.alibaba.com/product-detail/Premium-Metal-Wallet-for-Men-RFID_1601853852285.html) | Meilleure marge (22,26 €), mais [Ridge attaque en justice pour ses brevets](https://www.patsnap.com/resources/blog/litigation/the-ridge-wallet-vs-shenzhen-pincan-wallet-patent-dispute-ends-in-dismissal-patsnap-eureka/), y compris un vendeur chinois. Risque de copie |
-| Support d'ordinateur pliable | [Roost, environ 80 à 90 $](https://packhacker.com/blog/general/laptop-stand-showdown-the-roost-2-0-vs-the-nextstand-k2/) | [3,57 $ dès 1, 3 153 vendus](https://www.alibaba.com/product-detail/Portable-Ergonomic-Height-Adjustable-Laptop-Stand_1601640663446.html) | 20,77 € avant pub, mais le rival Nexstand est à environ 30 $. **Remplaçant** |
-| Sweat-plaid géant | [Oodie, 79 € en Irlande](https://www.her.ie/life/this-oodie-dupe-helps-cut-heating-bills-and-its-a-fraction-of-the-price-647454), [8 millions vendus selon la marque](https://theoodie.co.uk/pages/about) | [9 $ dès 1, 223 vendus](https://www.alibaba.com/product-detail/Winter-Warm-Adults-Long-Polyester-Soft_1601169442854.html) | Lourd : 15,70 € avec 7 € de port, 7,70 € avec 15 € (supposé). Produit d'hiver, à revoir en août |
-| Ceinture en cuir à cran | Aucune boutique à 45 € trouvée | [3,22 $ dès 2, 6 164 vendues](https://www.alibaba.com/product-detail/Wholesale-Classic-Automatic-Buckle-Custom-Design_1601909233820.html) | Équivalent conseillé à [22,95 €](https://www.bol.com/be/fr/p/the-leather-goods-craft-riem-de-buffle-de-haute-qualite-cuir-integral-zwart-ceinture-en-cuir-de-premium-ceintures-de-luxe-pour-hommes-taille-120/9300000225689520/) |
-| Ceinture tactique à cran | Non cherché | [5,80 $ dès 1, 3 053 vendues](https://www.alibaba.com/product-detail/Gina-Double-Thickened-Tactical-Nylon-EDC_1601514921664.html) | Vendue comme ceinture pour arme |
-| Bandoulière large de sac | Aucun prix entre 45 et 90 € lu | [1,23 $ dès 2, 591 vendues](https://www.alibaba.com/wholesale/wide-bag-strap-replacement.html) | Prix cher non prouvé |
-| Cubes de rangement de valise | Non cherché | [24 796 vendus, mais dès 500](https://www.alibaba.com/product-detail/Wholesale-Compression-Packing-Cubes-6-Set_1601698637282.html) | Quantité trop haute ; à petite quantité, au plus 1 400 vendus |
-| Pommeau de douche filtrant | Non cherché | [7,20 $ dès 1, 1 582 vendus](https://www.alibaba.com/product-detail/Filtered-Shower-Head-for-Healthier-Hair_1601593240430.html) | Vendu avec des promesses peau et cheveux |
-| Collier photo à projection | Non cherché | [2,69 $ dès 1, 56 vendus](https://www.alibaba.com/wholesale/photo-projection-necklace.html) | Ventes affichées trop faibles |
-| Collier en moissanite | Non cherché | [11,03 $ dès 1, 213 vendus](https://www.alibaba.com/product-detail/D-Color-VVS1-Moissanite-Round-Pendant_1601894589001.html) | Au-dessus de 10 $ |
-| Étui à clés en cuir | Orbitkey : site bloqué | [2,85 $ dès 5, 76 vendus](https://www.alibaba.com/wholesale/key-organizer-leather.html) | Ventes faibles, prix cher non lu |
-| Parapluie inversé | Blunt : site bloqué | [2,69 $ dès 3, 2 001 vendus](https://www.alibaba.com/wholesale/windproof-inverted-umbrella.html) | Prix cher non lu, long à expédier |
-| Sous-main de bureau | Non cherché | [1,56 $ dès 1, 519 vendus](https://www.alibaba.com/product-detail/60-30cm-Leather-Desk-Pad-Customized_1601568065284.html) | Prix cher non lu |
+| Porte-cartes en métal | [30K+ à 1,33 $, 10K+ à 3,19 $](https://www.aliexpress.com/w/wholesale-metal-card-holder-wallet-men.html?SortType=total_tranpro_desc) | 21,13 € à 3,19 $ | **Le plus vendu avec l'oreiller**, et la marque française [Ögon](https://www.commeuncamion.com/2025/11/11/ogon-le-porte-cartes-francais-au-design-scandinave/) en vit. Écarté pour le droit, pas pour le prix : [Ridge attaque les copies de ses brevets](https://www.patsnap.com/resources/blog/litigation/the-ridge-wallet-vs-shenzhen-pincan-wallet-patent-dispute-ends-in-dismissal-patsnap-eureka/). À rouvrir avec un modèle dont le vendeur prouve ses droits |
+| Bandoulière de sac | [10K+ à 1,33 $, 8K+ à 2,55 $](https://www.aliexpress.com/w/wholesale-wide-bag-strap.html?SortType=total_tranpro_desc) | 21,73 € à 2,55 $ | Modèles basiques en nylon : je ne vois pas comment en faire un objet à 64,90 €. Lot de trois possible. 3,5/10 |
+| Organisateur de sac en feutre | [6K+, 4,25 $](https://www.aliexpress.us/item/3256808473757183.html) ; 8K+ pour un modèle « Longchamp » | 20,14 € | Une taille par sac, et se vend en citant des marques protégées. 3,5/10 |
+| Cubes de rangement de valise | [4K+, 5,33 $ les 3](https://www.aliexpress.com/w/wholesale-compression-packing-cubes.html?SortType=total_tranpro_desc) | 19,13 € | Correct. **Bon complément de l'oreiller** dans une boutique voyage. 4/10 |
+| Ceinture à boucle magnétique | [458 et 422](https://www.aliexpress.com/w/wholesale-magnetic-buckle-elastic-belt.html?SortType=total_tranpro_desc) | 19,90 € à 4,50 $ | Trop peu vendue. Groove Life a 8 630 avis, mais aux États-Unis. 2,5/10 |
+| Sweat-plaid géant | [3K+, mais 30,09 $](https://www.aliexpress.us/item/3256807161913763.html) | non calculé | Au-dessus de 10 $. À 9 $ sur Alibaba, 223 vendus. Lourd |
+| Parapluie inversé | Liste AliExpress vide ; [2 001 sur Alibaba, dès 3](https://www.alibaba.com/wholesale/windproof-inverted-umbrella.html) | non calculé | Long à expédier |
 
-Total : 16 objets.
+Vus seulement sur Alibaba, sans ventes AliExpress lues : pommeau de douche filtrant (1 582 vendus, promesses peau et cheveux), collier photo à projection (56), collier moissanite (213, au-dessus de 10 $), étui à clés (76), sous-main (519), ceinture tactique (3 053, vendue pour port d'arme). Total : 16 objets.
 
 ## Ce qui manque
-- Ventes AliExpress, prix Amazon France exact, poids, port vers la France : inconnus.
-- Aucune pub vérifiée : quota Brandsearch à 0, facebook.com interdit.
-- Photos des annonces non regardées. Sites bloqués, une tentative chacun : Trtl, Cabeau, Ostrichpillow, Ridge, Mission Belt, SlideBelts, Groove Life, Xouxou, Oodie, Orbitkey, Samorga, Blunt.
+- Prix unitaire et port vers la France, poids, photos, mauvais avis : non lus.
+- Demande chiffrée en France : inconnue. Aucune pub vérifiée (quota Brandsearch à 0, facebook.com interdit).
+- 13 sites bloqués par le réseau, une seule tentative chacun : 12 boutiques et meilleurtest.fr.
 
 ## Premier geste
-Ouvrir AliExpress à la main, chercher « magnetic buckle elastic belt », trier par commandes et envoyer une capture : nombre de ventes, prix, port vers la France. **Sous 1 000 ventes ou au-dessus de 8 € de port, on arrête.** (Seuils choisis par moi.)
+L'utilisateur ouvre la [liste AliExpress des oreillers](https://www.aliexpress.com/w/wholesale-memory-foam-travel-neck-pillow.html?SortType=total_tranpro_desc) avec livraison en France, clique sur le premier et envoie une capture : prix à l'unité, port, délai. **Si prix + port dépassent 16 €, on passe au support d'ordinateur** (à 7,79 $ et 8,80 € de port, on est juste à 15 €).
