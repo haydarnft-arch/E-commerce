@@ -1,6 +1,7 @@
 import unittest, sys, pathlib
 sys.path.insert(0, str(pathlib.Path(__file__).parent))
 from finance import calcul
+from devis import devis
 from base import noter, evolution, BAREME
 class T(unittest.TestCase):
     def test_sac_109(self):  # chiffres du 24/12 : 23,08 € de reste
@@ -12,6 +13,10 @@ class T(unittest.TestCase):
         self.assertAlmostEqual(calcul(119.99, 42.60, 20, categories=3)["reste_avant_pub"], 2.23, delta=0.02)
     def test_perte(self): self.assertIsNone(calcul(20, 30)["roas_rentabilite"])
     def test_mode_faux(self): self.assertRaises(ValueError, calcul, 50, 5, 5, "magie")
+    def test_devis_lot(self):  # calcul à la main du 25/12 : 33,98 € rendu, 36,12 € avant pub
+        d = devis(13.90 * 0.87, 60, 10, 89.90)
+        self.assertAlmostEqual(d["rendu"], 33.98, delta=0.02); self.assertAlmostEqual(d["reste_avant_pub"], 36.12, delta=0.03)
+    def test_devis_faux(self): self.assertRaises(ValueError, devis, 10, 10, 0, 89.90)
     def test_bareme(self): self.assertEqual(sum(BAREME.values()), 100)
     def test_sans_preuve_zero(self): self.assertEqual(noter({"rentabilite": {"points": 20}})["total"], 0)
     def test_confiance_faible_bloque(self):

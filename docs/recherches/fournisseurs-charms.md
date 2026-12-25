@@ -92,3 +92,12 @@ Même méthode que la décision : objets + guide 0,50 + port + droit 4 % + TVA d
 - Prix du bracelet argenté chez DoreenBeads. Les prix extraits peuvent être anciens : une fiche avait été enregistrée il y a 991 jours.
 
 Recherche : 20 requêtes sur 20 (dont une en erreur), plus quelques pages ouvertes une seule fois. Aucun message, achat ni commit.
+
+## Lire un devis en 10 secondes (lot de 10, vendu 89,90 €, limite de 38 € rendu client)
+| Port annoncé pour tout le lot | Prix maximum d'un pack complet |
+|---|---|
+| 60 $ | 18,49 $ |
+| 100 $ | 14,49 $ |
+| 130 $ | 11,49 $ |
+
+Au-dessus : négocier ou arrêter. Calcul exact : `python3 systeme/devis.py --objets-usd PRIX_DU_PACK --port-lot-usd PORT_DU_LOT --prix 89.90`. Droit de 4 %, dossier de 20 € par lot et envoi client à 7,90 € repris de `DECISION-FINALE.md`.
