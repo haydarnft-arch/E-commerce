@@ -21,6 +21,7 @@ Voir `research_notes/Quete 8 sur 10/BRIEF-X2.md` et la tâche X2 de la file.
 - Meilleur pack avant la quête : valise de maternité, 5/10 (`DECISION-EXPERT.md`). Puis chien (`PACK-FINAL.md`), sacoche (`PRODUIT-CHOISI.md`), Vander (`DECISION-VANDER.md`).
 
 ## Décisions de l'utilisateur
+- Pack Mariée : refusé (25/12, « c'est nul »). Ce n'est plus le plan B. Ne plus le proposer.
 - Foulard, même en soie : refusé (25/12). Ne plus le proposer.
 - Ne pas toucher à la boutique Vander ni à ses prix barrés. Pas de créatifs ou vidéos pour le moment. Il ajoute lui-même la mention « photo retouchée ».
 - Il veut du concret : une seule réponse, pas des listes. Idéal : environ 10 € d'objets, vendu 60 € ou plus.

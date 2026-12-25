@@ -6,6 +6,6 @@
 
 Ce qui n'élimine plus : x3, 600 g, concurrence, prix bas ailleurs (à signaler), absence de nouveauté, pack ou produit seul.
 Ce qui élimine toujours : illégal ou dangereux, marque ou copie, santé, cosmétique, alimentaire, enfant, électronique (refus de l'utilisateur), vêtements à tailles sauf demande exceptionnelle.
-Refus personnels de l'utilisateur, à ne jamais reproposer : foulard (même soie), sacoche simple, créatifs. Regarder les raisons dans `python3 systeme/base.py liste` : un refus pour marge x3 ou concurrence peut être rouvert ; un refus « par l'utilisateur » non.
+Refus personnels de l'utilisateur, à ne jamais reproposer : foulard (même soie), pack Mariée, sacoche simple, créatifs. Regarder les raisons dans `python3 systeme/base.py liste` : un refus pour marge x3 ou concurrence peut être rouvert ; un refus « par l'utilisateur » non.
 
 Honnêteté : preuve avec lien et étiquette, rien d'inventé, note de confiance réelle non gonflée. Jamais facebook.com, aucune protection contournée, aucun achat, message ou inscription.

@@ -452,12 +452,17 @@
     "date": "2026-12-25",
     "raison": "Repli : 89,90 €, confiance 5,5/10, nickel et taxes à prouver",
     "statut": "A_SURVEILLER"
+   },
+   {
+    "date": "2026-12-25",
+    "raison": "Refusé par l'utilisateur le 25/12/2026",
+    "statut": "REJET"
    }
   ],
   "nom": "Pack Mariée (voile court, peigne, parure, guide)",
   "note": null,
   "premiere_detection": "2026-12-25",
-  "statut": "A_SURVEILLER"
+  "statut": "REJET"
  },
  "pack-soiree-charms": {
   "categorie": "bijoux, cadeau de groupe",
