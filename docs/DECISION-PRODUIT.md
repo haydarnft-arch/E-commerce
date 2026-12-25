@@ -1,3 +1,5 @@
+**REFUSÉ PAR L'UTILISATEUR le 25/12/2026 (« j'aime pas ce business »). Ne plus proposer. Nouvelle recherche : `research_notes/Quete 8 sur 10/BRIEF-WAOUH.md`.**
+
 # Produit choisi (25/12/2026) : la toile diamant d'après la photo du client
 
 Statut : **choix proposé à l'utilisateur, à tester sur échantillon.** Rien commandé, rien publié. Confiance du contradicteur : **5/10**.
