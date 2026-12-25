@@ -279,6 +279,23 @@
   "premiere_detection": "2026-12-14",
   "statut": "A_SURVEILLER"
  },
+ "etui-montres": {
+  "categorie": "accessoire homme",
+  "concurrents": [],
+  "derniere_observation": "2026-12-25",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-25",
+    "raison": "3/10 : 12 avis récents sur l'étui, Amazon 49,95 €, perte à 79 €. d8-etui-montre.md",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Étui de voyage cuir 3 montres",
+  "note": null,
+  "premiere_detection": "2026-12-25",
+  "statut": "REJET"
+ },
  "foulard-soie": {
   "categorie": "accessoire femme",
   "concurrents": [],
