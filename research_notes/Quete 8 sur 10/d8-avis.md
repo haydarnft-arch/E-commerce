@@ -14,3 +14,9 @@ Google Trends et centre de transparence Google : une tentative chacun, refus 429
   Piège : les avis d'iDiamond datés de décembre 2026 parlent de commandes de 2020 et 2021 (Lu). Dates refaites, non comptés.
 - **Housse de canapé, surtout d'angle** : La Maison des Housses, La Maison de la Housse, Housse Concept, Maxihousses, Housse Design, Housse Moderne, Housse de France, Soferia, Atelier de la Housse. Meilleure piste. Plaintes : taille, glisse, tissu fin, origine cachée, retour.
 - Ouverture du centre de transparence Google refaite une fois dans le navigateur après le refus 429 : erreur de ma part, résultat effacé sans lecture, 0 point.
+
+## Point d'étape 3 (40 recherches)
+- **Housse extensible** : chute nette. Sur la fiche à 4 542 avis de La Maison des Housses, avis datés affichés : 143 en 2021, 123 en 2022, 62 en 2023, 17 en 2024, 9 en 2025, 6 en 2026 (Lu).
+- **Tapis de prière en mousse** : Sujud Care, 54,90 € l'un, 99,90 € les deux (Lu). 736 avis affichés, sans date : non comptés.
+- **Hamac** : source d'avis datés et lisible trouvée, la [Société des Avis Garantis](https://www.societe-des-avis-garantis.fr/la-maison-du-hamac/) (Lu), pour La Maison du Hamac (hamac.fr).
+- TikTok, bibliothèque commerciale : une tentative, contrôle anti-robot, 0 point. Fiches Alibaba : contrôle anti-robot, seules les listes sont lues.
