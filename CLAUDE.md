@@ -20,6 +20,8 @@
 - Dropshipping : aucun stock. Objet à 1-10 $, très vendu sur AliExpress ou Alibaba, revendu 60-70 €.
 - Le prix des concurrents ne sert pas à éliminer un produit ni à baisser sa note. La concurrence sert seulement à prouver la demande. L'utilisateur se charge de vendre et de faire monter la valeur, par des moyens honnêtes.
 
+- Dans les réponses, ne pas parler de pub sauf si l'utilisateur en parle ou si une dépense de pub est en jeu. Donner la « marge par vente » : après objet, port, TVA, douane et retours.
+
 # Point de repère
 
 - `docs/MISSION.md` est la mission donnée par l'utilisateur. Elle prime sur les anciens critères de produit. Les règles d'honnêteté et de sources ci-dessus restent valables.

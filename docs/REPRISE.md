@@ -10,7 +10,7 @@ Objet à 1-10 $, très vendu sur AliExpress ou Alibaba, revendu 60-70 €, drops
 
 Fournisseur : PrintKK (`creations/toile-photo/fournisseurs.md`), échantillon à 21-24 € à faire commander par l'utilisateur. Remplaçant : peinture par numéros photo d'abord (fiche de sécurité à obtenir), oreiller en U ensuite (3,5/10). Brouillons de la toile : `creations/toile-photo/`. Vander en pause, intacte ; ne pas mélanger les deux.
 
-**DERNIER ÉTAT : toile photo refusée par l'utilisateur. Recherche « waouh » en cours, sept experts, `BRIEF-WAOUH.md`, fichiers `waouh-*.md` et branches `claude/waouh-*`. Ce qui suit sur la toile est périmé.**
+**DERNIER ÉTAT : toile photo refusée par l'utilisateur. Recherche « waouh » en cours, six experts, `BRIEF-WAOUH.md`, fichiers `waouh-*.md` et branches `claude/waouh-*`. Ce qui suit sur la toile est périmé.**
 
 **CHOIX PROPOSÉ : toile diamant photo 50x70 à 69,90 €, voir `docs/DECISION-PRODUIT.md`. Attend le oui de l'utilisateur et un échantillon.**
 
