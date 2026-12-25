@@ -13,3 +13,10 @@ Test avant lancement : 1) cinq photos difficiles dans l'aperçu, gratuit ; 2) un
 
 Éliminés : ceinture (peu de ventes), sac sous vide (5,77 € à 64,90 €, au-dessus de 10 $), lunettes tant que CE et test UV manquent. Remplaçant : oreiller de voyage (30 000+ ventes, port réel à lire).
 Rapports : `research_notes/Quete 8 sur 10/simple-*.md` et `dropshipping-pur.md`. Expert maison rendu : plaque en métal personnalisée, 5/10, 20 000+ ventes AliExpress, demande française non prouvée ; choix inchangé.
+
+## Rétrospective demandée par l'utilisateur (25/12)
+
+- Verdict : meilleur choix **prouvé**, pas « le meilleur produit » tout court. Pubs Meta, Google Trends et TikTok jamais vus.
+- Correction : les 195 avis Figured'Art ne sont pas tous français, **113 sont écrits en français**.
+- Rival oublié avec les nouvelles règles : **peinture par numéros d'après photo**, 40 x 50. Figured'Art : 491 avis sur 12 mois, dont 305 en français (Lu). PrintKK 3,54 $ + port 10,11 $ : 21,36 € avant pub à 69,90 €, contre 18,98 €. Reste derrière car une seule boutique forte et fiche de sécurité de la peinture non vue. À mettre en deuxième produit de la même boutique.
+- Avis en hausse chez les deux boutiques, mais peut-être un effet de leur collecte d'avis. Lancement après Noël : viser Saint-Valentin puis fête des Mères.
