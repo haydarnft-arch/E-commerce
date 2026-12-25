@@ -6,3 +6,10 @@ Lu = page ouverte. Extrait = résultat de recherche. 14 recherches sur 45. Brand
 - Portrait à l'huile d'après photo : achat dès 29 $, souvent 54 $ (Lu) : trop cher.
 - Bibi de cérémonie : 16 à 19 € sur Amazon (Extrait). Ceinture de mariée : 51 à 68 € chez Lace & Favour (Extrait), sous 70 €.
 - Bouquet artificiel, postiche, kimono : aucune preuve suffisante à 70 € ou plus pour l'instant.
+
+## Point à 24 recherches : la cape de pluie passe devant
+- [Flotte, cape Liberté](https://flotte.fr/en/products/liberte-rain-cape-man) : 119 €, **129 avis sur ce modèle**, 4,7/5, tailles XS à XL (Lu). [400 g](https://www.lecyclo.com/fr-be/products/cape-de-pluie-velo-unisexe-flotte-liberte-impermeable) (Lu).
+- [Le Temps des Grenouilles, poncho Anvers](https://letempsdesgrenouilles.fr/products/poncho-anvers) : 89 €, **taille unique, environ 350 g**, 6 avis (Lu) ; 533 avis pour la boutique (Lu).
+- [Rainkiss](https://rainkiss.com/products/seeing-stripe-rain-poncho) : 79 €, taille unique, 350 g, 7 000 mm, sans PFAS (Lu).
+- Fournisseur : [poncho polyester imprimé, 5 000 mm, sans PFAS, 7,90 à 8,90 $, 100 minimum](https://www.alibaba.com/wholesale/pfas-free-rain-poncho-polyester-reflective.html) (Lu).
+- Écartés : thangka (16,71 € sur eBay), étole de mariée (aucun prix de 70 € prouvé).
