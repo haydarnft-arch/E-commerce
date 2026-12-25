@@ -12,6 +12,8 @@ Fournisseur : PrintKK (`creations/toile-photo/fournisseurs.md`), échantillon à
 
 **DERNIER ÉTAT : toile photo refusée par l'utilisateur. Recherche « waouh » en cours, six experts, `BRIEF-WAOUH.md`, fichiers `waouh-*.md` et branches `claude/waouh-*`. Ce qui suit sur la toile est périmé.**
 
+Favori provisoire, non validé : chignon postiche à pince, EPROLO 2,54 $ + port 5,46 $ (Lu), 64,90 €, marge 23,64 € par vente. Manque : avis français de 2026. Attendus : `claude/waouh-pubs`, `claude/waouh-etranger`, puis contradicteur.
+
 **CHOIX PROPOSÉ : toile diamant photo 50x70 à 69,90 €, voir `docs/DECISION-PRODUIT.md`. Attend le oui de l'utilisateur et un échantillon.**
 
 **Finalistes au 25/12, en contre-expertise (`simple-contradicteur.md`) :** toile diamant photo 50x70 (favori, seule demande française prouvée), lunettes polarisées, sac sous vide (hors limite de 10 $). Outsider : oreiller de voyage. Ceinture magnétique tombée (458 ventes au mieux sur AliExpress).
