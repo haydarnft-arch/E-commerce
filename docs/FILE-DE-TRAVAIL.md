@@ -15,6 +15,8 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q8. Calculateur de devis pour un lot importé (`systeme/devis.py`, testé)
 - [x] Q9. Plan B recalculé en petit lot : pack Mariée gardé, voile long seul écarté (`docs/recherches/plan-b-mariee.md`)
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
+- [x] Toile photo : page produit et test d'échantillon en brouillon (`creations/toile-photo/`).
+- [ ] Toile photo : trouver comment envoyer la photo au fournisseur sans le faire à la main.
 - [x] SIMPLE. `BRIEF-SIMPLE.md` : 6 experts lancés le 25/12 (fichiers `simple-*.md`), puis cfo, contradicteur et directeur, puis un seul choix.
 - [x] DS. Dropshipping pur (`BRIEF-DROPSHIPPING.md`), branche claude/dropshipping-pur, puis `contradicteur`.
 - [x] D8. (Fini : aucun à 8, `docs/DECISION-DOUBLE-8.md`.) Double 8/10 (`BRIEF-DOUBLE-8.md`) : 5 sessions lancées le 25/12, duo broderie diamant photo annoncé 9/10, attaque par `contradicteur` et vérification de l'étui à montres en cours.
