@@ -1,5 +1,21 @@
 # Plan de lancement du masseur (26/12/2026)
 
+## VERSION PETIT BUDGET (26/12, prime sur le reste du plan)
+**La semaine Google à 300 € est reportée** : l'argent disponible ne couvre pas à la fois l'ouverture, les commandes, les remboursements et la pub. L'ordre de la méthode reste le même, seule la date de Google change.
+
+| Étape | On paie | Condition pour y aller |
+|---|---|---|
+| 1. Masseur de test, vidéos faites par l'utilisateur | 30,70 € | PDF du vendeur conforme |
+| 2. Ouverture : médiateur 150 € (haut retenu), Shopify et adresse 16,20 €, assurance 25 € | 191,20 € | SIRET, masseur de test bon, recyclage confirmé à 0 € par écrit |
+| 3. Vendre sans payer : vidéos, fiches gratuites de Google, SEO | 0 € | Garder de quoi avancer 2 masseurs (61,40 €) et rembourser 1 client (69,90 €) |
+| 4. Google Ads | 300 € gagnés, pas sortis de la poche | Environ 15 unités vendues sans pub (20,07 € chacune), versements Shopify reçus |
+
+- **Recyclage à sa charge (372 €) : on n'ouvre pas.**
+- Jamais plus de 2 masseurs à avancer en même temps ; au-delà, la boutique passe en « épuisé » jusqu'au versement.
+- Créateur payé, Trybe, Meta et duo d'essai : après les premiers gains.
+- Ni crédit ni paiement en plusieurs fois pour lancer.
+
+
 **Brouillon : rien n'est payé, envoyé ni publié.** Le seul document à lire. Les autres servent de réserve.
 
 **En trois phrases.** Ouvrir la boutique en 7 jours après le SIRET est tenable, si le masseur de test est commandé maintenant. La première pub Google arrivera plutôt entre le jour 9 et le jour 14, car Google doit d'abord valider le site. **Test décidé le 26/12 : 300 € payés de Google Ads en une semaine.** Total à prévoir : **environ 1 450 €**, ou 1 100 € si le recyclage est officiellement couvert ; avec 600 € et le recyclage à ta charge, on prépare tout, mais on n'ouvre pas.
