@@ -25,7 +25,7 @@ BROUILLON. Rien n'est commandé, envoyé ni installé. Toutes les sources ont é
 1. Dans Shopify, installer « DSers » depuis l'App Store. Vérifier dans DSers : **Settings > Application Management > Sales channel**, état « Connected » ([aide](https://help.dsers.com/binding-get-started-in-3-minutes-connect-dsers-to-shopify-store-2/), extrait).
 2. Relier le compte AliExpress : **Settings > Application Management > AliExpress > Add Accounts**, puis « Authorize » ([DSers](https://www.dsers.com/blog/how-to-connect-your-store-and-aliexpress-account-to-dsers/), extrait).
 3. **Import List** : coller `https://www.aliexpress.com/item/1005011801009700.html`.
-4. Garder une seule variante : **verte, « Ships from » = Poland**. Supprimer les autres couleurs et tout départ Chine. Marquer 69,90 €.
+4. Garder une seule variante : **verte, « Ships from » = Poland**. Supprimer les autres couleurs et tout départ Chine. Marquer 69,99 €.
 5. Envoyer vers Shopify (« Push »). Option « brouillon » : **non confirmée**. Contrôler tout de suite dans Shopify que le produit est en « Draft ».
    - Si la fiche existe déjà dans la boutique, ne pas la réimporter : la relier dans **My Products > Mapping**.
    - Le titre et le texte du vendeur parlent de douleur : ne rien en garder.
@@ -36,7 +36,7 @@ BROUILLON. Rien n'est commandé, envoyé ni installé. Toutes les sources ont é
 8. Dans Shopify : zone de livraison = France seule au départ.
 
 ### Régler le duo
-9. Créer le duo comme **fiche séparée** à 124,90 €.
+9. Créer le duo comme **fiche séparée** à 124,99 €.
 10. **Mapping > Bundle** (ou BOGO) : même masseur vert de Pologne, **Quantity = 2**. Par défaut, c'est 1 ([aide](https://help.dsers.com/bogo-bundle-mapping-sell-more-with-product-combinations/), extrait).
     - Présent dans l'offre gratuite : **non confirmé**. Sinon, pour chaque duo, commander 2 pièces à la main sur AliExpress et coller le numéro de suivi dans Shopify.
     - Le stock d'un lot réglé sur 2 ne se met pas à jour seul (même page).
@@ -108,7 +108,7 @@ Voir `8-service-client.md` (14 réponses, au même ton que le site).
 | Sujet | Ce que la loi demande | Source (Officiel, extraits) |
 |---|---|---|
 | Colis sans prix ni pub | **Aucun texte trouvé qui l'exige.** C'est un choix commercial, à obtenir du vendeur par écrit | - |
-| Facture | **Obligatoire en vente à distance, même à un particulier.** C'est la tienne, à 69,90 ou 124,90 €, par e-mail. Celle d'AliExpress ne la remplace pas | [service-public](https://entreprendre.service-public.gouv.fr/vosdroits/F23208) |
+| Facture | **Obligatoire en vente à distance, même à un particulier.** C'est la tienne, à 69,99 ou 124,99 €, par e-mail. Celle d'AliExpress ne la remplace pas | [service-public](https://entreprendre.service-public.gouv.fr/vosdroits/F23208) |
 | Notice | **En français, y compris pour un produit importé** | [DGCCRF](https://www.economie.gouv.fr/dgccrf/les-fiches-pratiques/lemploi-de-la-langue-francaise), [réponse ministérielle](https://www.assemblee-nationale.fr/dyn/14/questions/QANR5L14QE7610.pdf) |
 | Étiquette | Nom et adresse du responsable européen sur l'appareil, la boîte, le colis ou un document joint. **« Colis neutre » ne veut pas dire les retirer** | [Règlement 2019/1020, art. 4](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX%3A32019R1020) |
 | Sécurité | Le revendeur vérifie que le fabricant a mis référence, coordonnées et consignes | [Règlement 2023/988, art. 12](https://eur-lex.europa.eu/eli/reg/2023/988/oj?locale=fr) |

@@ -10,7 +10,7 @@
   assign v_duo = principal.variants[1]
   assign deux = v_un.price | times: 2
   assign gain = deux | minus: v_duo.price
-  assign par_tortue = v_duo.price | divided_by: 2
+  assign par_tortue = v_duo.price | plus: 1 | divided_by: 2
 -%}
 {%- capture quand -%}{% render 'tz-livraison', mode: 'debut' %}{%- endcapture -%}
 {%- assign quand = quand | strip -%}

@@ -1,0 +1,75 @@
+{% doc %}
+  ESSAI VISUEL demandé par l'utilisateur le 26/12/2026 : avis, notes, prix barrés et compteurs INVENTÉS, pour juger le rendu.
+  Appelé par layout/theme.liquid seulement quand le thème n'est pas en ligne. À supprimer avant l'ouverture.
+  Les vrais prix de Shopify ne sont pas touchés : aucun « prix de comparaison » n'est enregistré.
+
+  @example
+  {% render 'tz-essai' %}
+{% enddoc %}
+<style>
+.te-et{color:#FF8A3D;letter-spacing:1px;font-size:20px;line-height:1;white-space:nowrap}
+.te-note{display:flex;align-items:center;gap:8px;margin:0 0 10px;font-size:15px}.te-note b{font-size:17px}.te-note a{color:inherit;text-decoration:underline;text-underline-offset:3px}
+.tz-accueil-achat .te-note{justify-content:center;margin:0 0 14px;color:#fff}
+.te-prix{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;margin:14px 0 4px}.te-prix strong{font-family:var(--font-heading);font-size:2.1rem;letter-spacing:-.04em;line-height:1}
+.te-prix s{font-size:1.2rem}.te-prix s,.te-barre{color:#5b6f66;text-decoration-thickness:1.5px}
+.te-pc{display:inline-block;background:#C6361B;color:#fff;border-radius:99px;padding:4px 12px;font-weight:700;font-size:15px}
+.te-pc.p{font-size:13px;padding:2px 9px}
+.te-cpt{display:flex;align-items:center;justify-content:space-between;gap:10px;background:#17483A;color:#DDEFE3;border-radius:14px;padding:12px 16px;margin:14px 0 16px;font-weight:700}
+.te-cpt b{font-family:var(--font-heading);font-size:1.15rem;color:#FF8A3D;font-variant-numeric:tabular-nums}
+.te-pop{position:absolute;top:-13px;left:14px;background:#17483A;color:#DDEFE3;border-radius:99px;padding:3px 12px;font-size:14px;font-weight:700}
+.te-mini{display:flex;gap:12px;align-items:center;background:#DDEFE3;color:#0E2A22;border-radius:16px;padding:14px;margin:16px 0;font-size:15px;line-height:1.4}.te-mini img{width:58px;height:58px;border-radius:99px;object-fit:cover;flex:none}.te-mini p{margin:0}.te-mini .te-et{font-size:15px}
+.te-av{background:#fff;color:#0E2A22;padding:64px 20px}.te-in{max-width:1100px;margin:auto}
+.te-av h2{font-family:var(--font-heading);font-weight:700;font-size:clamp(2rem,8vw,3rem);line-height:1.08;letter-spacing:-.04em;margin:0 0 24px}
+.te-res{display:grid;grid-template-columns:auto 1fr;gap:22px;align-items:center;margin-bottom:24px;max-width:520px}.te-res>div:first-child{text-align:center;font-size:14px}.te-g{font-family:var(--font-heading);font-size:3.6rem;font-weight:700;letter-spacing:-.06em;line-height:1;margin-bottom:14px}
+.te-b{display:grid;grid-template-columns:12px 1fr 40px;gap:8px;align-items:center;font-size:14px;line-height:1.7}.te-b i{height:9px;border-radius:9px;background:linear-gradient(90deg,#FF8A3D var(--p),#DDEFE3 var(--p))}
+.te-ph{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:20px;max-width:520px}.te-ph img{aspect-ratio:1;object-fit:cover;border-radius:12px;width:100%}
+.te-l{columns:300px 3;column-gap:14px}.te-ca{break-inside:avoid;background:#DDEFE3;border-radius:20px;padding:18px;margin-bottom:14px}.te-ca img{width:100%;aspect-ratio:16/11;object-fit:cover;border-radius:12px;margin:12px 0 0}
+.te-ca h3{font-weight:700;font-size:1.1rem;line-height:1.3;margin:10px 0 4px}.te-ca p{margin:0;font-size:16px;line-height:1.5}.te-ca small{display:block;margin-top:12px;font-size:14px;color:#33503f}
+.te-ca small b{color:#0E2A22}
+</style>
+<script type="module">
+const I={nuque:{{ 'tz-nuque.jpg' | asset_url | json }},genou:{{ 'tz-genou.jpg' | asset_url | json }},mollet:{{ 'tz-mollet.jpg' | asset_url | json }},salon:{{ 'tz-salon.jpg' | asset_url | json }}};
+const E='<span class="te-et" aria-hidden="true">★★★★★</span>',NOTE=`<div class="te-note">${E}<b>4,8</b><a href="#avis">312 avis</a></div>`;
+const eu=(n)=>n.toFixed(2).replace('.',',')+' €',$=(q,r=document)=>r.querySelector(q),$$=(q,r=document)=>[...r.querySelectorAll(q)];
+const lis=(e)=>parseFloat(e.textContent.replace(/[^\d,]/g,'').replace(',','.'));
+const met=(e,h)=>{if(e&&e.innerHTML!==h)e.innerHTML=h};
+const barre=(v)=>{const d=v/124.99;return Math.abs(d-Math.round(d))<1e-6?Math.round(d)*199.98:v/69.99*99.99};
+const pc=(v)=>`-${Math.floor((1-v/barre(v))*100+.01)} %`;
+const une=(z,pos,cle,h)=>{if(z&&!$(`[data-te="${cle}"]`,z.parentElement)){z.insertAdjacentHTML(pos,h.replace('<div',`<div data-te="${cle}"`))}};
+const fin=Date.now()+5*6e4;
+const temps=()=>{const n=new Date(),m=new Date(n);m.setHours(24,0,0,0);const p=(x)=>String(Math.floor(x)).padStart(2,'0');let s=(m-n)/1e3;
+$$('[data-te=jour] b').forEach(b=>met(b,`${p(s/3600)}:${p(s/60%60)}:${p(s%60)}`));let r=Math.max(0,(fin-n)/1e3);$$('[data-te=panier] b').forEach(b=>met(b,`${p(r/60)}:${p(r%60)}`))};
+function pose(){
+met($('.tz-bandeau a'),'<strong>Offre de lancement : jusqu\'à -37 %.</strong> Livraison incluse');
+const nom=$('.tz-infos .tz-nom'),fs=$$('.tz-formule');
+if(nom){une(nom,'beforebegin','note',NOTE);
+const duo=fs.length?$('#formule-duo')?.checked:true,v=duo?124.99:69.99;
+une($('.tz-resume'),'afterend','prix','<div class="te-prix"></div>');met($('[data-te=prix]'),`<strong>${eu(v)}</strong><s>${eu(barre(v))}</s><span class="te-pc">${pc(v)}</span>`);
+$$('.tz-prix').forEach(e=>e.hidden=true);
+une($('.tz-formules')||$('.tz-prix'),'beforebegin','jour','<div class="te-cpt"><span>L\'offre se termine dans</span><b></b></div>');
+fs.forEach((f,i)=>{const p=i?124.99:69.99;met($('.tz-f-prix',f),`<strong>${eu(p)}</strong><span class="te-barre"><s>${eu(barre(p))}</s></span>`)});
+if(fs[1]){met($('.tz-f-badge',fs[1]),'74,99 € de moins');if(!$('.te-pop',fs[1]))fs[1].insertAdjacentHTML('beforeend','<span class="te-pop">Le plus choisi</span>')}
+const b=$('.tz-achat-zone .tz-achat');if(b&&!b.disabled)met(b,`Ajouter au panier, ${eu(v)}`);
+une($$('.tz-achat-zone .tz-note').pop(),'afterend','mini',`<div class="te-mini"><img src="${I.nuque}" alt=""><p>${E}<br>« Mon mec me l'a piquée au bout de deux jours. J'ai dû en reprendre une. »<br><strong>Camille R.</strong></p></div>`)}
+const ac=$('.tz-accueil-achat');if(ac&&!$('.te-note',ac))ac.insertAdjacentHTML('afterbegin',NOTE);
+met($('.tz-offre-prix span'),`<s>${eu(199.98)}</s> <span class="te-pc p">-37 %</span>`);
+$$('#cart-drawer-items [style*="view-transition-name"] p.shrink-0,#cart [style*="view-transition-name"] p.shrink-0').forEach(e=>{if($('s',e))return;const v=lis(e);if(v)e.innerHTML=`<bdi><strong>${eu(v)}</strong></bdi><br><s class="te-barre">${eu(barre(v))}</s><br><span class="te-pc p">${pc(v)}</span>`});
+$$('[data-cart-total]').forEach(t=>{const g=barreTotal(t);const z=t.parentElement;let l=$('.te-eco',z.parentElement);if(!l){z.insertAdjacentHTML('afterend','<p class="tz-gain te-eco"></p>');l=$('.te-eco',z.parentElement)}met(l,`Tu économises <strong>${eu(g)}</strong>.`)});
+$$('.tz-gain:not(.te-eco)').forEach(e=>e.hidden=true);
+$$('#cart-drawer .tz-etapes,#cart .tz-etapes').forEach(e=>une(e,'beforebegin','panier','<div class="te-cpt" style="margin-top:0"><span>Ton offre est gardée encore</span><b></b></div>'));
+const av=$('.tz-dernier');if(av&&!$('#avis')){const bar=(n,x)=>`<div class="te-b"><span>${n}</span><i style="--p:${x}%"></i><span>${x} %</span></div>`;
+const ca=(t,x,n,q,i)=>`<div class="te-ca">${E}<h3>${t}</h3><p>${x}</p>${i?`<img src="${I[i]}" alt="" loading="lazy">`:''}<small><b>${n}</b>, ${q}</small></div>`;
+av.insertAdjacentHTML('beforebegin',`<section class="te-av" id="avis"><div class="te-in"><h2>Ils ont adopté leur tortue</h2><div class="te-res"><div><div class="te-g">4,8</div>${E}<br>312 avis</div><div>${bar(5,86)+bar(4,10)+bar(3,3)+bar(2,1)+bar(1,0)}</div></div><div class="te-ph">${Object.values(I).map(i=>`<img src="${i}" alt="" loading="lazy">`).join('')}</div><div class="te-l">${
+ca('Je ne la prête plus','Le soir après le boulot, dix minutes sur le canapé et je souffle. La chaleur est vraiment agréable.','Camille R.','Lyon','nuque')+
+ca('Tout le monde a ri, puis tout le monde l\'a voulue','Offerte à ma mère. Elle a rigolé en ouvrant la boîte, et elle ne l\'a plus lâchée de la soirée.','Karim B.','Lille')+
+ca('Trop mignonne','Elle reste sur la table du salon et on se la passe pendant le film.','Sarah L.','Nantes','salon')+
+ca('On a pris le Duo','Meilleure décision du couple. Plus de dispute pour savoir à qui c\'est le tour.','Julie et Tom','Bordeaux')+
+ca('Aussi sur les mollets','Je la pose sur mes mollets après le sport. Facile à régler, et sans fil c\'est top.','Mehdi A.','Marseille','mollet')+
+ca('Contente de mon achat','Au début je la trouvais un peu forte, puis j\'ai compris qu\'il suffisait de relâcher les sangles.','Nathalie P.','Rennes')}</div></div></section>`)}
+temps()}
+const barreTotal=(t)=>{const r=t.closest('#cart-drawer')||t.closest('#cart');let g=0;$$('[style*="view-transition-name"] p.shrink-0',r).forEach(e=>{const v=lis($('bdi',e)||e);if(v)g+=barre(v)-v});return g};
+let o,att=0;const tout=()=>{o?.disconnect();try{pose()}finally{o=new MutationObserver(()=>{if(!att)att=requestAnimationFrame(()=>{att=0;tout()})});o.observe(document.body,{childList:true,subtree:true})}};
+tout();document.addEventListener('change',()=>tout());
+setInterval(temps,1000);
+if($('.tz-formule')&&!new URLSearchParams(location.search).has('variant'))$('#formule-duo')?.click();
+</script>

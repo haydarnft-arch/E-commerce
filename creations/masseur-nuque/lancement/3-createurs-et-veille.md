@@ -75,7 +75,7 @@ Beaucoup de ces légendes parlent de douleur ou de soulagement : **ne rien en re
 ### Brief (une page)
 > **TurtleZen : une vidéo courte avec notre masseur à petites mains**
 >
-> **Le produit :** un masseur vert, sans fil, à poser sur la nuque et les épaules. Il pétrit avec ses petites mains et diffuse une chaleur douce. 69,90 € ; le duo 124,90 €. **Tu reçois le vrai masseur.**
+> **Le produit :** un masseur vert, sans fil, à poser sur la nuque et les épaules. Il pétrit avec ses petites mains et diffuse une chaleur douce. 69,99 € ; le duo 124,99 €. **Tu reçois le vrai masseur.**
 > **À qui on parle :** des personnes qui rentrent du travail et veulent dix minutes à elles, ou offrir un objet drôle et utile.
 > **L'idée :** « On rit d'abord. Puis on ne veut plus l'enlever. »
 >
@@ -111,7 +111,7 @@ Vit en France et parle naturellement | bon son et lumière du jour | les 3 premi
 La loi vise la promotion au public contre paiement ou avantage. Le cas d'une vidéo publiée **seulement par la marque** n'est pas tranché dans les extraits lus : on garde toute la protection. Contrat à faire relire avant signature.
 
 ## 5. Quand, avec 600 €
-Tes notes : masseur 30,70 € ; marge par vente à 69,90 € de 20,07 € sans Acre, 22,01 € avec. Calculs avant toute autre pub.
+Tes notes : masseur 30,70 € ; marge par vente à 69,99 € de 20,07 € sans Acre, 22,01 € avec. Calculs avant toute autre pub.
 
 | Façon de payer | Au départ | Reste par vente (sans / avec Acre) | Masseur et vidéo remboursés après |
 |---|---|---|---|

@@ -58,7 +58,7 @@ MAILS = {
    bouton(SITE + "/products/masseur-nuque-epaules", "Faire sa connaissance") + p(f"Tu compares encore ? On a écrit un guide honnête : {lien(SITE + '/blogs/actualites/choisir-masseur-cou-nuque', '8 points à vérifier avant d’acheter')}.")),
  "8-pour-offrir": dict(pub=True, objet="Qui te l'a déjà piquée ?", apercu="Si ce n'est pas encore fait, ça va venir.", photo="tz-duo", corps=
    h("Il t'en faudrait peut-être une autre.") + p(SALUT) + p("Un mois avec la tortue. En général, quelqu'un à la maison a fini par la prendre « juste deux minutes ».") +
-   p("Si tu veux en offrir une, elle est à 69,90 €, livraison incluse. Et si vous êtes deux à en vouloir, le Duo est à 124,90 €.") +
+   p("Si tu veux en offrir une, elle est à 69,99 €, livraison incluse. Et si vous êtes deux à en vouloir, le Duo est à 124,99 €.") +
    bouton(SITE + "/products/masseur-nuque-epaules", "En choisir une autre") + p("Sinon, garde bien la tienne.")),
 }
 

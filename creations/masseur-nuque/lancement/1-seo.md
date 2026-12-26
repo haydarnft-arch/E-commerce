@@ -7,8 +7,8 @@
 | Page et adresse | Mot principal | 3 mots secondaires | Titre Google | Description |
 |---|---|---|---|---|
 | Accueil `/` | TurtleZen | masseur tortue ; masseur à petites mains ; masseur cou et nuque | TurtleZen : la tortue qui masse le cou et la nuque | Pose-la sur tes épaules : ses petites mains pétrissent et sa chaleur douce t'enveloppe. Un masseur sans fil, seul ou en Duo, livraison incluse. |
-| Fiche `/products/masseur-nuque-epaules` | masseur cou | masseur nuque ; masseur cou et épaules ; masseur cou sans fil | Masseur cou et nuque chauffant, sans fil - TurtleZen | Deux petites mains pétrissent le cou, la nuque et les épaules. 3 vitesses, 2 niveaux de chaleur, recharge USB-C. 69,90 €, livraison incluse. |
-| Duo `/products/duo-masseur-nuque-epaules` | cadeau couple détente | cadeau à deux ; duo de masseurs ; masseur à offrir | Cadeau détente à deux : 2 masseurs cou et nuque - TurtleZen | Un pour toi, un pour quelqu'un que tu aimes. Lot de 2 masseurs cou et nuque sans fil à 124,90 €, soit 62,45 € l'un, livraison incluse. |
+| Fiche `/products/masseur-nuque-epaules` | masseur cou | masseur nuque ; masseur cou et épaules ; masseur cou sans fil | Masseur cou et nuque chauffant, sans fil - TurtleZen | Deux petites mains pétrissent le cou, la nuque et les épaules. 3 vitesses, 2 niveaux de chaleur, recharge USB-C. 69,99 €, livraison incluse. |
+| Duo `/products/duo-masseur-nuque-epaules` | cadeau couple détente | cadeau à deux ; duo de masseurs ; masseur à offrir | Cadeau détente à deux : 2 masseurs cou et nuque - TurtleZen | Un pour toi, un pour quelqu'un que tu aimes. Lot de 2 masseurs cou et nuque sans fil à 124,99 €, soit 62,50 € l'un, livraison incluse. |
 | Questions `/pages/questions-frequentes` | comment utiliser un masseur cou | combien de temps ; recharge ; précautions | Utiliser un masseur cou et nuque : questions - TurtleZen | Comment le poser, le régler, le recharger ? Qui doit s'en passer ? Les réponses simples sur notre masseur cou et nuque, la livraison et les retours. |
 | Article 1 `/blogs/conseils/choisir-masseur-cou` | comment choisir un masseur cou | meilleur masseur cou ; masseur cou chauffant ; masseur shiatsu | Comment choisir un masseur cou : 8 points à vérifier | Force, chaleur, autonomie, boutons, retour : 8 questions simples à se poser avant d'acheter un masseur cou et nuque, et les promesses à fuir. |
 | Article 2 `/blogs/conseils/coussin-massant-ou-masseur-cou` | coussin massant ou masseur cou | coussin massant ; coussin massant chauffant ; coussin shiatsu | Coussin massant ou masseur cou : lequel choisir ? | L'un se cale dans ton dos, l'autre se porte sur les épaules. Place, prise, réglage, usage : les vraies différences pour choisir sans te tromper. |
@@ -160,7 +160,7 @@ Un appareil sans fil contient une batterie, le plus souvent au lithium. La répr
 
 **Et le nôtre ?**
 
-Notre petite tortue verte pétrit avec des petites mains. Elle a 3 vitesses et 2 niveaux de chaleur, se recharge en USB-C et tient jusqu'à 60 minutes selon le fabricant. Elle coûte 69,90 €, livraison incluse. Il existe des modèles moins chers, et un appareil branché peut très bien te convenir. Si le nôtre répond à ta liste, tu peux **[voir le masseur cou et nuque]** (lien vers la fiche). Tu hésites avec un coussin ? Lis **[coussin massant ou masseur cou]** (lien vers l'article 2).
+Notre petite tortue verte pétrit avec des petites mains. Elle a 3 vitesses et 2 niveaux de chaleur, se recharge en USB-C et tient jusqu'à 60 minutes selon le fabricant. Elle coûte 69,99 €, livraison incluse. Il existe des modèles moins chers, et un appareil branché peut très bien te convenir. Si le nôtre répond à ta liste, tu peux **[voir le masseur cou et nuque]** (lien vers la fiche). Tu hésites avec un coussin ? Lis **[coussin massant ou masseur cou]** (lien vers l'article 2).
 
 *Sources (Officiel, extraits) : [rétractation](https://www.justice.fr/fiche/achat-distance-droit-retractation-consommateur), [garantie](https://www.service-public.gouv.fr/particuliers/vosdroits/F11094?lang=fr), [batteries, DGCCRF](https://www.economie.gouv.fr/dgccrf/actualites-dgccrf/les-neuf-regles-dor-de-la-securite-des-batteries-au-lithium). Vitesses, chaleur, USB-C, 60 minutes : fiche du vendeur (Tes notes).*
 
@@ -213,7 +213,7 @@ Ce sont des appareils de détente. Ils ne remplacent pas un médecin. Si tu as m
 
 **Notre choix à nous**
 
-Nous avons choisi le masseur porté, avec une tortue verte dont les petites mains pétrissent. Elle est sans fil, avec 3 vitesses et 2 niveaux de chaleur. Elle coûte 69,90 €, livraison incluse. Si c'est ce que tu cherches, tu peux **[voir le masseur cou et nuque]** (lien vers la fiche). Si tu veux surtout masser ton dos, prends plutôt un coussin : tu seras plus content.
+Nous avons choisi le masseur porté, avec une tortue verte dont les petites mains pétrissent. Elle est sans fil, avec 3 vitesses et 2 niveaux de chaleur. Elle coûte 69,99 €, livraison incluse. Si c'est ce que tu cherches, tu peux **[voir le masseur cou et nuque]** (lien vers la fiche). Si tu veux surtout masser ton dos, prends plutôt un coussin : tu seras plus content.
 
 *Repères (Pas vérifié, extraits) : [coussin Beurer MG 145](https://www.auchan.fr/beurer-coussin-massant-chauffant-shiatsu-mg-145/pr-C940612), sur secteur ; [coussin rechargeable Essentiel B](https://www.auchan.fr/essentiel-b-coussin-massant-chauffant-rechargeable-eden/pr-b9813287-2902-4b77-b6c8-6c3bd6397428) ; [guide Coolblue](https://www.coolblue.be/fr/conseils/choisissez-un-coussin-de-massage.html). À relire après le test du masseur : usage des sangles et maintien en place.*
 
@@ -273,7 +273,7 @@ Garde la facture et regarde les conditions de retour le jour de l'achat. Pour un
 
 **Notre idée pour deux**
 
-Nous avons réuni deux masseurs cou et nuque dans un Duo : un pour toi, un pour quelqu'un que tu aimes. Des petites mains qui pétrissent, deux niveaux de chaleur, sans fil. Il coûte 124,90 €, livraison incluse. Si tu cherches pour une seule personne, prends-en un seul à 69,90 €. **[Voir le Duo]** (lien vers la page Duo).
+Nous avons réuni deux masseurs cou et nuque dans un Duo : un pour toi, un pour quelqu'un que tu aimes. Des petites mains qui pétrissent, deux niveaux de chaleur, sans fil. Il coûte 124,99 €, livraison incluse. Si tu cherches pour une seule personne, prends-en un seul à 69,99 €. **[Voir le Duo]** (lien vers la page Duo).
 
 *Source : [rétractation](https://www.justice.fr/fiche/achat-distance-droit-retractation-consommateur) (Officiel, extrait). Le reste est du conseil, sans chiffre.*
 

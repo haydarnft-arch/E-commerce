@@ -3,11 +3,11 @@
 - **Nom : TurtleZen.** INPI et nom de domaine : **à vérifier**.
 - Les passages entre [crochets] sont en jaune sur le site : ils restent à compléter.
 - Caractéristiques : selon le fabricant (annonce du fournisseur, « Ton fournisseur »), pas testées.
-- Prix : décision du projet. 2 × 69,90 € = 139,80 € ; 139,80 € − 124,90 € = 14,90 € ; 124,90 € ÷ 2 = 62,45 €.
+- Prix : décision du projet. 2 × 69,99 € = 139,98 € ; 139,98 € − 124,99 € = 14,99 € ; 124,99 € ÷ 2 = 62,50 €.
 
 ## Partout
 
-- **Bandeau :** Livraison incluse. Le Duo : 14,90 € de moins.
+- **Bandeau :** Livraison incluse. Le Duo : 14,99 € de moins.
 - **Menu :** La tortue, Le Duo, Questions, Précautions, Nous écrire
 - **Pied de page :** La petite boutique qui prend son temps, pour que tu prennes le tien. / Appareil de bien-être, sans usage médical.
 - **Titres du pied de page :** Besoin d'un coup de patte ? / Infos légales
@@ -23,8 +23,8 @@ Ton à garder : phrases courtes, tutoiement, « elle » pour la tortue. Chaque p
 ## Textes pour Google
 
 - Accueil : « TurtleZen : la tortue qui masse le cou et la nuque ». Pose-la sur tes épaules : ses petites mains pétrissent et sa chaleur douce t'enveloppe. Un masseur sans fil, seul ou en Duo, livraison incluse.
-- Fiche : « Masseur cou et nuque chauffant, sans fil - TurtleZen ». Deux petites mains pétrissent le cou, la nuque et les épaules. 3 vitesses, 2 niveaux de chaleur, recharge USB-C. 69,90 €, livraison incluse.
-- Duo : « Cadeau détente à deux : 2 masseurs cou et nuque - TurtleZen ». Un pour toi, un pour quelqu'un que tu aimes. Lot de 2 masseurs cou et nuque sans fil à 124,90 €, soit 62,45 € l'un, livraison incluse.
+- Fiche : « Masseur cou et nuque chauffant, sans fil - TurtleZen ». Deux petites mains pétrissent le cou, la nuque et les épaules. 3 vitesses, 2 niveaux de chaleur, recharge USB-C. 69,99 €, livraison incluse.
+- Duo : « Cadeau détente à deux : 2 masseurs cou et nuque - TurtleZen ». Un pour toi, un pour quelqu'un que tu aimes. Lot de 2 masseurs cou et nuque sans fil à 124,99 €, soit 62,50 € l'un, livraison incluse.
 - Questions : « Utiliser un masseur cou et nuque : questions - TurtleZen ». Comment le poser, le régler, le recharger ? Qui doit s'en passer ? Les réponses simples sur notre masseur cou et nuque, la livraison et les retours.
 
 ## Pages
@@ -65,7 +65,7 @@ On l'appelle parfois comme ça, parce qu'il se pose sur le cou. C'est un apparei
 
 **Qu'est-ce que je reçois avec le Duo ?**
 
-Un lot de 2 masseurs identiques : 124,90 €, soit 62,45 € l'un. 14,90 € de moins que deux achats à l'unité (69,90 € chacun).
+Un lot de 2 masseurs identiques : 124,99 €, soit 62,50 € l'un. 14,99 € de moins que deux achats à l'unité (69,99 € chacun).
 
 **Je peux envoyer les deux à deux adresses ?**
 
@@ -223,7 +223,7 @@ La boutique vend des masseurs de nuque et d'épaules. Ce sont des appareils de b
 
 #### 3. Les prix
 
-Les prix sont en euros, toutes taxes comprises, livraison incluse. À l'unité : 69,90 €. Le Duo, lot de 2 masseurs identiques : 124,90 €.
+Les prix sont en euros, toutes taxes comprises, livraison incluse. À l'unité : 69,99 €. Le Duo, lot de 2 masseurs identiques : 124,99 €.
 
 #### 4. La commande
 

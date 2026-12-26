@@ -71,8 +71,8 @@ Notre objectif : 24 h, même le week-end. **Ne l'afficher sur le site que si tu 
 **12. Avant achat : elle arrive avant le [date] ?**
 > Bonjour [Prénom], commandée aujourd'hui, elle est estimée entre le [date] et le [date]. [Si la date du client est avant la fin : On préfère être francs, ce n'est pas garanti pour le [date].]
 
-**13. Avant achat : pourquoi 69,90 € alors que j'en vois des moins chères ?**
-> Bonjour [Prénom], c'est vrai, il en existe. Dans notre prix, tu as la livraison, une réponse en français quand tu écris, 14 jours pour changer d'avis et 2 ans de garantie légale. Si tu en veux une pour quelqu'un d'autre aussi, le Duo revient à 62,45 € l'une. Compare tranquillement, elle n'est pas pressée.
+**13. Avant achat : pourquoi 69,99 € alors que j'en vois des moins chères ?**
+> Bonjour [Prénom], c'est vrai, il en existe. Dans notre prix, tu as la livraison, une réponse en français quand tu écris, 14 jours pour changer d'avis et 2 ans de garantie légale. Si tu en veux une pour quelqu'un d'autre aussi, le Duo revient à 62,50 € l'une. Compare tranquillement, elle n'est pas pressée.
 
 **14. Client en colère**
 > Bonjour [Prénom], tu as raison d'être agacé : [dire le problème en une phrase, sans excuse ni explication]. Voici ce qu'on fait aujourd'hui : [une action]. Tu auras une réponse au plus tard le [date], même si on n'a pas encore tout réglé.

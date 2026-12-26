@@ -4,7 +4,7 @@
 Kalodata (niche) -> Trendtrack (concurrents) -> Trybe/SideShift (vidéos de créateurs) -> Claude (textes, page, visuels, pub, service client, e-mails) -> Google Ads en Shopping/P-Max + SEO -> Meta.
 Google et SEO d'abord, Meta ensuite. Si une étape a un risque, le signaler dans son étape, sans changer la méthode.
 
-**Produit décidé, on n'en discute plus :** masseur nuque et épaules vert à petites mains, 69,90 € ; duo 124,90 €. Achat 30,70 € livré de Pologne. Marge par vente avant pub, sans Acre / avec : 20,07 / 22,01 € ; duo 31,69 / 35,14 €. Nouvelle boutique, nom probable « Carapaix » (pas définitif : écrire [NOM]). Budget de départ : environ 600 €, voir `../test-budget-noms.md`. SIRET en attente. Vander : ne pas toucher.
+**Produit décidé, on n'en discute plus :** masseur nuque et épaules vert à petites mains, 69,99 € ; duo 124,99 €. Achat 30,70 € livré de Pologne. Marge par vente avant pub, sans Acre / avec : 20,07 / 22,01 € ; duo 31,69 / 35,14 €. Nouvelle boutique, nom probable « Carapaix » (pas définitif : écrire [NOM]). Budget de départ : environ 600 €, voir `../test-budget-noms.md`. SIRET en attente. Vander : ne pas toucher.
 
 **Règles**
 - Lire CLAUDE.md, puis `creations/masseur-nuque/` (fiche, page-et-lancement, test-budget-noms).

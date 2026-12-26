@@ -33,7 +33,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 | 2-6 s | Jeu : tu lis son « CV » | Expérience : masser | À ta façon, présente-la comme une candidate |
 | 6-12 s | Tu l'essaies, plan de dos sans coupe | Période d'essai | Vrai son |
 | 12-17 s | Face caméra | Son avis, sans texte dicté | **Avis libre :** « Qu'est-ce qui t'a surpris, en bien ou en moins bien ? » |
-| 17-20 s | La tortue seule sur le bureau | TurtleZen. 69,90 €, livraison incluse | Aucune |
+| 17-20 s | La tortue seule sur le bureau | TurtleZen. 69,99 €, livraison incluse | Aucune |
 
 ### Consigne 2. « L'entraînement » (humour et démonstration, 18 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -42,7 +42,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 | 2-6 s | Même geste, très près des doigts | Elle s'entraîne. | Aucune |
 | 6-12 s | Tu enlèves le coussin, tu la poses sur tes épaules | Vraie vitesse, vrai son | Aucune |
 | 12-16 s | Face caméra ou voix | | **Avis libre :** « Décris le mouvement à quelqu'un qui ne l'a jamais vu. » |
-| 16-18 s | Le coussin abandonné, puis le produit | TurtleZen. 69,90 € | Aucune |
+| 16-18 s | Le coussin abandonné, puis le produit | TurtleZen. 69,99 € | Aucune |
 
 ### Consigne 3. « Il y a une main dans le colis » (cadeau, 22 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -51,7 +51,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 | 2-8 s | Tu sors tout, vue du dessus | C'est une tortue. Qui masse. | Dis ce que tu vois dans la boîte |
 | 8-13 s | Tu l'essaies | Contrôle qualité | Vrai son |
 | 13-19 s | Face caméra | | **Avis libre :** « Tu l'offrirais ? À qui, ou pourquoi pas ? » |
-| 19-22 s | La boîte refermée | L'idée cadeau de TurtleZen, 69,90 € | Aucune |
+| 19-22 s | La boîte refermée | L'idée cadeau de TurtleZen, 69,99 € | Aucune |
 
 Si le premier déballage est raté, le refaire sans feindre la surprise.
 
@@ -62,7 +62,7 @@ Si le premier déballage est raté, le refaire sans feindre la surprise.
 | 2-5 s | Chaussures, veste, lampe | Plus rien à faire. | Aucune |
 | 5-12 s | Tu t'assois, tu poses la tortue, un seul long plan | Dix minutes pour soi | Vrai son |
 | 12-17 s | Même place, ton calme | | **Avis libre :** « À quel moment de ta journée l'as-tu vraiment utilisé ? » |
-| 17-20 s | La tortue près de la lampe | TurtleZen. 69,90 € | Aucune |
+| 17-20 s | La tortue près de la lampe | TurtleZen. 69,99 € | Aucune |
 
 ### Consigne 5, DUO. « Il n'y en a qu'un » (22 s)
 Un seul masseur suffit : l'histoire est qu'il en manque un. Les deux personnes l'ont vraiment essayé.
@@ -71,7 +71,7 @@ Un seul masseur suffit : l'histoire est qu'il en manque un. Les deux personnes l
 | 0-2 s | Jeu : une main tire la tortue hors de l'image | Rends-moi la tortue. | « Rends-moi la tortue. » |
 | 2-9 s | Jeu : chacun demande son tour, l'autre fait durer | « Deux minutes. » | Improvisez, à votre façon |
 | 9-16 s | Les deux sur le canapé, un seul la porte | Problème : il n'y en a qu'une. | **Avis libre :** « Vous vous le partageriez, ou un chacun ? » |
-| 16-22 s | La tortue seule | Le duo TurtleZen : 2 masseurs, 124,90 € | Aucune |
+| 16-22 s | La tortue seule | Le duo TurtleZen : 2 masseurs, 124,99 € | Aucune |
 
 ### Consigne 6, DUO. « Le planning de la tortue » (20 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -80,7 +80,7 @@ Un seul masseur suffit : l'histoire est qu'il en manque un. Les deux personnes l
 | 2-7 s | Jeu : vos doigts se battent pour les cases | Lundi moi. Mardi toi. | Improvisez |
 | 7-11 s | Mercredi raturé, puis la tortue en marche | Mercredi : litige | Vrai son |
 | 11-16 s | Les deux face caméra | | **Avis libre :** « Lequel de vous l'a gardé le plus longtemps, et pourquoi ? » |
-| 16-20 s | La feuille déchirée, puis le produit | Un pour toi, un pour l'autre. 124,90 € les deux | Aucune |
+| 16-20 s | La feuille déchirée, puis le produit | Un pour toi, un pour l'autre. 124,99 € les deux | Aucune |
 
 Afficher aussi **« Scène jouée »** pendant les passages « Jeu » des consignes 1, 5 et 6. Ne pas dupliquer la tortue au montage.
 **Avis moins bon ou mots de santé :** ne pas faire redire autrement. Garder les images sans l'avis, ou ne pas utiliser la vidéo. Ne jamais couper une réponse pour en changer le sens.
@@ -89,12 +89,12 @@ Afficher aussi **« Scène jouée »** pendant les passages « Jeu » des consig
 
 | N° | Texte principal | Titre | Description |
 |---|---|---|---|
-| **1** (consigne 1) | On a embauché une tortue. Son seul talent : pétrir la nuque et les épaules avec ses petites mains. Sans fil, 3 vitesses, chaleur au choix. Elle ne demande ni pause café ni tickets resto. | La tortue qui masse | 69,90 €, livraison incluse |
+| **1** (consigne 1) | On a embauché une tortue. Son seul talent : pétrir la nuque et les épaules avec ses petites mains. Sans fil, 3 vitesses, chaleur au choix. Elle ne demande ni pause café ni tickets resto. | La tortue qui masse | 69,99 €, livraison incluse |
 | **2** (consigne 2) | Non, ce n'est pas un jouet. C'est un masseur nuque et épaules avec des petites mains qui pétrissent. La vidéo est à vitesse réelle, avec le vrai son. | Regarde les petites mains | Sans fil, chaleur au choix |
-| **3** (consigne 3) | Le cadeau qui fait rire à l'ouverture, puis que tout le monde veut essayer. Un masseur nuque et épaules en forme de petite tortue verte. Conseil : cache-le bien avant de l'offrir. | Il y a une main dans le cadeau | 69,90 €, livraison incluse |
+| **3** (consigne 3) | Le cadeau qui fait rire à l'ouverture, puis que tout le monde veut essayer. Un masseur nuque et épaules en forme de petite tortue verte. Conseil : cache-le bien avant de l'offrir. | Il y a une main dans le cadeau | 69,99 €, livraison incluse |
 | **4** (consigne 4) | Les clés posées. Le téléphone dans l'autre pièce. Une chaleur douce et des petites mains qui pétrissent. Sans fil, jusqu'à 60 minutes d'autonomie selon le fabricant. | Dix minutes pour soi | Masseur nuque et épaules |
-| **5** (consigne 5) | « Rends-moi la tortue. » Si cette phrase risque d'arriver à la maison, il y a le duo : deux masseurs nuque et épaules, un chacun. 69,90 € l'un, 124,90 € les deux. | Le duo : un chacun | 124,90 € les deux |
-| **6** (consigne 6) | Lundi moi, mardi toi, mercredi litige. Partager une tortue qui masse, c'est tout un planning. Avec le duo, chacun garde la sienne. Livraison incluse. | Deux tortues, zéro planning | 2 masseurs, 124,90 € |
+| **5** (consigne 5) | « Rends-moi la tortue. » Si cette phrase risque d'arriver à la maison, il y a le duo : deux masseurs nuque et épaules, un chacun. 69,99 € l'un, 124,99 € les deux. | Le duo : un chacun | 124,99 € les deux |
+| **6** (consigne 6) | Lundi moi, mardi toi, mercredi litige. Partager une tortue qui masse, c'est tout un planning. Avec le duo, chacun garde la sienne. Livraison incluse. | Deux tortues, zéro planning | 2 masseurs, 124,99 € |
 
 Bouton pour tous : « Acheter ». Pubs 1 à 4 vers la page produit, 5 et 6 vers la même page avec le duo déjà choisi. Prix de la pub = prix de la page.
 

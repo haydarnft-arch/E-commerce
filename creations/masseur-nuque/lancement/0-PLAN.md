@@ -27,7 +27,7 @@ D'ici là, préparatifs seulement. Le tableau « petit budget » ci-dessous rest
 |---|---|---|
 | 1. Masseur de test, vidéos faites par l'utilisateur | 30,70 € | PDF du vendeur conforme |
 | 2. Ouverture : médiateur 150 € (haut retenu), Shopify et adresse 16,20 €, assurance 25 € | 191,20 € | SIRET, masseur de test bon, recyclage confirmé à 0 € par écrit |
-| 3. Vendre sans payer : vidéos, fiches gratuites de Google, SEO | 0 € | Garder de quoi avancer 2 masseurs (61,40 €) et rembourser 1 client (69,90 €) |
+| 3. Vendre sans payer : vidéos, fiches gratuites de Google, SEO | 0 € | Garder de quoi avancer 2 masseurs (61,40 €) et rembourser 1 client (69,99 €) |
 | 4. Google Ads | 300 € gagnés, pas sortis de la poche | Environ 15 unités vendues sans pub (20,07 € chacune), versements Shopify reçus |
 
 - **Recyclage à sa charge (372 €) : on n'ouvre pas.**
@@ -40,7 +40,7 @@ D'ici là, préparatifs seulement. Le tableau « petit budget » ci-dessous rest
 
 **En trois phrases.** Ouvrir la boutique en 7 jours après le SIRET est tenable, si le masseur de test est commandé maintenant. La première pub Google arrivera plutôt entre le jour 9 et le jour 14, car Google doit d'abord valider le site. **Test décidé le 26/12 : 300 € payés de Google Ads en une semaine.** Total à prévoir : **environ 1 450 €**, ou 1 100 € si le recyclage est officiellement couvert ; avec 600 € et le recyclage à ta charge, on prépare tout, mais on n'ouvre pas.
 
-**Ta marge par vente, avant pub** : 20,07 € l'unité à 69,90 €, 31,69 € le duo à 124,90 € (sans Acre, `finance.py`, achat à 30,70 € vu par toi au paiement, 10 % de remboursements supposés).
+**Ta marge par vente, avant pub** : 20,07 € l'unité à 69,99 €, 31,69 € le duo à 124,99 € (sans Acre, `finance.py`, achat à 30,70 € vu par toi au paiement, 10 % de remboursements supposés).
 **Ma limite :** aucune vente en France n'est encore prouvée. Le premier test Google sert à le savoir, pas à gagner beaucoup.
 
 ## 1. Maintenant, avant le SIRET

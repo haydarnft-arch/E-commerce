@@ -23,7 +23,7 @@
 
   <body class="flex flex-col min-h-svh bg-surface text-on-surface font-body antialiased">
     {% render 'skip-link' %}
-    <div class="tz-bandeau"><a href="{{ all_products['masseur-nuque-epaules'].url }}?variant={{ all_products['masseur-nuque-epaules'].variants[1].id }}"><strong>Le Duo : 14,90 € de moins.</strong> Livraison incluse</a></div>
+    <div class="tz-bandeau"><a href="{{ all_products['masseur-nuque-epaules'].url }}?variant={{ all_products['masseur-nuque-epaules'].variants[1].id }}"><strong>Le Duo : 14,99 € de moins.</strong> Livraison incluse</a></div>
     {% block 'header', class: 'tz-haut' %}
       <div
         class="flex items-center justify-between min-h-16 px-margin py-2 max-w-page mx-auto w-full"
@@ -374,5 +374,7 @@
     {% render 'notification-host' %}
     {% render 'theme-scripts' %}
     {% render 'command-polyfill' %}
+    {%- comment -%} Essai visuel (faux avis, prix barrés, compteurs). Ne s'affiche jamais si le thème est en ligne. À retirer avant l'ouverture. {%- endcomment -%}
+    {%- if theme.role != 'main' -%}{% render 'tz-essai' %}{%- endif -%}
   </body>
 </html>

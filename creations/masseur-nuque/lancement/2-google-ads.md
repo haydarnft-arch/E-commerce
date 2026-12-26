@@ -64,7 +64,7 @@ Deux produits **séparés** dans Shopify : avec une seule page à variantes, l'a
 |---|---|---|
 | `id` | MAS-VERT-1 | MAS-VERT-2 |
 | `title` | Masseur nuque, cou et épaules chauffant sans fil, USB-C, vert | Lot de 2 masseurs nuque, cou et épaules chauffants sans fil, vert |
-| `price` | 69.90 EUR | 124.90 EUR |
+| `price` | 69.99 EUR | 124.99 EUR |
 | `sale_price` | vide | vide |
 | `availability` | in_stock (si stock vérifié) | in_stock (s'il en reste 2) |
 | `condition` | new | new |
@@ -192,7 +192,7 @@ Si tout n'est pas dépensé : gagnant = au moins **1 vente par tranche de 18 €
 Quoi corriger (seuils supposés) : **moins de 4 paniers sur 100 clics** = photo, prix ou page ; **beaucoup de paniers, peu d'achats** = paiement, délai ou confiance ; **clics hors sujet** = mots à exclure ; **clics au plafond** = enchères trop chères pour notre marge.
 
 **Ce que 300 € en janvier prouvent**
-- **Oui :** le prix réel du clic, si des inconnus ajoutent au panier et paient 69,90 €, et si la page a un gros défaut. Une boutique qui ne vend rien après 300 clics a un vrai problème.
+- **Oui :** le prix réel du clic, si des inconnus ajoutent au panier et paient 69,99 €, et si la page a un gros défaut. Une boutique qui ne vend rien après 300 clics a un vrai problème.
 - **Non :** un taux de vente précis. Avec 8 ventes attendues, le hasard seul donne souvent de 3 à 13. Ni le vrai taux de remboursement (les retours arrivent après), ni ce que donneraient P-Max, Meta ou décembre prochain.
 - **La saison joue contre nous.** Sur la courbe, « masseur cervical » passe d'environ 90 en décembre 2025 à environ 26 en janvier 2026, donc 3 fois moins. Un échec en janvier ne condamne pas Noël. Un succès en janvier est un très bon signe.
 
@@ -245,7 +245,7 @@ Nom : TurtleZen (25 lettres au plus). Bouton : « Acheter ».
 6. Chaleur douce, 2 niveaux
 7. 3 vitesses de massage
 8. Recharge USB-C, sans fil
-9. Le duo à 124,90 €
+9. Le duo à 124,99 €
 10. Un pour toi, un pour elle
 11. Livraison offerte en France
 12. 14 jours pour changer d'avis
@@ -255,8 +255,8 @@ Nom : TurtleZen (25 lettres au plus). Bouton : « Acheter ».
 
 **5 titres longs (90 au plus)**
 1. Des petites mains qui massent, une chaleur douce, et la journée est finie.
-2. Masseur nuque et épaules chauffant, sans fil : 69,90 €, livraison offerte en France.
-3. Le duo à 124,90 € : un pour toi, un pour quelqu'un que tu aimes.
+2. Masseur nuque et épaules chauffant, sans fil : 69,99 €, livraison offerte en France.
+3. Le duo à 124,99 € : un pour toi, un pour quelqu'un que tu aimes.
 4. Pose-le sur tes épaules, choisis ta vitesse, profite de ta pause.
 5. Sur le canapé, au bureau ou au jardin : ta pause massage te suit partout, sans fil.
 
@@ -264,7 +264,7 @@ Nom : TurtleZen (25 lettres au plus). Bouton : « Acheter ».
 1. Deux petites mains, trois vitesses, deux niveaux de chaleur. Livraison offerte.
 2. Mouvement de pétrissage sur la nuque et les épaules. Sans fil, recharge en USB-C.
 3. Jusqu'à 60 minutes d'utilisation selon le fabricant. Câble USB-C inclus.
-4. Un pour toi, un pour quelqu'un que tu aimes : le duo est à 124,90 €.
+4. Un pour toi, un pour quelqu'un que tu aimes : le duo est à 124,99 €.
 5. Tu changes d'avis ? Tu as 14 jours après réception pour demander le retour.
 
 ### Images et vidéos
@@ -283,9 +283,9 @@ Google demandera 500 × 500 au minimum dans les fiches, appliqué dès le **31/0
 **À photographier avec le masseur de test :** posé sur la nuque de profil ; mains de près ; boutons ; branché en USB-C ; contenu réel de la boîte ; canapé le soir ; bureau ; les deux ensemble ; offert à quelqu'un. Chaque photo en carré, large et vertical.
 
 **3 vidéos, de 10 à 60 secondes, une par format (vertical, carré, large) :**
-1. *Le geste, 15 s* : la main ouvre la boîte, pose le masseur, appuie ; gros plan sur les petites mains ; visage qui se détend. Écran final : 69,90 €, livraison offerte.
+1. *Le geste, 15 s* : la main ouvre la boîte, pose le masseur, appuie ; gros plan sur les petites mains ; visage qui se détend. Écran final : 69,99 €, livraison offerte.
 2. *La fin de journée, 20 s* : clés posées, chaussures ôtées, canapé, masseur. « Dix minutes rien que pour toi. »
-3. *Le duo, 20 s* : elle en offre un, ils l'utilisent côte à côte. Écran final : duo 124,90 €.
+3. *Le duo, 20 s* : elle en offre un, ils l'utilisent côte à côte. Écran final : duo 124,99 €.
 
 Sans vidéo fournie, Google en fabrique une seul : [Officiel](https://support.google.com/google-ads/answer/14528532?hl=en).
 

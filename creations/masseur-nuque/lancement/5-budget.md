@@ -33,10 +33,10 @@ Seuils de perte zéro, à 10 % de remboursements, sans Acre :
 
 | Ce que tu vends | Panier moyen | Max **payé** par vente | Max **affiché** dans Google | Ventes ÷ pub affichée, minimum |
 |---|---|---|---|---|
-| Unité seule | 69,90 € | 20,07 € | **16,24 €** | **4,30** |
+| Unité seule | 69,99 € | 20,07 € | **16,24 €** | **4,30** |
 | 80 % unité, 20 % duo | 80,90 € | 22,40 € | **18,12 €** | **4,46** |
 | 60 % unité, 40 % duo | 91,90 € | 24,72 € | **20,00 €** | **4,60** |
-| Duo seul | 124,90 € | 31,69 € | **25,64 €** | **4,87** |
+| Duo seul | 124,99 € | 31,69 € | **25,64 €** | **4,87** |
 
 - **Règle simple : sous 4,5 dans Google, on perd.** Avec Acre : 3,93 (unité) à 4,39 (duo). Avec 15 % de remboursements, sans Acre : 5,08 à 5,89.
 - Dans les chiffres payés, le minimum est de 3,48 (unité), 3,61 (80/20), 3,72 (60/40) et 3,94 (duo).
@@ -56,7 +56,7 @@ Seuils de perte zéro, à 10 % de remboursements, sans Acre :
 | **Ouverture** | **221,90 €** | **593,90 €** | |
 | **Google, 7 jours** | **300 €** | **300 €** | Décision de l'utilisateur. Dont environ 247 € à Google et 49 € de TVA à garder pour les impôts |
 | Avance fournisseur, 10 masseurs | 307 € | 307 € | 10 × 30,70 €, rendue par les versements Shopify |
-| 2 remboursements en réserve | 139,80 € | 139,80 € | 2 × 69,90 € |
+| 2 remboursements en réserve | 139,98 € | 139,98 € | 2 × 69,99 € |
 | Duo d'essai et masseur du créateur | 92,10 € | 92,10 € | Peuvent attendre le résultat du test |
 | **Total** | **1 060,80 €, arrondi à 1 100 €** | **1 432,80 €, arrondi à 1 450 €** | |
 

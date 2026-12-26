@@ -55,3 +55,5 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 - [ ] Langue de la boutique : le thème est traduit en français, mais les e-mails et la page de paiement restent à vérifier.
 - [ ] Commande d'essai complète : unité et Duo, total, e-mail reçu. **Pas encore testée.**
 - [ ] Plus aucun passage en jaune sur le site.
+- [ ] **Supprimer l'essai visuel** (`snippets/tz-essai.liquid` et sa ligne dans `layout/theme.liquid`) : faux avis, prix barrés, compteurs.
+- [ ] Articles 1 et 2 (brouillons Shopify) : remplacer 69,90 € par 69,99 €.
