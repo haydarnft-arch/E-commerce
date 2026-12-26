@@ -14,76 +14,11 @@
 - **Panier vide :** Ton panier est vide. Pas de panique, une tortue a tout son temps.
 - **Page introuvable :** Cette page est rentrée dans sa carapace. Elle n'existe pas, ou plus. La tortue, elle, n'a pas bougé.
 
-## Accueil
+## Accueil et fiches
 
-**Rien ne presse. Sauf ses mains.**
-TurtleZen, le masseur cou et nuque à petites mains, sans fil et chauffant.
-Commandes : Massage (Allume-la, Vitesse 1, 2, 3) / Chaleur (Réchauffe-la, 42 °C, 45 °C). Mention : Animation d'illustration.
-Bouton : Choisir ma tortue, 69,90 €. Livraison incluse. Le Duo à 124,90 €.
+Refaits le 26/12/2026. Les textes qui font foi sont dans le thème : `theme/templates/index.liquid` et `theme/templates/product.liquid`.
 
-3 vitesses, de tranquille à décidée. 42 ou 45 °C, deux niveaux de chaleur. Sans fil, jusqu'à 60 minutes. USB-C, chargée en 3 h environ. Chiffres donnés par le fabricant.
-
-**Un pour toi, un pour quelqu'un que tu aimes.**
-Une seule tortue à la maison, et c'est la guerre du canapé. Avec le Duo, chacun la sienne, et personne ne regarde sa montre.
-Deux à l'unité, 2 × 69,90 € : 139,80 €. Le Duo : 124,90 €. De moins que deux à l'unité : 14,90 €.
-Bouton : Prendre le Duo. Lot de 2 masseurs identiques, soit 62,45 € l'un. Livraison incluse.
-
-**Rien ne sert de courir.**
-- Pose. La carapace dans le haut du dos, les petites mains contre la nuque ou les épaules.
-- Règle. Une vitesse, un niveau de chaleur. Tire sur les sangles pour appuyer plus, relâche pour appuyer moins.
-- Ne fais rien. C'est la partie la plus difficile. La tortue s'entraîne depuis longtemps, prends exemple.
-
-**Des mains, pas des boules.** Deux petites mains et deux petites pattes qui pétrissent. On dirait quelqu'un. En plus petit, et qui ne demande pas son tour après.
-- Elle se promène. Cou, nuque, épaules, haut du dos, mollets. Au canapé comme au bureau. Pas au volant, et pas dans ton sommeil.
-- Elle s'accroche. Deux sangles à tenir devant toi. C'est toi qui décides si elle appuie fort ou pas.
-
-**Dans la boîte**
-Le masseur vert, ses sangles réglables, un câble de recharge USB-C, une notice. [Contenu exact à vérifier avec la notice] Elle part de Pologne et la livraison est incluse. [Délai à confirmer]
-
-**Avant de sortir la tête**
-- C'est quoi, exactement ? Un masseur pour le cou, la nuque et les épaules, sans fil et chauffant. C'est un appareil de bien-être, sans usage médical.
-- Combien de temps tient la batterie ? Jusqu'à 60 minutes selon le fabricant, pour environ 3 heures de charge.
-- Tout le monde peut l'utiliser ? Non. Grossesse, pacemaker, peau abîmée ou peu sensible à la chaleur, enfants : lis d'abord les précautions.
-- Et si je change d'avis ? Tu as 14 jours après la réception pour nous le dire, sans donner de raison.
-
-**Lentement, mais sûrement chez toi.** À l'unité ou en Duo, livraison incluse.
-
-## Photos et avis (accueil et fiches, masquables)
-
-**En vrai, chez les gens.** Des photos jointes aux commentaires sur la page de notre fournisseur. Nous les avons seulement recadrées.
-
-**Avis fournisseur.** Commentaires publiés sur la page de notre fournisseur à propos du même modèle, traduits. **Nous ne les avons pas contrôlés et ne pouvons pas confirmer que leurs auteurs ont acheté ou utilisé le produit. Ils ne viennent pas de clients de TurtleZen.**
-
-- « Je le recommande, excellent appareil de massage. » Date non communiquée.
-- « très bel article de massage » Date non communiquée.
-
-Nous avons choisi ces deux commentaires. Ceux qui parlent d'effets sur la santé ou de délais de livraison ne sont pas repris. Date d'utilisation : non communiquée.
-
-## Fiche « Masseur cou et nuque à petites mains, sans fil et chauffant »
-
-Pose-le sur tes épaules : ses petites mains pétrissent, sa chaleur douce t'enveloppe, et la journée rentre dans sa carapace.
-- Un massage qui pétrit, comme avec des mains
-- 3 vitesses et 2 niveaux de chaleur
-- Sans fil, jusqu'à 60 minutes, recharge USB-C
-
-**Choisis ta formule** (l'unité est cochée au départ)
-- **Le Duo, 124,90 €** (Recommandé). Lot de 2 masseurs identiques : 124,90 €, soit 62,45 € l'un. 14,90 € de moins que deux achats à l'unité (69,90 € chacun). Bouton : Ajouter le Duo, 124,90 €
-- **À l'unité, 69,90 €.** Une tortue, rien que pour toi. Bouton : Ajouter une tortue, 69,90 €
-
-Livraison incluse, départ Pologne. [Délai à confirmer] / 14 jours pour changer d'avis après la réception. / Garantie légale de conformité : 2 ans.
-
-**Caractéristiques, selon le fabricant :** 3 vitesses ; 2 niveaux de chaleur, 42 °C et 45 °C ; autonomie jusqu'à 60 minutes ; recharge environ 3 h, par USB-C ; silicone, tissu, ABS (plastique rigide), cuir synthétique ; vert.
-
-**Précautions, à lire avant d'acheter :** pas pendant une grossesse ni avec un pacemaker sans l'avis de ton médecin ; pas sur une peau abîmée ou qui sent mal la chaleur ; pas pour les enfants ; jamais en conduisant, jamais en dormant ; attache tes cheveux longs et lis la notice.
-
-**Sécurité et fabricant.** Appareil de bien-être, sans usage médical. Vendu par TurtleZen.
-Modèle : [Référence à lire sur l'appareil]. Fabricant : Pingyang Ouning Plastic Products Processing Factory [nom à confirmer, adresse, e-mail]. Responsable dans l'Union européenne : COOL BUYING SL, Malaga, Espagne [nom à confirmer, adresse, e-mail]. Ne pas utiliser en conduisant ni en dormant. Tenir hors de portée des enfants. Grossesse, pacemaker, peau abîmée ou peu sensible à la chaleur : demande d'abord à ton médecin. [À compléter avec la notice en français]
-
-**Un pour toi, un pour quelqu'un que tu aimes.** Ta moitié, ta mère, ta colocataire qui te l'emprunterait de toute façon. Le Duo, c'est deux masseurs identiques et 14,90 € de moins que deux achetés à l'unité.
-
-## Fiche « Le Duo : lot de 2 masseurs cou et nuque verts »
-
-Un pour toi, un pour quelqu'un que tu aimes. Quatre épaules, zéro jaloux. Même fiche, une seule formule à 124,90 €. Lien : Une seule me suffit, 69,90 €
+Ton à garder : phrases courtes, tutoiement, « elle » pour la tortue. Chaque phrase donne envie ou lève un doute. Les précautions restent dans les volets de la fiche. Jamais de promesse de santé, d'avis inventé ni de fausse urgence.
 
 ## Textes pour Google
 

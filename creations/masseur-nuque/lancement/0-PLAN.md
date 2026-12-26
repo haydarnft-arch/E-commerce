@@ -83,7 +83,7 @@ Google annonce **3 à 5 jours ouvrés** pour la première validation ([Google](h
 - ☐ Recyclage : réponse écrite, ou inscription faite.
 - ☐ Médiateur, assurance, pages légales et lien « Renoncer au contrat ici » en place.
 - ☐ Délai constaté et adresse de retour affichés. Retour payé par le client s'il change d'avis, par toi en cas de défaut.
-- ☐ **Avis fournisseur masqués.** Photos d'acheteurs retirées, accord écrit pour les autres. Aucun mot de santé.
+- ☑ **Avis fournisseur et photos d'acheteurs supprimés** (26/12). Aucun mot de santé.
 - ☐ Nom et modèle vérifiés. De quoi avancer 10 masseurs (307 €) et rembourser 2 clients.
 
 ## 3. Après l'ouverture
