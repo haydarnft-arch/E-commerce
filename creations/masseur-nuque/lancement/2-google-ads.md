@@ -86,6 +86,11 @@ Deux produits **séparés** dans Shopify : avec une seule page à variantes, l'a
 
 À vérifier avec le masseur de test : nombre de mains (deux, d'après les photos), trois vitesses, câbles inclus. Google affiche environ 70 lettres d'un titre et conseille de ne pas y mettre prix, livraison ou nom de boutique : [Officiel](https://support.google.com/merchants/answer/6324415?hl=en).
 
+**Attention au nom (26/12).** La fiche s'appelle maintenant « TurtleZen, masseur cou et nuque sans fil et chauffant ». Ne pas envoyer ce nom à Google Shopping : il ne faut pas y mettre le nom de la boutique (Officiel, lien ci-dessus, extrait), et les mots cherchés arriveraient en second. À faire en reliant Google :
+1. Application Google & YouTube, **Settings > Product titles and descriptions** : choisir **Search engine product titles** ([Officiel](https://support.google.com/merchants/answer/13693394?hl=en), extrait). Google prend alors le titre SEO de Shopify.
+2. Les titres SEO finissent par « - TurtleZen » : l'enlever juste avant l'envoi, ou corriger le titre dans Merchant Center (la page où Google range les produits). Titres voulus : ceux du tableau.
+3. Vérifier les deux titres dans Merchant Center avant de lancer.
+
 **Textes écrits par Claude.** Google demande de déclarer les titres et descriptions faits par une IA dans `structured_title` et `structured_description`, avec la valeur `trained_algorithmic_media`, à la place de `title` et `description` : [Officiel](https://support.google.com/merchants/answer/14743464?hl=en). À faire si tu copies ces textes tels quels. Prise en charge par l'application Shopify : inconnue ; sinon, l'ajouter dans Merchant Center. Une photo faite par IA doit aussi garder sa marque d'origine : [Officiel](https://support.google.com/merchants/answer/6324350?hl=en).
 
 **Catégorie 543596** = Health & Beauty > Personal Care > Massage & Relaxation > Massagers > **Electric Massagers**. Numéro lu dans la [copie du fichier Google tenue par Shopify](https://raw.githubusercontent.com/Shopify/product-taxonomy/main/data/integrations/google/2021-09-21/full_names.yml) (version 2021-09-21). Le numéro évite les erreurs de traduction.

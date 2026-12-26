@@ -15,7 +15,7 @@
 | Article 3 `/blogs/conseils/idee-cadeau-detente` | idée cadeau détente | cadeau bien-être ; cadeau relaxation ; cadeau pour qui a tout | Idée cadeau détente : 7 pistes selon la personne | Pour un couple, un parent ou un ami qui a déjà tout : 7 idées de cadeau détente classées selon la personne, avec les erreurs à éviter avant d'offrir. |
 | Article 4 `/blogs/conseils/masseur-cervical-cou-nuque` | masseur cervical | masseur cou ou nuque ; masseur trapèzes ; masseur shiatsu | Masseur cervical, cou ou nuque : quelle différence ? | Plusieurs noms, souvent le même type d'appareil. Ce que chaque mot veut dire, les trois familles de masseurs, et ce qu'un appareil de détente ne fait pas. |
 
-- **Nom visible sur la fiche (gros titre) :** « Masseur cou et nuque à petites mains, sans fil et chauffant ». Écrire « épaules » dès la première phrase.
+- **Nom visible sur la fiche (gros titre) :** « TurtleZen » en grand, « Masseur cou et nuque sans fil et chauffant » dessous, les deux dans le même gros titre (26/12). Écrire « épaules » dès la première phrase.
 - **Adresses fiche et Duo :** celles déjà prévues dans `2-google-ads.md`. Ne pas les changer une fois la boutique ouverte.
 - **Une page = un mot principal.** Sinon, nos pages se concurrencent. « Coussin massant » n'apparaît jamais sur la fiche : ce n'est pas notre produit.
 - **Écrire normalement.** Google range parmi les abus une page [remplie de mots-clés répétés](https://developers.google.com/search/docs/essentials/spam-policies) (Officiel, extrait). Un mot dans le titre, un dans la première phrase, puis on parle comme d'habitude.
