@@ -264,3 +264,14 @@ summary::-webkit-details-marker{display:none}
 @media (max-width:899px){.tz-accueil{min-height:max(600px,min(calc(100svh - 104px),860px))}}
 .tz-accueil-titre>span{display:block;text-wrap:balance}
 .tz-dernier{padding-bottom:72px}
+
+/* panier : passer au lot */
+.tz-mieux{display:flex;gap:14px;align-items:flex-start;background:var(--ecume);color:var(--nuit);border-radius:14px;padding:14px;margin:0 0 16px}
+.tz-mieux.tz-mieux img{width:72px;height:72px;flex:none;object-fit:cover;object-position:50% 78%;border-radius:8px}
+.tz-mieux>div{flex:1;min-width:0}
+.tz-mieux p{margin:0;font-size:1rem;line-height:1.4}
+.tz-mieux .tz-btn{width:100%;min-height:48px;padding:10px 16px;margin-top:10px;font-size:1rem;cursor:pointer}
+.tz-mieux .tz-btn:disabled{opacity:.6}
+.tz-mieux .tz-mieux-rate{margin-top:8px;font-size:var(--t-petit)}
+.tz-note+.tz-note{margin-top:4px}
+.tz-fiche+.tz-allume{padding-top:28px}

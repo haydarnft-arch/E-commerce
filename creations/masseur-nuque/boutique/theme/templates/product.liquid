@@ -77,6 +77,7 @@
       </s-product-form>
       {% if lance contains 'oui' and fiche_duo == false %}<p class="tz-fin">Fin de l'offre Trio : {% render 'tz-lancement', mode: 'compte' %}</p>{% endif %}
       <p class="tz-note">Commandée aujourd'hui, chez toi {{ quand }}. Livraison incluse.</p>
+      <p class="tz-note">14 jours pour changer d'avis, garantie 2 ans. <a class="tz-lien" style="min-height:0;display:inline" href="/pages/retours">Les retours</a></p>
       </div>
 
       {% if fiche_duo %}<a class="tz-lien" href="{{ principal.url }}">Une seule me suffit, {{ v_un.price | money_without_currency }} €</a>{% endif %}
@@ -118,7 +119,31 @@
   <script type="module" src="{{ 's-product-form.js' | asset_url }}"></script>
 {% endblock %}
 
+{%- comment -%} Les visiteurs de Google arrivent ici sans passer par l'accueil : la tortue s'allume aussi sur la fiche. {%- endcomment -%}
+{%- capture titre -%}{% block 'heading', tag: 'h2', variant: '2xl', class: 'tz-al-titre' %}<span>Vas-y, réveille-la.</span>{% endblock %}{%- endcapture -%}
+{%- capture sous -%}{% block 'text', class: 'tz-al-sous' %}Ses petites mains pressent, relâchent, recommencent. Tu choisis la vitesse et la chaleur.{% endblock %}{%- endcapture -%}
+{% render 'tz-allume', titre: titre, sous: sous, url: '#choix' %}
+
 {% render 'tz-partout' %}
+
+{% block 'container', class: 'tz-dernier', attributes: 'aria-labelledby="titre-questions"' %}
+  <div class="tz-wrap">
+    <div class="tz-questions">
+      {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-questions"' %}Avant de l'adopter{% endblock %}
+      <details open><summary>Comment on s'en sert ?</summary><p>Pose la carapace en haut du dos, ses mains contre ta nuque ou tes épaules. Appuie sur Massage, puis tiens les sangles devant toi. C'est tout.</p></details>
+      <details><summary>Et si ça appuie trop fort ?</summary><p>C'est toi qui décides. Tu tires sur les sangles, elle appuie plus. Tu relâches, elle se calme. Commence par la vitesse la plus douce.</p></details>
+      <details><summary>La chaleur, on peut s'en passer ?</summary><p>Oui. Le massage et la chaleur ont chacun leur bouton. Quand tu la veux, il y a 2 niveaux : 42 °C et 45 °C, selon le fabricant.</p></details>
+      <details><summary>Elle tient combien de temps ?</summary><p>Jusqu'à 60 minutes selon le fabricant. Elle se recharge ensuite en 3 heures environ, avec un câble USB-C.</p></details>
+      <details><summary>C'est une bonne idée de cadeau ?</summary><p>Une tortue verte avec des petites mains : personne ne s'y attend. Vérifie juste <a class="tz-lien" href="/pages/precautions">les précautions</a> si la personne est enceinte ou porte un pacemaker. Et commande à temps : compte 6 à 12 jours.</p></details>
+      <details><summary>Et si elle ne me plaît pas ?</summary><p>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est alors à ta charge. Si elle a un défaut, c'est pour nous. <a class="tz-lien" href="/pages/retours">Comment ça marche</a></p></details>
+    </div>
+    <div class="tz-adieu">
+      {% block 'heading', tag: 'h2', class: 'tz-geant' %}Et ce soir, qui te masse ?{% endblock %}
+      <a class="tz-btn tz-achat" href="#choix">Choisir ma tortue</a>
+      <p class="tz-dit">Commandée aujourd'hui, chez toi {{ quand }}.</p>
+    </div>
+  </div>
+{% endblock %}
 <div class="tz-suit"><button type="button" class="tz-btn tz-achat">Ajouter au panier</button></div>
 <script type="module">
   const v = document.querySelector('[data-vues]');

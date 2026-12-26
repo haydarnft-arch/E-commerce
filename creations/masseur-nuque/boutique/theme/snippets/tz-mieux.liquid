@@ -1,0 +1,50 @@
+{% doc %}
+  Dans le panier : propose le lot quand il revient moins cher que les tortues déjà choisies, ou le Duo quand il n'y en a qu'une.
+  Le clic est géré dans assets/tz-boutique.js (ajoute le lot, puis retire les unités).
+
+  @example
+  {% render 'tz-mieux' %}
+{% enddoc %}
+{%- liquid
+  assign tortue = all_products['masseur-nuque-epaules']
+  assign v_un = tortue.variants[0]
+  assign v_duo = tortue.variants[1]
+  assign v_trio = tortue.variants[2]
+  assign unites = 0
+  assign autres = 0
+  for ligne in cart.items
+    if ligne.variant_id == v_un.id
+      assign unites = unites | plus: ligne.quantity
+    else
+      assign autres = autres | plus: ligne.quantity
+    endif
+  endfor
+  assign lot = false
+  if autres == 0 and unites == 1
+    assign lot = v_duo
+    assign ecart = v_duo.price | minus: v_un.price
+  elsif autres == 0 and unites == 2
+    assign lot = v_duo
+    assign ecart = v_un.price | times: 2 | minus: v_duo.price
+  elsif autres == 0 and unites == 3 and v_trio
+    assign lance = 'now' | date: '%s' | plus: 0
+    if lance < 1801436400
+      assign lot = v_trio
+      assign ecart = v_un.price | times: 3 | minus: v_trio.price
+    endif
+  endif
+-%}
+{%- if lot and lot.available -%}
+<div class="tz-mieux">
+  <img src="{% if unites == 3 %}{{ 'tz-trio.jpg' | asset_url }}{% else %}{{ 'tz-duo.jpg' | asset_url }}{% endif %}" alt="" width="72" height="72" loading="lazy">
+  <div>
+    {%- if unites == 1 -%}
+      <p><strong>On va te la piquer.</strong> La deuxième pour {{ ecart | money_without_currency }} € de plus.</p>
+    {%- else -%}
+      <p><strong>{{ unites }} tortues ? Prends le lot.</strong> C'est pareil, avec {{ ecart | money_without_currency }} € de moins.</p>
+    {%- endif -%}
+    <button type="button" class="tz-btn" data-mieux="{{ lot.id }}" data-retire="{{ v_un.id }}">{% if unites == 3 %}Passer au Trio{% else %}Passer au Duo{% endif %}, {{ lot.price | money_without_currency }} €</button>
+    <p class="tz-mieux-rate" role="alert" hidden>Ça n'a pas marché. Réessaie, ton panier n'a pas bougé.</p>
+  </div>
+</div>
+{%- endif -%}

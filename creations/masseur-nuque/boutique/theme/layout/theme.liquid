@@ -298,6 +298,7 @@
         {% if cart.item_count > 0 %}
           {%- comment -%} The footer has its own s-cart so discount input events and disclosure state stay locally owned while this pinned region refreshes. {%- endcomment -%}
           <s-cart class="block" id="cart-drawer-summary" data-partials="cart-drawer,cart-count,cart-drawer-count,cart-drawer-footer">
+            {% render 'tz-mieux' %}
             {% form 'cart', cart, class: 'flex flex-col gap-3' %}
               {% render 'cart-discount-list', cart: cart %}
               <div class="flex items-center justify-between">
@@ -313,8 +314,6 @@
                   {{ content_for_additional_checkout_buttons }}
                 </div>
               {% endif %}
-
-              {% render 'cart-discount-code', cart_id: 'cart-drawer-summary', input_id: 'cart-drawer-discount-input' %}
             {% endform %}
           </s-cart>
         {% endif %}
