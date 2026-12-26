@@ -1,12 +1,16 @@
 # Plateforme vibrante : fournisseur (26/12/2026)
 
-**Choix : la rose et blanche, Gawfolk EU Store (AliExpress).** Capture de l'utilisateur, 13 h 54.
+**DERNIER CHOIX DE L'UTILISATEUR (26/12) : la NOIRE**, 60,00 € TVA incluse, 5,0, 252 vendus, livraison gratuite depuis l'UE, 01 au 05/01 : https://www.aliexpress.com/item/1005012481153557.html
+Marge par vente, 10 % de retours, sans Acre / avec Acre : 129,90 € -> 36,93 / 40,53 ; 149,90 € -> 52,32 / 56,47. Conditions de retour non vues. La rose devient le secours.
+Message : le même que plus bas, avec « black vibration plate (5 auto modes, Bluetooth, 2 resistance bands) » et sans « when the daily deal ends ».
+
+**Secours (premier choix) : la rose et blanche, Gawfolk EU Store (AliExpress).** Capture de l'utilisateur, 13 h 54.
 - 58,49 € TVA incluse, « Deal du Jour » (prix qui peut remonter), livraison gratuite depuis l'UE, 30/12 au 04/01, retour gratuit 15 jours.
 - Boutique : 4,9 et 800+ vendus (chiffres de la boutique, pas forcément de cette machine).
 - Ressemble à la UMAY de Kalodata : rose et blanc, 46 cm = 18 pouces, 150 kg = 330 lb. Même usine non prouvée. Ne jamais utiliser le nom UMAY ni ses photos.
 - Lien : à demander à l'utilisateur.
 
-Secours : la noire, 60,00 €, 5,0, 252 vendus, https://www.aliexpress.com/item/1005012481153557.html (image du fournisseur avec « burn fat, relieve stress, boost metabolism » : à ne pas reprendre).
+La noire : 60,00 €, 5,0, 252 vendus, https://www.aliexpress.com/item/1005012481153557.html (image du fournisseur avec « burn fat, relieve stress, boost metabolism » : à ne pas reprendre).
 
 Marge par vente (`finance.py`, taxes comprises, 10 % de retours, sans Acre / avec Acre) :
 - achat 58,49 € : 129,90 € -> 38,44 / 42,04 ; 149,90 € -> 53,83 / 57,98
