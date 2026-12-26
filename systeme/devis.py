@@ -4,7 +4,7 @@ python3 systeme/devis.py --objets-usd 13.90 --port-lot-usd 68.97 --packs 10 --pr
 objets-usd = prix d'UN pack ; port-lot-usd = port de TOUT le lot. Taxes non comprises dans le devis."""
 import argparse
 from finance import calcul, v
-DROIT, DOSSIER_LOT, ENVOI, CARTON, GUIDE = 0.04, 21.0, 7.90, 1.0, 0.50  # origine : research_notes/Quete 8 sur 10/d8-couts-reels.md (dossier, carton, guide : hypothèses)
+DROIT, DOSSIER_LOT, ENVOI, CARTON, GUIDE = 0.04, 21.0, 7.90, 1.0, 0.50  # origine : archives/recherche-produit/Quete 8 sur 10/d8-couts-reels.md (dossier, carton, guide : hypothèses)
 
 def devis(objets, port_lot, packs, prix, retours=0.05, guide=GUIDE, droit=DROIT, envoi=ENVOI):
     """Montants en euros. Droit et TVA d'import portent sur objets + port ; la TVA porte aussi sur le droit."""

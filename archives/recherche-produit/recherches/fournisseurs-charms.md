@@ -2,7 +2,7 @@
 
 **Avis franc : aucun fournisseur prouvé ne livre tout le coffret avec un test nickel valable pour ces charms.** DoreenBeads est la meilleure piste pour le nickel, Zuoyikaili pour réunir presque tout au même endroit. Aux prix affichés, la plupart des solutions dépassent la limite de 35 € par pack rendu client. **Demander des devis : oui. Acheter un lot : non.**
 
-**Lu** = page Alibaba ouverte le 25/12. **Extrait** = résumé de recherche du 25/12, page non ouverte. **Calcul** = fait ici. **Hypothèse** = sans source. Aucun prix n'est un devis. 1 $ = 0,87 € (tes notes, `docs/DECISION-FINALE.md`).
+**Lu** = page Alibaba ouverte le 25/12. **Extrait** = résumé de recherche du 25/12, page non ouverte. **Calcul** = fait ici. **Hypothèse** = sans source. Aucun prix n'est un devis. 1 $ = 0,87 € (tes notes, `archives/recherche-produit/decisions/DECISION-FINALE.md`).
 
 **Limite.** Les pages de liste d'Alibaba s'ouvrent, mais les fiches produit arrivent vides et les vitrines des vendeurs sont bloquées ici. **Photos non vues.** Ancienneté, poids, acier exact et règles de remplacement sont à lire par toi sur les liens.
 

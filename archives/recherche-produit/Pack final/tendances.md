@@ -55,7 +55,7 @@ Rapport Pinterest publié le 08/12/2026. « Durée » est mon jugement, pas une 
 | Nuit d'hôtel, 69,90 € | 22 € | x3,2 | 31,84 € | 16,84 € | 1,84 € | 10,19 € avant pub (2 catégories) |
 | Club Pyjama, 69,90 € | 22 € | x3,2 | 31,84 € | 16,84 € | 1,84 € | 0,19 € avant pub (4 catégories) |
 | Soirée Souvenirs, 64,90 € | 22 € | x2,95, **sous x3** | 27,77 € | 12,77 € | -2,23 € | 1,96 € avant pub (3 catégories) |
-| Repère : sacoche, 79,90 € | 21 € | x3,8 | 40,97 € | 25,97 € | 10,97 € | voir `docs/PRODUIT-CHOISI.md` |
+| Repère : sacoche, 79,90 € | 21 € | x3,8 | 40,97 € | 25,97 € | 10,97 € | voir `archives/recherche-produit/decisions/PRODUIT-CHOISI.md` |
 
 Nombre de catégories douanières : supposé. Le petit stock en France demandé pour Club Pyjama n'est pas chiffré.
 

@@ -19,7 +19,7 @@ Un point non vérifiable = 0, et on le dit. Ne jamais gonfler une note. Les pubs
 ## Leçons
 - Un colis d'un kilo coûte trop cher en port : chercher **léger et plat**.
 - Partir des **boutiques qui vendent déjà** (avis récents, meilleures ventes), pas des idées.
-- Déjà refusés : `python3 systeme/base.py liste` et `docs/DECISION-EXPERT.md`. Un refus motivé seulement par la concurrence peut être rouvert, sauf refus de l'utilisateur.
+- Déjà refusés : `python3 systeme/base.py liste` et `archives/recherche-produit/decisions/DECISION-EXPERT.md`. Un refus motivé seulement par la concurrence peut être rouvert, sauf refus de l'utilisateur.
 
 ## Règles
 Une tentative par site qui refuse, aucun contournement. Trustpilot, Meta, Alibaba : si la page se ferme au robot, passer aux résultats de recherche. Jamais facebook.com. Pas de lecture de `products.json`. Aucun achat, message à un tiers, inscription, changement de boutique. Étiquettes : Lu sur la page / Extrait / Pas vérifié.

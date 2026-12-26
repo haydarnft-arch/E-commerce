@@ -29,7 +29,7 @@ Pack défendu : **« Pack Mains Libres »**, le sac de balade complet pour la pe
 | Cocopup (Royaume-Uni), pack sac de balade + pochette + sangle | 38 £ et 35 £ chez Dunelm ([exemple](https://www.dunelm.com/product/cocopup-heart-dog-walking-bag-bundle-1000262271), Extrait), environ 44 € et 40 € à un taux supposé de 1,15. Une grande enseigne le distribue | Ventes et avis clients : inconnus. C'est moins cher que nos 69,90 € |
 | Barking Bags (Royaume-Uni), sac de balade | 295 avis [Trustpilot](https://ch.trustpilot.com/review/barkingbags.co.uk) (note inconnue) ; 4,6 sur [reviews.io](https://www.reviews.io/company-reviews/store/barkingbags.co.uk/RK), 246 à 468 avis selon la page (Extraits). Aimé : place, solidité. **Plaintes : sangle qui glisse, attache cassée, prix** | Avis récents : non comptés |
 | Flowrette, kit de fleurs séchées | Kit couronne dès 38 € ([test](https://touteslesbox.fr/?p=120477), Extrait) | Sous 60 €, végétal |
-| Nomalero, sacoche homme | 377 avis, dont 346 sur 12 mois ; pack 89 € (notes du projet, `docs/PRODUIT-CHOISI.md`) | Plaintes sur les délais |
+| Nomalero, sacoche homme | 377 avis, dont 346 sur 12 mois ; pack 89 € (notes du projet, `archives/recherche-produit/decisions/PRODUIT-CHOISI.md`) | Plaintes sur les délais |
 
 **Aucune boutique française vivant du pack de balade n'a été trouvée.** C'est soit une place libre, soit une demande faible. Rien ne tranche aujourd'hui.
 

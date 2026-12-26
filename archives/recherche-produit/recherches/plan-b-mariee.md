@@ -2,7 +2,7 @@
 
 **REFUSÉ par l'utilisateur le 25/12/2026. Ne plus proposer.**
 
-À utiliser seulement si Soirée Charms tombe. Confiance 5,5/10. Objets et liens : `research_notes/Quete 8 sur 10/cadeaux.md`.
+À utiliser seulement si Soirée Charms tombe. Confiance 5,5/10. Objets et liens : `archives/recherche-produit/Quete 8 sur 10/cadeaux.md`.
 
 Petit lot de 10 envoyé chez toi, calcul `systeme/devis.py`, port **supposé** :
 

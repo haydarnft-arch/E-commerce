@@ -79,8 +79,8 @@ Limites : aucune pub vérifiée, aucun devis, sites officiels lus seulement en e
 
 ## Mise à jour après le tour 2 (25/12/2026) : ceci remplace le prix et les fournisseurs plus haut
 - **Prix à tester : 89,90 €**, soit 22,50 € par personne, sous l'atelier à 27 €. À 79,90 €, le coût réel des fournisseurs ne laisse presque rien.
-- Coffret de groupe : **plausible, pas prouvé** (`docs/recherches/demande-coffret-charms.md`). Confiance : 6/10, inchangée.
-- Fournisseurs (`docs/recherches/fournisseurs-charms.md`) : **Zuoyikaili** d'abord (presque tout au même endroit), **DoreenBeads** ensuite (acier 304, rapport citant EN 1811, mais pas sur nos articles).
+- Coffret de groupe : **plausible, pas prouvé** (`archives/recherche-produit/recherches/demande-coffret-charms.md`). Confiance : 6/10, inchangée.
+- Fournisseurs (`archives/recherche-produit/recherches/fournisseurs-charms.md`) : **Zuoyikaili** d'abord (presque tout au même endroit), **DoreenBeads** ensuite (acier 304, rapport citant EN 1811, mais pas sur nos articles).
 
 | Petit lot de 10, port de 6 € par pack (Hypothèse) | Rendu client | Avant pub à 79,90 € | Avant pub à 89,90 € | Après 25 € de pub à 89,90 € |
 |---|---|---|---|---|

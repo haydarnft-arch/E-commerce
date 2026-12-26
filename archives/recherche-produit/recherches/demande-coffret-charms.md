@@ -2,7 +2,7 @@
 
 **Réponse : offre PLAUSIBLE, pas prouvée.** Des boutiques américaines le vendent à ce prix. Mais aucun avis d'acheteuse à 60 € ou plus n'a été trouvé, et aucun coffret de ce type n'a été vu en France.
 
-**Lu** = page ouverte le 25/12. **Extrait** = résumé d'un résultat de recherche, page non ouverte : le prix peut avoir changé ou être mal rattaché. 1 $ = 0,87 € (Notes, taux de `docs/DECISION-FINALE.md`). Popularité, avis, pub active et rentabilité sont quatre choses différentes : aucune pub ni rentabilité n'est vérifiée ici.
+**Lu** = page ouverte le 25/12. **Extrait** = résumé d'un résultat de recherche, page non ouverte : le prix peut avoir changé ou être mal rattaché. 1 $ = 0,87 € (Notes, taux de `archives/recherche-produit/decisions/DECISION-FINALE.md`). Popularité, avis, pub active et rentabilité sont quatre choses différentes : aucune pub ni rentabilité n'est vérifiée ici.
 
 ## 1. Les coffrets à plusieurs, à la maison
 

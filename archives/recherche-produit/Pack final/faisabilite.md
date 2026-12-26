@@ -2,7 +2,7 @@
 
 **Réponse franche : oui, à une condition.** Les objets coûtent 7 à 10 €. Le pack tient à x3 seulement si le vendeur écrit que le colis arrive **taxes comprises** pour 23 € maximum (69,90 ÷ 3). Sinon, aucun des six packs ne supporte 15 € de pub à 69,90 €.
 
-**Aucun de mes packs ne bat sacoche + portefeuille en marge** (40,97 € avant pub à 79,90 €, `docs/PRODUIT-CHOISI.md`). Ils font 38 à 40 €, soit la même chose. C'est donc la demande qui doit trancher, pas les prix d'achat.
+**Aucun de mes packs ne bat sacoche + portefeuille en marge** (40,97 € avant pub à 79,90 €, `archives/recherche-produit/decisions/PRODUIT-CHOISI.md`). Ils font 38 à 40 €, soit la même chose. C'est donc la demande qui doit trancher, pas les prix d'achat.
 
 **Celui que je défends côté fournisseur : la balade du chien.** Sac et laisse chez un même vendeur, dès 1 ou 2 pièces.
 

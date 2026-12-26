@@ -4,7 +4,7 @@
 **Mais c'est un choix pour demander un devis, pas pour acheter.** Aucun poids, aucun port, aucune taxe comprise, et je n'ai vu aucune photo. **Aucun lot complet assorti n'a été trouvé en petite quantité.**
 
 **Comment lire.** Tout vient d'Alibaba le 24/12/2026.
-- « Lu » : page lue plus tôt dans la journée (`research_notes/Pack final/faisabilite.md`).
+- « Lu » : page lue plus tôt dans la journée (`archives/recherche-produit/Pack final/faisabilite.md`).
 - « Extrait » : résumé du moteur de recherche, page non ouverte. À vérifier.
 - « Calcul » : `systeme/finance.py`, 1 $ = 0,87 €.
 - Les prix sont ceux que les vendeurs affichent, pas des devis. « Ventes » et notes : déclarées par Alibaba, elles ne prouvent pas une demande en France.

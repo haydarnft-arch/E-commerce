@@ -7,6 +7,6 @@ Demande de l'utilisateur : un pack créé par nous, lié à une saison, un thèm
 - Coût rendu client multiplié par 3 minimum. Calcul : `python3 systeme/finance.py --mode taxes_comprises --retours 0.05` et aussi `--mode chine_tva_vente --categories N`.
 - Le pack doit valoir plus que ses objets : un problème réglé ou un moment vécu, un avant/après filmable en 5 secondes, et un nom clair. Test : « pourquoi ne pas acheter chaque objet sur Amazon ou Temu ? »
 - Exclus : électronique, piles, cosmétique, bougies et parfums, alimentaire, contact alimentaire non prouvé, santé, enfant et jouets, vêtements à tailles, marques et copies. Refusés par l'utilisateur : harnais, bracelet cubain, sac de sport femme, legging, plaid brodé. Voir `python3 systeme/base.py liste`.
-- Le pack sacoche + portefeuille (`docs/PRODUIT-CHOISI.md`) est le repère à battre.
+- Le pack sacoche + portefeuille (`archives/recherche-produit/decisions/PRODUIT-CHOISI.md`) est le repère à battre.
 - Honnêteté : lien et étiquette pour chaque chiffre (Lu sur la page / Extrait / Pas vérifié). Aucune vente ou vue inventée. Un site refusé = une tentative. Jamais facebook.com. Aucun achat, message, inscription. Pas de commit, rien dans donnees/.
 - Français simple. Rapport court : tes 3 packs classés, et celui que tu défends.

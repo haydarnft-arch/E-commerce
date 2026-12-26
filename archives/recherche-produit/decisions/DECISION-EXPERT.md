@@ -13,7 +13,7 @@
 | 12 étiquettes et une liste en français, faites par nous | hypothèse | 1 € |
 | **Total objets** | environ 9,80 € sans les étiquettes, au prix haut | **11,50 €, 14 € maximum** |
 
-Prix lus sur Alibaba le 24/12 (`research_notes/Pack final/faisabilite.md`), pas des devis. Les trois premiers objets viennent du **même vendeur**, Shenzhen Quicktrip. Le bel exemplaire coûtera peut-être plus. Pas de boîte carton : le sac sert d'emballage.
+Prix lus sur Alibaba le 24/12 (`archives/recherche-produit/Pack final/faisabilite.md`), pas des devis. Les trois premiers objets viennent du **même vendeur**, Shenzhen Quicktrip. Le bel exemplaire coûtera peut-être plus. Pas de boîte carton : le sac sert d'emballage.
 Étiquettes : Salle de naissance, Première tenue, Jour 1, Jour 2, Jour 3, Maman, Papiers, Retour maison.
 
 - **Client :** la future maman, du 6e au 8e mois. Ensuite la sœur ou l'amie qui cherche un cadeau utile.

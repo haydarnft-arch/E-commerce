@@ -204,7 +204,7 @@
   "historique": [
    {
     "date": "2026-12-25",
-    "raison": "Choix de la règle x2 : 89,90 €, confiance 6/10, attend l'avis de l'utilisateur. docs/DECISION-X2.md",
+    "raison": "Choix de la règle x2 : 89,90 €, confiance 6/10, attend l'avis de l'utilisateur. archives/recherche-produit/decisions/DECISION-X2.md",
     "statut": "A_SURVEILLER"
    },
    {
@@ -243,7 +243,7 @@
   "historique": [
    {
     "date": "2026-12-25",
-    "raison": "Demande forte, mais -1,71 € après 25 € de pub. À rouvrir si duo livré à 40,40 € tout compris ou moins. docs/DECISION-DOUBLE-8.md",
+    "raison": "Demande forte, mais -1,71 € après 25 € de pub. À rouvrir si duo livré à 40,40 € tout compris ou moins. archives/recherche-produit/decisions/DECISION-DOUBLE-8.md",
     "statut": "A_SURVEILLER"
    }
   ],
@@ -484,12 +484,12 @@
   "historique": [
    {
     "date": "2026-12-24",
-    "raison": "PRODUIT À TESTER : 69,90 €, 31 € avant pub si 23 € rendu taxes comprises. docs/PACK-FINAL.md",
+    "raison": "PRODUIT À TESTER : 69,90 €, 31 € avant pub si 23 € rendu taxes comprises. archives/recherche-produit/decisions/PACK-FINAL.md",
     "statut": "A_SURVEILLER"
    },
    {
     "date": "2026-12-24",
-    "raison": "Plan B du pack Valise Jour J. docs/PACK-FINAL.md",
+    "raison": "Plan B du pack Valise Jour J. archives/recherche-produit/decisions/PACK-FINAL.md",
     "statut": "A_SURVEILLER"
    }
   ],
@@ -528,7 +528,7 @@
   "historique": [
    {
     "date": "2026-12-25",
-    "raison": "CHOIX DE L'EXPERT : 79,90 €, 27,30 € avant pub en petit lot (port supposé), confiance 6/10. docs/DECISION-FINALE.md",
+    "raison": "CHOIX DE L'EXPERT : 79,90 €, 27,30 € avant pub en petit lot (port supposé), confiance 6/10. archives/recherche-produit/decisions/DECISION-FINALE.md",
     "statut": "A_SURVEILLER"
    }
   ],
@@ -545,7 +545,7 @@
   "historique": [
    {
     "date": "2026-12-24",
-    "raison": "PRODUIT À TESTER : 69,90 €, 33 € avant pub si 20,50 € rendu taxes comprises. Concurrent Sweet Birth, 282 avis. docs/DECISION-EXPERT.md",
+    "raison": "PRODUIT À TESTER : 69,90 €, 33 € avant pub si 20,50 € rendu taxes comprises. Concurrent Sweet Birth, 282 avis. archives/recherche-produit/decisions/DECISION-EXPERT.md",
     "statut": "A_SURVEILLER"
    }
   ],
@@ -798,12 +798,12 @@
    },
    {
     "date": "2026-12-24",
-    "raison": "PRODUIT CHOISI le 24/12, à tester par échantillon : pack sacoche + portefeuille à 79,90 €, 41 € avant pub si 21 € rendu taxes comprises. Nomalero : 346 avis sur 12 mois. Voir docs/PRODUIT-CHOISI.md",
+    "raison": "PRODUIT CHOISI le 24/12, à tester par échantillon : pack sacoche + portefeuille à 79,90 €, 41 € avant pub si 21 € rendu taxes comprises. Nomalero : 346 avis sur 12 mois. Voir archives/recherche-produit/decisions/PRODUIT-CHOISI.md",
     "statut": "A_SURVEILLER"
    },
    {
     "date": "2026-12-24",
-    "raison": "Plan B du pack chien. docs/PRODUIT-CHOISI.md",
+    "raison": "Plan B du pack chien. archives/recherche-produit/decisions/PRODUIT-CHOISI.md",
     "statut": "A_SURVEILLER"
    }
   ],
@@ -944,7 +944,7 @@
    },
    {
     "date": "2026-12-25",
-    "raison": "En petit lot à 69,90 €, -3,35 € après 25 € de pub (port supposé). docs/recherches/plan-b-mariee.md",
+    "raison": "En petit lot à 69,90 €, -3,35 € après 25 € de pub (port supposé). archives/recherche-produit/recherches/plan-b-mariee.md",
     "statut": "REJET"
    }
   ],
