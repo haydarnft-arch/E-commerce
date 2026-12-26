@@ -217,6 +217,8 @@ summary::-webkit-details-marker{display:none}
 .tz-accueil:after{background:linear-gradient(90deg,var(--nuit) 46%,rgb(14 42 34/0) 62%)}
 .tz-accueil-photo{left:auto;right:0;bottom:0;width:58%;height:100%;object-fit:cover;object-position:50% 78%;-webkit-mask-image:none;mask-image:none}
 .tz-accueil-texte,.tz-accueil-achat{max-width:560px}
+.tz-accueil-titre.tz-accueil-titre{font-size:min(4.4rem,5.4vw)}
+.tz-accueil-achat p{max-width:30ch}
 .tz-accueil{justify-content:center;gap:28px;padding-inline:max(20px,calc(50vw - 560px))}
 .tz-accueil-achat{text-align:left}
 .tz-accueil-achat .tz-btn{width:auto}
@@ -257,3 +259,8 @@ summary::-webkit-details-marker{display:none}
 :is(#cart,#cart-drawer) [name=checkout][name=checkout]{min-height:56px;font-size:var(--t-texte);border-radius:99px}
 #cart h1,#cart-drawer-title{font-family:var(--font-heading);font-weight:700;letter-spacing:-.03em}
 #cart form .bg-surface-secondary.p-6{border-radius:44px}
+
+/* petits écrans : la tortue garde sa place sous le titre */
+@media (max-width:899px){.tz-accueil{min-height:max(600px,min(calc(100svh - 104px),860px))}}
+.tz-accueil-titre>span{display:block;text-wrap:balance}
+.tz-dernier{padding-bottom:72px}
