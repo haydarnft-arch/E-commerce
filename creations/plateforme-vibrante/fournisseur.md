@@ -26,3 +26,7 @@ Hello, I would like to sell your pink vibration plate (18 inch, 330 lb) in Franc
 6. No price, invoice or advertising in the parcel.
 7. Permission to use your product photos and videos.
 Thank you.
+
+## Point du 26/12, après réponse du vendeur
+- L'utilisateur dit avoir reçu et vérifié le certificat CE (« tout est bon »). Il ne veut pas le partager : ne pas le redemander. Document non vu par Claude.
+- Prix de vente conseillé : 129,90 €. UMAY vend la sienne 51,99 € au client sur TikTok Shop (prix moyen 52,30 €, 312 ventes en 3 jours) : c'est son prix de vente, pas son bénéfice.
