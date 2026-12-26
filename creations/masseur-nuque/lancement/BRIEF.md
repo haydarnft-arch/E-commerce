@@ -15,3 +15,6 @@ Google et SEO d'abord, Meta ensuite. Si une étape a un risque, le signaler dans
 - Français simple, mots techniques expliqués en une phrase. Livrable prêt à copier, 2 pages au plus sauf indication.
 - Écrire UNIQUEMENT son propre fichier dans ce dossier. Ni commit ni push. Un autre agent construit `../boutique/` : ne pas y écrire.
 - Rapport final : 8 lignes au plus : ce qui est prêt, les 3 faits importants avec lien, ce qui bloque.
+
+## Mise à jour, 26/12 : vidéos
+L'utilisateur veut des vidéos UGC (créateurs, Trybe ou SideShift) ou IA (Kling, Higgsfield). Conseil donné : créateur réel d'abord, Trybe à vérifier en premier, Kling en complément pour l'ambiance.
