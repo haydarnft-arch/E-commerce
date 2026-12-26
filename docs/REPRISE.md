@@ -21,6 +21,8 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 - Articles 1 et 2 du blog enregistrés en brouillon dans la vraie boutique (« Actualités »), à relire puis publier à l'ouverture.
 - Installer : `theme/INSTALLER.md` ; thème TurtleZen toujours non publié.
 
+**Méthode Google Shopping d'une vidéo (captures de l'utilisateur, 26/12) :** ajoutée en partie 4 de `lancement/2-google-ads.md`. CPC manuel, clic maximum = clic moyen + 25 %, plafonné à 0,85 / 1,30 €. Images non mises dans le dépôt (public, personne reconnaissable).
+
 **Indicateurs de campagne :** compétence `.claude/skills/verdict-campagne/` (choisis avec l'utilisateur le 26/12).
 
 **Rôles de Claude (26/12, demandés un par un par l'utilisateur) :** copywriting et CRO faits (fiche : tortue qui s'allume, 6 questions, rassurance ; panier : passage au Duo, code promo et note retirés) ; media buying : `2-google-ads.md` prêt, rien de lancé ; service client : `lancement/8-service-client.md` ; e-mails : `lancement/9-emails.md` et `lancement/emails/`, à coller à l'ouverture. **Créas : en dernier, avec l'utilisateur.**

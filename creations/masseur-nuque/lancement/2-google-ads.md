@@ -151,6 +151,18 @@ TurtleZen n'est permis comme marque que si le produit est vraiment à ta marque 
 
 Au-dessus du départ, on paie pour **savoir**, pas pour gagner.
 
+**Méthode de la vidéo envoyée par l'utilisateur (captures du 26/12/2026, « Chapitre 9 : Lancer ses campagnes Shopping »).** Pas vérifié : conseils d'un formateur, sans preuve ni méthode de calcul. Lien et titre de la vidéo : non connus.
+
+| Ce qu'il dit | Ce qu'on en fait |
+|---|---|
+| Lancer en Shopping classique ou en P-Max, « tu peux tester les deux » | Shopping d'abord, P-Max ensuite : 300 € ne suffisent pas pour juger les deux |
+| En Shopping, CPC manuel | **Gardé**, c'était déjà le réglage prévu |
+| Clic maximum « ultra large » : si le clic moyen est à 0,60 €, mettre 0,75 €, pour que Google dépense le plus possible dès le départ | **Gardé, avec un plafond.** Règle : clic moyen réel × 1,25, jamais plus de **0,85 € unité / 1,30 € duo** |
+| Une offre agressive | Le Duo, 14,99 € de moins que deux achats à l'unité. Pas de faux prix barré |
+| « Vos premières centaines d'euros, voire 1K, 2K » assez vite | **Ne pas compter dessus.** C'est son récit, et il ne dit pas si c'est du chiffre d'affaires ou du bénéfice |
+
+**Comment appliquer la règle des +25 %.** Elle demande un clic moyen réel, inconnu avant le lancement. On démarre donc à 0,49 / 0,77 €. Aux matins 2 et 3, si le tableau ci-dessous dit de monter : avec au moins 20 clics (supposé) dans le groupe, mettre clic moyen × 1,25 si c'est plus haut que le palier du tableau ; sinon, prendre le palier. Toujours sous le plafond. Exemple : à 0,75 € le clic, il faut environ 5 acheteurs sur 100 clics pour ne rien perdre sur l'unité (0,75 × 100 ÷ 16,24 = 4,6).
+
 **Avant le jour 1 :** les 2 fiches « approuvées », identité confirmée, paiement accepté, achat d'essai vu dans Google Ads puis remboursé, stock Pologne vérifié, 307 € prêts pour avancer 10 masseurs.
 
 **Jour par jour**
