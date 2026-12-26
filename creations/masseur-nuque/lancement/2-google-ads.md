@@ -10,6 +10,19 @@
 2. **La marge laisse peu de place.** Sans Acre, une vente ne doit pas coûter plus de **16,24 € affichés dans Google** pour l'unité, 25,64 € pour le duo. Au-delà, chaque vente perd de l'argent.
 3. **Le test : 300 € payés en 7 jours, tout en Shopping** (décision de l'utilisateur, 26/12/2026). Plan complet en partie 4. P-Max vient ensuite, si Shopping vend. L'ordre de ta méthode ne change pas.
 
+## Le produit passe-t-il le test de la vidéo ? (27/12/2026)
+
+Méthode résumée par l'utilisateur, **Pas vérifié** (conseil d'un formateur) : trouver un produit très cherché sur Google, regarder les concurrents et leurs sites, puis vérifier avec Trendtrack s'ils vendent par Meta ou par Google Ads. Beaucoup de sites qui paient Google Ads pour ce produit = niche validée.
+
+| Étape | Masseur nuque | Résultat |
+|---|---|---|
+| Recherché sur Google ? | « masseur cou » 52/100, « masseur nuque » 29/100 en décembre ([Google Trends](https://trends.google.com/trends/explore?date=today%205-y&geo=FR&q=masseur%20nuque,masseur%20cou,appareil%20massage%20nuque,coussin%20massant,masseur%20cervical), Officiel, lu à l'œil) | **Oui**. Nombre de recherches par mois inconnu |
+| Vendu par d'autres ? | Boulanger, Nature & Découvertes, Rue du Commerce, Pearl, Kaufland (voir `1-seo.md`, partie 4) | **Oui** |
+| Des boutiques paient Google Ads pour lui ? | Non lu : le Centre de transparence de Google affiche une vérification anti-robot ; Brandsearch demande un abonnement | **À prouver** |
+
+**Pour trancher :** captures de l'utilisateur sur google.fr avec « masseur nuque », « masseur cou », « masseur nuque chauffant sans fil ». Les produits marqués « Sponsorisé » sont des pubs payées.
+Seuil (supposé, fixé avant de voir) : **au moins 3 boutiques différentes sponsorisées, avec un masseur porté sur les épaules = validé.** Moins de 3 = garder la boutique, mais revoir les 300 € de pub avant de les dépenser. Une pub vue un jour prouve qu'on paie, pas qu'on gagne.
+
 ## 1. Les étapes, dans l'ordre
 
 | # | À faire | Page officielle |
