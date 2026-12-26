@@ -2,13 +2,14 @@
   Date de livraison calculée chaque jour. Saute les dimanches et les jours fériés français.
   Délais : réglages tz_livraison_min et tz_livraison_max (jours après la commande).
 
-  @param {string} mode - "debut" : à partir du 2 janvier. "complet" : entre le 2 et le 7 janvier.
+  @param {string} mode - "debut" : à partir du 2 janvier. "complet" : entre le 2 et le 7 janvier. "court" : 2 au 7 janv.
 
   @example
   {% render 'tz-livraison', mode: 'debut' %}
 {% enddoc %}
 {%- liquid
   assign mois = 'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre' | split: ','
+  assign courts = 'janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc.' | split: ','
   assign feries = '01-01,05-01,05-08,07-14,08-15,11-01,11-11,12-25,2027-03-29,2027-05-06,2027-05-17,2028-04-17,2028-05-25,2028-06-05' | split: ','
   assign jour_min = settings.tz_livraison_min | default: 6
   assign jour_max = settings.tz_livraison_max | default: 12
@@ -44,6 +45,8 @@
 -%}
 {%- if mode == 'complet' -%}
 entre le {{ d_jour }}{% if d_mois != f_mois %} {{ d_mois }}{% endif %} et le {{ f_jour }} {{ f_mois }}
+{%- elsif mode == 'court' -%}
+{{ d_jour }}{% if d_mois != f_mois %} {{ courts[d_index] }}{% endif %} au {{ f_jour }} {{ courts[f_index] }}
 {%- else -%}
 à partir du {{ d_jour }} {{ d_mois }}
 {%- endif -%}

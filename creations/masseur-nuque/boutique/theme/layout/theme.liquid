@@ -268,14 +268,15 @@
             line-item properties) cannot terminate this <script> early. {%- endcomment -%}
           <script type="application/json" data-view-event-payload>{{ cart | standard_event_data: 'view', context: 'dialog' }}</script>
           {% if cart.item_count > 0 %}
-            <div class="divide-y divide-border -mt-4">
+            {% render 'tz-etapes', id: 'tiroir' %}
+            <div class="divide-y divide-border">
               {% for item in cart.items %}
                 {%- comment -%} Drawer images lazy — display:none until opened, 64px thumbs defer imperceptibly {%- endcomment -%}
                 {%- capture line_media -%}
                   {% if item.image %}{% block 'image', fallback_image: item.image, sizes: '64px', widths: '64,128', alt: item.product.title, class: 'size-full object-contain', attributes: 'loading="lazy"' %}{% endblock %}{% endif %}
                 {%- endcapture -%}
                 {%- capture line_unit_price -%}
-                  {% block 'price', price: item.original_price, class: 'text-xs font-medium [&_span]:text-on-surface-secondary' %}{% endblock %}
+                  {% if item.quantity > 1 %}{% block 'price', price: item.original_price, class: 'text-xs font-medium [&_span]:text-on-surface-secondary' %}{% endblock %}{% endif %}
                 {%- endcapture -%}
                 {%- assign remove_label = 'cart.remove' | t: title: item.product.title -%}
                 {%- capture line_remove_attributes -%}aria-label="{{ remove_label | escape }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key | escape }}"{%- endcapture -%}
@@ -285,6 +286,7 @@
                 {% render 'cart-line-item', item: item, cart_id: 'cart-drawer-items', compact: true, media: line_media, unit_price: line_unit_price, remove_button: line_remove_button %}
               {% endfor %}
             </div>
+            {% render 'tz-mieux' %}
           {% else %}
             <p class="text-on-surface-secondary text-sm py-8 text-center">{{ 'cart.empty' | t }}</p>
           {% endif %}
@@ -297,15 +299,16 @@
         {% if cart.item_count > 0 %}
           {%- comment -%} The footer has its own s-cart so discount input events and disclosure state stay locally owned while this pinned region refreshes. {%- endcomment -%}
           <s-cart class="block" id="cart-drawer-summary" data-partials="cart-drawer,cart-count,cart-drawer-count,cart-drawer-footer">
-            {% render 'tz-mieux' %}
             {% form 'cart', cart, class: 'flex flex-col gap-3' %}
               {% render 'cart-discount-list', cart: cart %}
               <div class="flex items-center justify-between">
                 <span class="text-sm font-medium text-on-surface">{{ 'cart.total_label' | t }}</span>
                 <span class="text-base font-medium text-on-surface [view-transition-name:cart-total]" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
               </div>
-              <p class="text-sm text-on-surface m-0"><strong>Livraison incluse</strong>, estimée {% render 'tz-livraison', mode: 'complet' %}.</p>
-              {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'h-11 px-4 text-sm rounded-button w-full' %}{{- 'cart.checkout' | t -}}{% endblock %}
+              {% render 'tz-gain' %}
+              <p class="tz-petit m-0">Livraison incluse, dates estimées. 14 jours pour changer d'avis.</p>
+              {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'h-11 px-4 text-sm rounded-button w-full' %}Commander, {{ cart.total_price | money_without_currency }} €{% endblock %}
+              <p class="tz-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
 
               {%- comment -%} Additional checkout buttons are server-rendered by Shopify when accelerated checkout methods are available. The platform class is required by Shopify's injected markup. {%- endcomment -%}
               {% if additional_checkout_buttons %}

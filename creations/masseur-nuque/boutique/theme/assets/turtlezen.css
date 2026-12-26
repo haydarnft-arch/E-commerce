@@ -260,8 +260,8 @@ summary::-webkit-details-marker{display:none}
 .tz-dernier{padding-bottom:72px}
 
 /* panier : passer au lot */
-.tz-mieux{display:flex;gap:14px;align-items:flex-start;background:var(--ecume);color:var(--nuit);border-radius:14px;padding:14px;margin:0 0 16px}
-.tz-mieux.tz-mieux img{width:72px;height:72px;flex:none;object-fit:cover;object-position:50% 78%;border-radius:8px}
+.tz-mieux{display:flex;gap:14px;align-items:center;background:var(--ecume);color:var(--nuit);border-radius:20px;padding:12px 14px 12px 12px;margin:8px 0 16px}
+.tz-mieux.tz-mieux img{width:88px;height:108px;aspect-ratio:auto!important;flex:none;object-fit:cover;object-position:50% 78%;border-radius:12px!important}
 .tz-mieux>div{flex:1;min-width:0}
 .tz-mieux p{margin:0;font-size:1rem;line-height:1.4}
 .tz-mieux .tz-btn{width:100%;min-height:48px;padding:10px 16px;margin-top:10px;font-size:1rem;cursor:pointer}
@@ -269,3 +269,31 @@ summary::-webkit-details-marker{display:none}
 .tz-mieux .tz-mieux-rate{margin-top:8px;font-size:var(--t-petit)}
 .tz-note+.tz-note{margin-top:4px}
 .tz-fiche+.tz-allume{padding-top:28px}
+
+/* étapes de livraison : la tortue avance sur le chemin */
+.tz-etapes.tz-etapes{list-style:none;margin:18px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);text-align:center;color:var(--nuit);font-size:var(--t-petit);line-height:1.3}
+.tz-etapes li{position:relative;padding:0 4px}
+.tz-etapes li>*{display:block}
+.tz-etapes li+li:before{content:"";position:absolute;top:22px;right:calc(50% + 26px);left:calc(-50% + 26px);border-top:3px dotted var(--carapace)}
+.tz-etapes li+li:nth-child(2):before{border-top-style:solid}
+.tz-etapes .tz-e-rond{position:relative;z-index:1;width:46px;height:46px;margin:0 auto 8px;border-radius:99px;display:grid;place-items:center;background:var(--ecume);color:var(--carapace)}
+.tz-e-rond svg{width:24px;height:24px}
+.tz-etapes .tz-e-tortue{background:var(--chaleur);color:var(--nuit)}
+.tz-e-tortue svg{width:32px;height:32px;transform:rotate(90deg)}
+@media (prefers-reduced-motion:no-preference){.tz-e-tortue{animation:tz-marche 1.8s .25s cubic-bezier(.3,.1,.3,1) backwards}.tz-e-tortue svg{animation:tz-dandine .3s .25s 6 alternate}}
+@keyframes tz-marche{from{transform:translateX(-58px)}}
+@keyframes tz-dandine{from{transform:rotate(82deg)}to{transform:rotate(98deg)}}
+#cart-drawer .tz-etapes{margin:0 0 10px}
+#cart .tz-etapes{max-width:560px;margin:0 0 14px}
+
+/* panier : gain et moyens de paiement */
+.tz-gain{margin:0;padding:0 0 4px;font-size:1rem}
+.tz-cartes{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin:12px 0 0}
+.tz-cartes:empty{display:none}
+.tz-cartes svg{height:24px;width:auto}
+
+/* fiche : le Duo ressort */
+.tz-f-duo{margin-top:14px;padding-block:14px 10px;border-color:var(--carapace)}
+.tz-f-duo img{width:76px;height:76px}
+.tz-f-badge{position:absolute;top:-13px;right:14px;background:var(--chaleur);color:var(--nuit);border-radius:99px;padding:3px 12px;font-size:var(--t-petit);font-weight:700}
+@media (max-width:359px){.tz-f-duo .tz-f-nom span{display:none}}

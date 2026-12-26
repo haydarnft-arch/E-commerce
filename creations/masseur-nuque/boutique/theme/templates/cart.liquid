@@ -14,6 +14,7 @@
 </div>
 
 {% if cart.item_count > 0 %}
+  {% render 'tz-etapes', id: 'page' %}
   {% form 'cart', cart %}
     <div class="flex flex-col lg:grid lg:grid-cols-[1fr_400px] lg:gap-12 lg:items-start">
       {%- comment -%} Cart items {%- endcomment -%}
@@ -26,7 +27,7 @@
             {% if item.image %}{% block 'image', fallback_image: item.image, sizes: '(min-width: 640px) 84px, 68px', widths: '68,84,136,168', alt: item.product.title, class: 'size-full object-cover aspect-3/4', attributes: line_image_attributes %}{% endblock %}{% endif %}
           {%- endcapture -%}
           {%- capture line_unit_price -%}
-            {% block 'price', price: item.original_price, class: 'text-sm font-medium mt-1 [&_span]:text-on-surface' %}{% endblock %}
+            {% if item.quantity > 1 %}{% block 'price', price: item.original_price, class: 'text-sm font-medium mt-1 [&_span]:text-on-surface' %}{% endblock %}{% endif %}
           {%- endcapture -%}
           {%- assign remove_label = 'cart.remove' | t: title: item.product.title -%}
           {%- capture line_remove_attributes -%}aria-label="{{ remove_label | escape }}" data-variant-id="{{ item.variant_id }}" data-line-key="{{ item.key | escape }}"{%- endcapture -%}
@@ -49,10 +50,12 @@
             <span class="text-xl font-medium" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
           </div>
 
-          <p class="text-sm text-on-surface pb-4 m-0"><strong>Livraison incluse</strong>, estimée {% render 'tz-livraison', mode: 'complet' %}.<br>14 jours pour changer d'avis, garantie 2 ans.</p>
+          {% render 'tz-gain' %}
+          <p class="tz-petit pb-4 m-0">Livraison incluse, dates estimées.<br>14 jours pour changer d'avis, garantie 2 ans.</p>
           {%- comment -%} Checkout button {%- endcomment -%}
           <span id="checkout-description" class="sr-only">{{ 'cart.checkout_description' | t }}</span>
-          {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}{{- 'cart.checkout' | t -}}{% endblock %}
+          {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}Commander, {{ cart.total_price | money_without_currency }} €{% endblock %}
+          <p class="tz-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
 
           {%- comment -%} Additional checkout buttons are server-rendered by Shopify when accelerated checkout methods are available. The platform class is required by Shopify's injected markup. {%- endcomment -%}
           {% if additional_checkout_buttons %}
@@ -60,9 +63,6 @@
               {{ content_for_additional_checkout_buttons }}
             </div>
           {% endif %}
-
-          {%- comment -%} Taxes notice {%- endcomment -%}
-          {% block 'text', variant: 'sm', class: 'text-on-surface-secondary text-center mt-2 text-xs' %}{{ 'cart.taxes_and_shipping_at_checkout' | t }}{% endblock %}
 
         </div>
       </div>

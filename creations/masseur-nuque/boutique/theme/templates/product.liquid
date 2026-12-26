@@ -55,7 +55,7 @@
             <fieldset class="tz-formules">
               <legend class="visually-hidden">Combien de tortues ?</legend>
               <label class="tz-formule" for="formule-unite"><input type="radio" id="formule-unite" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" {% if current_variant.id == v_un.id %}checked{% endif %}><img src="{{ 'tz-face.jpg' | asset_url }}" alt="" width="60" height="60"><span class="tz-f-nom"><strong>Une tortue</strong><span>rien que pour toi</span></span><span class="tz-f-prix"><strong>{{ v_un.price | money_without_currency }} €</strong></span></label>
-              <label class="tz-formule" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" {% if current_variant.id == v_duo.id %}checked{% endif %}><img src="{{ 'tz-duo.jpg' | asset_url }}" alt="" width="60" height="60"><span class="tz-f-nom"><strong>Le Duo</strong><span>{{ gain | money_without_currency }} € de moins</span></span><span class="tz-f-prix"><strong>{{ v_duo.price | money_without_currency }} €</strong><span>au lieu de {{ deux | money_without_currency }} €</span></span></label>
+              <label class="tz-formule tz-f-duo" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" {% if current_variant.id == v_duo.id %}checked{% endif %}><img src="{{ 'tz-duo.jpg' | asset_url }}" alt="" width="60" height="60"><span class="tz-f-nom"><strong>Le Duo</strong><span>{{ par_tortue | money_without_currency }} € la tortue</span></span><span class="tz-f-prix"><strong>{{ v_duo.price | money_without_currency }} €</strong><span>au lieu de {{ deux | money_without_currency }} €</span></span><span class="tz-f-badge">{{ gain | money_without_currency }} € de moins</span></label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
           </s-variant-picker>
@@ -71,8 +71,8 @@
         {% endform %}
         {% endpartial %}
       </s-product-form>
-      <p class="tz-note">Commandée aujourd'hui, chez toi {{ quand }}. Livraison incluse.</p>
-      <p class="tz-note">14 jours pour changer d'avis, garantie 2 ans. <a class="tz-lien" style="min-height:0;display:inline" href="/pages/retours">Les retours</a></p>
+      {% render 'tz-etapes', id: 'fiche' %}
+      <p class="tz-note">Livraison incluse, dates estimées. 14 jours pour changer d'avis, garantie 2 ans. <a class="tz-lien" style="min-height:0;display:inline" href="/pages/retours">Les retours</a></p>
       </div>
 
       {% if fiche_duo %}<a class="tz-lien" href="{{ principal.url }}">Une seule me suffit, {{ v_un.price | money_without_currency }} €</a>{% endif %}
