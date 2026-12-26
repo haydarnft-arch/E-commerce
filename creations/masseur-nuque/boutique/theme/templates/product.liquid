@@ -12,6 +12,8 @@
   assign gain = deux | minus: v_duo.price
   assign par_tortue = v_duo.price | divided_by: 2
 -%}
+{%- capture quand -%}{% render 'tz-livraison', mode: 'debut' %}{%- endcapture -%}
+{%- assign quand = quand | strip -%}
 {% block 'container', class: 'tz-fiche' %}
   <s-view-event class="block" view-event-trigger="connect" view-event-payload="{{ product | standard_event_data: 'view', context: 'page' | escape }}">
   <div class="tz-produit">
@@ -77,7 +79,7 @@
         {% endform %}
         {% endpartial %}
       </s-product-form>
-      <p class="tz-dessous">Livraison incluse, {% render 'tz-livraison', mode: 'debut' %}.<br>14 jours pour changer d'avis.</p>
+      <p class="tz-dessous">Livraison incluse, {{ quand }}.<br>14 jours pour changer d'avis.</p>
       </div>
 
       {% if fiche_duo %}<a class="tz-lien" href="{{ principal.url }}">Une seule me suffit, {{ v_un.price | money_without_currency }} €</a>{% endif %}

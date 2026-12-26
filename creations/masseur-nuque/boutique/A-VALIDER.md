@@ -22,7 +22,7 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 |---|---|
 | **Photos des acheteurs du fournisseur : accord manquant, à retirer ou remplacer avant ouverture** | non |
 | Accord écrit du fournisseur pour ses photos (épaule, dos, mollet). La femme de profil est reconnaissable | non |
-| Section « Avis fournisseur » : la masquer, sauf avis d'un juriste | non |
+| Section « Avis fournisseur » : supprimée le 26/12 | fait |
 
 - **Pour masquer d'un clic :** Shopify, Boutique en ligne, Personnaliser, Paramètres du thème, « Avant l'ouverture ». Deux cases : avis et photos. Bascule testée sur l'ancienne version, pas refaite sur celle-ci. Dans le thème, la rubrique s'appelle « TurtleZen, avant l'ouverture ».
 - Masquer ne suffit pas pour les fichiers : supprimer aussi `client-*.jpg` dans Contenu, Fichiers.

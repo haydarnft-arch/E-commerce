@@ -7,6 +7,8 @@
   assign par_tortue = v_duo.price | divided_by: 2
   assign gain = v_un.price | times: 2 | minus: v_duo.price
 -%}
+{%- capture quand -%}{% render 'tz-livraison', mode: 'debut' %}{%- endcapture -%}
+{%- assign quand = quand | strip -%}
 {%- capture p_un -%}{{ v_un.price | money_without_currency }} €{%- endcapture -%}
 {%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
 
@@ -71,7 +73,7 @@
   <div class="tz-wrap">
     <div class="tz-questions">
       {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-faq"' %}Avant de rentrer dans ta carapace.{% endblock %}
-      <details><summary>Elle arrive quand ?</summary><p>Commandée aujourd'hui, elle est chez toi {% render 'tz-livraison', mode: 'debut' %}. La livraison est incluse et la date complète s'affiche dans ton panier.</p></details>
+      <details><summary>Elle arrive quand ?</summary><p>Commandée aujourd'hui, elle est chez toi {{ quand }}. La livraison est incluse et la date complète s'affiche dans ton panier.</p></details>
       <details><summary>Elle convient à tout le monde ?</summary><p>À presque tout le monde. En cas de grossesse, de pacemaker ou de peau fragile, regarde d'abord <a class="tz-lien" href="/pages/precautions">les précautions</a>. Elle n'est pas faite pour les enfants. C'est un appareil de bien-être, sans usage médical.</p></details>
       <details><summary>Il y a quoi dans la boîte ?</summary><p>Ta tortue, ses sangles réglables, son câble USB-C et sa notice.</p></details>
       <details><summary>Et si on ne s'entend pas, elle et moi ?</summary><p>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Et la garantie légale court 2 ans. <a class="tz-lien" href="/pages/retours">Comment ça marche</a></p></details>
@@ -79,7 +81,7 @@
     <div class="tz-adieu">
       {% block 'heading', tag: 'h2', class: 'tz-geant' %}Ta nuque t'attend.{% endblock %}
       {% block 'button', url: tortue.url, variant: 'button-primary', class: 'tz-btn tz-achat' %}Choisir ma tortue, {{ p_un }}{% endblock %}
-      <p class="tz-dit">Livraison incluse, {% render 'tz-livraison', mode: 'debut' %}.</p>
+      <p class="tz-dit">Livraison incluse, {{ quand }}.</p>
     </div>
   </div>
   <div class="tz-pointe" aria-hidden="true"><img src="{{ images['tz-mini-main.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"><img src="{{ images['tz-mini-corps.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"></div>

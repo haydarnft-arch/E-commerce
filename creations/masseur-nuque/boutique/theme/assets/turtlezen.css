@@ -238,7 +238,7 @@ summary::-webkit-details-marker{display:none}
 .tz-plis details{border-bottom:3px solid var(--carapace)!important}
 .tz-plis dl div+div{margin-top:10px}
 .tz-plis dl.bloc{display:block}
-.tz-barre{position:sticky;bottom:0;z-index:20;padding:10px 16px calc(12px + env(safe-area-inset-bottom));pointer-events:none}
+.tz-barre{position:sticky;bottom:0;margin-top:-78px;z-index:20;padding:10px 16px calc(12px + env(safe-area-inset-bottom));pointer-events:none}
 .tz-barre a{display:flex;width:100%;max-width:440px;margin-inline:auto;pointer-events:auto;box-shadow:0 0 0 3px var(--nuit)}
 .tz-fonds{background:var(--chaleur);color:var(--nuit);overflow:clip;padding-bottom:110px}
 .tz-fonds-photo{margin:0;height:min(96vw,74svh);border-radius:0 0 50% 50%/0 0 18% 18%;overflow:hidden;margin-inline:-6vw}
