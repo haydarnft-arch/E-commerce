@@ -21,8 +21,6 @@
     "border_radius_buttons": "pill",
     "border_radius_cards": "rounded",
     "border_radius_forms": "rounded",
-    "storefront_name": "TurtleZen",
-    "tz_avis": true,
-    "tz_photos": true
+    "storefront_name": "TurtleZen"
   }
 }

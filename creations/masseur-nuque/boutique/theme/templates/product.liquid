@@ -12,13 +12,20 @@
   assign gain = deux | minus: v_duo.price
   assign par_tortue = v_duo.price | divided_by: 2
 -%}
-{% block 'container', class: 'tz-wrap' %}
+{% block 'container', class: 'tz-fiche' %}
   <s-view-event class="block" view-event-trigger="connect" view-event-payload="{{ product | standard_event_data: 'view', context: 'page' | escape }}">
   <div class="tz-produit">
-    <div class="tz-galerie-produit" role="region" aria-label="Photos du masseur" tabindex="0">
-      {% for media in product.media %}
-        <img src="{{ media.preview_image | image_url: width: 1000 }}" alt="{{ media.alt | escape }}" width="{{ media.preview_image.width }}" height="{{ media.preview_image.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
-      {% endfor %}
+    <div class="tz-vitrine" data-vitrine>
+      <div class="tz-vues" role="region" aria-label="Photos du masseur" tabindex="0" data-vues>
+        {% for media in product.media %}
+          <img src="{{ media.preview_image | image_url: width: 1200 }}" alt="{{ media.alt | escape }}" width="{{ media.preview_image.width }}" height="{{ media.preview_image.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
+        {% endfor %}
+      </div>
+      {% if product.media.size > 1 %}
+      <div class="tz-pouces">
+        {% for media in product.media limit: 5 %}<button type="button" data-aller="{{ forloop.index0 }}" aria-label="Voir la photo {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"><img src="{{ media.preview_image | image_url: width: 160 }}" alt="" width="80" height="80" loading="lazy"></button>{% endfor %}
+      </div>
+      {% endif %}
     </div>
 
     <div class="tz-infos">
@@ -26,15 +33,9 @@
       {% partial 'product-title' %}
         <div>
           {% block 'heading', tag: 'h1', class: 'tz-h2 fiche' %}{{ product.title | escape }}{% endblock %}
-          {% block 'text', variant: 'lg', class: 'tz-lead mt-3' %}{% if fiche_duo %}Un pour toi, un pour quelqu'un que tu aimes. Quatre épaules, zéro jaloux.{% else %}Pose-le sur tes épaules : ses petites mains pétrissent, sa chaleur douce t'enveloppe, et la journée rentre dans sa carapace.{% endif %}{% endblock %}
+          {% block 'text', variant: 'lg', class: 'tz-lead mt-3' %}{% if fiche_duo %}Un pour toi, un pour quelqu'un que tu aimes. Quatre épaules, zéro jaloux.{% else %}Ses petites mains pétrissent, sa chaleur t'enveloppe, et la journée rentre dans sa carapace.{% endif %}{% endblock %}
         </div>
       {% endpartial %}
-
-      <ul class="tz-points">
-        <li>Un massage qui pétrit, comme avec des mains</li>
-        <li>3 vitesses et 2 niveaux de chaleur</li>
-        <li>Sans fil, jusqu'à 60 minutes, recharge USB-C</li>
-      </ul>
 
       <div class="tz-choix-zone{% if fiche_duo %} duo{% endif %}" id="choix" style="scroll-margin-top:20px">
       {% render 'tz-paire' %}
@@ -43,32 +44,23 @@
         <script type="application/json" data-product-view-payload>{{ product | standard_event_data: 'view' }}</script>
         {%- assign product_form_error_id = 'product-form-error-' | append: product.id -%}
         {% form 'product', product %}
-          {%- capture txt_duo -%}Lot de 2 masseurs identiques : {{ v_duo.price | money_without_currency }} €, soit {{ par_tortue | money_without_currency }} € l'un.{%- endcapture -%}
-          {%- capture txt_gain -%}{{ gain | money_without_currency }} € de moins que deux achats à l'unité ({{ v_un.price | money_without_currency }} € chacun).{%- endcapture -%}
           {%- if fiche_duo -%}
-            <div class="tz-carte seule">
-              <span class="tz-carte-nom">Le Duo</span>
-              <span class="tz-carte-prix">{{ current_variant.price | money_without_currency }} €</span>
-              <span class="tz-carte-txt">{{ txt_duo }}</span>
-              <span class="tz-carte-gain">{{ txt_gain }}</span>
-            </div>
+            <p class="tz-seul"><strong>{{ current_variant.price | money_without_currency }} €</strong> les deux tortues, soit {{ gain | money_without_currency }} € de moins qu'à l'unité</p>
           {%- else -%}
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
             <fieldset class="tz-choix">
-              <legend>Choisis ta formule</legend>
+              <legend>Une, ou deux ?</legend>
+              <label class="tz-carte" for="formule-unite">
+                <input type="radio" id="formule-unite" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" {% if current_variant.id == v_un.id %}checked{% endif %}>
+                <span class="tz-carte-nom">Une tortue</span>
+                <span class="tz-carte-prix">{{ v_un.price | money_without_currency }} €</span>
+                <span class="tz-carte-txt">rien que pour toi</span>
+              </label>
               <label class="tz-carte" for="formule-duo">
-                <span class="tz-conseil">Recommandé</span>
                 <input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" {% if current_variant.id == v_duo.id %}checked{% endif %}>
                 <span class="tz-carte-nom">Le Duo</span>
                 <span class="tz-carte-prix">{{ v_duo.price | money_without_currency }} €</span>
-                <span class="tz-carte-txt">{{ txt_duo }}</span>
-                <span class="tz-carte-gain">{{ txt_gain }}</span>
-              </label>
-              <label class="tz-carte" for="formule-unite">
-                <input type="radio" id="formule-unite" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" {% if current_variant.id == v_un.id %}checked{% endif %}>
-                <span class="tz-carte-nom">À l'unité</span>
-                <span class="tz-carte-prix">{{ v_un.price | money_without_currency }} €</span>
-                <span class="tz-carte-txt">Une tortue, rien que pour toi.</span>
+                <span class="tz-carte-txt">{{ gain | money_without_currency }} € de moins</span>
               </label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
@@ -85,17 +77,17 @@
         {% endform %}
         {% endpartial %}
       </s-product-form>
+      <p class="tz-dessous">Livraison incluse, {% render 'tz-livraison', mode: 'debut' %}.<br>14 jours pour changer d'avis.</p>
       </div>
 
       {% if fiche_duo %}<a class="tz-lien" href="{{ principal.url }}">Une seule me suffit, {{ v_un.price | money_without_currency }} €</a>{% endif %}
-      <ul class="tz-rassure">
-        <li><strong>Livraison {% render 'tz-livraison', mode: 'debut' %}</strong><br>Incluse dans le prix, départ Pologne.</li>
-        <li><strong>14 jours pour changer d'avis</strong> après la réception.</li>
-        <li><strong>Garantie légale</strong> de conformité : 2 ans.</li>
+      <ul class="tz-points">
+        <li>Un massage qui pétrit, comme avec des mains</li>
+        <li>3 vitesses et 2 niveaux de chaleur</li>
+        <li>Sans fil, jusqu'à 60 minutes, recharge USB-C</li>
       </ul>
-
       <div class="tz-plis">
-        <details open><summary>Caractéristiques, selon le fabricant</summary><div>
+        <details><summary>Ce qu'elle a dans le ventre</summary><div>
           <dl>
             <dt>Vitesses</dt><dd>3</dd>
             <dt>Chaleur</dt><dd>2 niveaux, 42 °C et 45 °C</dd>
@@ -103,8 +95,8 @@
             <dt>Recharge</dt><dd>environ 3 h, par USB-C</dd>
             <dt>Matières</dt><dd>silicone, tissu, ABS (plastique rigide), cuir synthétique</dd>
             <dt>Couleur</dt><dd>vert</dd>
-          </dl></div></details>
-        <details><summary>Dans la boîte</summary><div>Le masseur, ses sangles, un câble USB-C et une notice. <mark>[À vérifier avec la notice]</mark></div></details>
+          </dl><p class="tz-petit" style="margin:12px 0 0">Données du fabricant.</p></div></details>
+        <details><summary>Dans la boîte</summary><div>Ta tortue, ses sangles réglables, son câble USB-C et sa notice.</div></details>
         <details><summary>Précautions, à lire avant d'acheter</summary><div>
           <ul>
             <li>Pas pendant une grossesse ni avec un pacemaker sans l'avis de ton médecin.</li>
@@ -114,17 +106,16 @@
             <li>Attache tes cheveux longs et lis la notice.</li>
           </ul>
           <a class="tz-lien" href="/pages/precautions">Toutes les précautions</a></div></details>
-        <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {% render 'tz-livraison', mode: 'complet' %}.<br>Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. Si l'article a un défaut, ils sont pour nous.<br><a class="tz-lien" href="/pages/retours">Voir la page Retours</a></div></details>
-      </div>
-      <div class="tz-secu">
-        <h2>Sécurité et fabricant</h2>
+        <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {% render 'tz-livraison', mode: 'complet' %}.<br>Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. Si l'article a un défaut, ils sont pour nous. La garantie légale de conformité dure 2 ans.<br><a class="tz-lien" href="/pages/retours">Voir la page Retours</a></div></details>
+        <details><summary>Sécurité et fabricant</summary><div>
         <p style="margin:0 0 12px"><strong>Appareil de bien-être, sans usage médical.</strong> Vendu par TurtleZen.</p>
-        <dl>
+        <dl class="bloc">
           <div><dt>Modèle</dt><dd><mark>[Référence à lire sur l'appareil]</mark></dd></div>
           <div><dt>Fabricant</dt><dd>Pingyang Ouning Plastic Products Processing Factory <mark>[nom à confirmer, adresse, e-mail]</mark></dd></div>
           <div><dt>Responsable dans l'Union européenne</dt><dd>COOL BUYING SL, Malaga, Espagne <mark>[nom à confirmer, adresse, e-mail]</mark></dd></div>
           <div><dt>Avertissements</dt><dd>Ne pas utiliser en conduisant ni en dormant. Tenir hors de portée des enfants. Grossesse, pacemaker, peau abîmée ou peu sensible à la chaleur : demande d'abord à ton médecin. <mark>[À compléter avec la notice en français]</mark></dd></div>
         </dl>
+        </div></details>
       </div>
     </div>
   </div>
@@ -134,19 +125,22 @@
 {% endblock %}
 
 <div>
-{% unless fiche_duo %}
-{% block 'container', class: 'tz-sec tz-ecume' %}
-  <div class="tz-wrap tz-deux">
-    <figure class="tz-photo"><img src="{{ images['mollet.jpg'] | image_url: width: 1080 }}" alt="Le masseur posé sur un canapé, un mollet entre ses mains" width="1080" height="740" loading="lazy"></figure>
-    <div>
-      {% block 'heading', tag: 'h2', class: 'tz-h2' %}Un pour toi, un pour quelqu'un que tu aimes.{% endblock %}
-      {% block 'text', class: 'tz-p mt-4' %}Ta moitié, ta mère, ta colocataire qui te l'emprunterait de toute façon. Le Duo, c'est deux masseurs identiques et {{ gain | money_without_currency }} € de moins que deux achetés à l'unité.{% endblock %}
-      <p class="mt-6"><a class="tz-lien" href="#choix">Revenir au choix de la formule</a></p>
-    </div>
+{% block 'container', class: 'tz-fonds' %}
+  <figure class="tz-fonds-photo"><img src="{{ images['mollet.jpg'] | image_url: width: 1080 }}" alt="Le masseur chauffant posé contre un mollet, sur un canapé" width="1080" height="740" loading="lazy"></figure>
+  <div class="tz-wrap">
+    {% block 'heading', tag: 'h2', class: 'tz-geant' %}Elle connaît le chemin.{% endblock %}
+    {% block 'text', class: 'tz-dit' %}La nuque après l'ordi. Les épaules après les courses. Les mollets après l'escalier de trop.{% endblock %}
   </div>
 {% endblock %}
-{% endunless %}
-{% render 'tz-photos-client' %}
-{% render 'tz-avis' %}
-<div class="tz-barre">{% block 'button', url: '#choix', variant: 'button-primary', class: 'tz-btn tz-achat' %}{% if fiche_duo %}Voir le Duo, {{ v_duo.price | money_without_currency }} €{% else %}Choisir ma tortue, dès {{ v_un.price | money_without_currency }} €{% endif %}{% endblock %}</div>
+<div class="tz-barre">{% block 'button', url: '#choix', variant: 'button-primary', class: 'tz-btn tz-achat' %}{% if fiche_duo %}Prendre le Duo, {{ v_duo.price | money_without_currency }} €{% else %}Choisir ma tortue, dès {{ v_un.price | money_without_currency }} €{% endif %}{% endblock %}</div>
 </div>
+<script type="module">
+  const v = document.querySelector('[data-vues]');
+  const b = [...document.querySelectorAll('[data-aller]')];
+  const calme = matchMedia('(prefers-reduced-motion: reduce)');
+  b.forEach((x) => x.addEventListener('click', () => v.scrollTo({ left: x.dataset.aller * v.clientWidth, behavior: calme.matches ? 'auto' : 'smooth' })));
+  v.addEventListener('scroll', () => {
+    const n = Math.round(v.scrollLeft / v.clientWidth);
+    b.forEach((x, i) => x.setAttribute('aria-current', String(i === n)));
+  }, { passive: true });
+</script>

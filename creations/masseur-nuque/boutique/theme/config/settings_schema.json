@@ -115,20 +115,6 @@
         "default": "TurtleZen"
       },
       {
-        "type": "checkbox",
-        "id": "tz_avis",
-        "label": "Afficher la section Avis fournisseur",
-        "info": "Décocher pour la masquer partout, avant l’ouverture.",
-        "default": true
-      },
-      {
-        "type": "checkbox",
-        "id": "tz_photos",
-        "label": "Afficher les photos d’acheteurs du fournisseur",
-        "info": "Accord manquant : décocher avant l’ouverture ou remplacer par tes photos.",
-        "default": true
-      },
-      {
         "type": "number",
         "id": "tz_livraison_min",
         "label": "Livraison : au plus tôt, en jours",

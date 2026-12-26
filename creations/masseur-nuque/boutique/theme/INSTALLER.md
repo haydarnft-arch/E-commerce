@@ -22,7 +22,7 @@ Deux chemins :
 | `assets/turtlezen.css` | non, sauf `--font-heading` et `--font-body` (polices) et `--color-*` dans l'en-tête |
 | `assets/tz-allume.js`, `assets/favicon.svg` | non |
 | `snippets/tz-allume.liquid`, `tz-logo.liquid`, `tz-paire.liquid` | non. `tz-allume` attend le titre et la phrase en paramètres |
-| `snippets/tz-avis.liquid`, `tz-photos-client.liquid` | réglages `tz_avis` et `tz_photos` |
+| `assets/tz-recit.js` | défilement animé de l'accueil |
 | `logo/*.svg`, `contenu/*.json` | non |
 
 ## Fichiers de Base modifiés
