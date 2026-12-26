@@ -41,6 +41,12 @@ BROUILLON. Rien n'est commandé, envoyé ni installé. Toutes les sources ont é
     - Présent dans l'offre gratuite : **non confirmé**. Sinon, pour chaque duo, commander 2 pièces à la main sur AliExpress et coller le numéro de suivi dans Shopify.
     - Le stock d'un lot réglé sur 2 ne se met pas à jour seul (même page).
 
+### Régler le Trio (ajouté le 26/12)
+Même réglage que le Duo, sur la formule « Le Trio » du masseur : même masseur vert de Pologne, **Quantity = 3**. Sans ce réglage, le client paie 164,80 € et reçoit un seul masseur.
+- À avancer par vente : 3 × 30,70 € = **92,10 €** (tes notes). La règle « 2 masseurs avancés au plus » du plan petit budget ne permet donc pas de Trio : prévoir cette somme, sinon cacher l'offre.
+- Avant d'ouvrir, vérifier dans DSers sur une commande d'essai non payée : unité = 1, Duo = 2, Trio = 3.
+- Le 1er février : supprimer la formule Le Trio, ou la passer à 209,70 €.
+
 ### Message automatique au vendeur
 11. **Settings > Order Settings** : DSers n'envoie rien si on ne règle rien ([aide](https://help.dsers.com/how-to-sync-messages-to-suppliers-in-dsers/), extrait). Coller :
 > Dropshipping order. Ship from Poland only. Please put no price, no invoice and no flyers in the parcel. Keep the CE marking, the manufacturer label and the French manual. If quantity is 2, please send both units together.
