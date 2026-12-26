@@ -1,0 +1,9 @@
+# Masseur de nuque à « mains », proposé par l'utilisateur le 26/12/2026
+
+- AliExpress, départ UE (Pologne) : 31,63 € TVA incluse, livraison gratuite (04 au 09/01), retour gratuit 15 jours, 4,6/5, 2 000+ vendus : https://www.aliexpress.com/item/1005013164444785.html
+- Secours départ Pologne : 27,65 €, 1 000+ vendus, 4,8/5 (https://www.aliexpress.com/item/1005011801009700.html) ; 32,63 €, 598 vendus, 4,7/5 (https://www.aliexpress.com/item/1005012916229984.html).
+- Demande dans le monde : masseur nuque et épaules sans fil 20 000+ vendus, 4,9/5 (https://www.aliexpress.com/item/1005010037093148.html). Demande en France : à prouver (Kalodata, « masseur cou »).
+- Marge par vente (`finance.py`, taxes comprises, 10 % de retours, sans Acre / avec) : 69,90 € -> 19,14 / 21,08 ; 79,90 € -> 26,84 / 29,05 ; 89,90 € -> 34,53 / 37,02 ; duo 139,90 € -> 41,37 / 45,24.
+- Risques : batterie lithium et chaleur (CE, batterie, coupure automatique à vérifier) ; titre du vendeur avec « soulagement des douleurs », « thérapie » : à ne jamais reprendre.
+- Avis : préféré à la plateforme vibrante (moins cher, plus léger, se prend par deux), si la demande française se confirme.
+- Plateforme vibrante : l'utilisateur garde le premier vendeur (la noire à 60 €).
