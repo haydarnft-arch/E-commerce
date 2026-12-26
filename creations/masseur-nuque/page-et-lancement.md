@@ -10,7 +10,8 @@ Prix décidé par l'utilisateur le 26/12 : 69,90 € l'unité. Duo proposé : 12
 
 - Mouvement de pétrissage, comme avec des mains
 - 3 intensités de massage, 2 niveaux de chaleur
-- Sans fil, recharge par USB : canapé, bureau, passager en voiture
+- Environ 70 minutes d'autonomie, recharge en 3 h (chiffres du vendeur, à vérifier au test)
+- Sans fil, recharge par USB-C : canapé, bureau, passager en voiture
 - Dans la boîte : masseur, câble, notice [à vérifier avec le produit de test]
 
 **Le duo :** un pour toi, un pour quelqu'un que tu aimes.

@@ -11,3 +11,8 @@
 - Risques : batterie lithium et chaleur (CE, batterie, coupure automatique à vérifier) ; titre du vendeur avec « soulagement des douleurs », « thérapie » : à ne jamais reprendre.
 - Avis : préféré à la plateforme vibrante (moins cher, plus léger, se prend par deux), si la demande française se confirme.
 - Plateforme vibrante : l'utilisateur garde le premier vendeur (la noire à 60 €).
+
+## Lu sur la fiche AliExpress (captures de l'utilisateur, 26/12, 14 h 55 à 14 h 58)
+- 5 V, 10 W, batterie lithium 18650 de 2 000 mAh, charge 3 h par USB-C (câble inclus), autonomie 70 à 80 min, « Durée : 15 minutes » (sans doute l'arrêt automatique, à confirmer), 40 à 45 °C, 3 vitesses, 2 niveaux de chaleur. Silicone, tissu, ABS, cuir synthétique. Chiffres du vendeur, non vérifiés.
+- Conformité affichée : fabricant Pingyang Ouning Plastic Products Processing Factory ; responsable UE COOL BUYING SL (Malaga) ; identifiant 12000056609183013-X-Z8497G-ES. La barre de recherche diffère des autres captures : confirmer que c'est la même annonce.
+- **Aucun « CE » visible sur cette fenêtre : ce n'est pas la déclaration CE.** Signes à éclaircir : usine de « produits plastiques » pour un appareil électrique ; même e-mail pour le fabricant et le responsable UE.
