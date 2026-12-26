@@ -25,6 +25,8 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 
 **Test « niche validée par Google Ads » (27/12) :** demande et vendeurs prouvés ; il manque la preuve que des boutiques paient Google Ads pour ce produit. Attendre 3 captures google.fr de l'utilisateur (seuil : 3 boutiques sponsorisées). Le site de transparence de Google bloque les robots : ne pas insister. Détail : haut de `lancement/2-google-ads.md`.
 
+**Réglages vérifiés dans la vraie boutique (27/12) :** euros, français seul, France seule, livraison à 0 €. Nom encore « Ma boutique ».
+
 **Indicateurs de campagne :** compétence `.claude/skills/verdict-campagne/` (choisis avec l'utilisateur le 26/12).
 
 **Rôles de Claude (26/12, demandés un par un par l'utilisateur) :** copywriting et CRO faits (fiche : tortue qui s'allume, 6 questions, rassurance ; panier : passage au Duo, code promo et note retirés) ; media buying : `2-google-ads.md` prêt, rien de lancé ; service client : `lancement/8-service-client.md` ; e-mails : `lancement/9-emails.md` et `lancement/emails/`, à coller à l'ouverture. **Créas : en dernier, avec l'utilisateur.**

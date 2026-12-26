@@ -50,9 +50,9 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 - [ ] Nom de la boutique dans Paramètres, Général : TurtleZen. La boutique d'essai y porte encore l'ancien nom provisoire (paiement et e-mails).
 - [ ] Délai de livraison connu, puis marqueurs jaunes remplacés partout.
 - [ ] Champ « Distributeur » des deux produits : mis à « Fabricant à confirmer ». Le remplacer par la vraie marque lue sur l'appareil, sinon la laisser non déclarée. Ne pas inventer. Google peut lire ce champ.
-- [ ] Tarif de livraison à 0 € et pays livrés : à régler. Le site annonce « Livraison incluse ».
+- [x] Livraison : vérifiée dans la vraie boutique le 27/12. Une seule zone, France, « Livraison incluse » à 0 €. Seul le marché France est actif. Reste à le voir sur la page de paiement, avec la commande d'essai.
 - [ ] Le Duo existe en deux endroits : choix sur la fiche principale et fiche à part. Même prix partout ; n'en envoyer qu'un à Google.
-- [ ] Langue de la boutique : le thème est traduit en français, mais les e-mails et la page de paiement restent à vérifier.
+- [ ] Langue : la vraie boutique est réglée en français, seule langue active (vérifié le 27/12). Reste à voir les e-mails et la page de paiement en vrai.
 - [ ] Commande d'essai complète : unité et Duo, total, e-mail reçu. **Pas encore testée.**
 - [ ] Plus aucun passage en jaune sur le site.
 - [ ] **Supprimer l'essai visuel** (`snippets/tz-essai.liquid` et sa ligne dans `layout/theme.liquid`) : faux avis, prix barrés, compteurs.
