@@ -1,4 +1,4 @@
-{%- comment -%} Une soirée avec la tortue : elle s'allume, elle s'installe, elle détend, elle marche jusqu'au soir. Mouvement : assets/tz-recit.js. {%- endcomment -%}
+{%- comment -%} Accueil simple : la tortue qui s'allume, où la poser, le Duo, les questions. {%- endcomment -%}
 {%- liquid
   assign tortue = all_products['masseur-nuque-epaules']
   assign v_un = tortue.variants[0]
@@ -16,63 +16,25 @@
 {%- capture sous -%}{% block 'text', class: 'tz-al-sous' %}Le masseur cou et nuque à petites mains, sans fil et chauffant.{% endblock %}{%- endcapture -%}
 {% render 'tz-allume', titre: titre, sous: sous, prix_un: p_un, prix_duo: p_duo, url: tortue.url %}
 
-{% block 'container', class: 'tz-ouvre', attributes: 'data-recit="ouvre" aria-label="Comment elle te masse"' %}
-  <div class="tz-ouvre-scene">
-    <div class="tz-coque" aria-hidden="true">
-      <img src="{{ images['portee-epaule.jpg'] | image_url: width: 1179 }}" alt="" width="1179" height="680" loading="lazy" data-vue="1">
-      <img src="{{ images['dos-1.jpg'] | image_url: width: 510 }}" alt="" width="510" height="600" loading="lazy" data-vue="2">
-      <img src="{{ images['mollet.jpg'] | image_url: width: 1080 }}" alt="" width="1080" height="740" loading="lazy" data-vue="3">
-    </div>
-    <img class="tz-rideau gauche" src="{{ 'tz-grande-main.webp' | asset_url }}" alt="" width="345" height="395" loading="lazy" aria-hidden="true">
-    <img class="tz-rideau droite" src="{{ 'tz-grande-main.webp' | asset_url }}" alt="" width="345" height="395" loading="lazy" aria-hidden="true">
-    <div class="tz-dits">
-      <div data-dit="1">{% block 'heading', tag: 'h2', class: 'tz-geant' %}Tu la poses.{% endblock %}{% block 'text', class: 'tz-dit' %}La carapace dans le dos, ses mains contre ta nuque.{% endblock %}</div>
-      <div data-dit="2">{% block 'heading', tag: 'h2', class: 'tz-geant' %}Elle pétrit.{% endblock %}{% block 'text', class: 'tz-dit' %}Tire sur les sangles : elle appuie plus fort. Relâche : elle se fait douce.{% endblock %}</div>
-      <div data-dit="3">{% block 'heading', tag: 'h2', class: 'tz-geant' %}Et ça chauffe.{% endblock %}{% block 'text', class: 'tz-dit' %}42 °C pour commencer. 45 °C quand tu fonds. Nuque, épaules, mollets : elle n'est pas difficile.{% endblock %}</div>
-    </div>
-  </div>
-{% endblock %}
+{% render 'tz-partout' %}
 
-{% block 'container', class: 'tz-mot', attributes: 'data-recit="mot"' %}
-  <div class="tz-mot-scene">
-    <h2 class="tz-mot-lettres" aria-label="Tendu, puis détendu"><span class="de" aria-hidden="true"><i>d</i><i>é</i></span><span aria-hidden="true"><i>t</i><i>e</i><i>n</i></span><span aria-hidden="true"><i>d</i><i>u</i></span></h2>
-    <img class="tz-presse droite" src="{{ 'tz-grande-main.webp' | asset_url }}" alt="" width="345" height="395" loading="lazy" aria-hidden="true">
-    <img class="tz-presse gauche" src="{{ 'tz-grande-main.webp' | asset_url }}" alt="" width="345" height="395" loading="lazy" aria-hidden="true">
-    {% block 'text', class: 'tz-mot-dit' %}Trois vitesses, de «&nbsp;tout doux&nbsp;» à «&nbsp;ah&nbsp;oui,&nbsp;là&nbsp;».{% endblock %}
-  </div>
-{% endblock %}
-
-{% block 'container', class: 'tz-soir', attributes: 'data-recit="soir" aria-labelledby="titre-soir"' %}
-  <div class="tz-pas" data-pas aria-hidden="true"></div>
-  <div class="tz-marcheuse" data-marcheuse aria-hidden="true"><img src="{{ images['tz-mini-main.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"><img src="{{ images['tz-mini-corps.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"></div>
-  <div class="tz-wrap">
-    {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-soir"' %}Rien ne sert de courir.{% endblock %}
-    <ol class="tz-heures" role="list">
-      <li><time>18 h 42</time>{% block 'heading', tag: 'h3', class: 'tz-heure-t' %}Tu fermes l'ordi.{% endblock %}{% block 'text', class: 'tz-dit' %}Tes épaules, elles, sont encore en réunion.{% endblock %}</li>
-      <li><time>19 h 05</time>{% block 'heading', tag: 'h3', class: 'tz-heure-t' %}Elle te rejoint.{% endblock %}{% block 'text', class: 'tz-dit' %}Sans fil, jusqu'à 60 minutes. Canapé, bureau, fauteuil : elle te suit.{% endblock %}</li>
-      <li><time>19 h 20</time>{% block 'heading', tag: 'h3', class: 'tz-heure-t' %}Tu ne réponds plus.{% endblock %}{% block 'text', class: 'tz-dit' %}Ils rappelleront.{% endblock %}</li>
-      <li><time>22 h 30</time>{% block 'heading', tag: 'h3', class: 'tz-heure-t' %}Elle se recharge. Toi aussi.{% endblock %}{% block 'text', class: 'tz-dit' %}En USB-C, 3 heures environ. Demain, vous êtes prêts tous les deux.{% endblock %}</li>
-    </ol>
-  </div>
-{% endblock %}
-
-{% block 'container', class: 'tz-deuxieme', attributes: 'id="duo" aria-labelledby="titre-duo"' %}
-  <div class="tz-wrap">
-    {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-duo"' %}Ton canapé a deux places.{% endblock %}
-    {% render 'tz-paire', bouton: true %}
-    <div class="tz-duo-bas">
-      {% block 'text', class: 'tz-dit' %}Une seule tortue à la maison, et c'est la guerre. Avec le Duo, chacun la sienne.{% endblock %}
-      <p class="tz-duo-prix"><strong>{{ p_duo }}</strong> <span>les deux, soit {{ gain | money_without_currency }} € de moins qu'à l'unité</span></p>
-      {% block 'button', url: duo.url, variant: 'button-primary', class: 'tz-btn tz-btn-vert' %}Prendre le Duo{% endblock %}
-      <a class="tz-lien" href="{{ tortue.url }}">Une seule me suffit, {{ p_un }}</a>
-    </div>
+{% block 'container', class: 'tz-duo', attributes: 'id="duo" aria-labelledby="titre-duo"' %}
+  <a class="tz-duo-photo" href="{{ duo.url }}">
+    <img src="{{ 'tz-duo.jpg' | asset_url }}" alt="Deux masseurs TurtleZen verts côte à côte sur un fond orange" width="1200" height="1500" loading="lazy">
+    {% block 'heading', tag: 'h2', class: 'tz-duo-titre', attributes: 'id="titre-duo"' %}Le Duo{% endblock %}
+  </a>
+  <div class="tz-duo-texte">
+    {% block 'text', class: 'tz-duo-dit' %}Une pour toi, une pour la personne qui te la pique.{% endblock %}
+    <p class="tz-duo-prix"><strong>{{ p_duo }}</strong> <span>les deux, soit {{ gain | money_without_currency }} € de moins qu'à l'unité</span></p>
+    {% block 'button', url: duo.url, variant: 'button-primary', class: 'tz-btn tz-btn-vert' %}Prendre le Duo{% endblock %}
+    <a class="tz-lien" href="{{ tortue.url }}">Une seule me suffit, {{ p_un }}</a>
   </div>
 {% endblock %}
 
 {% block 'container', class: 'tz-dernier', attributes: 'data-recit="fin" aria-labelledby="titre-faq"' %}
   <div class="tz-wrap">
     <div class="tz-questions">
-      {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-faq"' %}Avant de rentrer dans ta carapace.{% endblock %}
+      {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-faq"' %}Tes questions{% endblock %}
       <details><summary>Elle arrive quand ?</summary><p>Commandée aujourd'hui, elle est chez toi {{ quand }}. La livraison est incluse et la date complète s'affiche dans ton panier.</p></details>
       <details><summary>Elle convient à tout le monde ?</summary><p>À presque tout le monde. En cas de grossesse, de pacemaker ou de peau fragile, regarde d'abord <a class="tz-lien" href="/pages/precautions">les précautions</a>. Elle n'est pas faite pour les enfants. C'est un appareil de bien-être, sans usage médical.</p></details>
       <details><summary>Il y a quoi dans la boîte ?</summary><p>Ta tortue, ses sangles réglables, son câble USB-C et sa notice.</p></details>

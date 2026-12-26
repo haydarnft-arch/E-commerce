@@ -24,8 +24,8 @@
         {% endfor %}
       </div>
       {% if product.media.size > 1 %}
-      <div class="tz-pouces">
-        {% for media in product.media limit: 5 %}<button type="button" data-aller="{{ forloop.index0 }}" aria-label="Voir la photo {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"><img src="{{ media.preview_image | image_url: width: 160 }}" alt="" width="80" height="80" loading="lazy"></button>{% endfor %}
+      <div class="tz-pastilles">
+        {% for media in product.media %}<button type="button" data-aller="{{ forloop.index0 }}" aria-label="Voir la photo {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"></button>{% endfor %}
       </div>
       {% endif %}
     </div>
@@ -34,36 +34,27 @@
       {%- comment -%} Les partiels product-title et product-form sont recharges par s-variant-picker.js : garder leurs noms. {%- endcomment -%}
       {% partial 'product-title' %}
         <div>
-          {% block 'heading', tag: 'h1', class: 'tz-h2 fiche' %}{{ product.title | escape }}{% endblock %}
-          {% block 'text', variant: 'lg', class: 'tz-lead mt-3' %}{% if fiche_duo %}Un pour toi, un pour quelqu'un que tu aimes. Quatre épaules, zéro jaloux.{% else %}Ses petites mains pétrissent, sa chaleur t'enveloppe, et la journée rentre dans sa carapace.{% endif %}{% endblock %}
+          <p class="tz-marque">TurtleZen</p>
+          {% block 'heading', tag: 'h1', class: 'tz-nom' %}{{ product.title | escape }}{% endblock %}
+          {% block 'text', class: 'tz-resume' %}{% if fiche_duo %}Deux masseurs verts, sans fil et chauffants. Un pour toi, un pour quelqu'un que tu aimes.{% else %}Deux petites mains qui pétrissent et qui chauffent. Sans fil, pour la nuque, les épaules, le genou ou le mollet.{% endif %}{% endblock %}
         </div>
       {% endpartial %}
 
-      <div class="tz-choix-zone{% if fiche_duo %} duo{% endif %}" id="choix" style="scroll-margin-top:20px">
-      {% render 'tz-paire' %}
+      <div class="tz-acheter" id="choix">
       <s-product-form class="block" data-product-form data-product-id="{{ product.id }}" data-error-message="{{ 'cart.update_error' | t | escape }}">
         {% partial 'product-form' %}
         <script type="application/json" data-product-view-payload>{{ product | standard_event_data: 'view' }}</script>
         {%- assign product_form_error_id = 'product-form-error-' | append: product.id -%}
         {% form 'product', product %}
           {%- if fiche_duo -%}
-            <p class="tz-seul"><strong>{{ current_variant.price | money_without_currency }} €</strong> les deux tortues, soit {{ gain | money_without_currency }} € de moins qu'à l'unité</p>
+            <p class="tz-prix">{{ current_variant.price | money_without_currency }} €</p>
           {%- else -%}
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
-            <fieldset class="tz-choix">
-              <legend>Une, ou deux ?</legend>
-              <label class="tz-carte" for="formule-unite">
-                <input type="radio" id="formule-unite" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" {% if current_variant.id == v_un.id %}checked{% endif %}>
-                <span class="tz-carte-nom">Une tortue</span>
-                <span class="tz-carte-prix">{{ v_un.price | money_without_currency }} €</span>
-                <span class="tz-carte-txt">rien que pour toi</span>
-              </label>
-              <label class="tz-carte" for="formule-duo">
-                <input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" {% if current_variant.id == v_duo.id %}checked{% endif %}>
-                <span class="tz-carte-nom">Le Duo</span>
-                <span class="tz-carte-prix">{{ v_duo.price | money_without_currency }} €</span>
-                <span class="tz-carte-txt">{{ gain | money_without_currency }} € de moins</span>
-              </label>
+            <p class="tz-prix">{{ current_variant.price | money_without_currency }} €</p>
+            <fieldset class="tz-formules">
+              <legend class="visually-hidden">Combien en veux-tu ?</legend>
+              <label for="formule-unite"><input type="radio" id="formule-unite" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" {% if current_variant.id == v_un.id %}checked{% endif %}><span>Une</span></label>
+              <label for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" {% if current_variant.id == v_duo.id %}checked{% endif %}><span>Le Duo, {{ gain | money_without_currency }} € de moins</span></label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
           </s-variant-picker>
@@ -71,7 +62,7 @@
           <input type="hidden" name="id" value="{{ current_variant.id }}">
           {%- capture add_button_attrs -%}aria-describedby="{{ product_form_error_id }}"{%- endcapture -%}
           {%- if current_variant.available -%}
-            {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'tz-btn tz-achat w-full', attributes: add_button_attrs %}{% if current_variant.id == v_duo.id or fiche_duo %}Ajouter le Duo, {{ v_duo.price | money_without_currency }} €{% else %}Ajouter une tortue, {{ v_un.price | money_without_currency }} €{% endif %}{% endblock %}
+            {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'tz-btn tz-achat w-full', attributes: add_button_attrs %}Ajouter au panier{% endblock %}
           {%- else -%}
             {% block 'button', type: 'button', inert: true, variant: 'button-primary', class: 'tz-btn tz-achat w-full', disabled: true %}{{- 'product.sold_out' | t -}}{% endblock %}
           {%- endif -%}
@@ -79,17 +70,12 @@
         {% endform %}
         {% endpartial %}
       </s-product-form>
-      <p class="tz-dessous">Livraison incluse, {{ quand }}.<br>14 jours pour changer d'avis.</p>
+      <p class="tz-note">Livraison incluse, {{ quand }}.</p>
       </div>
 
       {% if fiche_duo %}<a class="tz-lien" href="{{ principal.url }}">Une seule me suffit, {{ v_un.price | money_without_currency }} €</a>{% endif %}
-      <ul class="tz-points">
-        <li>Un massage qui pétrit, comme avec des mains</li>
-        <li>3 vitesses et 2 niveaux de chaleur</li>
-        <li>Sans fil, jusqu'à 60 minutes, recharge USB-C</li>
-      </ul>
       <div class="tz-plis">
-        <details><summary>Ce qu'elle a dans le ventre</summary><div>
+        <details><summary>Caractéristiques</summary><div>
           <dl>
             <dt>Vitesses</dt><dd>3</dd>
             <dt>Chaleur</dt><dd>2 niveaux, 42 °C et 45 °C</dd>
@@ -126,16 +112,7 @@
   <script type="module" src="{{ 's-product-form.js' | asset_url }}"></script>
 {% endblock %}
 
-<div>
-{% block 'container', class: 'tz-fonds' %}
-  <figure class="tz-fonds-photo"><img src="{{ images['mollet.jpg'] | image_url: width: 1080 }}" alt="Le masseur chauffant posé contre un mollet, sur un canapé" width="1080" height="740" loading="lazy"></figure>
-  <div class="tz-wrap">
-    {% block 'heading', tag: 'h2', class: 'tz-geant' %}Elle connaît le chemin.{% endblock %}
-    {% block 'text', class: 'tz-dit' %}La nuque après l'ordi. Les épaules après les courses. Les mollets après l'escalier de trop.{% endblock %}
-  </div>
-{% endblock %}
-<div class="tz-barre">{% block 'button', url: '#choix', variant: 'button-primary', class: 'tz-btn tz-achat' %}{% if fiche_duo %}Prendre le Duo, {{ v_duo.price | money_without_currency }} €{% else %}Choisir ma tortue, dès {{ v_un.price | money_without_currency }} €{% endif %}{% endblock %}</div>
-</div>
+{% render 'tz-partout' %}
 <script type="module">
   const v = document.querySelector('[data-vues]');
   const b = [...document.querySelectorAll('[data-aller]')];
