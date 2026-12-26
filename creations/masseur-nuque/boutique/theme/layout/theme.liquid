@@ -8,6 +8,7 @@
     {{ 'styles.min.css' | asset_url | stylesheet_tag: preload: true }}
     {% render 'theme-styles' %}
     {{ 'turtlezen.css' | asset_url | stylesheet_tag }}
+    <script type="module" src="{{ 'tz-boutique.js' | asset_url }}"></script>
 
     {% render 'lcp-preload' %}
 
@@ -22,7 +23,8 @@
 
   <body class="flex flex-col min-h-svh bg-surface text-on-surface font-body antialiased">
     {% render 'skip-link' %}
-    <div class="tz-bandeau">{% block 'text', class: 'm-0' %}Livraison incluse. Le Duo : 14,90 € de moins.{% endblock %}</div>
+    {%- capture tz_lance -%}{% render 'tz-lancement', mode: 'actif' %}{%- endcapture -%}
+    <div class="tz-bandeau">{% if tz_lance contains 'oui' %}<a href="{{ all_products['masseur-nuque-epaules'].url }}?variant={{ all_products['masseur-nuque-epaules'].variants[2].id }}"><strong>2 achetées, la 3e à 25 €.</strong> Fin de l'offre : {% render 'tz-lancement', mode: 'compte' %}</a>{% else %}{% block 'text', class: 'm-0' %}Livraison incluse. Le Duo : 14,90 € de moins.{% endblock %}{% endif %}</div>
     {% block 'header', class: 'tz-haut' %}
       <div
         class="flex items-center justify-between min-h-16 px-margin py-2 max-w-page mx-auto w-full"

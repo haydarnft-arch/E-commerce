@@ -18,7 +18,7 @@ body{overflow-x:clip}
 .tz-achat.tz-achat,[name=checkout][name=checkout]{background:var(--chaleur);color:var(--nuit);font-weight:700}
 .tz-achat.tz-achat:hover,[name=checkout][name=checkout]:hover{background:#ff9c5b}
 .tz-achat:active{transform:scale(.985)}
-:is(.tz-btn,.tz-cmd,.tz-lien,.tz-duo-photo,.tz-allume a,summary):focus-visible{outline:3px solid currentColor;outline-offset:3px}
+:is(.tz-btn,.tz-cmd,.tz-lien,.tz-offre-photo,.tz-bandeau a,.tz-allume a,summary):focus-visible{outline:3px solid currentColor;outline-offset:3px}
 .tz-achat.tz-achat:focus-visible{outline-color:var(--nuit);box-shadow:0 0 0 7px var(--ecume)}
 .tz-lien{color:inherit;font-weight:700;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:2px;display:inline-flex;align-items:center;min-height:44px}
 mark{background:var(--jaune);color:var(--nuit);padding:.1em .35em;border-radius:4px;font-weight:700;-webkit-box-decoration-break:clone;box-decoration-break:clone}
@@ -26,6 +26,9 @@ mark{background:var(--jaune);color:var(--nuit);padding:.1em .35em;border-radius:
 /* haut de page */
 .tz-bandeau{background:var(--ecume);color:var(--nuit);text-align:center;font-size:var(--t-petit);line-height:1.35;font-weight:700;padding:7px 12px}
 .tz-bandeau p{margin:0;font-size:inherit}
+.tz-bandeau:has(a){background:var(--chaleur);padding:0}
+.tz-bandeau a{display:block;color:var(--nuit);text-decoration:none;font-weight:400;padding:10px 12px}
+.tz-compte{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tz-haut{--color-on-surface:var(--ecume);--color-interactive:var(--ecume);--color-interactive-text:var(--nuit);background:var(--carapace);color:var(--ecume)}
 .tz-haut dialog{--color-on-surface:var(--nuit);--color-interactive:var(--carapace);--color-interactive-text:#fff;color:var(--nuit)}
 .tz-logo{display:inline-flex;align-items:center;min-height:44px;color:inherit}
@@ -94,7 +97,6 @@ mark{background:var(--jaune);color:var(--nuit);padding:.1em .35em;border-radius:
 .tz-dernier details .tz-lien{min-height:0;display:inline}
 .tz-adieu{text-align:center;padding-top:104px;display:grid;justify-items:center;position:relative;z-index:1}
 .tz-adieu .tz-btn{margin-top:26px;width:100%;max-width:440px}
-.tz-pointe{position:relative;width:min(88vw,560px);aspect-ratio:450/300;margin:18px auto 0;transform:translateY(calc((1 - var(--m,1))*70%))}
 
 /* bouton d'achat qui suit, à l'accueil */
 .tz-suit{position:fixed;left:16px;right:16px;bottom:calc(12px + env(safe-area-inset-bottom));z-index:15;display:flex;justify-content:center;transition:transform .35s cubic-bezier(.2,.8,.3,1),visibility .35s;transform:translateY(160%);visibility:hidden}
@@ -119,8 +121,6 @@ summary::-webkit-details-marker{display:none}
 .tz-page .richtext ul{list-style:disc;padding-left:22px;margin:0 0 14px}
 .tz-page .richtext li+li{margin-top:7px}
 .richtext a{color:var(--carapace);text-decoration:underline;text-underline-offset:3px;font-weight:700}
-.tz-pointe img{position:absolute;inset:0;width:100%;height:auto;max-width:none}
-.tz-pointe img:first-of-type{transform-origin:32.2% 30.9%}
 
 /* où la poser */
 .tz-titre.tz-titre{font-family:var(--font-heading);font-weight:700;font-size:clamp(1.7rem,7.4vw,3rem);line-height:1.1;letter-spacing:-.035em;margin:0;text-wrap:balance}
@@ -132,18 +132,41 @@ summary::-webkit-details-marker{display:none}
 .tz-zones img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block;border-radius:12px;background:var(--ecume)}
 .tz-zones h3{font-weight:700;font-size:var(--t-grand);line-height:1.3;margin:14px 0 0}
 .tz-zones p{font-size:1rem;line-height:1.45;margin:3px 0 0}
-.tz-mention.tz-mention{font-size:.8125rem;line-height:1.4;margin-top:22px;color:#4d625a}
 
-/* le Duo, accueil */
-.tz-duo{background:var(--chaleur);color:var(--nuit)}
-.tz-duo-photo{display:block;position:relative;color:var(--nuit);text-decoration:none}
-.tz-duo-photo img{width:100%;height:auto;display:block}
-.tz-duo-titre.tz-duo-titre{position:absolute;left:0;right:0;top:7%;margin:0;text-align:center;font-family:var(--font-heading);font-weight:700;font-size:clamp(3.6rem,19vw,8rem);line-height:1;letter-spacing:-.055em}
-.tz-duo-texte{padding:28px 20px 64px;display:grid;justify-items:center;text-align:center;gap:16px}
-.tz-duo-dit.tz-duo-dit{font-size:var(--t-grand);line-height:1.4;margin:0;max-width:26ch;text-wrap:balance}
-.tz-duo-prix{margin:0;font-size:1rem;line-height:1.4}
-.tz-duo-prix strong{display:block;font-family:var(--font-heading);font-size:2.2rem;line-height:1.15;letter-spacing:-.04em}
-.tz-btn-vert.tz-btn-vert{background:var(--carapace);color:#fff;width:100%;max-width:440px}
+/* accueil : elle est chez elle */
+.tz-accueil{position:relative;background:var(--nuit);color:#fff;display:flex;flex-direction:column;justify-content:space-between;min-height:min(calc(100svh - 104px),860px);overflow:clip;isolation:isolate}
+.tz-accueil-photo{position:absolute;left:-8%;bottom:44px;width:116%;max-width:none;height:auto;z-index:-2;-webkit-mask-image:linear-gradient(transparent,#000 34%);mask-image:linear-gradient(transparent,#000 34%)}
+.tz-accueil:after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgb(14 42 34/0) 70%,rgb(14 42 34/.96) 88%)}
+.tz-accueil-texte{padding:28px 20px 0}
+.tz-accueil-titre.tz-accueil-titre{font-family:var(--font-heading);font-weight:700;font-size:clamp(2.1rem,10vw,4.4rem);line-height:1.04;letter-spacing:-.045em;margin:0;max-width:11ch;color:#fff}
+.tz-accueil-titre small{display:block;font-family:var(--font-body);font-weight:400;font-size:var(--t-grand);line-height:1.4;letter-spacing:0;margin:12px 0 0;max-width:28ch}
+.tz-accueil-achat{padding:0 20px 22px;text-align:center}
+.tz-accueil-achat .tz-btn{width:100%;max-width:440px}
+.tz-accueil-achat p{text-wrap:balance;margin:10px 0 0;font-size:.9375rem;line-height:1.35}
+
+/* les offres à plusieurs */
+.tz-offre{color:var(--nuit)}
+.tz-offre.duo{background:#e9965a}
+.tz-offre.trio{background:var(--ecume)}
+.tz-offre-photo{display:block;position:relative;color:var(--nuit);text-decoration:none}
+.tz-offre-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
+.tz-offre-titre.tz-offre-titre{position:absolute;left:0;right:0;top:6%;margin:0;text-align:center;font-family:var(--font-heading);font-weight:700;font-size:clamp(3.4rem,18vw,8rem);line-height:1;letter-spacing:-.055em}
+.tz-offre-achat{padding:24px 20px 52px;display:grid;justify-items:center;text-align:center;gap:14px}
+.tz-offre-achat form{width:100%;max-width:440px}
+.tz-offre-achat .tz-btn{width:100%;cursor:pointer}
+.tz-offre-dit.tz-offre-dit{font-size:var(--t-grand);line-height:1.4;margin:0;max-width:27ch;text-wrap:balance}
+.tz-offre-prix{margin:0;font-size:1rem;line-height:1.4}
+.tz-offre-prix strong{display:block;font-family:var(--font-heading);font-size:2.2rem;line-height:1.15;letter-spacing:-.04em}
+.tz-fin{margin:0;font-size:.9375rem;line-height:1.4}
+
+.tz-offre.trio .tz-offre-photo:before{content:"";position:absolute;inset:0 0 58%;background:linear-gradient(var(--ecume) 20%,rgb(221 239 227/0))}
+
+/* sa vie à la maison */
+.tz-chez .tz-titre span{display:block;text-wrap:balance}
+.tz-offres+.tz-allume{padding-top:36px}
+.tz-chez{background:#fff;color:var(--nuit)}
+.tz-chez img{width:100%;height:auto;aspect-ratio:1;object-fit:cover;object-position:50% 70%;display:block}
+.tz-chez>div{padding:28px 20px 64px}
 
 /* fiche produit */
 .tz-produit{padding-bottom:16px}
@@ -163,12 +186,18 @@ summary::-webkit-details-marker{display:none}
 .tz-resume.tz-resume{font-size:var(--t-texte);line-height:1.5;margin:10px 0 0;max-width:46ch}
 .tz-acheter{margin-top:20px;scroll-margin-top:20px}
 .tz-prix{font-weight:700;font-size:1.5rem;line-height:1.2;margin:0 0 16px}
-.tz-formules{border:0;margin:0 0 14px;padding:0;min-width:0;display:flex;flex-wrap:wrap;gap:10px}
-.tz-formules label{position:relative;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.tz-formules input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
-.tz-formules span{display:flex;align-items:center;min-height:48px;padding:8px 18px;border:1.5px solid #9db3a9;border-radius:10px;font-size:1rem;line-height:1.25}
-.tz-formules input:checked+span{border-color:var(--carapace);box-shadow:inset 0 0 0 1.5px var(--carapace);font-weight:700}
-.tz-formules input:focus-visible+span{outline:3px solid var(--nuit);outline-offset:3px}
+.tz-formules{border:0;margin:0 0 14px;padding:0;min-width:0;display:grid;gap:8px}
+.tz-formule{position:relative;display:flex;align-items:center;gap:12px;padding:8px 14px 8px 8px;border:1.5px solid #9db3a9;border-radius:14px;cursor:pointer;line-height:1.3;-webkit-tap-highlight-color:transparent}
+.tz-formule input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:pointer}
+.tz-formule img{width:60px;height:60px;object-fit:cover;object-position:50% 78%;border-radius:8px;flex:none}
+.tz-formule:has(input:checked){border-color:var(--carapace);box-shadow:inset 0 0 0 1.5px var(--carapace);background:#f1f8f3}
+.tz-formule:has(input:focus-visible){outline:3px solid var(--nuit);outline-offset:3px}
+.tz-f-nom{flex:1;min-width:0}
+.tz-f-nom>*,.tz-f-prix>*{display:block}
+.tz-f-nom strong,.tz-f-prix strong{font-size:var(--t-texte)}
+.tz-f-nom span,.tz-f-prix span{font-size:var(--t-petit)}
+.tz-f-prix{text-align:right;white-space:nowrap}
+.tz-acheter .tz-fin{margin-top:12px}
 .tz-note{font-size:.9375rem;line-height:1.4;margin:12px 0 0}
 .tz-plis{margin-top:32px;border-top:1px solid rgb(14 42 34/.22)}
 .tz-plis dl div+div{margin-top:10px}
@@ -184,12 +213,22 @@ summary::-webkit-details-marker{display:none}
 
 @media(min-width:800px){
 .tz-partout{padding-block:104px}
+.tz-accueil{min-height:min(calc(100svh - 104px),820px)}
+.tz-accueil:after{background:linear-gradient(90deg,var(--nuit) 46%,rgb(14 42 34/0) 62%)}
+.tz-accueil-photo{left:auto;right:0;bottom:0;width:58%;height:100%;object-fit:cover;object-position:50% 78%;-webkit-mask-image:none;mask-image:none}
+.tz-accueil-texte,.tz-accueil-achat{max-width:560px}
+.tz-accueil{justify-content:center;gap:28px;padding-inline:max(20px,calc(50vw - 560px))}
+.tz-accueil-achat{text-align:left}
+.tz-accueil-achat .tz-btn{width:auto}
+.tz-offres{display:grid;grid-template-columns:1fr 1fr}
+.tz-offres:not(:has(.trio)){grid-template-columns:1fr}
+.tz-offre-photo{container-type:inline-size}
+.tz-offre-titre.tz-offre-titre{font-size:17cqw}
+.tz-chez{display:grid;grid-template-columns:1fr 1fr;align-items:center}
+.tz-chez>div{padding:40px 6vw}
+
 .tz-zones{max-width:1160px;margin-inline:auto;gap:24px;overflow:visible}
 .tz-zones li{flex:1 1 0}
-.tz-duo{display:grid;grid-template-columns:1.1fr .9fr;align-items:center}
-.tz-duo-photo{container-type:inline-size}
-.tz-duo-titre.tz-duo-titre{font-size:19cqw}
-.tz-duo-texte{padding:40px 5vw}
 .tz-produit{display:grid;grid-template-columns:1.1fr .9fr;gap:64px;max-width:1160px;margin-inline:auto;padding:40px 20px 48px;align-items:start}
 .tz-vitrine{position:sticky;top:24px}
 .tz-vues{border-radius:12px}

@@ -33,6 +33,7 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 
 | À faire | Fait ? |
 |---|---|
+| Le 1er février 2027 : remettre le Trio à 209,70 € ou le supprimer (l'offre s'efface seule du site) | non |
 | SIRET, puis nom, adresse, e-mail et téléphone dans Mentions légales, À propos, Contact, CGV et Confidentialité | non |
 | Nom « TurtleZen » : [INPI](https://data.inpi.fr), [TMview](https://www.tmdn.org/tmview/), nom de domaine. **Pas vérifié par nous** | non |
 | Modèle peut-être protégé : chercher « massager » dans [DesignView](https://www.tmdn.org/tmdsview-web/) | non |

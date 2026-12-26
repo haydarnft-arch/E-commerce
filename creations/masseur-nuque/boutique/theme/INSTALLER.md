@@ -22,7 +22,6 @@ Deux chemins :
 | `assets/turtlezen.css` | non, sauf `--font-heading` et `--font-body` (polices) et `--color-*` dans l'en-tête |
 | `assets/tz-allume.js`, `assets/favicon.svg` | non |
 | `snippets/tz-allume.liquid`, `tz-logo.liquid`, `tz-partout.liquid` | non. `tz-allume` attend le titre et la phrase en paramètres |
-| `assets/tz-recit.js` | tortue du bas de page et bouton d'achat qui suit |
 | `logo/*.svg`, `contenu/*.json` | non |
 
 ## Fichiers de Base modifiés
@@ -47,3 +46,5 @@ Deux chemins :
 - Duo : `tz-mini-corps`, `tz-mini-main` (.webp)
 - Produit (dans `assets/`) : `tz-face.jpg`, `tz-nuque.jpg`, `tz-genou.jpg`, `tz-mollet.jpg`, `tz-duo.jpg`
 - Masquables, accord manquant : `client-duo`, `client-mains`, `client-boite`, `client-charge`, `client-jardin`, `client-main` (.jpg)
+
+Fichiers ajoutés le 26/12 au soir : `assets/tz-boutique.js` (compte à rebours, bouton qui suit), `snippets/tz-lancement.liquid` (date de fin de l'offre), photos `tz-soir`, `tz-salon`, `tz-trio`.

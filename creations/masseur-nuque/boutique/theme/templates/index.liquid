@@ -1,8 +1,9 @@
-{%- comment -%} Accueil simple : la tortue qui s'allume, où la poser, le Duo, les questions. {%- endcomment -%}
+{%- comment -%} Accueil : la tortue chez elle, les offres, où la poser, la tortue qui s'allume, les questions. {%- endcomment -%}
 {%- liquid
   assign tortue = all_products['masseur-nuque-epaules']
   assign v_un = tortue.variants[0]
   assign v_duo = tortue.variants[1]
+  assign v_trio = tortue.variants[2]
   assign duo = all_products['duo-masseur-nuque-epaules']
   assign par_tortue = v_duo.price | divided_by: 2
   assign gain = v_un.price | times: 2 | minus: v_duo.price
@@ -11,27 +12,64 @@
 {%- assign quand = quand | strip -%}
 {%- capture p_un -%}{{ v_un.price | money_without_currency }} €{%- endcapture -%}
 {%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
+{%- assign trois = v_un.price | times: 3 -%}
+{%- assign gain_trio = trois | minus: v_trio.price -%}
+{%- capture lance -%}{% render 'tz-lancement', mode: 'actif' %}{%- endcapture -%}
 
-{%- capture titre -%}{% block 'heading', tag: 'h1', variant: '2xl', class: 'tz-al-titre' %}<span>Rien ne presse.</span> <span>Sauf ses mains.</span>{% endblock %}{%- endcapture -%}
-{%- capture sous -%}{% block 'text', class: 'tz-al-sous' %}Le masseur cou et nuque à petites mains, sans fil et chauffant.{% endblock %}{%- endcapture -%}
-{% render 'tz-allume', titre: titre, sous: sous, prix_un: p_un, prix_duo: p_duo, url: tortue.url %}
-
-{% render 'tz-partout' %}
-
-{% block 'container', class: 'tz-duo', attributes: 'id="duo" aria-labelledby="titre-duo"' %}
-  <a class="tz-duo-photo" href="{{ duo.url }}">
-    <img src="{{ 'tz-duo.jpg' | asset_url }}" alt="Deux masseurs TurtleZen verts côte à côte sur un fond orange" width="1200" height="1500" loading="lazy">
-    {% block 'heading', tag: 'h2', class: 'tz-duo-titre', attributes: 'id="titre-duo"' %}Le Duo{% endblock %}
-  </a>
-  <div class="tz-duo-texte">
-    {% block 'text', class: 'tz-duo-dit' %}Une pour toi, une pour la personne qui te la pique.{% endblock %}
-    <p class="tz-duo-prix"><strong>{{ p_duo }}</strong> <span>les deux, soit {{ gain | money_without_currency }} € de moins qu'à l'unité</span></p>
-    {% block 'button', url: duo.url, variant: 'button-primary', class: 'tz-btn tz-btn-vert' %}Prendre le Duo{% endblock %}
-    <a class="tz-lien" href="{{ tortue.url }}">Une seule me suffit, {{ p_un }}</a>
+{% block 'container', class: 'tz-accueil' %}
+  <img class="tz-accueil-photo" src="{{ 'tz-soir.jpg' | asset_url }}" alt="Le masseur TurtleZen posé sur ses quatre pattes, sur l'accoudoir d'un fauteuil, le soir" width="1200" height="1500" fetchpriority="high">
+  <div class="tz-accueil-texte">
+    {% block 'heading', tag: 'h1', class: 'tz-accueil-titre' %}<span>Elle t'attend à la maison.</span> <small>Le masseur cou et nuque à petites mains, sans fil et tout chaud.</small>{% endblock %}
+  </div>
+  <div class="tz-accueil-achat">
+    {% block 'button', url: tortue.url, variant: 'button-primary', class: 'tz-btn tz-achat' %}Adopter ma tortue, {{ p_un }}{% endblock %}
+    <p>Commandée aujourd'hui, chez toi {{ quand }}. Livraison incluse.</p>
   </div>
 {% endblock %}
 
-{% block 'container', class: 'tz-dernier', attributes: 'data-recit="fin" aria-labelledby="titre-faq"' %}
+{% render 'tz-partout' %}
+
+{% block 'container', class: 'tz-offres', attributes: 'id="duo" aria-label="Les offres à plusieurs"' %}
+  <div class="tz-offre duo">
+    <a class="tz-offre-photo" href="{{ tortue.url }}?variant={{ v_duo.id }}">
+      <img src="{{ 'tz-duo.jpg' | asset_url }}" alt="Deux masseurs TurtleZen verts sur un banc en bois, face au soleil" width="1200" height="1500" loading="lazy">
+      {% block 'heading', tag: 'h2', class: 'tz-offre-titre' %}Le Duo{% endblock %}
+    </a>
+    <div class="tz-offre-achat">
+      {% block 'text', class: 'tz-offre-dit' %}Une pour toi, une pour la personne qui te la pique.{% endblock %}
+      <p class="tz-offre-prix"><strong>{{ p_duo }}</strong> <span>au lieu de {{ v_un.price | times: 2 | money_without_currency }} € à l'unité</span></p>
+      <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="tz-btn">Prendre le Duo</button></form>
+    </div>
+  </div>
+{% if lance contains 'oui' and v_trio %}
+  <div class="tz-offre trio">
+    <a class="tz-offre-photo" href="{{ tortue.url }}?variant={{ v_trio.id }}">
+      <img src="{{ 'tz-trio.jpg' | asset_url }}" alt="Trois masseurs TurtleZen verts qui traversent un salon à la queue leu leu" width="1200" height="1500" loading="lazy">
+      {% block 'heading', tag: 'h2', class: 'tz-offre-titre' %}Le Trio{% endblock %}
+    </a>
+    <div class="tz-offre-achat">
+      {% block 'text', class: 'tz-offre-dit' %}2 achetées, la 3e à 25 €. Pour toute la petite famille.{% endblock %}
+      <p class="tz-offre-prix"><strong>{{ v_trio.price | money_without_currency }} €</strong> <span>au lieu de {{ trois | money_without_currency }} € à l'unité</span></p>
+      <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_trio.id }}"><button type="submit" class="tz-btn">Prendre le Trio</button></form>
+      <p class="tz-fin">Fin de l'offre : {% render 'tz-lancement', mode: 'compte' %}</p>
+    </div>
+  </div>
+{% endif %}
+{% endblock %}
+
+{%- capture titre -%}{% block 'heading', tag: 'h2', variant: '2xl', class: 'tz-al-titre' %}<span>Vas-y, réveille-la.</span>{% endblock %}{%- endcapture -%}
+{%- capture sous -%}{% block 'text', class: 'tz-al-sous' %}3 vitesses, 2 niveaux de chaleur. Appuie sur les boutons.{% endblock %}{%- endcapture -%}
+{% render 'tz-allume', titre: titre, sous: sous, prix_un: p_un, prix_duo: p_duo, url: tortue.url %}
+
+{% block 'container', class: 'tz-chez' %}
+  <img src="{{ 'tz-salon.jpg' | asset_url }}" alt="Le masseur posé sur une table basse en bois, dans un salon" width="1200" height="1500" loading="lazy">
+  <div>
+    {% block 'heading', tag: 'h2', class: 'tz-titre' %}<span>La journée, elle se repose.</span> <span>Le soir, c'est toi.</span>{% endblock %}
+    {% block 'text', class: 'tz-sous' %}Elle vit sur ta table basse, se recharge en USB-C et tient jusqu'à 60 minutes. Tu l'appelles quand tu veux.{% endblock %}
+  </div>
+{% endblock %}
+
+{% block 'container', class: 'tz-dernier', attributes: 'aria-labelledby="titre-faq"' %}
   <div class="tz-wrap">
     <div class="tz-questions">
       {% block 'heading', tag: 'h2', class: 'tz-geant', attributes: 'id="titre-faq"' %}Tes questions{% endblock %}
@@ -41,12 +79,10 @@
       <details><summary>Et si on ne s'entend pas, elle et moi ?</summary><p>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Et la garantie légale court 2 ans. <a class="tz-lien" href="/pages/retours">Comment ça marche</a></p></details>
     </div>
     <div class="tz-adieu">
-      {% block 'heading', tag: 'h2', class: 'tz-geant' %}Ta nuque t'attend.{% endblock %}
-      {% block 'button', url: tortue.url, variant: 'button-primary', class: 'tz-btn tz-achat' %}Choisir ma tortue, {{ p_un }}{% endblock %}
-      <p class="tz-dit">Livraison incluse, {{ quand }}.</p>
+      {% block 'heading', tag: 'h2', class: 'tz-geant' %}Et ce soir, qui te masse ?{% endblock %}
+      {% block 'button', url: tortue.url, variant: 'button-primary', class: 'tz-btn tz-achat' %}Adopter ma tortue, {{ p_un }}{% endblock %}
+      <p class="tz-dit">Commandée aujourd'hui, chez toi {{ quand }}.</p>
     </div>
   </div>
-  <div class="tz-pointe" aria-hidden="true"><img src="{{ images['tz-mini-main.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"><img src="{{ images['tz-mini-corps.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"></div>
 {% endblock %}
-<div class="tz-suit">{% block 'button', url: tortue.url, variant: 'button-primary', class: 'tz-btn tz-achat' %}Choisir ma tortue, {{ p_un }}{% endblock %}</div>
-<script type="module" src="{{ 'tz-recit.js' | asset_url }}"></script>
+<div class="tz-suit">{% block 'button', url: tortue.url, variant: 'button-primary', class: 'tz-btn tz-achat' %}Adopter ma tortue, {{ p_un }}{% endblock %}</div>
