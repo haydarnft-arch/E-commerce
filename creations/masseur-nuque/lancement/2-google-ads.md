@@ -159,7 +159,7 @@ Au-dessus du départ, on paie pour **savoir**, pas pour gagner.
 | En Shopping, CPC manuel | **Gardé**, c'était déjà le réglage prévu |
 | Clic maximum « ultra large » : si le clic moyen est à 0,60 €, mettre 0,75 €, pour que Google dépense le plus possible dès le départ | **Gardé, avec un plafond.** Règle : clic moyen réel × 1,25, jamais plus de **0,85 € unité / 1,30 € duo** |
 | Une offre agressive | Le Duo, 14,99 € de moins que deux achats à l'unité. Pas de faux prix barré |
-| « Vos premières centaines d'euros, voire 1K, 2K » assez vite | **Ne pas compter dessus.** C'est son récit, et il ne dit pas si c'est du chiffre d'affaires ou du bénéfice |
+| « Vos premières centaines d'euros, voire 1K, 2K » assez vite | **Ne pas compter dessus.** L'utilisateur précise que c'est du chiffre d'affaires, pas du bénéfice. Chez nous, 1 050 € de ventes (15 unités) remboursent à peine les 300 € de pub |
 
 **Comment appliquer la règle des +25 %.** Elle demande un clic moyen réel, inconnu avant le lancement. On démarre donc à 0,49 / 0,77 €. Aux matins 2 et 3, si le tableau ci-dessous dit de monter : avec au moins 20 clics (supposé) dans le groupe, mettre clic moyen × 1,25 si c'est plus haut que le palier du tableau ; sinon, prendre le palier. Toujours sous le plafond. Exemple : à 0,75 € le clic, il faut environ 5 acheteurs sur 100 clics pour ne rien perdre sur l'unité (0,75 × 100 ÷ 16,24 = 4,6).
 
