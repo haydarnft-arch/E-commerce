@@ -5,7 +5,7 @@ D'ici là, préparatifs seulement. Le tableau « petit budget » ci-dessous rest
 
 | Quand | Claude, gratuit | Utilisateur |
 |---|---|---|
-| 26-31/12 | Boutique d'essai finie et testée, textes, pages légales à trous, scripts des vidéos | Oui/non sur le PDF, puis commander 1 masseur de test (30,70 €) ; écrire à Ecologic ; vérifier TurtleZen (INPI, domaine) ; dépôt en privé |
+| 26-31/12 | Boutique d'essai finie et testée, textes, pages légales à trous | Oui/non sur le PDF, puis commander 1 masseur de test (30,70 €) ; écrire à Ecologic ; vérifier TurtleZen (INPI, domaine) ; dépôt en privé |
 | 1-8/01 | Fiches Google, réponses clients, réglages DSers écrits pas à pas | Tester le masseur, filmer ; demander les devis médiateur et assurance |
 | 9-11/01 | Contrôle complet, liste de départ | Relire et valider la boutique |
 | 12/01 | Suivi du jour | Si SIRET reçu, recyclage réglé et masseur bon : payer l'ouverture, ouvrir |

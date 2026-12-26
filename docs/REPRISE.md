@@ -19,6 +19,7 @@ Produit : masseur « tortue », 69,90 €, duo 124,90 €. PDF du vendeur reçu 
 🐢 TurtleZen (celle-ci) ; 👔 Vander, trois conversations ; 🐱 Ronronde, en pause ; 🎬 Vidéo, trois conversations. Les 27 autres sont archivées, récupérables.
 
 ## Décisions de l'utilisateur
+- **Créatifs et vidéos : c'est lui qui gère (26/12). Ne plus en parler, ne pas écrire de scripts.** Claude s'occupe du site, du SEO, de Google Ads et du reste.
 - Ne jamais reproposer : pack Mariée, foulard, soie, toile ou peinture photo, sacoche, charms, bracelets duo homme, bijou à photo cachée.
 - En réserve : plateforme vibrante noire, duo aimanté, galets muraux (`archives/recherche-produit/`).
 - Ne pas toucher à la boutique Vander ni à ses prix barrés.
