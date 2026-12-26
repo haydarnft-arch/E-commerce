@@ -56,4 +56,4 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 - [ ] Commande d'essai complète : unité et Duo, total, e-mail reçu. **Pas encore testée.**
 - [ ] Plus aucun passage en jaune sur le site.
 - [ ] **Supprimer l'essai visuel** (`snippets/tz-essai.liquid` et sa ligne dans `layout/theme.liquid`) : faux avis, prix barrés, compteurs.
-- [ ] Articles 1 et 2 (brouillons Shopify) : remplacer 69,90 € par 69,99 €.
+- [x] Articles 1 et 2 (brouillons Shopify) : prix passé à 69,99 € (26/12).
