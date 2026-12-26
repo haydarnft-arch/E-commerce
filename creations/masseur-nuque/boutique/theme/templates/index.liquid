@@ -3,7 +3,6 @@
   assign tortue = all_products['masseur-nuque-epaules']
   assign v_un = tortue.variants[0]
   assign v_duo = tortue.variants[1]
-  assign v_trio = tortue.variants[2]
   assign duo = all_products['duo-masseur-nuque-epaules']
   assign par_tortue = v_duo.price | divided_by: 2
   assign gain = v_un.price | times: 2 | minus: v_duo.price
@@ -12,9 +11,6 @@
 {%- assign quand = quand | strip -%}
 {%- capture p_un -%}{{ v_un.price | money_without_currency }} €{%- endcapture -%}
 {%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
-{%- assign trois = v_un.price | times: 3 -%}
-{%- assign gain_trio = trois | minus: v_trio.price -%}
-{%- capture lance -%}{% render 'tz-lancement', mode: 'actif' %}{%- endcapture -%}
 
 {% block 'container', class: 'tz-accueil' %}
   <img class="tz-accueil-photo" src="{{ 'tz-soir.jpg' | asset_url }}" alt="Le masseur TurtleZen posé sur ses quatre pattes, sur l'accoudoir d'un fauteuil, le soir" width="1200" height="1500" fetchpriority="high">
@@ -29,7 +25,7 @@
 
 {% render 'tz-partout' %}
 
-{% block 'container', class: 'tz-offres', attributes: 'id="duo" aria-label="Les offres à plusieurs"' %}
+{% block 'container', class: 'tz-offres', attributes: 'id="duo" aria-label="Le Duo"' %}
   <div class="tz-offre duo">
     <a class="tz-offre-photo" href="{{ tortue.url }}?variant={{ v_duo.id }}">
       <img src="{{ 'tz-duo.jpg' | asset_url }}" alt="Deux masseurs TurtleZen verts sur un banc en bois, face au soleil" width="1200" height="1500" loading="lazy">
@@ -41,20 +37,6 @@
       <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="tz-btn">Prendre le Duo</button></form>
     </div>
   </div>
-{% if lance contains 'oui' and v_trio %}
-  <div class="tz-offre trio">
-    <a class="tz-offre-photo" href="{{ tortue.url }}?variant={{ v_trio.id }}">
-      <img src="{{ 'tz-trio.jpg' | asset_url }}" alt="Trois masseurs TurtleZen verts qui traversent un salon à la queue leu leu" width="1200" height="1500" loading="lazy">
-      {% block 'heading', tag: 'h2', class: 'tz-offre-titre' %}Le Trio{% endblock %}
-    </a>
-    <div class="tz-offre-achat">
-      {% block 'text', class: 'tz-offre-dit' %}2 achetées, la 3e à 25 €. Pour toute la petite famille.{% endblock %}
-      <p class="tz-offre-prix"><strong>{{ v_trio.price | money_without_currency }} €</strong> <span>au lieu de {{ trois | money_without_currency }} € à l'unité</span></p>
-      <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_trio.id }}"><button type="submit" class="tz-btn">Prendre le Trio</button></form>
-      <p class="tz-fin">Fin de l'offre : {% render 'tz-lancement', mode: 'compte' %}</p>
-    </div>
-  </div>
-{% endif %}
 {% endblock %}
 
 {%- capture titre -%}{% block 'heading', tag: 'h2', variant: '2xl', class: 'tz-al-titre' %}<span>Vas-y, réveille-la.</span>{% endblock %}{%- endcapture -%}

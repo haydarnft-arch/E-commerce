@@ -47,8 +47,8 @@ Notre objectif : 24 h, même le week-end. **Ne l'afficher sur le site que si tu 
 **4. « Livré » mais rien reçu**
 > Bonjour [Prénom], ce n'est pas normal, et c'est à nous de régler ça, pas à toi. Peux-tu regarder si un voisin ou un point relais l'a reçue, et nous confirmer ton adresse ? Si elle reste introuvable, tu choisis : une nouvelle tortue sans frais, ou le remboursement complet.
 
-**5. Je n'ai reçu qu'une partie du Duo ou du Trio**
-> Bonjour [Prénom], rien d'anormal : elles voyagent parfois dans des colis séparés. Il en reste [nombre] en route, voici le suivi : [lien]. Ton délai de 14 jours pour changer d'avis ne commence qu'au dernier colis reçu.
+**5. Je n'ai reçu qu'une partie du Duo**
+> Bonjour [Prénom], rien d'anormal : elles voyagent parfois dans des colis séparés. L'autre est en route, voici le suivi : [lien]. Ton délai de 14 jours pour changer d'avis ne commence qu'au dernier colis reçu.
 
 **6. Elle est arrivée cassée, ou elle ne marche pas**
 > Bonjour [Prénom], désolé pour cette mauvaise surprise. Ne l'utilise pas si elle est abîmée. Envoie-nous une courte vidéo du problème et une photo de l'étiquette. Si elle ne s'allume simplement pas, essaie d'abord une charge complète, environ 3 heures, avec un autre câble USB-C. Si rien ne change, on la répare ou on la remplace sans frais, au plus tard 30 jours après ta demande.

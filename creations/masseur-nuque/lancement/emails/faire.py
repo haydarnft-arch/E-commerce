@@ -23,7 +23,7 @@ MAILS = {
  "1-commande": dict(pub=False, objet="C'est fait, ta tortue se prépare", apercu="Commande {{ name }} confirmée. Voici la suite.", photo=None, corps=
    h("Elle fait sa valise.") + p(SALUT) + p("Ta commande {{ name }} est confirmée. Elle part de Pologne, et comme c'est une tortue, elle prend <strong>6 à 12 jours</strong> pour arriver chez toi.") + ARTICLES +
    bouton("{{ order_status_url }}", "Suivre ma commande", False) +
-   p("Tu recevras un autre message dès qu'elle est en route. Un Duo ou un Trio peut arriver en plusieurs colis.") +
+   p("Tu recevras un autre message dès qu'elle est en route. Un Duo peut arriver en plusieurs colis.") +
    p(f"Si tu changes d'avis, tu as 14 jours après la réception. {lien(SITE + '/pages/retractation', 'Renoncer au contrat ici')}. Les {lien(SITE + '/pages/conditions-de-vente', 'conditions de vente')} et les {lien(SITE + '/pages/retours', 'retours')} sont toujours là si tu en as besoin.")),
  "2-en-route": dict(pub=False, objet="Elle est en route (doucement)", apercu="Ta tortue vient de partir. Voici son suivi.", photo=None, corps=
    h("Ça y est, elle avance.") + p(SALUT) + p("Ta tortue a quitté l'entrepôt. Tu peux la suivre d'ici :") +
@@ -56,10 +56,7 @@ MAILS = {
    h("Voici la tortue.") + p(SALUT) + p("Merci de t'être inscrit. On t'écrira peu : quand on a quelque chose à te dire, pas avant.") +
    p("Elle s'appelle comme tu veux. Elle a une carapace, deux petites pattes, et deux petites mains qui pétrissent la nuque et les épaules. Sans fil, avec une chaleur douce si tu en as envie.") +
    bouton(SITE + "/products/masseur-nuque-epaules", "Faire sa connaissance") + p(f"Tu compares encore ? On a écrit un guide honnête : {lien(SITE + '/blogs/actualites/choisir-masseur-cou-nuque', '8 points à vérifier avant d’acheter')}.")),
- "8-fin-du-trio": dict(pub=True, objet="Le Trio s'arrête dimanche soir", apercu="Après le 31 janvier à minuit, c'est fini pour de vrai.", photo="tz-trio", corps=
-   h("Trois tortues, encore un peu.") + p(SALUT) + p("Deux achetées, la troisième à 25 €. Le Trio est à <strong>164,80 €</strong>, livraison incluse, jusqu'au <strong>dimanche 31 janvier à minuit</strong>.") +
-   bouton(SITE + "/products/masseur-nuque-epaules?variant=[NUMERO DU TRIO]", "Prendre le Trio") + p("Une seule te suffit ? Elle reste à 69,90 €, et elle ne bouge pas. Rien ne presse pour elle.")),
- "9-pour-offrir": dict(pub=True, objet="Qui te l'a déjà piquée ?", apercu="Si ce n'est pas encore fait, ça va venir.", photo="tz-duo", corps=
+ "8-pour-offrir": dict(pub=True, objet="Qui te l'a déjà piquée ?", apercu="Si ce n'est pas encore fait, ça va venir.", photo="tz-duo", corps=
    h("Il t'en faudrait peut-être une autre.") + p(SALUT) + p("Un mois avec la tortue. En général, quelqu'un à la maison a fini par la prendre « juste deux minutes ».") +
    p("Si tu veux en offrir une, elle est à 69,90 €, livraison incluse. Et si vous êtes deux à en vouloir, le Duo est à 124,90 €.") +
    bouton(SITE + "/products/masseur-nuque-epaules", "En choisir une autre") + p("Sinon, garde bien la tienne.")),

@@ -134,7 +134,7 @@ La livraison est incluse dans le prix. Ton colis part de Pologne.
 
 [Pays livrés à confirmer]
 
-Le Duo et le Trio partent vers une seule adresse. Ils peuvent arriver en plusieurs colis.
+Le Duo part vers une seule adresse. Il peut arriver en plusieurs colis.
 
 Un souci avec ton colis ? Écris-nous.
 
@@ -142,7 +142,7 @@ Un souci avec ton colis ? Écris-nous.
 
 #### Changer d'avis
 
-Tu as 14 jours après la réception pour changer d'avis, sans donner de raison. Pour un Duo ou un Trio livré en plusieurs colis, le délai part du dernier colis reçu.
+Tu as 14 jours après la réception pour changer d'avis, sans donner de raison. Pour un Duo livré en plusieurs colis, le délai part du dernier colis reçu.
 
 Passe par la page Renoncer au contrat ici. Tu as ensuite 14 jours pour renvoyer l'article.
 
@@ -224,8 +224,6 @@ La boutique vend des masseurs de nuque et d'épaules. Ce sont des appareils de b
 #### 3. Les prix
 
 Les prix sont en euros, toutes taxes comprises, livraison incluse. À l'unité : 69,90 €. Le Duo, lot de 2 masseurs identiques : 124,90 €.
-
-Offre de lancement : Le Trio, lot de 3 masseurs identiques, à 164,80 € (2 au prix de 69,90 €, le 3e à 25 €), jusqu'au 31 janvier 2027 à minuit, heure de Paris.
 
 #### 4. La commande
 

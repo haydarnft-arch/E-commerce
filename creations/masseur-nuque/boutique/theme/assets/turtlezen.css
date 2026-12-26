@@ -28,7 +28,6 @@ mark{background:var(--jaune);color:var(--nuit);padding:.1em .35em;border-radius:
 .tz-bandeau p{margin:0;font-size:inherit}
 .tz-bandeau:has(a){background:var(--chaleur);padding:0}
 .tz-bandeau a{display:block;color:var(--nuit);text-decoration:none;font-weight:400;padding:10px 12px}
-.tz-compte{font-weight:700;font-variant-numeric:tabular-nums;white-space:nowrap}
 .tz-haut{--color-on-surface:var(--ecume);--color-interactive:var(--ecume);--color-interactive-text:var(--nuit);background:var(--carapace);color:var(--ecume)}
 .tz-haut dialog{--color-on-surface:var(--nuit);--color-interactive:var(--carapace);--color-interactive-text:#fff;color:var(--nuit)}
 .tz-logo{display:inline-flex;align-items:center;min-height:44px;color:inherit}
@@ -147,7 +146,6 @@ summary::-webkit-details-marker{display:none}
 /* les offres à plusieurs */
 .tz-offre{color:var(--nuit)}
 .tz-offre.duo{background:#e9965a}
-.tz-offre.trio{background:var(--ecume)}
 .tz-offre-photo{display:block;position:relative;color:var(--nuit);text-decoration:none}
 .tz-offre-photo img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;display:block}
 .tz-offre-titre.tz-offre-titre{position:absolute;left:0;right:0;top:6%;margin:0;text-align:center;font-family:var(--font-heading);font-weight:700;font-size:clamp(3.4rem,18vw,8rem);line-height:1;letter-spacing:-.055em}
@@ -157,9 +155,7 @@ summary::-webkit-details-marker{display:none}
 .tz-offre-dit.tz-offre-dit{font-size:var(--t-grand);line-height:1.4;margin:0;max-width:27ch;text-wrap:balance}
 .tz-offre-prix{margin:0;font-size:1rem;line-height:1.4}
 .tz-offre-prix strong{display:block;font-family:var(--font-heading);font-size:2.2rem;line-height:1.15;letter-spacing:-.04em}
-.tz-fin{margin:0;font-size:.9375rem;line-height:1.4}
 
-.tz-offre.trio .tz-offre-photo:before{content:"";position:absolute;inset:0 0 58%;background:linear-gradient(var(--ecume) 20%,rgb(221 239 227/0))}
 
 /* sa vie à la maison */
 .tz-chez .tz-titre span{display:block;text-wrap:balance}
@@ -181,8 +177,8 @@ summary::-webkit-details-marker{display:none}
 .tz-pastilles button[aria-current=true]:before{background:var(--nuit)}
 .tz-pastilles button:focus-visible{outline:3px solid var(--nuit);outline-offset:-3px;border-radius:8px}
 .tz-infos{padding:22px 20px 40px}
-.tz-marque.tz-marque{font-size:.8125rem;line-height:1.3;margin:0 0 6px;color:#4d625a}
-.tz-nom.tz-nom{font-family:var(--font-heading);font-weight:700;font-size:clamp(1.4rem,6vw,2.1rem);line-height:1.2;letter-spacing:-.03em;margin:0;text-wrap:balance}
+.tz-nom.tz-nom{font-family:var(--font-heading);font-weight:700;font-size:clamp(2.1rem,9.6vw,3.2rem);line-height:1.05;letter-spacing:-.045em;margin:0}
+.tz-nom small{display:block;font-family:var(--font-body);font-weight:700;font-size:var(--t-grand);line-height:1.35;letter-spacing:0;margin:8px 0 0;text-wrap:balance}
 .tz-resume.tz-resume{font-size:var(--t-texte);line-height:1.5;margin:10px 0 0;max-width:46ch}
 .tz-acheter{margin-top:20px;scroll-margin-top:20px}
 .tz-prix{font-weight:700;font-size:1.5rem;line-height:1.2;margin:0 0 16px}
@@ -197,7 +193,6 @@ summary::-webkit-details-marker{display:none}
 .tz-f-nom strong,.tz-f-prix strong{font-size:var(--t-texte)}
 .tz-f-nom span,.tz-f-prix span{font-size:var(--t-petit)}
 .tz-f-prix{text-align:right;white-space:nowrap}
-.tz-acheter .tz-fin{margin-top:12px}
 .tz-note{font-size:.9375rem;line-height:1.4;margin:12px 0 0}
 .tz-plis{margin-top:32px;border-top:1px solid rgb(14 42 34/.22)}
 .tz-plis dl div+div{margin-top:10px}
@@ -222,8 +217,7 @@ summary::-webkit-details-marker{display:none}
 .tz-accueil{justify-content:center;gap:28px;padding-inline:max(20px,calc(50vw - 560px))}
 .tz-accueil-achat{text-align:left}
 .tz-accueil-achat .tz-btn{width:auto}
-.tz-offres{display:grid;grid-template-columns:1fr 1fr}
-.tz-offres:not(:has(.trio)){grid-template-columns:1fr}
+.tz-offre.duo{display:grid;grid-template-columns:1fr 1fr;align-items:center}
 .tz-offre-photo{container-type:inline-size}
 .tz-offre-titre.tz-offre-titre{font-size:17cqw}
 .tz-chez{display:grid;grid-template-columns:1fr 1fr;align-items:center}

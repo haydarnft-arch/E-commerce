@@ -32,7 +32,6 @@ Coût **affiché dans Google Ads** à ne pas dépasser (marge ÷ 1,236, frais et
 |---|---|---|
 | Une tortue, 69,90 € | 20,07 € | **16,24 €** |
 | Le Duo, 124,90 € | 31,69 € | **25,64 €** |
-| Le Trio, 164,80 € | 31,68 € | **25,63 €** |
 
 Panier mélangé 80 % unités, 20 % duos : 18 €. Au-dessus, on perd de l'argent, même avec un beau CTR. Si le prix d'achat, le prix de vente ou la TVA change, refaire avec `systeme/finance.py`.
 
