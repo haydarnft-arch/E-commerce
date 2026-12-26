@@ -8,7 +8,7 @@
 
 1. **La pub coûte plus que le chiffre affiché.** Google ajoute **3 % de frais pour la France dès le 01/01/2027** (2 % avant) : [Officiel](https://support.google.com/google-ads/answer/9750227?hl=en). Hors Irlande, Google ne facture pas la TVA mais l'entreprise doit la déclarer et la payer chez elle : [Officiel](https://support.google.com/google-ads/answer/2375370?hl=en). En franchise de TVA, on ne la récupère pas : [Officiel](https://entreprendre.service-public.gouv.fr/vosdroits/F21746). Donc, avec une TVA à 20 % : 1 € affiché = 1,03 × 1,20 = **1,24 € payé**. **À confirmer par écrit aux impôts.**
 2. **La marge laisse peu de place.** Sans Acre, une vente ne doit pas coûter plus de **16,24 € affichés dans Google** pour l'unité, 25,64 € pour le duo. Au-delà, chaque vente perd de l'argent.
-3. **P-Max attendra.** Voir la partie 4 : le budget de départ ne suffit pas à lui donner assez de ventes. L'ordre de ta méthode ne change pas.
+3. **Le test : 300 € payés en 7 jours, tout en Shopping** (décision de l'utilisateur, 26/12/2026). Plan complet en partie 4. P-Max vient ensuite, si Shopping vend. L'ordre de ta méthode ne change pas.
 
 ## 1. Les étapes, dans l'ordre
 
@@ -25,7 +25,7 @@
 | 9 | Envoyer les 2 fiches (partie 3). Vérifier les **fiches gratuites**. Attendre « approuvé », sans lancer de pub | [Google](https://support.google.com/merchants/answer/13889434?hl=fr) |
 | 10 | Créer Google Ads, confirmer l'identité (papiers identiques au profil de paiement) | [Google](https://support.google.com/adspolicy/answer/9872280?hl=en&co=GENIE.CountryCode%3DFR) |
 | 11 | Suivi des achats : seul **« achat » est l'objectif principal** ; panier et début de paiement restent de simples observations. Une commande d'essai, puis 24 à 48 h pour la voir | [Google](https://support.google.com/google-ads/answer/13494537?hl=en) |
-| 12 | Seulement après : créer la campagne, **en pause**, et me montrer l'écran | |
+| 12 | Seulement après : créer la campagne du test, **en pause**, et me montrer l'écran avant de l'activer | [Google](https://support.google.com/merchants/answer/3455481?hl=en-IE) |
 
 **Fiches gratuites.** Google peut montrer le produit sans payer. Elles sont en général activées d'office ; l'affichage n'est **pas garanti** : [Officiel](https://support.google.com/merchants/answer/13889434?hl=fr). Elles demandent la même fiche propre et les retours. Le nombre de visites à espérer est inconnu. On les ouvre **avant** la pub : si Google refuse la fiche, on le découvre sans avoir payé un clic.
 
@@ -56,12 +56,14 @@ Après une suspension, **ne jamais ouvrir un autre compte Google Ads** : c'est i
 
 ## 3. Fiches à copier
 
+**N'envoyer qu'une unité et un duo.** Le duo existe à deux endroits dans la boutique (`../boutique/A-VALIDER.md`) : envoyer sa fiche à part et retirer de Google le choix « Duo » de la fiche principale.
+
 Deux produits **séparés** dans Shopify : avec une seule page à variantes, l'application envoie le même titre pour les deux (Pas vérifié, [forum Shopify](https://community.shopify.com/t/feature-request-google-youtube-app-should-support-custom-metafields-for-product-titles/584385)). La boutique est faite par un autre agent : à lui transmettre.
 
 | Champ | Unité | Duo |
 |---|---|---|
 | `id` | MAS-VERT-1 | MAS-VERT-2 |
-| `title` | Masseur nuque et épaules chauffant sans fil, 2 mains, USB-C, vert | Lot de 2 masseurs nuque et épaules chauffants sans fil, USB-C, vert |
+| `title` | Masseur nuque, cou et épaules chauffant sans fil, USB-C, vert | Lot de 2 masseurs nuque, cou et épaules chauffants sans fil, vert |
 | `price` | 69.90 EUR | 124.90 EUR |
 | `sale_price` | vide | vide |
 | `availability` | in_stock (si stock vérifié) | in_stock (s'il en reste 2) |
@@ -93,10 +95,10 @@ Deux produits **séparés** dans Shopify : avec une seule page à variantes, l'a
 | Réponse du vendeur | `gtin` | `brand` | `mpn` | `identifier_exists` |
 |---|---|---|---|---|
 | Il existe un code-barres | ce code | marque du fabricant | sa référence | yes |
-| Pas de code, produit et boîte à la marque [NOM], vendu par toi seul | vide | [NOM] | MAS-VERT | yes |
+| Pas de code, produit et boîte à la marque TurtleZen, vendu par toi seul | vide | TurtleZen | MAS-VERT | yes |
 | Pas de code et produit sans marque (**cas actuel probable**) | vide | vide | vide | **no** |
 
-[NOM] n'est permis comme marque que si le produit est vraiment à ta marque ; ne pas écrire « Générique » ou « Sans marque » : [Officiel](https://support.google.com/merchants/answer/6324351?hl=en). Attention : Shopify peut envoyer le champ « Distributeur » comme marque (à contrôler dans l'aperçu Google). Règles : [code-barres](https://support.google.com/merchants/answer/6324461?hl=en), [absence d'identifiant](https://support.google.com/merchants/answer/6324478?hl=en).
+TurtleZen n'est permis comme marque que si le produit est vraiment à ta marque ; ne pas écrire « Générique » ou « Sans marque » : [Officiel](https://support.google.com/merchants/answer/6324351?hl=en). Attention : Shopify peut envoyer le champ « Distributeur » comme marque (à contrôler dans l'aperçu Google). Règles : [code-barres](https://support.google.com/merchants/answer/6324461?hl=en), [absence d'identifiant](https://support.google.com/merchants/answer/6324478?hl=en).
 
 **Lot.** Deux objets identiques réunis par toi : `multipack` = 2, demandé en France ; `is_bundle` sert aux objets différents : [Officiel](https://support.google.com/merchants/answer/6324488?hl=en).
 
@@ -104,38 +106,114 @@ Deux produits **séparés** dans Shopify : avec une seule page à variantes, l'a
 
 ## 4. La campagne
 
-### D'abord : Shopping classique
+### D'abord : la semaine de test en Shopping
+
+**300 € payés = environ 242 € affichés** (÷ 1,236). On règle **240 € affichés** :
+
+| | Montant |
+|---|---|
+| Affiché dans Google | 240 € |
+| Facturé par Google, avec 3 % de frais | 247,20 € |
+| TVA de 20 % à garder pour les impôts (à confirmer) | 49,44 € |
+| **Total payé** | **296,64 €** |
+
+**Réglages exacts**
+
 | Réglage | Valeur |
 |---|---|
-| Nom | FR - Shopping - Masseur vert |
-| Lieu | France, « présence » (gens qui y sont), pas « intérêt » |
+| Type et nom | Shopping **standard** (pas P-Max) ; « FR - Shopping - Test 7 jours » |
+| Budget | **« Budget total de la campagne » : 240 €**, pas « budget quotidien » |
+| Dates | 7 jours complets, de 0 h le premier jour à 23 h 59 le septième |
+| Lieu et langue | France, « présence » (gens qui y sont), pas « intérêt » |
 | Réseau | Recherche Google seule ; partenaires décochés |
-| Objectif | Achat |
-| Groupes | 1 « Unité » ; 2 « Duo ». Aucun autre produit |
-| Enchère | Manuelle (tu fixes le prix maximum du clic) |
-| Clic maximum au départ | 0,32 € unité ; 0,51 € duo (supposé : 2 visiteurs sur 100 achètent) |
-| Budget | **10 € affichés par jour, 12 jours, 120 € au total** (`5-budget.md`). Seulement si le recyclage est couvert ou le budget augmenté |
+| Objectif | Achat seulement |
+| Appareils, âges, horaires | Tous, sans restriction |
+| Produits | Groupe 1 : unité. Groupe 2 : duo. Rien d'autre |
+| Enchère | CPC manuel (tu fixes le prix maximum d'un clic) |
+| Clic maximum au départ | **0,49 € unité ; 0,77 € duo** |
 
-Le prix maximum du clic dépend du nombre d'acheteurs (calcul, sans Acre, frais Google et TVA compris) :
+**Pourquoi le budget total.** Google ne dépasse pas ce montant ; il accepte Shopping, le CPC manuel et une durée de 3 à 90 jours : [Officiel](https://support.google.com/google-ads/answer/10486938?hl=en), [enchères acceptées](https://support.google.com/google-ads/faq/10286469?hl=en). Il répartit la dépense, mais sans plafond par jour. Moyenne : 34 € affichés par jour. À choisir **dès la création** : on ne peut pas changer ensuite une campagne en budget quotidien.
 
-| Acheteurs sur 100 clics (supposé) | Unité | Duo |
+**Piège du budget quotidien.** Google peut y dépenser le double un jour donné ([Officiel](https://support.google.com/google-ads/answer/1704443?hl=en)). Avec 34,67 € par jour, 7 jours pourraient monter à 485 € affichés, soit 600 € payés. Si le budget total n'apparaît pas dans ton compte : mettre **17 € par jour** avec une date de fin. Même doublé chaque jour, le maximum est de 238 €. En échange, Google risque de n'en dépenser que la moitié.
+
+**Clic maximum.** Prix réel en France pour ce produit : **inconnu**. Repère : 0,81 € (Pas vérifié, `5-budget.md`). Acheteurs nécessaires pour ne rien perdre (calcul) :
+
+| Clic payé, unité / duo | Acheteurs nécessaires sur 100 clics |
+|---|---|
+| 0,49 / 0,77 € (départ) | 3 |
+| 0,65 / 1,00 € | 4 |
+| 0,85 / 1,30 € (plafond du test) | environ 5 |
+
+Au-dessus du départ, on paie pour **savoir**, pas pour gagner.
+
+**Avant le jour 1 :** les 2 fiches « approuvées », identité confirmée, paiement accepté, achat d'essai vu dans Google Ads puis remboursé, stock Pologne vérifié, 307 € prêts pour avancer 10 masseurs.
+
+**Jour par jour**
+
+| Jour | Ce qu'on regarde (total affiché depuis le début) | Ce qu'on fait |
 |---|---|---|
-| 1 | 0,16 € | 0,26 € |
-| 2 | 0,32 € | 0,51 € |
-| 3 | 0,49 € | 0,77 € |
+| **1** | La pub s'affiche-t-elle ? | Activer à 0 h. Vérifier à midi et le soir. Aucun changement de prix |
+| **2, matin** | **Zéro affichage** | Ce n'est pas le prix : vérifier fiche, paiement, identité, pays, stock. Ne pas toucher aux enchères |
+| | **Moins de 20 €** | Clic maximum à **0,65 € / 1,00 €** |
+| | **20 € ou plus** | Ne rien toucher |
+| **3, matin** | **Moins de 45 €** | Clic maximum à **0,85 € / 1,30 €** et cocher les partenaires de recherche |
+| | **45 € ou plus** | Ne rien toucher |
+| **4** | Recherches réelles | Exclure les mots hors sujet, une seule fois. Plus aucun changement d'enchère |
+| **5 et 6** | Ventes, paniers, stock, argent d'avance | Laisser tourner à fond |
+| **7** | Total et ventes | S'il reste de l'argent, prolonger la date de fin de 3 à 7 jours (permis par Google) |
+| **10** | Ventes arrivées en retard | Verdict |
 
-Prix réel du clic en France pour ce produit : **inconnu**. À lire dans l'outil de mots-clés de Google avant de lancer. Si le clic y coûte bien plus que 0,49 €, l'unité ne peut pas gagner d'argent ainsi : me le dire avant de dépenser. **Le repère trouvé pour un clic est plus haut, 0,81 € (Pas vérifié, `5-budget.md`) : à nos prix, la pub peut peu s'afficher.** C'est voulu : on préfère peu de clics à des clics qui perdent. Si la pub ne s'affiche pas après 3 jours, monter de 0,05 € à la fois, jamais au-delà de 0,49 € (unité) et 0,77 € (duo).
+**Si Google ne dépense toujours pas :** ne pas dépasser le plafond, ne pas passer à P-Max pour « forcer » la dépense. L'argent non dépensé reste à toi. Conclusion : à notre prix, il y a trop peu de recherches ou les clics sont trop chers. C'est déjà une réponse.
 
-**Budget du jour.** Google peut dépenser jusqu'au **double** certains jours, avec un plafond de 30,4 fois le budget quotidien sur le mois : [Officiel](https://support.google.com/google-ads/answer/1704443?hl=en). Mettre aussi une date de fin.
+**Un seul arrêt d'argent : 120 € affichés (148 € payés) et 0 vente.** Avant, on laisse tourner, même un jour sans vente. Si la pub était à l'équilibre, on aurait déjà 6 ou 7 ventes à ce moment ; en avoir zéro n'arriverait qu'environ 1 fois sur 750. L'arrêt garde la deuxième moitié pour corriger la page. Hors argent, on coupe aussi si on ne peut plus livrer, si Google alerte, si le suivi des achats est cassé ou si l'appareil est dangereux.
 
-**Mots à exclure au départ** (la pub ne sort pas dessus ; ces mots ne sont jamais montrés au client) :
+**Ce qu'on peut attendre** (80 % unités, 20 % duos, 240 € dépensés)
+
+| Hypothèse (**supposé**) | Prix du clic | Clics | Paniers | Ventes | Résultat après marge et pub |
+|---|---|---|---|---|---|
+| Basse | 0,80 € | 300 | 12 | 3 | **-229 €** |
+| Moyenne | 0,60 € | 400 | 24 | 8 | **-117 €** |
+| Haute | 0,45 € | 533 | 48 | 16 | **+62 €** |
+
+**Lire le résultat.** Zéro gain à **15 unités, ou 10 duos, ou 14 ventes en 80/20, ou 13 en 60/40** (`finance.py`, sans Acre, 10 % remboursés).
+
+| Ventes (80/20) | Verdict | Suite |
+|---|---|---|
+| **14 ou plus** | **Gagnant** | Garder Shopping, même budget. Augmenter selon la partie 5, puis P-Max à 30 ventes |
+| **6 à 13** | **À corriger** | Une seule correction, choisie dessous. Nouveau budget = nouvelle décision de ta part |
+| **5 ou moins** | **À arrêter** | À ce prix, avec cette page et ce canal. Pas de P-Max ni de Meta pour « rattraper » |
+
+Si tout n'est pas dépensé : gagnant = au moins **1 vente par tranche de 18 € affichés**. Sous 100 clics, on ne conclut rien.
+Quoi corriger (seuils supposés) : **moins de 4 paniers sur 100 clics** = photo, prix ou page ; **beaucoup de paniers, peu d'achats** = paiement, délai ou confiance ; **clics hors sujet** = mots à exclure ; **clics au plafond** = enchères trop chères pour notre marge.
+
+**Ce que 300 € en janvier prouvent**
+- **Oui :** le prix réel du clic, si des inconnus ajoutent au panier et paient 69,90 €, et si la page a un gros défaut. Une boutique qui ne vend rien après 300 clics a un vrai problème.
+- **Non :** un taux de vente précis. Avec 8 ventes attendues, le hasard seul donne souvent de 3 à 13. Ni le vrai taux de remboursement (les retours arrivent après), ni ce que donneraient P-Max, Meta ou décembre prochain.
+- **La saison joue contre nous.** Sur la courbe, « masseur cervical » passe d'environ 90 en décembre 2025 à environ 26 en janvier 2026, donc 3 fois moins. Un échec en janvier ne condamne pas Noël. Un succès en janvier est un très bon signe.
+
+### Les mots, classés avec la courbe
+
+Source : [Google Trends France, 5 ans](https://trends.google.com/trends/explore?date=today%205-y&geo=FR&q=masseur%20nuque,masseur%20cou,appareil%20massage%20nuque,coussin%20massant,masseur%20cervical), capture de l'utilisateur du 26/12/2026 (Officiel, lue à l'œil). Ce sont des notes de 0 à 100, **pas un nombre de recherches** ; décembre 2026 n'est pas fini.
+
+**En Shopping, on n'achète pas de mots.** Google choisit les recherches d'après le titre et la description. On « vise » donc un mot en l'écrivant dans la fiche.
+
+| Mot | Déc. 2026 | Décision |
+|---|---|---|
+| coussin massant | environ 100 | **Exclure** pendant le test : c'est un autre objet, les clics seraient perdus |
+| masseur cervical | 82 | **Ne pas l'écrire, ne pas l'exclure.** Google peut nous montrer seul dessus |
+| masseur cou | 52 | **Viser** : « cou » ajouté au titre Google |
+| masseur nuque | 29 | **Viser** : premier mot du titre |
+| appareil massage nuque | environ 7 | Trop peu : dans la description seulement, si besoin |
+| masseur nuque et épaules, trapèzes, chauffant, sans fil | non mesuré | Viser les mots vrais : épaules, chauffant, sans fil |
+
+« Masseur cervical » suit `1-seo.md` : on ne vise pas ce mot. **Si l'agent SEO demande de l'éviter tout à fait, ajouter « cervical » et « cervicales » aux exclusions**, en sachant que c'est la plus grosse recherche proche de notre objet.
+
+**À exclure au départ** (jamais montré au client) :
 - Santé : douleur, arthrose, hernie, névralgie, torticolis, cervicalgie, migraine, kiné, ostéo, ordonnance, remboursé, sécu, tens, électrostimulation
 - Service : massage à domicile, institut, salon, spa, formation, massage thaï, naturiste, érotique
-- Autre objet : pistolet, fauteuil, siège, coussin, tapis, table, pieds, yeux, crâne, rouleau, gua sha, huile, oreiller, minerve
+- Autre objet : coussin, pistolet, fauteuil, siège, tapis, table, pieds, yeux, crâne, rouleau, gua sha, huile, oreiller, minerve
 - Gratuit ou occasion : gratuit, occasion, leboncoin, réparation, notice, pièce détachée, pas cher, temu, aliexpress, shein, action, lidl
 - Autres marques : renpho, beurer, naipo, snailax, homedics, medisana, therabody
-
-Ne **pas** exclure « masseur cervical » : c'est sans doute ainsi que les gens cherchent (supposé). On ne l'écrit pas, mais on peut apparaître dessus. Chaque lundi, lire la liste des recherches réelles et ajouter les mauvaises.
 
 ### Ensuite : P-Max, seulement si TOUT est vrai
 - [ ] 30 achats mesurés sur 30 jours (supposé). Google conseille au moins 30 achats pour **juger** ses enchères automatiques ([Officiel](https://support.google.com/google-ads/answer/6268632?hl=en)) ; ce n'est pas un minimum d'entrée pour P-Max.
@@ -146,12 +224,12 @@ Ne **pas** exclure « masseur cervical » : c'est sans doute ainsi que les gens 
 - [ ] De quoi tenir **au moins 6 semaines** sans tout changer, durée conseillée par Google : [Officiel](https://support.google.com/google-ads/answer/11385582?hl=en).
 - [ ] Au moins 3 vidéos et 8 images à toi ou avec accord écrit.
 
-**Avis franc :** 30 ventes à l'unité à la limite de perte coûtent 602 € de pub tout compris. C'est tout l'argent de départ. **P-Max ne se lance donc pas avec les 600 €, mais avec l'argent gagné par Shopping.**
+**Avis franc :** même un test gagnant donne environ 14 ventes, pas 30. Après la semaine, on continue donc Shopping jusqu'à 30 ventes, puis on passe à P-Max avec l'argent gagné.
 
 Réglages : une campagne, un groupe pour l'unité, un pour le duo ; page finale fixe (désactiver « [extension de l'URL](https://support.google.com/google-ads/answer/14337539?hl=en) ») ; **textes automatiques désactivés** ([page](https://support.google.com/google-ads/answer/14337369?hl=en)), sinon Google pourrait écrire une promesse interdite ; mêmes mots exclus ([possible, Officiel](https://support.google.com/google-ads/answer/16668865?hl=en)) ; objectif « ventes ÷ pub » à 500 %. Si Shopping et P-Max montrent le même produit, Google choisit celle qui a le meilleur classement ([Officiel](https://support.google.com/google-ads/answer/13810170?hl=en)) : garder Shopping, mais passer le duo seul en P-Max d'abord.
 
 ### Textes P-Max (limites : [Officiel](https://support.google.com/google-ads/answer/17091269?hl=en))
-Nom : [NOM] (25 lettres au plus). Bouton : « Acheter ».
+Nom : TurtleZen (25 lettres au plus). Bouton : « Acheter ».
 
 **15 titres (30 lettres au plus, dont un de 15 au plus)**
 1. Masseur nuque
@@ -206,7 +284,9 @@ Google demandera 500 × 500 au minimum dans les fiches, appliqué dès le **31/0
 
 Sans vidéo fournie, Google en fabrique une seul : [Officiel](https://support.google.com/google-ads/answer/14528532?hl=en).
 
-## 5. Quand arrêter, quand augmenter
+## 5. Après la semaine de test : quand arrêter, quand augmenter
+
+**Pendant les 7 jours, seul l'arrêt de la partie 4 compte.** Ce qui suit sert si le test est gagnant et que Shopping continue.
 
 Les limites, en **coût affiché dans Google Ads** (hors frais et TVA). Calcul : marge du brief ÷ 1,236.
 
@@ -219,20 +299,16 @@ Les limites, en **coût affiché dans Google Ads** (hors frais et TVA). Calcul :
 
 Si les impôts confirment que la TVA n'est pas due, la limite sans Acre monte à 19,49 € (unité) et 30,77 € (duo). **D'ici là, prendre la ligne la plus basse.**
 
-**Arrêt immédiat :** avertissement ou suspension Google ; rupture du stock Pologne ; achat Shopify absent de Google Ads (suivi cassé) ; moins d'argent disponible que les commandes à avancer (30,70 € par masseur) ; défaut de sécurité signalé.
+**Couper aussitôt :** avertissement Google, rupture en Pologne, suivi des achats cassé, défaut de sécurité, ou plus d'argent pour payer les commandes.
 
-| Ce qu'on voit | Ce qu'on fait |
+| Ce qu'on voit, sur chaque nouvelle tranche d'une semaine | Ce qu'on fait |
 |---|---|
-| 32 € affichés au total, 0 vente (2 fois la limite) | Pause. Vérifier recherches, page, paiement, suivi. Une seule correction, puis reprise |
-| 49 € affichés au total, 0 vente (3 fois) | **Stop.** À la limite de perte, il n'y a qu'environ 5 % de chances de n'avoir aucune vente ici : ce n'est plus de la malchance |
-| 97 € affichés, 2 ventes ou moins | **Stop** |
-| 120 € affichés, 6 ventes ou moins | **Stop**, c'est une perte. 7 ventes ou plus : on fait le point ensemble avant de continuer |
-| 5 ventes ou plus, coût par vente au-dessus de la limite | Baisser le clic maximum de 20 %, attendre 5 ventes ; toujours au-dessus : stop |
-| Coût entre « garder 10 € » et la limite | Ne rien changer, améliorer page et photos |
-| 10 ventes ou plus, coût sous « garder 10 € » | Budget +20 %, **une fois par semaine au plus**, si l'argent des commandes est là |
-| Remboursements au-dessus de 10 % (chiffre déjà compté dans la marge) | Aucune hausse ; refaire le calcul avec le vrai taux |
+| Plus de 18 € affichés par vente (panier 80/20) | Baisser le clic maximum de 20 %. Encore au-dessus la semaine suivante : stop |
+| Entre 10 et 18 € par vente | Ne rien changer, améliorer page et photos |
+| Moins de 10 € par vente, avec 10 ventes ou plus | Budget +20 %, une fois par semaine au plus |
+| Remboursements au-dessus de 10 % (déjà comptés dans la marge) | Aucune hausse, refaire le calcul |
 
-Seuils 2 fois, 3 fois, 20 %, 5 et 10 ventes : supposés, règles de prudence. Ne pas juger avant 48 h, les ventes arrivent en retard dans Google. Une seule modification à la fois. Un bon ratio affiché n'est pas un bénéfice : compter les remboursements avant.
+Seuils de 20 % et de 10 ventes : supposés. Un bon ratio affiché n'est pas un bénéfice : les remboursements arrivent après.
 
 ## Ce qui bloque aujourd'hui
-SIRET ; [NOM] et domaine ; délai réel de livraison ; réponse du vendeur (code-barres, droit sur les photos) ; déclaration de conformité relue pour ce modèle ; numéros de recyclage ; réponse des impôts sur la TVA de Google ; prix réel du clic.
+SIRET ; nom TurtleZen à vérifier (INPI, domaine) ; délai réel de livraison ; réponse du vendeur (code-barres, droit sur les photos) ; déclaration de conformité relue pour ce modèle ; numéros de recyclage ; réponse des impôts sur la TVA de Google ; prix réel du clic ; argent pour avancer les commandes (307 € conseillés).

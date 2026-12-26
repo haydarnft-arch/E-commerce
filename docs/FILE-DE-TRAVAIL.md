@@ -5,7 +5,7 @@ Prendre la première tâche non cochée et faisable, la finir, vérifier, cocher
 ## TurtleZen
 - [ ] 1. Refonte de la boutique d'essai : identité, accueil animé, Duo en avant (agent en cours, 26/12)
 - [ ] 2. Mots-clés refaits avec Google Trends (agent en cours, `1-seo.md`)
-- [ ] 3. Plan Google Ads : 300 € sur 7 jours (agent en cours, `2-google-ads.md`, `5-budget.md`, `0-PLAN.md`)
+- [x] 3. Plan Google Ads : 300 € sur 7 jours (26/12, `2-google-ads.md`, `5-budget.md`, `0-PLAN.md`)
 - [ ] 4. Tester sur la boutique d'essai : ajout au panier, total du Duo, affichage téléphone
 - [ ] 5. Scripts des vidéos UGC, à relire avec la vraie notice
 - [ ] 6. Pages légales en français : compléter dès le SIRET reçu

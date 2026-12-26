@@ -2,10 +2,10 @@
 
 BROUILLON. Rien n'est acheté ni dépensé. Calculs : `systeme/finance.py`.
 
-**Réponse franche : 600 € ne suffisent pas pour toute la méthode.**
-*Corrigé par le directeur le 26/12 : l'assurance, le duo d'essai et le créateur manquaient.*
-- **Recyclage officiellement couvert :** 600 € paient l'ouverture et un petit test Google (120 € affichés). Pas Meta, pas de créateur. Il faudrait **environ 1 150 €** pour un vrai test Google.
-- **Recyclage à ta charge :** les frais prennent 594 €. **On ne lance pas de pub.** Il faudrait **environ 1 550 €**.
+**Décision de l'utilisateur, 26/12/2026 : 300 € de Google Ads, tout payé, dépensés sur UNE semaine.** Elle remplace l'ancien petit test de 120 € affichés. Plan jour par jour : `2-google-ads.md`, partie 4.
+- **300 € payés = environ 242 € affichés.** On règle 240 € dans Google, soit 296,64 € payés.
+- **Total du lancement : environ 1 450 €** si le recyclage est à ta charge, **1 100 €** s'il est officiellement couvert. Meta en plus.
+- **Avec seulement 600 € en tout :** recyclage couvert, le test passe mais il reste 78,10 €, soit 2 masseurs à avancer. Recyclage à ta charge, l'ouverture prend déjà 593,90 € : le test ne passe pas.
 - Meta : seulement avec l'argent gagné par Google, ou avec un budget en plus.
 
 « Officiel, extrait » = lu dans un extrait de recherche le 26/12, pas la page entière (sites bloqués ici). À relire avant de payer.
@@ -43,7 +43,7 @@ Seuils de perte zéro, à 10 % de remboursements, sans Acre :
 - Pour garder 10 € par vente (ton objectif) : 8,15 € affichés au plus pour l'unité, 10,03 € en 80/20, 11,91 € en 60/40, 17,54 € pour le duo.
 - Plus il y a de duos, plus on peut payer un client cher. Le duo doit être visible partout.
 
-## 3. Les 600 € de départ, premier mois
+## 3. L'argent à prévoir avec le test de 300 €
 
 | Poste | A. Recyclage couvert | B. Tout à ta charge | Origine |
 |---|---|---|---|
@@ -53,57 +53,54 @@ Seuils de perte zéro, à 10 % de remboursements, sans Acre :
 | Shopify + adresse internet | 16,20 € | 16,20 € | Offre à 1 € ; si elle est refusée, +42 €. Détail dessous |
 | Assurance professionnelle, premier mois | 25 € | 25 € | 100 à 300 € par an ([LegalPlace](https://www.legalplace.fr/guides/assurance-e-commerce/), Pas vérifié), haut retenu, paiement au mois supposé |
 | Masseur de test | 30,70 € | 30,70 € | Prix affiché |
-| **Déjà parti** | **221,90 €** | **593,90 €** | |
-| Un remboursement en réserve | 69,90 € | 0 € | Un client peut changer d'avis |
-| Avance fournisseur, 5 unités | 153,50 € | 0 € | 5 × 30,70 € |
-| **Google** | **148,32 € payés, soit 120 € affichés** | **0 €** | 10 € par jour, 12 jours |
-| Duo d'essai, créateur | 0 € | 0 € | N'entrent pas dans 600 € |
-| Reste libre | 6,38 € | 6,10 € | |
-| Meta | 0 € | 0 € | Après Google |
-| **Total** | **600 €** | **600 €, sans aucune avance pour livrer un client** | |
+| **Ouverture** | **221,90 €** | **593,90 €** | |
+| **Google, 7 jours** | **300 €** | **300 €** | Décision de l'utilisateur. Dont environ 247 € à Google et 49 € de TVA à garder pour les impôts |
+| Avance fournisseur, 10 masseurs | 307 € | 307 € | 10 × 30,70 €, rendue par les versements Shopify |
+| 2 remboursements en réserve | 139,80 € | 139,80 € | 2 × 69,90 € |
+| Duo d'essai et masseur du créateur | 92,10 € | 92,10 € | Peuvent attendre le résultat du test |
+| **Total** | **1 060,80 €, arrondi à 1 100 €** | **1 432,80 €, arrondi à 1 450 €** | |
 
-Cas B au plus bas (médiateur 48 €) : 491,90 €, il reste 108,10 €. Un remboursement et une commande d'avance laissent 7,50 € : toujours pas de pub.
-Si l'assureur veut l'année d'un coup, compter jusqu'à 275 € de plus : le test Google ne tient plus dans les 600 €.
+**Si le test marche, il faut avancer plus.** 14 ventes en 80/20, c'est environ 17 masseurs, soit 522 € à payer au fournisseur avant le premier versement : **215 € de plus** que la ligne ci-dessus. Prévois d'où viendrait cet argent avant de lancer.
+Si l'assureur veut l'année d'un coup, compter jusqu'à 275 € de plus.
 La batterie (0,30 € HT l'unité, minimum annuel inconnu) n'est pas comptée.
 
 - **Shopify Basic : 3 jours gratuits, 1 € par mois pendant 3 mois, puis 36 € par mois** ([Shopify France](https://www.shopify.com/fr/blog/tuto-shopify), Officiel, extrait). J'ajoute 20 % de TVA par prudence (non confirmé) et 15 € d'adresse internet (Tes notes). Offre valable pour une deuxième boutique : inconnu. Au 4e mois, compte 43,20 €, soit environ 2 ventes.
 - **Argent bloqué :** Shopify verse après 3 jours ouvrés, jusqu'à 5 pour un nouveau vendeur ([Shopify](https://help.shopify.com/en/manual/payments/shopify-payments/payouts/payout-timing), Officiel, extrait). La banque ajoute 1 à 3 jours ouvrés. **Compte 8 jours ouvrés pour le premier versement.** Des vendeurs parlent de 30 jours ([forum](https://community.shopify.com/t/paiement/334966), Pas vérifié).
-- Avec 5 unités d'avance, on tient environ une vente tous les deux jours. **À la 5e commande payée au fournisseur sans versement reçu : pause Google.** Un duo compte pour deux.
+- **Presque aucun versement n'arrivera pendant la semaine de test.** Les 307 € couvrent 10 masseurs ; un duo compte pour deux. Au 8e masseur commandé, vérifie l'argent disponible. Si tu ne peux plus payer la commande suivante, coupe Google : on ne prend pas une commande qu'on ne peut pas livrer.
 - Sur chaque versement, mets de côté 8,60 € par unité et 15,36 € par duo : ce sont tes cotisations.
-
-**Montant qu'il faudrait** : ouverture 221,90 € + Google 370,80 € payés (300 € affichés) + 10 unités d'avance 307 € + 2 remboursements 139,80 € + duo d'essai 61,40 € + masseur du créateur 30,70 € = **1 131,60 € en A ; 1 503,60 € en B** (recyclage 372 € en plus). Arrondi : 1 150 et 1 550 €. Meta en plus.
 
 ## 4. Ventes possibles avec Google
 
 **Les trois lignes sont supposées, pas des prévisions.** Repères trouvés : clic Shopping « santé » 0,81 € et 3 % d'acheteurs ([Enablers](https://www.enablers.io/ressources/les-kpi-google-ads-2026)), 0,78 $ et 1,6 % ([CorePPC](https://coreppc.com/blog/google-ads-benchmarks-ecommerce-2026/)). Tous deux Pas vérifié. Une boutique neuve peut faire moins bien.
 
-Pour 120 € affichés (148 € payés), 80 % unité et 20 % duo :
+Pour 240 € affichés (296,64 € payés), 80 % unité et 20 % duo, si Google arrive à tout dépenser :
 
-| Hypothèse (supposé) | Prix du clic | Visiteurs qui achètent | Ventes | Pub payée par vente | Résultat de la pub |
-|---|---|---|---|---|---|
-| Basse | 0,90 € | 1 % | 1 | 111 € | **-119 €** |
-| Moyenne | 0,60 € | 2 % | 4 | 37 € | **-59 €** |
-| Haute | 0,40 € | 3 % | 9 | 16 € | **+53 €** |
+| Hypothèse (supposé) | Prix du clic | Clics | Ajouts au panier | Ventes | Pub payée par vente | Résultat de la pub |
+|---|---|---|---|---|---|---|
+| Basse | 0,80 € | 300 | 12 (4 %) | 3 (1 %) | 99 € | **-229 €** |
+| Moyenne | 0,60 € | 400 | 24 (6 %) | 8 (2 %) | 37 € | **-117 €** |
+| Haute | 0,45 € | 533 | 48 (9 %) | 16 (3 %) | 19 € | **+62 €** |
 
-- **Le prix maximum du clic est fixé à 0,49 € pour l'unité** (`2-google-ads.md`) : les clics à 0,60 ou 0,90 € ne seront pas achetés, la pub sortira donc peut-être peu. À 0,49 €, il faut 2,7 % d'acheteurs pour ne rien perdre.
 - **Même le cas moyen perd de l'argent.** À 0,60 € le clic, il faut **3,3 % d'acheteurs** en 80/20 (3,7 % avec l'unité seule) pour ne rien perdre.
-- Même le cas haut (+53 €) ne rembourse pas les 222 € d'ouverture. Il faut environ 10 ventes en 80/20 **sans pub** pour les rembourser en A, 27 en B.
+- **Zéro gain à :** 15 unités, ou 10 duos, ou 14 ventes en 80/20, ou 13 en 60/40 (`finance.py`, sans Acre, 10 % remboursés).
+- Clic maximum : 0,49 € l'unité et 0,77 € le duo au départ, 0,85 et 1,30 € au plus si Google ne dépense pas. Au-dessus du départ, on paie pour savoir, pas pour gagner.
+- Même le cas haut ne rembourse pas les 222 € d'ouverture. Il faut environ 10 ventes en 80/20 **sans pub** pour les rembourser en A, 27 en B.
 - C'est pourquoi le SEO (être trouvé gratuitement dans Google) compte dans ta méthode, mais il est lent.
-- Google conseille pour P-Max un budget par jour d'au moins 3 fois le coût d'une vente ([Google](https://support.google.com/google-ads/answer/15864652?hl=en-GB), Officiel, extrait). Ici, environ 49 € affichés par jour : trop pour nous. **Commencer par Shopping simple à 10 € affichés par jour (12,36 € payés), 12 jours.** P-Max quand le budget le permet.
-- Google peut dépenser jusqu'au double certains jours : regarde le total, pas la journée.
+- Google conseille pour P-Max un budget par jour d'au moins 3 fois le coût d'une vente ([Google](https://support.google.com/google-ads/answer/15864652?hl=en-GB), Officiel, extrait), environ 49 € affichés ici. On reste donc en Shopping pour la semaine : 34 € affichés par jour en moyenne, avec un **budget total bloqué à 240 €** ([Google](https://support.google.com/google-ads/answer/10486938?hl=en), Officiel, extrait).
 
-**Quand on arrête**
+**Un seul arrêt d'argent pendant la semaine : 120 € affichés (148 € payés) et 0 vente.** Avant, on laisse tourner, même sans vente. Pourquoi : si la pub était à l'équilibre, ce cas n'arriverait qu'environ 1 fois sur 750. L'arrêt sauve la deuxième moitié. Les anciens paliers de 49 et 97 € sont supprimés. On coupe aussi si on ne peut plus livrer ou si l'appareil est dangereux.
 
-| Total affiché dans Google | Payé | On arrête si |
-|---|---|---|
-| **49 €** | 60 € | **0 vente** |
-| **97 €** | 120 € | **2 ventes ou moins** |
-| **120 €** | 148 € | **6 ventes ou moins** (perte). Fin du test à 600 € dans tous les cas |
-| **300 €** (budget conseillé seulement) | 371 € | **16 ventes ou moins** (perte) |
+**À la fin (240 € affichés, 80/20), après 3 jours d'attente :**
 
-Pourquoi : si la pub était à l'équilibre, on n'aurait 0 vente à 49 € que 5 à 7 fois sur 100. Avec 3 à 5 ventes à 97 €, c'est encore du hasard : on finit le test, sans augmenter.
-**Perte maximale en A, sans vente et sans autre frais :** 282 € si on arrête à 49 € affichés. Ne jamais remettre d'argent pour « se rattraper ».
-**Passer à Meta seulement si** Google fait 8 ventes ou plus, un retour affiché au-dessus de 4,5, et si le premier versement est arrivé. Frais ajoutés par Meta en France : 3 % selon la presse, à vérifier (`4-meta.md`).
+| Ventes payées | Verdict |
+|---|---|
+| **14 ou plus** | **Gagnant** : on continue Shopping |
+| **6 à 13** | **À corriger** : une correction, puis nouvelle décision |
+| **5 ou moins** | **À arrêter** à ce prix, avec cette page et ce canal |
+
+Si Google a dépensé moins : gagnant = au moins **1 vente par tranche de 18 € affichés**.
+**Perte maximale sans aucune vente, en A :** 370 € avec l'arrêt à 120 € affichés. En B : 742 €. Ne jamais remettre d'argent pour « se rattraper ».
+**Passer à Meta seulement si** le test Google est gagnant (retour affiché au-dessus de 4,5) et si le premier versement est arrivé. Frais ajoutés par Meta en France : 3 % selon la presse, à vérifier (`4-meta.md`).
 
 ## 5. À remplir chaque soir
 
@@ -121,11 +118,11 @@ Pourquoi : si la pub était à l'équilibre, on n'aurait 0 vente à 49 € que 5
 **Gain estimé du jour** = unités × 20,07 + duos × 31,69 − pub affichée × 1,236. Dans l'exemple : +53,29 €. Les remboursements sont déjà comptés en moyenne : ne les retire pas deux fois.
 
 Trois questions chaque soir :
-1. Ai-je atteint un palier d'arrêt (49, 97 ou 120 €) ? Si oui, je lis le tableau.
+1. Ai-je 120 € affichés et 0 vente ? Si oui, stop. Sinon, je laisse tourner.
 2. Me reste-t-il de quoi payer les commandes en attente **et** un remboursement ? Si non, pause Google.
 3. Plus d'une vente sur dix remboursée, après 10 ventes ? Si oui, refaire les calculs avant de continuer.
 
 ## Avant de dépenser un euro
-1. Numéros de recyclage français du vendeur (appareils, piles, emballages), **puis réponse écrite d'Ecologic** : qui paie ? Les numéros du vendeur ne suffisent peut-être pas. C'est ce qui sépare 1 150 € et 1 550 €.
+1. Numéros de recyclage français du vendeur (appareils, piles, emballages), **puis réponse écrite d'Ecologic** : qui paie ? Les numéros du vendeur ne suffisent peut-être pas. C'est ce qui sépare 1 100 € et 1 450 €.
 2. Ne pas s'inscrire au recyclage avant janvier 2027 : un minimum est dû par année. Paie-t-on 2026 et 2027 en ouvrant fin 2026 ? Inconnu, à demander.
 3. SIRET, prix final sur la page de paiement Shopify, devis écrits du médiateur et de l'assureur.

@@ -2,7 +2,7 @@
 
 **Brouillon : rien n'est payé, envoyé ni publié.** Le seul document à lire. Les autres servent de réserve.
 
-**En trois phrases.** Ouvrir la boutique en 7 jours après le SIRET est tenable, si le masseur de test est commandé maintenant. La première pub Google arrivera plutôt entre le jour 9 et le jour 14, car Google doit d'abord valider le site. Montant conseillé : **1 550 €** ; avec 600 € et le recyclage à ta charge, on prépare tout, mais on n'ouvre pas.
+**En trois phrases.** Ouvrir la boutique en 7 jours après le SIRET est tenable, si le masseur de test est commandé maintenant. La première pub Google arrivera plutôt entre le jour 9 et le jour 14, car Google doit d'abord valider le site. **Test décidé le 26/12 : 300 € payés de Google Ads en une semaine.** Total à prévoir : **environ 1 450 €**, ou 1 100 € si le recyclage est officiellement couvert ; avec 600 € et le recyclage à ta charge, on prépare tout, mais on n'ouvre pas.
 
 **Ta marge par vente, avant pub** : 20,07 € l'unité à 69,90 €, 31,69 € le duo à 124,90 € (sans Acre, `finance.py`, achat à 30,70 € vu par toi au paiement, 10 % de remboursements supposés).
 **Ma limite :** aucune vente en France n'est encore prouvée. Le premier test Google sert à le savoir, pas à gagner beaucoup.
@@ -35,7 +35,7 @@ Vidéos : **toi d'abord**, avec le vrai masseur. Kling seulement pour l'ambiance
 | **4** | Contrôler la liste ci-dessous. Tout est « oui » : **ouvrir** et publier les 2 articles | Toi, avec Claude |
 | **5** | Créer Merchant Center (le compte qui envoie ta fiche à Google), Search Console et Google Ads. Envoyer les fiches gratuites | Toi, guidé par Claude |
 | **6** | Vérifier le suivi des achats. Préparer la campagne Shopping, **en pause** | Claude prépare, toi tu cliques |
-| **7** | Google a validé ? Lancer 10 € affichés par jour. Sinon, attendre | **Toi seul décides** |
+| **7** | Google a validé, et tu as de quoi avancer 10 masseurs ? Lancer la semaine de test à 300 €. Sinon, attendre | **Toi seul décides** |
 
 Google annonce **3 à 5 jours ouvrés** pour la première validation ([Google](https://support.google.com/merchants/answer/12488713?hl=en), Officiel, extrait). Le jour 7 est donc le meilleur cas.
 
@@ -48,37 +48,42 @@ Google annonce **3 à 5 jours ouvrés** pour la première validation ([Google](h
 - ☐ Médiateur, assurance, pages légales et lien « Renoncer au contrat ici » en place.
 - ☐ Délai constaté et adresse de retour affichés. Retour payé par le client s'il change d'avis, par toi en cas de défaut.
 - ☐ **Avis fournisseur masqués.** Photos d'acheteurs retirées, accord écrit pour les autres. Aucun mot de santé.
-- ☐ Nom et modèle vérifiés. De quoi avancer 5 commandes et rembourser un client.
+- ☐ Nom et modèle vérifiés. De quoi avancer 10 masseurs (307 €) et rembourser 2 clients.
 
 ## 3. Après l'ouverture
 
 **Google affiche moins que ce que tu paies : 1 € affiché = 1,24 € payé** (frais de 3 % en 2027, [Google](https://support.google.com/google-ads/answer/9750227?hl=en), Officiel, extrait ; TVA de 20 % non récupérée, à confirmer aux impôts). Zéro gain à **16,24 € affichés par vente** pour l'unité, 25,64 € pour le duo. **Sous 4,5 € de ventes pour 1 € affiché, on perd.**
 
+**La semaine de test Google (détail : fichier 2, partie 4).** Shopping seul, 7 jours, budget total bloqué à **240 € affichés, soit 297 € payés**. Si Google dépense trop peu, on monte le prix du clic aux jours 2 et 3, puis on ne touche plus à rien.
+Fin de semaine, en 80 % unités et 20 % duos : **14 ventes ou plus = gagnant ; 6 à 13 = à corriger ; 5 ou moins = à arrêter**. Perte zéro : 15 unités ou 10 duos.
+La demande retombe après Noël : un échec en janvier ne condamne pas décembre, un succès en janvier est un très bon signe.
+
 | Étape | Quand |
 |---|---|
-| **Arrêter Google** | 49 € affichés et 0 vente ; 97 € et 2 ventes ou moins ; 120 € et 6 ventes ou moins. Aussi : rupture en Pologne, alerte Google, défaut dangereux, ou 5 commandes avancées sans versement Shopify |
-| **Payer un créateur** | Boutique ouverte et budget conseillé, ou test Google gagnant (7 ventes ou plus à 120 €). Un seul, à la vente : 30,70 € de masseur. Au forfait, environ 183 € (supposé), avant Meta |
+| **Arrêter Google pendant le test** | Un seul arrêt d'argent : **120 € affichés et 0 vente**. On coupe aussi si on ne peut plus livrer (rupture, plus d'argent d'avance), si Google alerte ou si l'appareil est dangereux |
+| **Payer un créateur** | Test Google gagnant. Un seul, à la vente : 30,70 € de masseur. Au forfait, environ 183 € (supposé), avant Meta |
 | **Passer à P-Max** (Google choisit seul où montrer la pub) | 30 ventes en 30 jours, coût sous la limite, 3 vidéos, et de quoi payer environ 60 € par jour pendant 6 semaines |
-| **Lancer Meta** | Au moins 8 ventes Google, retour au-dessus de 4,5, 5 clients livrés sans problème, premier versement reçu, et **environ 620 € disponibles** : 130 € de pub, 307 € d'avance, 183 € de vidéo |
+| **Lancer Meta** | Test Google gagnant (retour affiché au-dessus de 4,5), 5 clients livrés sans problème, premier versement reçu, et **environ 620 € disponibles** : 130 € de pub, 307 € d'avance, 183 € de vidéo |
 
 Le SEO (être trouvé sans payer) démarre à l'ouverture, mais demande **4 mois à 1 an** ([Google](https://developers.google.com/search/docs/fundamentals/do-i-need-seo), Officiel, extrait). Aucune vente comptée ici.
 
 ## 4. L'argent
 
-| | 600 €, recyclage couvert | 600 €, recyclage à ta charge | **Conseillé** |
-|---|---|---|---|
-| Recyclage ([200 € HT par an minimum](https://www.ecologic-france.com/storage/uploads/6abd1f04dbf68/260924_428_Ecologic_Bareme_Simplifie_EEE_Menagers_FR_06_CA-(1).pdf), Officiel, extrait, + emballages 132 €, Pas vérifié) | 0 € | 372 € | 372 € |
-| Médiateur 150 €, assurance 25 € au mois ([100 à 300 € par an](https://www.legalplace.fr/guides/assurance-e-commerce/)) : Pas vérifié | 175 € | 175 € | 175 € |
-| Shopify à 1 € (offre à confirmer) et adresse internet | 16,20 € | 16,20 € | 16,20 € |
-| Masseur de test | 30,70 € | 30,70 € | 30,70 € |
-| Duo d'essai et masseur du créateur | 0 € | 0 € | 92,10 € |
-| Google, payé | 148,32 € (120 € affichés) | **0 €** | 370,80 € (300 € affichés) |
-| Avance fournisseur et remboursements | 223,40 € | **0 €** | 446,80 € |
-| **Total** | **593,62 €** | **593,90 €** | **1 503,60 €, arrondi à 1 550 €** |
-| **Ce que ça permet** | Ouvrir et un petit test | Tout préparer, ne pas ouvrir : rien pour livrer un client | Ouvrir et un vrai test |
+| | Recyclage à ta charge | Recyclage couvert (écrit d'Ecologic) |
+|---|---|---|
+| Recyclage ([200 € HT par an minimum](https://www.ecologic-france.com/storage/uploads/6abd1f04dbf68/260924_428_Ecologic_Bareme_Simplifie_EEE_Menagers_FR_06_CA-(1).pdf), Officiel, extrait, + emballages 132 €, Pas vérifié) | 372 € | 0 € |
+| Médiateur 150 €, assurance 25 € au mois ([100 à 300 € par an](https://www.legalplace.fr/guides/assurance-e-commerce/)) : Pas vérifié | 175 € | 175 € |
+| Shopify à 1 € (offre à confirmer) et adresse internet | 16,20 € | 16,20 € |
+| Masseur de test | 30,70 € | 30,70 € |
+| **Google, 7 jours, tout payé** | **300 €** | **300 €** |
+| Avance de 10 masseurs et 2 remboursements | 446,80 € | 446,80 € |
+| Duo d'essai et masseur du créateur (peuvent attendre) | 92,10 € | 92,10 € |
+| **Total** | **1 432,80 €, arrondi à 1 450 €** | **1 060,80 €, arrondi à 1 100 €** |
 
-Si Ecologic confirme par écrit que rien n'est à ta charge, **1 150 €** suffisent. Compte plutôt sur 1 550 € : par défaut, le recyclage est sans doute pour toi. Meta n'est dans aucun total. Assurance à payer pour l'année : jusqu'à 275 € de plus.
-Sans aucune vente, la perte est d'environ **282 €** dans le premier cas, si tu arrêtes à 49 € affichés.
+Compte plutôt sur 1 450 € : par défaut, le recyclage est sans doute pour toi. Meta n'est dans aucun total. Assurance à payer pour l'année : jusqu'à 275 € de plus.
+**Avec 600 € en tout :** recyclage couvert, le test passe mais il ne reste que 78,10 €, soit 2 masseurs à avancer. Recyclage à ta charge, il ne passe pas.
+**Si le test est gagnant**, il faut avancer environ 17 masseurs (522 €) avant le premier versement Shopify : 215 € de plus que prévu ici.
+Sans aucune vente, avec l'arrêt à 120 € affichés, la perte est d'environ **742 €** (recyclage à ta charge) ou **370 €** (couvert).
 
 ## 5. Ce qui ferait glisser les 7 jours
 1. Masseur commandé trop tard : il faut le délai du colis **plus** 7 jours de test. C'est le premier risque.
