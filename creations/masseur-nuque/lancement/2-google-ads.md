@@ -19,7 +19,7 @@
 | 3 | Dans la nouvelle boutique, installer « Google & YouTube » et relier le compte Google qui est administrateur du Merchant Center | [Google](https://support.google.com/merchants/answer/16267554?hl=en) |
 | 4 | Valider le site (prouver qu'il est à toi), puis le revendiquer. D'abord par la liaison Shopify ; sinon une ligne de code à coller dans la page d'accueil | [Google](https://support.google.com/merchants/answer/11586344?hl=fr) |
 | 5 | Livraison : France, 0 €, temps de préparation + temps de transport en jours. **Délai non confirmé : attendre la commande d'essai avant d'écrire un chiffre.** Même chiffre sur le site et chez Google | [Google](https://support.google.com/merchants/answer/7409926) |
-| 6 | Retours : 14 jours, qui paie le retour [à décider], sur **une page à part**, sans connexion. Contrôle Google : jusqu'à 10 jours ouvrés | [Google](https://support.google.com/merchants/answer/14011730?hl=en) |
+| 6 | Retours : 14 jours, retour payé par le client s'il change d'avis, par toi si défaut ou erreur (choix de `6-fournisseur-et-commandes.md`), sur **une page à part**, sans connexion. Contrôle Google : jusqu'à 10 jours ouvrés | [Google](https://support.google.com/merchants/answer/14011730?hl=en) |
 | 7 | Cookies : bandeau Shopify, « Tout refuser » aussi visible que « Tout accepter ». Rien de publicitaire avant l'accord | [CNIL](https://www.cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies/FAQ), [Shopify](https://help.shopify.com/en/manual/privacy-and-security/privacy/customer-privacy-settings/understanding-customer-privacy-settings) |
 | 8 | Transmettre ce choix à Google (« consent mode », le signal oui/non du client). Google l'exige en Europe | [Google](https://support.google.com/google-ads/answer/13695607?hl=en) |
 | 9 | Envoyer les 2 fiches (partie 3). Vérifier les **fiches gratuites**. Attendre « approuvé », sans lancer de pub | [Google](https://support.google.com/merchants/answer/13889434?hl=fr) |
@@ -50,7 +50,7 @@ Après une suspension, **ne jamais ouvrir un autre compte Google Ads** : c'est i
 - [ ] Prix identique dans la fiche, la page, le panier et le paiement. Aucun ancien prix.
 - [ ] Paiement sécurisé testé, achat possible sans créer de compte.
 - [ ] Aucun mot du brief interdit, y compris dans les noms d'images, l'adresse de la page et la description Google.
-- [ ] « Avis fournisseur » : dire clairement d'où ils viennent, ne pas envoyer ces notes à Google. Le plus sûr : ne pas les afficher avant d'avoir de vrais clients.
+- [ ] Section « Avis fournisseur » **masquée à l'ouverture** (décision du directeur, `0-PLAN.md`). Aucune de ces notes envoyée à Google.
 - [ ] Photos : accord écrit du vendeur. **Les photos `client-*.jpg` sont celles d'inconnus : ne pas les utiliser sans leur accord.**
 - [ ] Stock Pologne vérifié le jour même ; s'il est vide, passer la fiche en « rupture » tout de suite.
 
@@ -114,7 +114,7 @@ Deux produits **séparés** dans Shopify : avec une seule page à variantes, l'a
 | Groupes | 1 « Unité » ; 2 « Duo ». Aucun autre produit |
 | Enchère | Manuelle (tu fixes le prix maximum du clic) |
 | Clic maximum au départ | 0,32 € unité ; 0,51 € duo (supposé : 2 visiteurs sur 100 achètent) |
-| Budget par jour | **voir `5-budget.md` (CFO)** |
+| Budget | **10 € affichés par jour, 12 jours, 120 € au total** (`5-budget.md`). Seulement si le recyclage est couvert ou le budget augmenté |
 
 Le prix maximum du clic dépend du nombre d'acheteurs (calcul, sans Acre, frais Google et TVA compris) :
 
@@ -124,7 +124,7 @@ Le prix maximum du clic dépend du nombre d'acheteurs (calcul, sans Acre, frais 
 | 2 | 0,32 € | 0,51 € |
 | 3 | 0,49 € | 0,77 € |
 
-Prix réel du clic en France pour ce produit : **inconnu**. À lire dans l'outil de mots-clés de Google avant de lancer. Si le clic y coûte bien plus que 0,49 €, l'unité ne peut pas gagner d'argent ainsi : me le dire avant de dépenser. Si la pub ne s'affiche pas après 3 jours, monter de 0,05 € à la fois, jamais au-delà de 0,49 € (unité) et 0,77 € (duo).
+Prix réel du clic en France pour ce produit : **inconnu**. À lire dans l'outil de mots-clés de Google avant de lancer. Si le clic y coûte bien plus que 0,49 €, l'unité ne peut pas gagner d'argent ainsi : me le dire avant de dépenser. **Le repère trouvé pour un clic est plus haut, 0,81 € (Pas vérifié, `5-budget.md`) : à nos prix, la pub peut peu s'afficher.** C'est voulu : on préfère peu de clics à des clics qui perdent. Si la pub ne s'affiche pas après 3 jours, monter de 0,05 € à la fois, jamais au-delà de 0,49 € (unité) et 0,77 € (duo).
 
 **Budget du jour.** Google peut dépenser jusqu'au **double** certains jours, avec un plafond de 30,4 fois le budget quotidien sur le mois : [Officiel](https://support.google.com/google-ads/answer/1704443?hl=en). Mettre aussi une date de fin.
 
@@ -142,6 +142,7 @@ Ne **pas** exclure « masseur cervical » : c'est sans doute ainsi que les gens 
 - [ ] Coût moyen par vente sous la limite de la partie 5, retours compris.
 - [ ] Suivi des achats égal aux commandes Shopify, à 10 % près (supposé).
 - [ ] Fiches approuvées, zéro avertissement, délais tenus.
+- [ ] De quoi payer environ **49 € affichés par jour** (3 fois le coût d'une vente, conseil Google, voir `5-budget.md`), soit 60 € payés.
 - [ ] De quoi tenir **au moins 6 semaines** sans tout changer, durée conseillée par Google : [Officiel](https://support.google.com/google-ads/answer/11385582?hl=en).
 - [ ] Au moins 3 vidéos et 8 images à toi ou avec accord écrit.
 
@@ -191,7 +192,7 @@ Tailles conseillées ([Officiel](https://support.google.com/google-ads/answer/17
 | produit-face.jpg, 1240 × 1140, fond blanc | image principale de la fiche |
 | produit-principal.jpg et produit-duo.jpg, 1200 × 1200 | carrés P-Max, image du duo |
 | portee-epaule.jpg, 1179 × 680 | à recadrer en large |
-| chaleur.jpg, 1084 × 500 | juste au minimum en hauteur ; à refaire |
+| chaleur.jpg, 1084 × 500 | **ne pas utiliser** : les zones rouges font penser à un effet médical (`7-risques-et-corrections.md`, risque 3) |
 | dos-1.jpg et dos-2.jpg, 510 × 600 | trop petites pour une belle pub ; à refaire |
 
 Google demandera 500 × 500 au minimum dans les fiches, appliqué dès le **31/01/2027**, et conseille 1500 × 1500 : [Officiel](https://support.google.com/merchants/answer/6324350?hl=en).
@@ -222,9 +223,10 @@ Si les impôts confirment que la TVA n'est pas due, la limite sans Acre monte à
 
 | Ce qu'on voit | Ce qu'on fait |
 |---|---|
-| 32 € affichés sur l'unité, 0 vente (2 fois la limite) | Pause. Vérifier recherches, page, paiement, suivi. Une seule correction, puis reprise |
-| 49 € affichés sur l'unité, 0 vente (3 fois) | **Stop.** À la limite de perte, il n'y a qu'environ 5 % de chances de n'avoir aucune vente ici : ce n'est plus de la malchance |
-| Duo seul : 51 €, puis 77 €, 0 vente | Pause, puis stop |
+| 32 € affichés au total, 0 vente (2 fois la limite) | Pause. Vérifier recherches, page, paiement, suivi. Une seule correction, puis reprise |
+| 49 € affichés au total, 0 vente (3 fois) | **Stop.** À la limite de perte, il n'y a qu'environ 5 % de chances de n'avoir aucune vente ici : ce n'est plus de la malchance |
+| 97 € affichés, 2 ventes ou moins | **Stop** |
+| 120 € affichés, 6 ventes ou moins | **Stop**, c'est une perte. 7 ventes ou plus : on fait le point ensemble avant de continuer |
 | 5 ventes ou plus, coût par vente au-dessus de la limite | Baisser le clic maximum de 20 %, attendre 5 ventes ; toujours au-dessus : stop |
 | Coût entre « garder 10 € » et la limite | Ne rien changer, améliorer page et photos |
 | 10 ventes ou plus, coût sous « garder 10 € » | Budget +20 %, **une fois par semaine au plus**, si l'argent des commandes est là |

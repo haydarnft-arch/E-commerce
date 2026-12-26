@@ -10,6 +10,8 @@ Question à ajouter au vendeur :
 > Do you have French EPR registration numbers (IDU) for electronics, batteries and packaging? Please send them.
 
 ## Budget 600 €
+**Remplacé le 26/12 par `lancement/5-budget.md` :** ce tableau oublie l'assurance et la pub, et le masseur coûte 30,70 €, pas 31,63 €.
+
 | Poste | Vendeur déjà inscrit | Tout à ta charge |
 |---|---|---|
 | Recyclage appareils | 0 € | 240 € TTC |

@@ -1,6 +1,6 @@
 # Étapes Kalodata, Trendtrack, Trybe/SideShift : masseur [NOM] (26/12/2026, BROUILLON)
 
-**Décision pour 600 € : Trybe, pas SideShift. Un seul créateur, payé à la vente, si Trybe accepte la France et une boutique neuve. Risque de départ : 30,70 € (le vrai masseur envoyé). Pour l'IA : Kling, seulement pour l'ambiance.** Filme aussi le masseur de test toi-même : c'est gratuit et utile dès Google.
+**Décision pour 600 € : Trybe, pas SideShift. Toi d'abord, au téléphone, avec le masseur de test. Puis un seul créateur, payé à la vente, si Trybe accepte la France et une boutique neuve. Risque de départ : 30,70 € (le vrai masseur envoyé), non compris dans les 600 €. Pour l'IA : Kling, seulement pour l'ambiance.**
 
 Sites non ouvrables depuis cette session, fiche App Store et site de Trybe compris : tout vient d'**extraits** de recherche lus le 26/12/2026. « Officiel » = page de l'État ou de l'entreprise. Rien n'a été acheté, envoyé ni créé. L'ordre de ta méthode ne change pas.
 
@@ -55,7 +55,7 @@ Une pub ancienne prouve qu'elle est payée depuis longtemps, pas qu'elle rapport
 | Pour nous | Déjà utilisé pour Vander. Regarde d'abord ton solde d'unités | Réunit plusieurs outils, dont Kling : payer deux fois ne sert à rien |
 
 Les crédits des deux sites n'ont pas la même valeur : ne pas comparer leur nombre.
-**L'IA peut faire :** une ambiance, une tortue animée, un salon le soir, à partir de **nos** photos. **Elle ne doit pas faire :** la démo, la force, la chaleur, un faux client ou un faux avis. Le client doit voir le vrai mouvement. Écrire « Images créées par IA ». Depuis le 02/08/2026, l'Europe impose de signaler les images trompeusement réalistes ([analyse d'avocats, Pas vérifié](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force)).
+**L'IA peut faire :** une ambiance, une tortue animée, un salon le soir, à partir de **nos** photos. **Elle ne doit pas faire :** la démo, la force, la chaleur, un faux client ou un faux avis. Le client doit voir le vrai mouvement. Écrire « Décor et mouvement créés par IA ». Depuis le 02/08/2026, l'Europe impose de signaler les images trompeusement réalistes ([analyse d'avocats, Pas vérifié](https://www.goodwinlaw.com/en/insights/publications/2026/08/alerts-technology-dpc-eu-ai-act-transparency-obligations-now-in-force)).
 
 ## 3. Formats qui circulent déjà
 Lu dans les titres et légendes, **vidéos non visionnées** ; même modèle non confirmé. Ces formats prouvent que l'objet attire l'œil, pas qu'il se vend en France.
@@ -125,14 +125,13 @@ Prix d'une vidéo de débutant en France : 75 à 200 € selon des agences, droi
 |---|---|---|
 | Maintenant | Captures A à H ; poser la question à Trybe ; repérer 10 créateurs sans leur écrire | 0 € |
 | Masseur de test reçu et jugé sûr | Filmer toi-même les 5 formats au téléphone, pour la page et Google | 0 € de plus |
-| SIRET obtenu, boutique ouverte, commande d'essai réussie | **1 créateur à la vente** | 30,70 € |
+| Boutique ouverte. Avec 600 € : après un test Google gagnant (7 ventes ou plus à 120 € affichés). Avec le budget conseillé : dès l'ouverture | **1 créateur à la vente** | 30,70 € |
 | 10 ventes livrées, sans problème répété | 1 vidéo au forfait, si l'offre à la vente n'a trouvé personne | Environ 182,95 € |
 | Avant Meta | Vidéo reçue, droits signés | Déjà payé |
 
-- Il reste 393 à 495 € si le vendeur couvre le recyclage, sinon 21 à 123 € (`../test-budget-noms.md`), **Google Ads non déduit**. À 21 €, même l'envoi d'un masseur ne passe pas.
-- Avec 393 €, payer 182,95 € tout de suite laisse 210,05 € : 6 commandes à avancer au lieu de 12.
+- **Corrigé par le directeur (`5-budget.md`) :** avec 600 €, une fois l'ouverture, Google, un remboursement et 5 commandes d'avance comptés, il reste **6,38 €** si le recyclage est couvert et rien pour Google sinon. Aucun créateur payé ne tient donc dans les 600 €.
 - Trois créateurs = 92,10 € de masseurs envoyés. Commence par un seul.
 - À la vente, un bon créateur peut refuser une boutique neuve sans ventes. C'est la limite de ce choix.
-- **Ne cumule pas commission et pub sur la même vente sans refaire le calcul.**
+- **Ne cumule pas commission et pub sur la même vente :** à 10 % + 1,5 %, il ne reste que 12,03 € pour payer la pub. Pour Meta, prendre une vidéo au forfait, avec droits de pub.
 
 **Ce qui bloque :** masseur de test, SIRET, 8 captures, réponse de Trybe (France et boutique neuve).

@@ -17,7 +17,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 
 ## 2. Les 6 consignes pour créateurs
 
-**Choix : créateurs réels pour les vidéos principales (Trybe ou SideShift, à vérifier), Kling seulement pour l'ambiance (partie 5).** Le créateur reçoit le masseur chez lui, l'utilise plusieurs jours, puis filme. Un seul créateur peut faire les 6 en une séance. Pour 5 et 6, en choisir un qui vit avec quelqu'un qui accepte d'être filmé.
+**Choix : créateurs réels pour les vidéos principales (Trybe ou SideShift, à vérifier), Kling seulement pour l'ambiance (partie 5).** Le créateur reçoit le masseur chez lui, l'utilise plusieurs jours, puis filme. Pour les vidéos Google, tu filmes d'abord toi-même avec le masseur de test ; pour Meta, vidéo au forfait (voir `0-PLAN.md`). Un seul créateur peut faire les 6 en une séance. Pour 5 et 6, en choisir un qui vit avec quelqu'un qui accepte d'être filmé.
 
 **Texte à envoyer avec chaque consigne :**
 > Tu reçois un masseur nuque et épaules. Lis la notice et ses précautions, puis utilise-le chez toi au moins 3 jours avant de donner ton avis. Dis ce que tu penses vraiment, avec tes mots, bon ou moins bon. Tu es payé pour la vidéo, pas pour un avis positif : le paiement ne change pas.
@@ -117,11 +117,11 @@ Les mêmes images servent à Google/YouTube et à Meta. Demander les **fichiers 
 | 11 | Réponses libres, une question par fichier, sans coupe | 6 × 30 s | Vertical | Tous |
 | 12 | 10 photos nettes à la lumière du jour, dont 6 sans personne (partie 5) | | Original | Kling, page, Shopping |
 
-**À écrire dans l'accord avec le créateur :** prix fixe, produit envoyé, liberté de l'avis, mention commerciale, fichiers bruts, droit de monter et de diffuser en pub sur Google, YouTube, Instagram, Facebook et la boutique, durée (12 mois, proposition), accord écrit de toute autre personne visible.
+**À écrire dans l'accord avec le créateur :** prix fixe, produit envoyé, liberté de l'avis, mention commerciale, fichiers bruts, droit de monter et de diffuser en pub sur Google, YouTube, Instagram, Facebook et la boutique, durée (6 mois, prix de prolongation fixé), accord écrit de toute autre personne visible.
 Le contrat écrit devient obligatoire à partir de 1 000 € HT pour l'influence commerciale ([guide du ministère, 2026](https://www.economie.gouv.fr/files/files/2026/202601-guide-influence-commerciale.pdf), Officiel, extrait du 26/12/2026). Le faire dans tous les cas, pour les droits.
 
 **Contrôle à la réception :** produit conforme et test réussi **avant** l'envoi ; mêmes couleurs et boutons que le produit vendu ; phrases sans mot de santé ; mention visible ; deux personnes d'accord par écrit.
-**Coût :** tarif d'un créateur et frais Trybe/SideShift **inconnus**, absents du budget de 600 €. Compter en plus **30,70 € par masseur envoyé** (prix affiché, Tes notes). Commencer par un seul créateur.
+**Coût :** 150 € supposés + 1,5 % Trybe + le masseur envoyé = **environ 183 €** (`3-createurs-et-veille.md`), absents du budget de 600 €. Pas de commission sur les ventes en plus de la pub. Commencer par un seul créateur.
 
 ## 5. Six consignes Kling, ambiance seulement
 
@@ -173,21 +173,21 @@ Traduction : deux boîtes identiques fermées, immobiles côte à côte sur une 
 
 ### Démarrer Meta seulement si tout est vrai
 1. Produit : test réussi, conformité vérifiée, boutique ouverte légalement (SIRET compris).
-2. **Au moins 8 ventes venues de Google**, retour affiché au-dessus de 4,5 (ventes ÷ pub), premier versement Shopify reçu (seuils de `5-budget.md`), et 5 clients livrés sans problème grave (seuil supposé).
+2. **Au moins 8 ventes venues de Google**, retour affiché au-dessus de 4,5 (ventes ÷ pub affichée, soit environ 3,6 sur la pub payée), premier versement Shopify reçu (seuils de `5-budget.md`), et 5 clients livrés sans problème grave (seuil supposé).
 3. Google coûte au plus **20,07 € payés de pub par vente** en unité, 31,69 € en duo, TVA et frais de Google compris. C'est le point zéro : au-dessus, chaque vente perd de l'argent. (Sans Acre ; Tes notes, recalculé avec `finance.py`.)
-4. **433 € disponibles** : 126 € de test (105 € affichés + 20 % de TVA, supposé comme chez Google ; autres frais Meta inconnus) + 307 € pour avancer 10 commandes à 30,70 €. **En plus**, le créateur : tarif inconnu. Les 600 € de départ ne couvrent pas cette étape (`5-budget.md`) : attendre l'argent gagné ou un budget en plus.
+4. **437 € disponibles** : 130 € de test (105 € affichés + 3 % de frais Meta pour la France, [Reuters via Yahoo](https://finance.yahoo.com/news/meta-charge-advertisers-fee-offset-182506077.html), presse, Pas vérifié chez Meta + 20 % de TVA, supposé comme chez Google) + 307 € pour avancer 10 commandes à 30,70 €. **En plus**, le créateur : environ 183 €. Total : **620 €**. Les 600 € de départ ne couvrent pas cette étape (`5-budget.md`) : attendre l'argent gagné ou un budget en plus.
 5. Un achat d'essai apparaît une seule fois dans Meta. Le mouchard de Meta (petit code qui compte les ventes, « pixel ») ne démarre qu'après l'accord du visiteur ([CNIL](https://cnil.fr/fr/cookies-et-autres-traceurs/regles/cookies), Officiel, extrait du 26/12/2026).
 
 ### Structure
 - **1 campagne** « Ventes », objectif : achat. **1 seul groupe** : France, 18 ans et plus, public large, emplacements automatiques.
 - **3 vidéos** au départ : consignes 1, 4 et 5. Garder 2, 3 et 6 pour remplacer les moins bonnes.
-- **15 € par jour pendant 7 jours, soit 105 € affichés maximum, environ 126 € payés** (proposition). Mettre une date de fin et un plafond de dépense. Aucun départ sans ton accord.
+- **15 € par jour pendant 7 jours, soit 105 € affichés maximum, environ 130 € payés** (proposition). Mettre une date de fin et un plafond de dépense. Aucun départ sans ton accord.
 - Ne rien modifier pendant le test, sauf refus, erreur ou règle d'arrêt.
 
 | Situation | Décision |
 |---|---|
-| 60 € affichés (72 € payés), 0 vente | Arrêter : à 20 € payés par vente, on en attendait 3 |
-| 105 € affichés (126 € payés) | Pub remboursée avec **7 ventes à l'unité ou 4 duos**, hors coût du créateur |
+| 60 € affichés (74 € payés), 0 vente | Arrêter : à 20 € payés par vente, on en attendait 3 |
+| 105 € affichés (130 € payés) | Pub remboursée avec **7 ventes à l'unité ou 5 duos**, hors coût du créateur |
 | Dessous | Arrêter, changer l'accroche ou la page, pas les deux à la fois |
 | Dessus | Continuer 7 jours au même budget avant d'augmenter |
 

@@ -60,7 +60,7 @@
 - **Règle :** depuis le 19/06/2026, le site doit offrir une fonction « renoncer au contrat ici » ([économie.gouv](https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation), Officiel, extrait). Amende jusqu'à 15 000 € (personne) ou 75 000 € (société) ([avocat](https://consultation.avocat.fr/barreau-rouen/blog/axelle-offroy/article-2979234-commerce-en-ligne-et-amp-consommation-obligation-d-integrer-une-fonctionnalite-de-retractation-sur-les-interfaces-en-ligne-a-compter-du-19-juin-2026.html), Pas vérifié). Client non informé : délai prolongé de **12 mois** (même page économie.gouv).
 - **Correction :** lien « Renoncer au contrat ici » dans le pied de page, sans compte à créer : nom, numéro de commande, e-mail, bouton « Confirmer la rétractation », accusé de réception automatique. Le formulaire Shopify de contact seul ne suffit probablement pas.
 - **Texte à coller :**
-> Vous avez 14 jours après la réception pour changer d'avis, sans donner de raison. Pour un duo livré en deux colis, le délai part du dernier colis reçu. Nous remboursons le produit et la livraison standard. Les frais de retour sont [à votre charge / offerts]. Adresse de retour : [adresse].
+> Vous avez 14 jours après la réception pour changer d'avis, sans donner de raison. Pour un duo livré en deux colis, le délai part du dernier colis reçu. Nous remboursons le produit et la livraison standard. Les frais de retour sont à votre charge si vous changez d'avis, à la nôtre en cas de défaut ou d'erreur. Adresse de retour : [adresse].
 - Frais de retour : à ta charge si le client n'a pas été prévenu avant l'achat ([Europa](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_fr.htm), Officiel, extrait). Ne pas écrire « boîte ouverte = pas de remboursement ». Ne pas compter sur le retour AliExpress de 15 jours, qui part de ta commande et pas forcément des mêmes dates.
 - **Chiffre :** si les retours passent de 10 % à 15 %, la marge par vente baisse de 20,07 à **17,01 €**, et de 31,69 à **26,21 €** pour le duo, avant pub et sans Acre (`systeme/finance.py`).
 - **Quand :** avant la première commande.
@@ -90,7 +90,7 @@
 | 6. Le responsable européen a répondu | |
 | 7. Bloc « Sécurité et fabricant » visible sur la fiche | |
 | 8. Zéro mot interdit (fiche, images, SEO, flux, avis, vidéos) | |
-| 9. Section avis masquée, ou phrase corrigée avec dates | |
+| 9. Section avis masquée | |
 | 10. Aucun avis fournisseur envoyé à Google ni dans le code de la page | |
 | 11. Photos `client-*` retirées, accord écrit pour les autres | |
 | 12. Nom et modèle vérifiés à l'INPI, sur TMview et DesignView | |

@@ -51,7 +51,7 @@ BROUILLON. Rien n'est commandé, envoyé ni installé. Toutes les sources ont é
 14. DSers : **Place Order**, puis payer sur AliExpress ([aide](https://help.dsers.com/fulfilling-customer-orders-how-to-place-pay-for-supplier-orders/), extrait). Tu avances l'argent.
 15. Le suivi remonte seul vers Shopify, avec cinq synchronisations par jour selon l'aide DSers ([aide](https://help.dsers.com/order-status-automatic-syncing-introduction-for-shopify/), extrait). Rien après 3 jours : écrire au vendeur.
 
-**Essai avant d'ouvrir, dans cet ordre :** 1) un seul masseur livré chez toi, testé 7 jours ; 2) si tout est bon, un duo, pour voir s'il arrive bien deux appareils, en un ou deux colis. Le duo d'essai ajoute environ 61,40 € (2 × 30,70 €, supposé), non prévus dans `5-budget.md`. Si le budget bloque, vérifier au moins « quantité 2 » sur l'écran de paiement AliExpress, puis quitter sans payer.
+**Essai avant d'ouvrir, dans cet ordre :** 1) un seul masseur livré chez toi, testé 7 jours ; 2) si tout est bon, un duo, pour voir s'il arrive bien deux appareils, en un ou deux colis. Le duo d'essai ajoute environ 61,40 € (2 × 30,70 €, supposé), prévus seulement dans le budget conseillé de `5-budget.md`. Avec 600 €, vérifier au moins « quantité 2 » sur l'écran de paiement AliExpress, puis quitter sans payer.
 
 ---
 
@@ -141,6 +141,7 @@ Le PDF CE n'est pas redemandé.
 > 4. If a customer orders 2 units, do they ship together in one parcel?
 > 5. What is the exact model number on the device, the box and the manual? Is it N7?
 > 6. After how many minutes does it switch off automatically?
+> 7. Please send the battery test report. From 18 February 2027, will the battery be user-removable (EU 2023/1542, article 11)?
 > Thank you.
 
 > Hello, a few more points, please:
