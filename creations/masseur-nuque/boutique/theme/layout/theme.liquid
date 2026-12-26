@@ -374,7 +374,7 @@
     {% render 'notification-host' %}
     {% render 'theme-scripts' %}
     {% render 'command-polyfill' %}
-    {%- comment -%} Essai visuel (faux avis, prix barrés, compteurs). Ne s'affiche jamais si le thème est en ligne. À retirer avant l'ouverture. {%- endcomment -%}
-    {%- if theme.role != 'main' -%}{% render 'tz-essai' %}{%- endif -%}
+    {%- comment -%} Essai visuel (faux avis, prix barrés, compteurs). Ne s'affiche jamais si le thème est en ligne. « VFS » : le nom que porte le thème dans l'outil de capture. À retirer avant l'ouverture. {%- endcomment -%}
+    {%- if theme.role != 'main' or theme.name contains 'VFS' -%}{% render 'tz-essai' %}{%- endif -%}
   </body>
 </html>
