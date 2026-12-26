@@ -18,6 +18,8 @@ Produit : masseur « tortue », 69,90 €, duo 124,90 €. PDF du vendeur reçu 
 - Articles 1 et 2 du blog enregistrés en brouillon dans la vraie boutique (« Actualités »), à relire puis publier à l'ouverture.
 - Installer : `theme/INSTALLER.md` ; thème TurtleZen toujours non publié.
 
+**Indicateurs de campagne :** compétence `.claude/skills/verdict-campagne/` (choisis avec l'utilisateur le 26/12).
+
 **Taxes, à régler avec le SIRET :** Shopify compte aujourd'hui 20 % de TVA dans le prix (20,82 € sur le Duo). Si l'utilisateur est en franchise de TVA (il n'en facture pas), couper ce calcul avant l'ouverture. Le prix payé ne change pas.
 
 **Livraison et retours (décidé par l'utilisateur le 26/12) :** la fiche affiche « Livraison à partir du … » (vrai minimum), la fourchette complète est dans le panier et dans « Livraison et retours ». Calcul automatique : commande + 6 jours au plus tôt, + 12 au plus tard, sans dimanche ni jour férié. Source : arrivée 1-5 janvier vue au paiement le 26/12 (6 à 10 jours), plus 2 jours de marge ajoutés par Claude. Réglable dans le thème (`tz_livraison_min`, `tz_livraison_max`) : à revérifier sur l'annonce avant l'ouverture. Retour payé par le client s'il change d'avis, par nous en cas de défaut. Port réglé à 0 € dans Shopify (marché France). Pages livraison, retours, questions et conditions à jour dans Shopify : cette version fait foi sur `contenu/pages.json`.

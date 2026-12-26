@@ -26,6 +26,7 @@
 
 - `docs/MISSION.md` est la mission donnée par l'utilisateur. Elle prime sur les anciens critères de produit. Les règles d'honnêteté et de sources ci-dessus restent valables.
 - Chaque soir : compétence `veille-du-soir`. Le dimanche : `bilan-semaine`. Agents : `.claude/agents/`.
+- Juger une campagne de pub (CTR, CPC, paniers, ventes, coût par vente) : compétence `verdict-campagne`. Ce sont les indicateurs retenus par l'utilisateur (26/12/2026).
 - Mémoire des produits : `systeme/base.py` (données dans `donnees/`). Calculs : `systeme/finance.py`, jamais de tête. Tests : `python3 systeme/test_systeme.py`.
 - Bibliothèque publicitaire Meta : pas de lecture automatique de facebook.com. Passer par l'accès officiel ou par les captures de l'utilisateur.
 - Reprise depuis un autre compte : lire `docs/REPRISE.md`. Le mettre à jour, puis commit et push, à chaque étape finie (demande de l'utilisateur, 24/12/2026).
