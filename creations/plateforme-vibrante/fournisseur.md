@@ -30,3 +30,4 @@ Thank you.
 ## Point du 26/12, après réponse du vendeur
 - L'utilisateur dit avoir reçu et vérifié le certificat CE (« tout est bon »). Il ne veut pas le partager : ne pas le redemander. Document non vu par Claude.
 - Prix de vente conseillé : 129,90 €. UMAY vend la sienne 51,99 € au client sur TikTok Shop (prix moyen 52,30 €, 312 ventes en 3 jours) : c'est son prix de vente, pas son bénéfice.
+- Vendeur de la noire : HALMO MLET Store. Réponse du 26/12 : pas de prix de gros sur les envois à l'unité, chaque commande suit le prix affiché. Le prix peut donc bouger : le contrôler avant chaque commande.
