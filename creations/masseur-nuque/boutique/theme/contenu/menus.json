@@ -1,0 +1,80 @@
+[
+ {
+  "handle": "main-menu",
+  "title": "Menu principal",
+  "items": [
+   {
+    "title": "La tortue",
+    "url": "/products/masseur-nuque-epaules"
+   },
+   {
+    "title": "Le Duo",
+    "url": "/products/duo-masseur-nuque-epaules"
+   },
+   {
+    "title": "Questions",
+    "url": "/pages/questions-frequentes"
+   },
+   {
+    "title": "Précautions",
+    "url": "/pages/precautions"
+   },
+   {
+    "title": "Nous écrire",
+    "url": "/pages/contact"
+   }
+  ]
+ },
+ {
+  "handle": "footer",
+  "title": "Pied de page",
+  "items": [
+   {
+    "title": "Livraison",
+    "url": "/pages/livraison"
+   },
+   {
+    "title": "Retours",
+    "url": "/pages/retours"
+   },
+   {
+    "title": "Renoncer au contrat ici",
+    "url": "/pages/retractation"
+   },
+   {
+    "title": "Précautions d'usage",
+    "url": "/pages/precautions"
+   },
+   {
+    "title": "Questions fréquentes",
+    "url": "/pages/questions-frequentes"
+   },
+   {
+    "title": "À propos",
+    "url": "/pages/a-propos"
+   },
+   {
+    "title": "Nous écrire",
+    "url": "/pages/contact"
+   }
+  ]
+ },
+ {
+  "handle": "infos-legales",
+  "title": "Infos légales",
+  "items": [
+   {
+    "title": "Mentions légales",
+    "url": "/pages/mentions-legales"
+   },
+   {
+    "title": "Conditions générales de vente",
+    "url": "/pages/conditions-de-vente"
+   },
+   {
+    "title": "Confidentialité",
+    "url": "/pages/confidentialite"
+   }
+  ]
+ }
+]

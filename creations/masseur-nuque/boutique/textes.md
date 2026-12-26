@@ -1,25 +1,25 @@
 # Textes de la boutique d'essai (26/12/2026)
 
-- **Nom proposé : Tortudoux** (tortue + tout doux). Disponibilité à l'INPI et du nom de domaine : **à vérifier**.
+- **Nom : TurtleZen.** INPI et nom de domaine : **à vérifier**.
 - Les passages entre [crochets] sont en jaune sur le site : ils restent à compléter.
-- Caractéristiques : selon le fabricant (annonce du fournisseur, « Ton fournisseur »), pas encore testées.
+- Caractéristiques : selon le fabricant (annonce du fournisseur, « Ton fournisseur »), pas testées.
 - Prix : décision du projet. 2 × 69,90 € = 139,80 € ; 139,80 € − 124,90 € = 14,90 € ; 124,90 € ÷ 2 = 62,45 €.
 
 ## Partout
 
-- **Bandeau :** Livraison incluse. Le Duo : 14,90 € de moins que deux à l'unité.
+- **Bandeau :** Livraison incluse. Le Duo : 14,90 € de moins.
 - **Menu :** La tortue, Le Duo, Questions, Précautions, Nous écrire
 - **Pied de page :** La petite boutique qui prend son temps, pour que tu prennes le tien. / Appareil de bien-être, sans usage médical.
 - **Titres du pied de page :** Besoin d'un coup de patte ? / Infos légales
 - **Panier vide :** Ton panier est vide. Pas de panique, une tortue a tout son temps.
-- **Page introuvable :** Cette page est rentrée dans sa carapace. On ne la trouve plus. La tortue, elle, est toujours là.
+- **Page introuvable :** Cette page est rentrée dans sa carapace. Elle n'existe pas, ou plus. La tortue, elle, n'a pas bougé.
 
 ## Accueil
 
-**La tortue qui te masse la nuque.**
-Pose-la sur tes épaules. Ses petites mains pétrissent, sa chaleur t'enveloppe, et toi tu ralentis.
-Boutons : Choisir ma tortue / Voir le Duo
-69,90 € l'unité, 124,90 € le Duo. Livraison incluse.
+**Rien ne presse. Sauf ses mains.**
+TurtleZen, le masseur cou et nuque à petites mains, sans fil et chauffant.
+Commandes : Massage (Allume-la, Vitesse 1, 2, 3) / Chaleur (Réchauffe-la, 42 °C, 45 °C). Mention : Animation d'illustration.
+Bouton : Choisir ma tortue, 69,90 €. Livraison incluse. Le Duo à 124,90 €.
 
 3 vitesses, de tranquille à décidée. 42 ou 45 °C, deux niveaux de chaleur. Sans fil, jusqu'à 60 minutes. USB-C, chargée en 3 h environ. Chiffres donnés par le fabricant.
 
@@ -33,16 +33,15 @@ Bouton : Prendre le Duo. Lot de 2 masseurs identiques, soit 62,45 € l'un. Livr
 - Règle. Une vitesse, un niveau de chaleur. Tire sur les sangles pour appuyer plus, relâche pour appuyer moins.
 - Ne fais rien. C'est la partie la plus difficile. La tortue s'entraîne depuis longtemps, prends exemple.
 
-**Sous la carapace**
-- Des mains, pas des boules. Deux petites mains et deux petites pattes qui pétrissent. On dirait quelqu'un. En plus petit, et qui ne demande pas son tour après.
-- De la chaleur au creux des mains. 42 °C pour y aller doucement, 45 °C pour les soirs d'hiver. Selon le fabricant.
-- Elle se promène. Nuque, épaules, haut du dos, mollets. Au canapé comme au bureau. Pas au volant, et pas dans ton sommeil.
+**Des mains, pas des boules.** Deux petites mains et deux petites pattes qui pétrissent. On dirait quelqu'un. En plus petit, et qui ne demande pas son tour après.
+- Elle se promène. Cou, nuque, épaules, haut du dos, mollets. Au canapé comme au bureau. Pas au volant, et pas dans ton sommeil.
+- Elle s'accroche. Deux sangles à tenir devant toi. C'est toi qui décides si elle appuie fort ou pas.
 
 **Dans la boîte**
-Le masseur vert, ses sangles réglables, un câble de recharge USB-C, une notice. [Contenu exact et notice en français à vérifier avec le masseur de test] Elle part de Pologne et la livraison est incluse. [Délai à confirmer]
+Le masseur vert, ses sangles réglables, un câble de recharge USB-C, une notice. [Contenu exact à vérifier avec la notice] Elle part de Pologne et la livraison est incluse. [Délai à confirmer]
 
 **Avant de sortir la tête**
-- C'est quoi, exactement ? Un masseur de nuque et d'épaules, sans fil et chauffant. C'est un appareil de bien-être, sans usage médical.
+- C'est quoi, exactement ? Un masseur pour le cou, la nuque et les épaules, sans fil et chauffant. C'est un appareil de bien-être, sans usage médical.
 - Combien de temps tient la batterie ? Jusqu'à 60 minutes selon le fabricant, pour environ 3 heures de charge.
 - Tout le monde peut l'utiliser ? Non. Grossesse, pacemaker, peau abîmée ou peu sensible à la chaleur, enfants : lis d'abord les précautions.
 - Et si je change d'avis ? Tu as 14 jours après la réception pour nous le dire, sans donner de raison.
@@ -53,16 +52,16 @@ Le masseur vert, ses sangles réglables, un câble de recharge USB-C, une notice
 
 **En vrai, chez les gens.** Des photos jointes aux commentaires sur la page de notre fournisseur. Nous les avons seulement recadrées.
 
-**Avis fournisseur.** Commentaires publiés sur la page de notre fournisseur à propos du même modèle, traduits. **Nous ne les avons pas contrôlés et ne pouvons pas confirmer que leurs auteurs ont acheté ou utilisé le produit. Ils ne viennent pas de clients de Tortudoux.**
+**Avis fournisseur.** Commentaires publiés sur la page de notre fournisseur à propos du même modèle, traduits. **Nous ne les avons pas contrôlés et ne pouvons pas confirmer que leurs auteurs ont acheté ou utilisé le produit. Ils ne viennent pas de clients de TurtleZen.**
 
 - « Je le recommande, excellent appareil de massage. » Date non communiquée.
 - « très bel article de massage » Date non communiquée.
 
 Nous avons choisi ces deux commentaires. Ceux qui parlent d'effets sur la santé ou de délais de livraison ne sont pas repris. Date d'utilisation : non communiquée.
 
-## Fiche « Masseur nuque et épaules vert, sans fil et chauffant »
+## Fiche « Masseur cou et nuque à petites mains, sans fil et chauffant »
 
-Des petites mains qui pétrissent, une chaleur douce, et la journée rentre dans sa carapace.
+Pose-le sur tes épaules : ses petites mains pétrissent, sa chaleur douce t'enveloppe, et la journée rentre dans sa carapace.
 - Un massage qui pétrit, comme avec des mains
 - 3 vitesses et 2 niveaux de chaleur
 - Sans fil, jusqu'à 60 minutes, recharge USB-C
@@ -77,19 +76,21 @@ Livraison incluse, départ Pologne. [Délai à confirmer] / 14 jours pour change
 
 **Précautions, à lire avant d'acheter :** pas pendant une grossesse ni avec un pacemaker sans l'avis de ton médecin ; pas sur une peau abîmée ou qui sent mal la chaleur ; pas pour les enfants ; jamais en conduisant, jamais en dormant ; attache tes cheveux longs et lis la notice.
 
-**Sécurité et fabricant.** Appareil de bien-être, sans usage médical. Vendu par Tortudoux.
+**Sécurité et fabricant.** Appareil de bien-être, sans usage médical. Vendu par TurtleZen.
 Modèle : [Référence à lire sur l'appareil]. Fabricant : Pingyang Ouning Plastic Products Processing Factory [nom à confirmer, adresse, e-mail]. Responsable dans l'Union européenne : COOL BUYING SL, Malaga, Espagne [nom à confirmer, adresse, e-mail]. Ne pas utiliser en conduisant ni en dormant. Tenir hors de portée des enfants. Grossesse, pacemaker, peau abîmée ou peu sensible à la chaleur : demande d'abord à ton médecin. [À compléter avec la notice en français]
 
 **Un pour toi, un pour quelqu'un que tu aimes.** Ta moitié, ta mère, ta colocataire qui te l'emprunterait de toute façon. Le Duo, c'est deux masseurs identiques et 14,90 € de moins que deux achetés à l'unité.
 
-## Fiche « Le Duo : lot de 2 masseurs nuque et épaules verts »
+## Fiche « Le Duo : lot de 2 masseurs cou et nuque verts »
 
-Un pour toi, un pour quelqu'un que tu aimes. Même fiche, une seule formule à 124,90 €. Lien : Une seule me suffit, 69,90 €
+Un pour toi, un pour quelqu'un que tu aimes. Quatre épaules, zéro jaloux. Même fiche, une seule formule à 124,90 €. Lien : Une seule me suffit, 69,90 €
 
 ## Textes pour Google
 
-- Unité : « Masseur nuque et épaules à petites mains, sans fil ». Masseur nuque et épaules sans fil et chauffant, avec ses petites mains qui pétrissent. 69,90 € l'unité, 124,90 € le lot de 2. Livraison incluse.
-- Duo : « Le Duo : lot de 2 masseurs nuque et épaules ». Lot de 2 masseurs identiques : 124,90 €, soit 62,45 € l'un. Un pour toi, un pour quelqu'un que tu aimes. Livraison incluse.
+- Accueil : « TurtleZen : la tortue qui masse le cou et la nuque ». Pose-la sur tes épaules : ses petites mains pétrissent et sa chaleur douce t'enveloppe. Un masseur sans fil, seul ou en Duo, livraison incluse.
+- Fiche : « Masseur cou et nuque chauffant, sans fil - TurtleZen ». Deux petites mains pétrissent le cou, la nuque et les épaules. 3 vitesses, 2 niveaux de chaleur, recharge USB-C. 69,90 €, livraison incluse.
+- Duo : « Cadeau détente à deux : 2 masseurs cou et nuque - TurtleZen ». Un pour toi, un pour quelqu'un que tu aimes. Lot de 2 masseurs cou et nuque sans fil à 124,90 €, soit 62,45 € l'un, livraison incluse.
+- Questions : « Utiliser un masseur cou et nuque : questions - TurtleZen ». Comment le poser, le régler, le recharger ? Qui doit s'en passer ? Les réponses simples sur notre masseur cou et nuque, la livraison et les retours.
 
 ## Pages
 
@@ -111,7 +112,7 @@ Jusqu'à 60 minutes selon le fabricant. La recharge prend environ 3 heures, par 
 
 **Il y a quoi dans la boîte ?**
 
-Le masseur, ses sangles, un câble de recharge et une notice. [Contenu exact et notice en français à vérifier avec le masseur de test]
+Le masseur, ses sangles, un câble de recharge et une notice. [Contenu exact à vérifier avec la notice]
 
 **Je peux l'utiliser où ?**
 
@@ -121,9 +122,9 @@ Au canapé, au bureau, dans un fauteuil. Il est sans fil. Jamais en conduisant, 
 
 Non. Lis d'abord la page des précautions : grossesse, pacemaker, peau abîmée, enfants.
 
-**C'est un appareil médical ?**
+**C'est un masseur cervical ?** (seul endroit du site où ce mot est permis)
 
-Non. C'est un appareil de bien-être, sans usage médical. Si tu as un problème de santé, parles-en à ton médecin.
+On l'appelle parfois comme ça, parce qu'il se pose sur le cou. C'est un appareil de bien-être, sans usage médical. Si tu as un problème de santé, parles-en d'abord à ton médecin.
 
 #### Le Duo
 
@@ -188,7 +189,7 @@ Ce masseur chauffe et appuie. Deux minutes de lecture, une fois, et tu es tranqu
 
 Il contient une batterie : ne le jette pas à la poubelle. Dépose-le dans un point de collecte des appareils électriques.
 
-[À relire avec la notice du masseur de test : durée maximale d'une séance, arrêt automatique, âge minimum]
+[À vérifier avec la notice : durée maximale d'une séance, arrêt automatique, âge minimum]
 
 ### Livraison
 
@@ -232,7 +233,7 @@ Tu changes d'avis ? Tu as 14 jours après la réception, sans raison à donner.
 
 Regarde bien ce masseur vert. Une carapace, deux petites mains, deux petites pattes. C'est une tortue. Voilà, maintenant tu ne verras plus rien d'autre.
 
-Tortudoux est une petite boutique en ligne qui vend un seul objet, à l'unité ou par deux. Nous ne le fabriquons pas : nous le vendons, et nous répondons à tes questions.
+TurtleZen est une petite boutique en ligne qui vend un seul objet, à l'unité ou par deux. Nous ne le fabriquons pas : nous le vendons, et nous répondons à tes questions.
 
 C'est un appareil de bien-être, sans usage médical.
 

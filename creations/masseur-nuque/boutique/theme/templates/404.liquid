@@ -1,0 +1,5 @@
+{% block 'container', class: 'tz-page' %}
+  {% block 'heading', tag: 'h1', class: 'tz-h2' %}Cette page est rentrée dans sa carapace.{% endblock %}
+  {% block 'text', class: 'tz-lead mt-4' %}Elle n'existe pas, ou plus. La tortue, elle, n'a pas bougé.{% endblock %}
+  <p class="mt-6">{% block 'button', url: '/', variant: 'button-primary', class: 'tz-btn' %}Revenir à l'accueil{% endblock %}</p>
+{% endblock %}

@@ -1,0 +1,28 @@
+/*
+ * ------------------------------------------------------------
+ * IMPORTANT: The contents of this file are auto-generated.
+ *
+ * This file may be updated by the Shopify admin theme editor
+ * or related systems. Please exercise caution as any changes
+ * made to this file may be overwritten.
+ * ------------------------------------------------------------
+ */
+{
+  "current": {
+    "color_palette": {
+      "surface": "#FFFFFF",
+      "on_surface": "#0E2A22",
+      "surface_2": "#DDEFE3",
+      "accent": "#17483A",
+      "interactive": "#17483A"
+    },
+    "type_primary_font": "instrument_sans_n4",
+    "type_heading_font": "unbounded_n7",
+    "border_radius_buttons": "pill",
+    "border_radius_cards": "rounded",
+    "border_radius_forms": "rounded",
+    "storefront_name": "TurtleZen",
+    "tz_avis": true,
+    "tz_photos": true
+  }
+}

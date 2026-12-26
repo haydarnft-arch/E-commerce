@@ -1,0 +1,55 @@
+{% doc %}
+  « Allume-la » : premier écran de l'accueil. La photo du masseur est découpée en calques (tz-*.webp, dans Fichiers) ;
+  ses deux boutons commandent les mains et la chaleur. Logique dans assets/tz-allume.js.
+
+  @param {string} titre - Bloc titre
+  @param {string} sous - Bloc phrase
+  @param {string} prix_un - Prix à l'unité
+  @param {string} prix_duo - Prix du Duo
+  @param {string} url - Adresse de la fiche
+
+  @example
+  {% render 'tz-allume', titre: titre, sous: sous, prix_un: p_un, prix_duo: p_duo, url: tortue.url %}
+{% enddoc %}
+<tz-allume class="tz-allume" data-vitesse="0" data-chaleur="0">
+  <div class="tz-braise" aria-hidden="true"></div>
+  <div class="tz-wrap tz-al-grille">
+    <div class="tz-al-texte">{{ titre }}{{ sous }}</div>
+    <div class="tz-al-scene" data-scene>
+      <div class="tz-lueur" aria-hidden="true"></div>
+      <div class="tz-lueur chaude" aria-hidden="true"></div>
+      <div class="tz-pivot" data-pivot>
+        <div class="tz-arrivee" data-arrivee role="img" aria-label="Le masseur vert : une carapace, deux petites mains et deux petites pattes">
+          <div class="tz-calques" data-geste="souffle">
+            <img src="{{ images['tz-haut.webp'] | image_url: width: 118 }}" alt="" width="118" height="134" style="left:49.11%;top:0.51%;width:13.11%;transform-origin:20.3% 64.2%" data-geste="haut" draggable="false">
+            <img src="{{ images['tz-bas.webp'] | image_url: width: 131 }}" alt="" width="131" height="138" style="left:59.78%;top:79.41%;width:14.56%;transform-origin:51.1% 16.7%" data-geste="bas" draggable="false">
+            <img src="{{ images['tz-pouce.webp'] | image_url: width: 164 }}" alt="" width="164" height="298" style="left:22.56%;top:61.65%;width:18.22%;transform-origin:74.4% 22.1%" data-geste="pouce" draggable="false">
+            <div class="tz-main" data-geste="main">
+              <img src="{{ images['tz-paume.webp'] | image_url: width: 233 }}" alt="" width="233" height="350" style="left:12.00%;top:5.02%;width:25.89%" draggable="false">
+              <img src="{{ images['tz-doigt1.webp'] | image_url: width: 149 }}" alt="" width="149" height="124" style="left:11.56%;top:0.00%;width:16.56%;transform-origin:85.9% 76.6%" data-geste="doigt1" draggable="false">
+              <img src="{{ images['tz-doigt2.webp'] | image_url: width: 174 }}" alt="" width="174" height="110" style="left:4.89%;top:10.17%;width:19.33%;transform-origin:83.9% 64.5%" data-geste="doigt2" draggable="false">
+              <img src="{{ images['tz-doigt3.webp'] | image_url: width: 174 }}" alt="" width="174" height="106" style="left:0.67%;top:21.24%;width:19.33%;transform-origin:85.6% 53.8%" data-geste="doigt3" draggable="false">
+              <img src="{{ images['tz-doigt4.webp'] | image_url: width: 163 }}" alt="" width="163" height="94" style="left:0.00%;top:32.82%;width:18.11%;transform-origin:89.0% 53.2%" data-geste="doigt4" draggable="false">
+              <span class="tz-chaud paume"></span>
+            </div>
+            <span class="tz-chaud pouce"></span>
+            <img src="{{ images['tz-corps.webp'] | image_url: width: 638 }}" alt="" width="638" height="610" style="left:29.11%;top:8.75%;width:70.89%" fetchpriority="high" draggable="false">
+            <span class="tz-point chaleur" data-cmd="chaleur" aria-hidden="true"></span>
+            <span class="tz-point marche" data-cmd="marche" aria-hidden="true"></span>
+          </div>
+        </div>
+      </div>
+      <p class="tz-al-note">Animation d'illustration</p>
+    </div>
+    <div class="tz-al-commandes" role="group" aria-label="Allumer la tortue">
+      <button type="button" class="tz-cmd" data-cmd="marche" data-niveau="0" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 12.5a1.5 1.5 0 1 1 1.5-1.8c.2 2.3-1.7 4-3.9 3.7-2.7-.4-4.2-3-3.5-5.6C7 5.6 10.2 4 13.3 4.8c3.9 1 6 4.9 5 8.7-.8 3.2-3.3 5.3-6.3 5.7"/></svg><span><strong>Massage</strong> <span data-etat>Allume-la</span></span></button>
+      <button type="button" class="tz-cmd" data-cmd="chaleur" data-niveau="0" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M7 5c-2 2.7 2 4.3 0 7s2 4.3 0 7M12.5 5c-2 2.7 2 4.3 0 7s2 4.3 0 7M18 5c-2 2.7 2 4.3 0 7s2 4.3 0 7"/></svg><span><strong>Chaleur</strong> <span data-etat>Réchauffe-la</span></span></button>
+    </div>
+    <div class="tz-al-achat">
+      <a class="tz-btn tz-achat" href="{{ url }}">Choisir ma tortue, {{ prix_un }}</a>
+      <p>Livraison incluse. <a href="#duo">Le Duo à {{ prix_duo }}</a></p>
+    </div>
+    <p class="visually-hidden" role="status" data-voix></p>
+  </div>
+</tz-allume>
+<script type="module" src="{{ 'tz-allume.js' | asset_url }}"></script>

@@ -1,0 +1,19 @@
+{% doc %}
+  Galerie de photos d'acheteurs chez le fournisseur. Accord manquant : a retirer ou remplacer avant ouverture (reglages du theme, Avant l'ouverture).
+  @example
+  {% render 'tz-photos-client' %}
+{% enddoc %}
+{%- if settings.tz_photos -%}
+<section class="tz-sec" aria-labelledby="titre-photos">
+  <div class="tz-wrap">
+    <h2 class="tz-h2 font-heading" id="titre-photos">En vrai, chez les gens</h2>
+    <p class="tz-p" style="margin-top:12px">Des photos jointes aux commentaires sur la page de notre fournisseur. Nous les avons seulement recadrées.</p>
+    <div class="tz-galerie">
+      <img src="{{ images['client-duo.jpg'] | image_url: width: 600 }}" alt="Deux personnes portent chacune leur masseur vert" width="1105" height="1130" loading="lazy">
+      <img src="{{ images['client-mains.jpg'] | image_url: width: 600 }}" alt="Les petites mains du masseur vues de dessous" width="1179" height="1560" loading="lazy">
+      <img src="{{ images['client-boite.jpg'] | image_url: width: 600 }}" alt="Boîte ouverte : masseur, sangles, câble et notice" width="1179" height="1560" loading="lazy">
+      <img src="{{ images['client-charge.jpg'] | image_url: width: 900 }}" alt="Le masseur en charge avec son câble" width="1179" height="580" loading="lazy">
+    </div>
+  </div>
+</section>
+{%- endif -%}

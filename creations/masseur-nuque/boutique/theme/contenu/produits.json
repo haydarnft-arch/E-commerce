@@ -1,0 +1,123 @@
+[
+ {
+  "handle": "masseur-nuque-epaules",
+  "title": "Masseur cou et nuque à petites mains, sans fil et chauffant",
+  "vendor": "Fabricant à confirmer",
+  "productType": "Masseur nuque et épaules",
+  "tags": [],
+  "seo": {
+   "title": "Masseur cou et nuque chauffant, sans fil - TurtleZen",
+   "description": "Deux petites mains pétrissent le cou, la nuque et les épaules. 3 vitesses, 2 niveaux de chaleur, recharge USB-C. 69,90 €, livraison incluse."
+  },
+  "descriptionHtml": "<p>Pose-le sur tes épaules : ses petites mains pétrissent le cou et la nuque pendant que tu ne fais rien du tout.</p><p>Masseur cou et nuque chauffant, sans fil, avec sangles réglables. Couleur : vert. Vendu par TurtleZen. Appareil de bien-être, sans usage médical.</p>",
+  "options": [
+   {
+    "name": "Formule",
+    "values": [
+     "À l'unité",
+     "Le Duo"
+    ]
+   }
+  ],
+  "media": [
+   {
+    "fichier": "turtlezen-face.jpg",
+    "alt": "Masseur cou et nuque vert à petites mains, vu de face"
+   },
+   {
+    "fichier": "turtlezen-duo.jpg",
+    "alt": "Lot de 2 masseurs cou et nuque verts, face à face"
+   },
+   {
+    "fichier": "portee-epaule.jpg",
+    "alt": "Une femme porte le masseur sur les épaules"
+   },
+   {
+    "fichier": "dos-1.jpg",
+    "alt": "Le masseur posé en haut du dos, tenu par ses sangles brunes"
+   },
+   {
+    "fichier": "mollet.jpg",
+    "alt": "Le masseur posé sur un canapé, un mollet entre ses mains"
+   }
+  ],
+  "variants": [
+   {
+    "title": "À l'unité",
+    "price": "69.90",
+    "compareAtPrice": null,
+    "sku": null,
+    "inventoryPolicy": "CONTINUE",
+    "media": [
+     {
+      "fichier": "turtlezen-face.jpg"
+     }
+    ]
+   },
+   {
+    "title": "Le Duo",
+    "price": "124.90",
+    "compareAtPrice": null,
+    "sku": null,
+    "inventoryPolicy": "CONTINUE",
+    "media": [
+     {
+      "fichier": "turtlezen-duo.jpg"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "handle": "duo-masseur-nuque-epaules",
+  "title": "Le Duo : lot de 2 masseurs cou et nuque verts",
+  "vendor": "Fabricant à confirmer",
+  "productType": "Masseur nuque et épaules",
+  "tags": [],
+  "seo": {
+   "title": "Cadeau détente à deux : 2 masseurs cou et nuque - TurtleZen",
+   "description": "Un pour toi, un pour quelqu'un que tu aimes. Lot de 2 masseurs cou et nuque sans fil à 124,90 €, soit 62,45 € l'un, livraison incluse."
+  },
+  "descriptionHtml": "<p>Lot de 2 masseurs cou, nuque et épaules identiques, verts, sans fil et chauffants. Un pour toi, un pour quelqu'un que tu aimes. Vendu par TurtleZen. Appareil de bien-être, sans usage médical.</p>",
+  "options": [
+   {
+    "name": "Title",
+    "values": [
+     "Default Title"
+    ]
+   }
+  ],
+  "media": [
+   {
+    "fichier": "turtlezen-duo.jpg",
+    "alt": "Lot de 2 masseurs cou et nuque verts, face à face"
+   },
+   {
+    "fichier": "turtlezen-face.jpg",
+    "alt": "Masseur cou et nuque vert à petites mains, vu de face"
+   },
+   {
+    "fichier": "portee-epaule.jpg",
+    "alt": "Une femme porte le masseur sur les épaules"
+   },
+   {
+    "fichier": "dos-1.jpg",
+    "alt": "Le masseur posé en haut du dos, tenu par ses sangles brunes"
+   },
+   {
+    "fichier": "mollet.jpg",
+    "alt": "Le masseur posé sur un canapé, un mollet entre ses mains"
+   }
+  ],
+  "variants": [
+   {
+    "title": "Default Title",
+    "price": "124.90",
+    "compareAtPrice": null,
+    "sku": null,
+    "inventoryPolicy": "CONTINUE",
+    "media": []
+   }
+  ]
+ }
+]

@@ -1,0 +1,116 @@
+{% doc %}
+  Emits the inline style block that wires merchant theme settings to CSS custom
+  properties. Render this from every layout head after the compiled stylesheet so
+  @font-face declarations and :root overrides apply on every page.
+
+  @example
+  {% render 'theme-styles' %}
+{% enddoc %}
+
+{%- liquid
+  # Emit @font-face declarations, deduplicating when body and heading
+  # share the same font.
+  assign body_face_id = settings.type_primary_font.family | append: '-' | append: settings.type_primary_font.weight | append: '-' | append: settings.type_primary_font.style
+  assign heading_face_id = settings.type_heading_font.family | append: '-' | append: settings.type_heading_font.weight | append: '-' | append: settings.type_heading_font.style
+
+  assign secondary_mix = 65
+  if settings.color_palette.surface or settings.color_palette.on_surface or settings.color_palette.surface_2
+    assign effective_surface = settings.color_palette.surface | default: '#ffffff'
+    assign effective_on_surface = settings.color_palette.on_surface | default: '#171717'
+    assign effective_surface_2 = settings.color_palette.surface_2 | default: '#f5f5f5'
+    assign secondary_contrast = effective_on_surface | color_contrast: effective_surface
+    if secondary_contrast
+      assign surface_2_contrast = effective_on_surface | color_contrast: effective_surface_2
+      assign surface_to_surface_2_contrast = effective_surface | color_contrast: effective_surface_2
+      if surface_2_contrast and surface_2_contrast < secondary_contrast
+        if surface_2_contrast >= 3.0
+          assign secondary_contrast = surface_2_contrast
+        elsif surface_to_surface_2_contrast and surface_2_contrast > surface_to_surface_2_contrast
+          assign secondary_contrast = surface_2_contrast
+        endif
+      endif
+      assign on_surface_lum = effective_on_surface | color_contrast: '#000000'
+      assign surface_lum = effective_surface | color_contrast: '#000000'
+      if secondary_contrast < 6.0
+        assign secondary_mix = 100
+      elsif secondary_contrast < 8.5
+        assign secondary_mix = 90
+      elsif secondary_contrast < 12.6
+        assign secondary_mix = 80
+      elsif on_surface_lum and surface_lum and on_surface_lum > surface_lum and secondary_contrast < 14.2
+        assign secondary_mix = 80
+      endif
+    endif
+  endif
+
+  assign interactive_text = '#ffffff'
+  if settings.color_palette.interactive
+    assign interactive_brightness = settings.color_palette.interactive | color_brightness
+    if interactive_brightness > 128
+      assign interactive_text = '#000000'
+    endif
+  endif
+
+  assign radius_buttons = '0.5rem'
+  case settings.border_radius_buttons
+    when 'sharp'
+      assign radius_buttons = '0'
+    when 'pill'
+      assign radius_buttons = '9999px'
+  endcase
+
+  assign radius_cards = '0'
+  case settings.border_radius_cards
+    when 'rounded'
+      assign radius_cards = '0.5rem'
+    when 'pill'
+      assign radius_cards = '9999px'
+  endcase
+
+  assign radius_forms = '0'
+  case settings.border_radius_forms
+    when 'rounded'
+      assign radius_forms = '0.5rem'
+    when 'pill'
+      assign radius_forms = '9999px'
+  endcase
+-%}
+{%- comment -%} font-display swap prevents FOIT on text-LCP templates. {%- endcomment -%}
+<style>
+  {{ settings.type_primary_font | font_face: font_display: 'swap' }}
+  {{ settings.type_primary_font | font_modify: 'weight', 'bold' | font_face: font_display: 'swap' }}
+  {%- unless heading_face_id == body_face_id -%}
+    {{ settings.type_heading_font | font_face: font_display: 'swap' }}
+  {%- endunless -%}
+  :root {
+    --font-body: {{ settings.type_primary_font.family }}, {{ settings.type_primary_font.fallback_families }};
+    --font-heading: {{ settings.type_heading_font.family }}, {{ settings.type_heading_font.fallback_families }};
+    --radius-button: {{ radius_buttons }};
+    --radius-card: {{ radius_cards }};
+    --radius-input: {{ radius_forms }};
+    {%- if settings.color_palette.surface %}
+    --color-surface: {{ settings.color_palette.surface }};
+    {%- endif %}
+    {%- if settings.color_palette.on_surface %}
+    --color-on-surface: {{ settings.color_palette.on_surface }};
+    {%- endif %}
+    {%- if settings.color_palette.surface or settings.color_palette.on_surface or settings.color_palette.surface_2 %}
+    --color-on-surface-secondary: color-mix(in oklab, var(--color-on-surface) {{ secondary_mix }}%, var(--color-surface));
+    --color-border: color-mix(in oklab, var(--color-on-surface) 15%, var(--color-surface));
+    {%- endif %}
+    {%- if settings.color_palette.surface_2 %}
+    --color-surface-secondary: {{ settings.color_palette.surface_2 }};
+    {%- endif %}
+    {%- if settings.color_palette.accent %}
+    --color-accent: {{ settings.color_palette.accent }};
+    {%- endif %}
+    {%- if settings.color_palette.interactive %}
+    --color-interactive: {{ settings.color_palette.interactive }};
+    --color-interactive-text: {{ interactive_text }};
+    --color-button-primary: var(--color-interactive);
+    --color-button-primary-text: var(--color-interactive-text);
+    --color-button-outline-border: var(--color-interactive);
+    --color-button-outline-text: var(--color-interactive);
+    {%- endif %}
+  }
+</style>

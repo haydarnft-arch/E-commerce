@@ -1,0 +1,95 @@
+[
+ {
+  "handle": "contact",
+  "title": "Nous écrire",
+  "templateSuffix": "contact",
+  "isPublished": true,
+  "body": "<p>Une question sur ta tortue, une commande, un retour ? Écris-nous ici.</p><p><mark>[Adresse e-mail et délai de réponse à compléter avant l'ouverture]</mark></p>",
+  "metafields": []
+ },
+ {
+  "handle": "questions-frequentes",
+  "title": "Questions fréquentes",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<h2>Le masseur</h2><details open><summary>Comment ça se porte ?</summary><p>Pose la carapace en haut du dos, les petites mains contre la nuque ou les épaules, et tiens les sangles devant toi. Tu tires un peu : ça appuie plus. Tu relâches : ça appuie moins.</p></details><details><summary>Il y a combien de réglages ?</summary><p>Selon le fabricant : 3 vitesses de massage et 2 niveaux de chaleur, 42 °C et 45 °C.</p></details><details><summary>Combien de temps tient la batterie ?</summary><p>Jusqu'à 60 minutes selon le fabricant. La recharge prend environ 3 heures, par USB-C.</p></details><details><summary>Il y a quoi dans la boîte ?</summary><p>Le masseur, ses sangles, un câble de recharge et une notice. <mark>[Contenu exact à vérifier avec la notice]</mark></p></details><details><summary>Je peux l'utiliser où ?</summary><p>Au canapé, au bureau, dans un fauteuil. Il est sans fil. Jamais en conduisant, jamais en dormant.</p></details><details><summary>C'est pour tout le monde ?</summary><p>Non. Lis d'abord la <a href=\"/pages/precautions\">page des précautions</a> : grossesse, pacemaker, peau abîmée, enfants.</p></details><details><summary>C'est un masseur cervical ?</summary><p>On l'appelle parfois comme ça, parce qu'il se pose sur le cou. C'est un appareil de bien-être, sans usage médical. Si tu as un problème de santé, parles-en d'abord à ton médecin.</p></details><h2>Le Duo</h2><details><summary>Qu'est-ce que je reçois avec le Duo ?</summary><p>Un lot de 2 masseurs identiques : 124,90 €, soit 62,45 € l'un. 14,90 € de moins que deux achats à l'unité (69,90 € chacun).</p></details><details><summary>Je peux envoyer les deux à deux adresses ?</summary><p>Non, une commande part vers une seule adresse. Les deux masseurs peuvent arriver dans deux colis.</p></details><h2>Livraison et retours</h2><details><summary>Quand est-ce que je la reçois ?</summary><p>Elle part de Pologne et la livraison est incluse dans le prix. <mark>[Délai à confirmer avant l'ouverture]</mark></p></details><details><summary>Et si je change d'avis ?</summary><p>Tu as 14 jours après la réception pour nous le dire, sans donner de raison. Tout est expliqué sur la <a href=\"/pages/retours\">page Retours</a>.</p></details><details><summary>Et si elle ne marche pas ?</summary><p>Tu es couvert par la garantie légale de conformité pendant 2 ans. Écris-nous depuis la <a href=\"/pages/contact\">page contact</a>.</p></details><details><summary>Pourquoi une tortue ?</summary><p>Regarde-la : une carapace, des petites pattes, et aucune envie de se presser. On n'a rien inventé, on a juste vu la tortue.</p></details>",
+  "metafields": [
+   {
+    "namespace": "global",
+    "key": "title_tag",
+    "type": "single_line_text_field",
+    "value": "Utiliser un masseur cou et nuque : questions - TurtleZen"
+   },
+   {
+    "namespace": "global",
+    "key": "description_tag",
+    "type": "multi_line_text_field",
+    "value": "Comment le poser, le régler, le recharger ? Qui doit s'en passer ? Les réponses simples sur notre masseur cou et nuque, la livraison et les retours."
+   }
+  ]
+ },
+ {
+  "handle": "precautions",
+  "title": "Précautions d'usage",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<p>Ce masseur chauffe et appuie. Deux minutes de lecture, une fois, et tu es tranquille. <strong>La notice fournie avec l'appareil passe toujours avant cette page.</strong></p><h2>Ne l'utilise pas, ou demande d'abord à ton médecin</h2><ul><li>Si tu es enceinte.</li><li>Si tu portes un pacemaker ou un autre appareil électronique implanté.</li><li>Si ta peau est abîmée, irritée, brûlée ou blessée à cet endroit.</li><li>Si tu sens mal la chaleur. Tu pourrais te brûler sans t'en rendre compte.</li><li>Si tu as été opéré ou blessé récemment à la nuque, au dos ou aux épaules.</li><li>Si tu suis un traitement ou si tu as un doute sur ta santé.</li></ul><h2>Jamais</h2><ul><li>En conduisant.</li><li>En dormant, ou si tu risques de t'endormir.</li><li>Par un enfant, ou sur un enfant.</li><li>Sur un animal.</li><li>Dans l'eau, sous la douche ou avec les mains mouillées.</li><li>Sur le devant du cou ou sur le visage.</li></ul><h2>Les bons gestes</h2><ul><li>Attache tes cheveux longs, retire colliers et écharpes.</li><li>Commence par la vitesse et la chaleur les plus basses.</li><li>Fais des séances courtes, puis laisse l'appareil refroidir.</li><li>Arrête tout de suite si c'est désagréable, trop chaud, ou si ta peau rougit beaucoup.</li><li>N'utilise plus l'appareil s'il est cassé, s'il gonfle, s'il sent le brûlé ou s'il chauffe anormalement.</li><li>Ne l'ouvre pas et ne remplace pas la batterie toi-même.</li></ul><h2>En fin de vie</h2><p>Il contient une batterie : ne le jette pas à la poubelle. Dépose-le dans un point de collecte des appareils électriques.</p><p><mark>[À vérifier avec la notice : durée maximale d'une séance, arrêt automatique, âge minimum]</mark></p>",
+  "metafields": []
+ },
+ {
+  "handle": "livraison",
+  "title": "Livraison",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<p>La livraison est incluse dans le prix. Ton colis part de Pologne.</p><p><mark>[Délai de livraison à confirmer avant l'ouverture]</mark></p><p><mark>[Pays livrés à confirmer]</mark></p><p>Le Duo part vers une seule adresse. Il peut arriver en deux colis.</p><p>Un souci avec ton colis ? <a href=\"/pages/contact\">Écris-nous</a>.</p>",
+  "metafields": []
+ },
+ {
+  "handle": "mentions-legales",
+  "title": "Mentions légales",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<p><mark>ÉBAUCHE. À compléter et à relire avant l'ouverture.</mark></p><h2>Éditeur du site</h2><p><mark>[Prénom et nom, à compléter après le SIRET]</mark>, Entrepreneur individuel (EI)<br>Adresse : <mark>[à compléter après le SIRET]</mark><br>SIRET : <mark>[à compléter après le SIRET]</mark><br>E-mail : <mark>[à compléter]</mark><br>Téléphone : <mark>[à compléter]</mark><br>TVA : <mark>[mention à confirmer après le SIRET]</mark></p><h2>Responsable de la publication</h2><p><mark>[Prénom et nom, à compléter]</mark></p><h2>Hébergeur</h2><p>Shopify. <mark>[Société, adresse et téléphone à recopier depuis le site officiel de Shopify]</mark></p><h2>Médiateur de la consommation</h2><p><mark>[Nom, adresse et site, à compléter après signature du contrat]</mark></p><h2>Numéros de recyclage</h2><p><mark>[Identifiants appareils électriques, piles et emballages, à compléter]</mark></p>",
+  "metafields": []
+ },
+ {
+  "handle": "conditions-de-vente",
+  "title": "Conditions générales de vente",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<p><mark>ÉBAUCHE. À compléter et à relire avant l'ouverture.</mark></p><h2>1. Qui vend</h2><p>Le vendeur est présenté dans les <a href=\"/pages/mentions-legales\">mentions légales</a>. <mark>[à compléter après le SIRET]</mark></p><h2>2. Les produits</h2><p>La boutique vend des masseurs de nuque et d'épaules. Ce sont des appareils de bien-être, sans usage médical. Les caractéristiques affichées viennent du fabricant.</p><h2>3. Les prix</h2><p>Les prix sont en euros, toutes taxes comprises, livraison incluse. À l'unité : 69,90 €. Le Duo, lot de 2 masseurs identiques : 124,90 €.</p><h2>4. La commande</h2><p>Tu choisis ta formule, tu vérifies ton panier, puis tu confirmes avec obligation de paiement. Tu reçois un e-mail de confirmation.</p><h2>5. Le paiement</h2><p><mark>[Moyens de paiement à compléter quand ils seront activés]</mark></p><h2>6. La livraison</h2><p>Le colis part de Pologne. <mark>[Délai et pays livrés à confirmer avant l'ouverture]</mark></p><h2>7. Droit de rétractation</h2><p>Tu as 14 jours après la réception pour changer d'avis, sans raison à donner. Détails sur la page <a href=\"/pages/retours\">Retours</a>, demande sur la page <a href=\"/pages/retractation\">Renoncer au contrat ici</a>.</p><h2>8. Garanties</h2><p>Garantie légale de conformité pendant 2 ans après la livraison, et garantie contre les vices cachés. <mark>[Encadré officiel sur les garanties à insérer]</mark></p><h2>9. Un désaccord ?</h2><p>Écris-nous d'abord depuis la <a href=\"/pages/contact\">page contact</a>. Ensuite, tu peux saisir gratuitement notre médiateur : <mark>[à compléter après signature]</mark>.</p><h2>10. Droit applicable</h2><p>Ces conditions suivent le droit français.</p>",
+  "metafields": []
+ },
+ {
+  "handle": "confidentialite",
+  "title": "Confidentialité",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<p><mark>ÉBAUCHE. À compléter et à relire avant l'ouverture.</mark></p><h2>Qui garde tes données</h2><p><mark>[Nom et contact, à compléter après le SIRET]</mark></p><h2>Ce que nous demandons, et pourquoi</h2><ul><li>Nom, adresse, e-mail, téléphone : pour préparer, livrer et suivre ta commande.</li><li>Contenu de la commande : pour le service client, les garanties et la comptabilité.</li><li>Messages envoyés : pour te répondre.</li></ul><h2>À qui elles sont transmises</h2><p>À Shopify, qui fait marcher la boutique, au service de paiement, à notre fournisseur et au transporteur, pour livrer ton colis. <mark>[Liste, pays et garanties en cas d'envoi hors d'Europe à compléter]</mark></p><h2>Combien de temps</h2><p><mark>[Durées à compléter]</mark></p><h2>Cookies</h2><p>Aucun outil publicitaire ne doit se lancer sans ton accord. <mark>[Bandeau cookies à régler avant l'ouverture]</mark></p><h2>Tes droits</h2><p>Tu peux demander à voir, corriger, effacer ou récupérer tes données depuis la <a href=\"/pages/contact\">page contact</a>. Tu peux aussi t'adresser à la CNIL.</p>",
+  "metafields": []
+ },
+ {
+  "handle": "retractation",
+  "title": "Renoncer au contrat ici",
+  "templateSuffix": "contact",
+  "isPublished": true,
+  "body": "<p><mark>ÉBAUCHE. Ce formulaire est un simple message. La vraie fonction de rétractation (nom, numéro de commande, e-mail, bouton de confirmation, accusé de réception automatique) reste à installer et à tester avant l'ouverture.</mark></p><p>Tu changes d'avis ? Tu as 14 jours après la réception, sans raison à donner.</p><p>Écris dans le message : « Je renonce à ma commande n° … », avec la date de réception.</p>",
+  "metafields": []
+ },
+ {
+  "handle": "retours",
+  "title": "Retours",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<h2>Changer d'avis</h2><p>Tu as 14 jours après la réception pour changer d'avis, sans donner de raison. Pour un Duo livré en deux colis, le délai part du dernier colis reçu.</p><p>Passe par la page <a href=\"/pages/retractation\">Renoncer au contrat ici</a>. Tu as ensuite 14 jours pour renvoyer l'article.</p><p><mark>[Frais de retour à décider : à ta charge ou offerts]</mark></p><p><mark>[Adresse de retour à compléter]</mark></p><p>Nous te remboursons le produit et la livraison standard, au plus tard 14 jours après ta demande. Nous pouvons attendre d'avoir reçu l'article ou une preuve d'envoi.</p><h2>Article cassé ou qui ne marche pas</h2><p>La garantie légale de conformité te couvre pendant 2 ans après la livraison. Tu peux demander la réparation ou le remplacement, sans frais. La garantie contre les vices cachés s'applique aussi. <a href=\"/pages/contact\">Écris-nous</a>, avec une photo si possible.</p>",
+  "metafields": []
+ },
+ {
+  "handle": "a-propos",
+  "title": "À propos",
+  "templateSuffix": null,
+  "isPublished": true,
+  "body": "<p>Regarde bien ce masseur vert. Une carapace, deux petites mains, deux petites pattes. C'est une tortue. Voilà, maintenant tu ne verras plus rien d'autre.</p><p>TurtleZen est une petite boutique en ligne qui vend un seul objet, à l'unité ou par deux. Nous ne le fabriquons pas : nous le vendons, et nous répondons à tes questions.</p><p>C'est un appareil de bien-être, sans usage médical.</p><p><mark>[Nom du vendeur et contact à compléter après le SIRET]</mark></p>",
+  "metafields": []
+ }
+]

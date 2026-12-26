@@ -11,7 +11,7 @@ Règles et sources officielles, avec les liens : [7-risques-et-corrections.md](.
 | Logo CE et référence du modèle vus sur l'appareil | non |
 | Rapport de sécurité de la batterie | non |
 | Notice et avertissements en français | non |
-| Masseur de test reçu et essayé 7 jours : chaleur, bruit, autonomie, arrêt automatique, contenu de la boîte | non |
+| Notice reçue du vendeur : durée d'une séance, arrêt automatique, âge minimum, contenu de la boîte. Pas de masseur de test (ta décision) : rien n'est donc essayé par nous | non |
 | Fabricant (« Pingyang Ouning… ») et responsable en Europe (« COOL BUYING SL ») confirmés, avec adresse et e-mail. Noms lus sur l'annonce du fournisseur : **pas vérifié** | non |
 
 Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'image et les avertissements ([règlement 2023/988](https://eur-lex.europa.eu/eli/reg/2023/988/oj/fra), Officiel, repris du document 7).
@@ -24,7 +24,7 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 | Accord écrit du fournisseur pour ses photos (épaule, dos, mollet). La femme de profil est reconnaissable | non |
 | Section « Avis fournisseur » : la masquer, sauf avis d'un juriste | non |
 
-- **Pour masquer d'un clic :** Shopify, Boutique en ligne, Personnaliser, Paramètres du thème, « Avant l'ouverture ». Deux cases : avis et photos. Le Duo passe alors sur une image du produit. Bascule testée en capture sur l’accueil le 26/12/2026 ; les deux cases sont restées cochées.
+- **Pour masquer d'un clic :** Shopify, Boutique en ligne, Personnaliser, Paramètres du thème, « Avant l'ouverture ». Deux cases : avis et photos. Bascule testée sur l'ancienne version, pas refaite sur celle-ci. Dans le thème, la rubrique s'appelle « TurtleZen, avant l'ouverture ».
 - Masquer ne suffit pas pour les fichiers : supprimer aussi `client-*.jpg` dans Contenu, Fichiers.
 - Ne jamais envoyer ces avis à Google ([Google](https://support.google.com/merchants/answer/6098512?hl=en), Officiel, repris du document 7).
 
@@ -33,7 +33,7 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 | À faire | Fait ? |
 |---|---|
 | SIRET, puis nom, adresse, e-mail et téléphone dans Mentions légales, À propos, Contact, CGV et Confidentialité | non |
-| Nom « Tortudoux » : [INPI](https://data.inpi.fr), [TMview](https://www.tmdn.org/tmview/), nom de domaine. Une simple recherche web n'a rien montré, **cela ne prouve pas qu'il est libre** | non |
+| Nom « TurtleZen » : [INPI](https://data.inpi.fr), [TMview](https://www.tmdn.org/tmview/), nom de domaine. **Pas vérifié par nous** | non |
 | Modèle peut-être protégé : chercher « massager » dans [DesignView](https://www.tmdn.org/tmdsview-web/) | non |
 | **« Renoncer au contrat ici » : la page n'est qu'une ébauche.** Installer et tester la vraie fonction : nom, numéro de commande, e-mail, confirmation, accusé de réception ([économie.gouv](https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation), Officiel, repris du document 7) | non |
 | Frais et adresse de retour décidés | non |
@@ -46,7 +46,8 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 
 ## Réglages Shopify
 
-- [ ] Délai de livraison mesuré, puis marqueurs jaunes remplacés partout.
+- [ ] Nom de la boutique dans Paramètres, Général : TurtleZen. La boutique d'essai y porte encore l'ancien nom provisoire (paiement et e-mails).
+- [ ] Délai de livraison connu, puis marqueurs jaunes remplacés partout.
 - [ ] Champ « Distributeur » des deux produits : mis à « Fabricant à confirmer ». Le remplacer par la vraie marque lue sur l'appareil, sinon la laisser non déclarée. Ne pas inventer. Google peut lire ce champ.
 - [ ] Tarif de livraison à 0 € et pays livrés : à régler. Le site annonce « Livraison incluse ».
 - [ ] Le Duo existe en deux endroits : choix sur la fiche principale et fiche à part. Même prix partout ; n'en envoyer qu'un à Google.

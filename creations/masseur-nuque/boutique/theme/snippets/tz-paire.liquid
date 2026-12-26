@@ -1,0 +1,14 @@
+{% doc %}
+  Deux tortues face à face. Avec bouton : elles se tapent dans la main quand on les touche. Sans bouton : la fiche produit les commande par le choix de la formule.
+
+  @param {boolean} [bouton] - Rend la scène cliquable (accueil)
+
+  @example
+  {% render 'tz-paire', bouton: true %}
+{% enddoc %}
+{%- capture une -%}
+<img class="tz-t-main" src="{{ images['tz-mini-main.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy"><img class="tz-t-corps" src="{{ images['tz-mini-corps.webp'] | image_url: width: 450 }}" alt="" width="450" height="389" loading="lazy">
+{%- endcapture -%}
+{%- if bouton -%}<button type="button" class="tz-paire deux" aria-label="Faire taper les deux tortues dans la main">{%- else -%}<div class="tz-paire" aria-hidden="true">{%- endif -%}
+<span class="tz-t gauche"><span class="tz-t-in">{{ une }}</span></span><span class="tz-t droite"><span class="tz-t-in">{{ une }}</span></span>
+{%- if bouton -%}</button>{%- else -%}</div>{%- endif -%}

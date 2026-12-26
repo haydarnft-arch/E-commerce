@@ -1,0 +1,26 @@
+{% doc %}
+  Section Avis fournisseur, partagee entre l'accueil et les fiches.
+  Se masque d'un clic : reglages du theme, Avant l'ouverture.
+  Textes recopies a l'identique. Pas de prenom, de date, d'etoiles, de note ni de donnees cachees.
+  @example
+  {% render 'tz-avis' %}
+{% enddoc %}
+{%- if settings.tz_avis -%}
+<section class="tz-sec tz-ecume" id="avis" aria-labelledby="titre-avis">
+  <div class="tz-wrap">
+    <h2 class="tz-h2 font-heading" id="titre-avis">Avis fournisseur</h2>
+    <p class="tz-avis-note">Commentaires publiés sur la page de notre fournisseur à propos du même modèle, traduits. <strong>Nous ne les avons pas contrôlés et ne pouvons pas confirmer que leurs auteurs ont acheté ou utilisé le produit. Ils ne viennent pas de clients de TurtleZen.</strong></p>
+    <div class="tz-avis{% unless settings.tz_photos %} sans-photo{% endunless %}">
+      <figure>
+        {% if settings.tz_photos %}<img src="{{ images['client-jardin.jpg'] | image_url: width: 700 }}" alt="Photo jointe au commentaire : le masseur porté sur l'épaule dans un jardin" width="1090" height="1390" loading="lazy">{% endif %}
+        <figcaption><blockquote>« Je le recommande, excellent appareil de massage. »</blockquote><small>Commentaire chez notre fournisseur. Date non communiquée.</small></figcaption>
+      </figure>
+      <figure>
+        {% if settings.tz_photos %}<img src="{{ images['client-main.jpg'] | image_url: width: 700 }}" alt="Photo jointe au commentaire : le masseur allumé, tenu en main" width="1179" height="1640" loading="lazy">{% endif %}
+        <figcaption><blockquote>« très bel article de massage »</blockquote><small>Commentaire chez notre fournisseur. Date non communiquée.</small></figcaption>
+      </figure>
+    </div>
+    <p class="tz-petit" style="margin-top:14px">Nous avons choisi ces deux commentaires. Ceux qui parlent d'effets sur la santé ou de délais de livraison ne sont pas repris. Date d'utilisation : non communiquée.</p>
+  </div>
+</section>
+{%- endif -%}
