@@ -127,6 +127,20 @@
         "label": "Afficher les photos d’acheteurs du fournisseur",
         "info": "Accord manquant : décocher avant l’ouverture ou remplacer par tes photos.",
         "default": true
+      },
+      {
+        "type": "number",
+        "id": "tz_livraison_min",
+        "label": "Livraison : au plus tôt, en jours",
+        "info": "Affiché sur la fiche. Doit rester le vrai minimum annoncé par le fournisseur.",
+        "default": 6
+      },
+      {
+        "type": "number",
+        "id": "tz_livraison_max",
+        "label": "Livraison : au plus tard, en jours",
+        "info": "Affiché dans le panier et dans Livraison et retours.",
+        "default": 12
       }
     ]
   }

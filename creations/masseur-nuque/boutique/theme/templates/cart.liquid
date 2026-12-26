@@ -48,6 +48,7 @@
             <span class="text-xl font-medium" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
           </div>
 
+          <p class="text-sm text-on-surface pb-4 m-0"><strong>Livraison incluse</strong>, estimée {% render 'tz-livraison', mode: 'complet' %}.</p>
           {%- comment -%} Checkout button {%- endcomment -%}
           <span id="checkout-description" class="sr-only">{{ 'cart.checkout_description' | t }}</span>
           {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}{{- 'cart.checkout' | t -}}{% endblock %}

@@ -302,6 +302,7 @@
                 <span class="text-sm font-medium text-on-surface">{{ 'cart.total_label' | t }}</span>
                 <span class="text-base font-medium text-on-surface [view-transition-name:cart-total]" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
               </div>
+              <p class="text-sm text-on-surface m-0"><strong>Livraison incluse</strong>, estimée {% render 'tz-livraison', mode: 'complet' %}.</p>
               {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'h-11 px-4 text-sm rounded-button w-full' %}{{- 'cart.checkout' | t -}}{% endblock %}
 
               {%- comment -%} Additional checkout buttons are server-rendered by Shopify when accelerated checkout methods are available. The platform class is required by Shopify's injected markup. {%- endcomment -%}

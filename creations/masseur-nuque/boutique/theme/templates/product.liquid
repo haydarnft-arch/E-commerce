@@ -89,7 +89,7 @@
 
       {% if fiche_duo %}<a class="tz-lien" href="{{ principal.url }}">Une seule me suffit, {{ v_un.price | money_without_currency }} €</a>{% endif %}
       <ul class="tz-rassure">
-        <li><strong>Livraison incluse</strong>, départ Pologne. <mark>[Délai à confirmer]</mark></li>
+        <li><strong>Livraison {% render 'tz-livraison', mode: 'debut' %}</strong><br>Incluse dans le prix, départ Pologne.</li>
         <li><strong>14 jours pour changer d'avis</strong> après la réception.</li>
         <li><strong>Garantie légale</strong> de conformité : 2 ans.</li>
       </ul>
@@ -114,7 +114,7 @@
             <li>Attache tes cheveux longs et lis la notice.</li>
           </ul>
           <a class="tz-lien" href="/pages/precautions">Toutes les précautions</a></div></details>
-        <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour un retour, tu as 14 jours après la réception pour nous prévenir. <mark>[Frais de retour à décider]</mark><br><a class="tz-lien" href="/pages/retours">Voir la page Retours</a></div></details>
+        <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {% render 'tz-livraison', mode: 'complet' %}.<br>Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. Si l'article a un défaut, ils sont pour nous.<br><a class="tz-lien" href="/pages/retours">Voir la page Retours</a></div></details>
       </div>
       <div class="tz-secu">
         <h2>Sécurité et fabricant</h2>

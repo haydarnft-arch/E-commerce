@@ -79,7 +79,7 @@
     "updated": "Panier mis à jour",
     "note_label": "Notes de commande",
     "note_placeholder": "Un mot pour nous ?",
-    "taxes_and_shipping_at_checkout": "Taxes et expédition calculées au moment du paiement",
+    "taxes_and_shipping_at_checkout": "Taxes comprises. Aucun frais de livraison à ajouter.",
     "discount_list": "Réductions appliquées",
     "discount_savings": "(-{{ amount }})",
     "discount_code": "Code de réduction",
