@@ -3,7 +3,7 @@
 DÉCISION DE L'UTILISATEUR, 26/12 : on part sur le masseur, avec AliExpress + DSers.
 
 ## Page produit (non publiée, aucun prix barré)
-Prix : 79,90 € l'unité, 139,90 € le duo. Livraison incluse. Marque : à choisir.
+Prix décidé par l'utilisateur le 26/12 : 69,90 € l'unité. Duo proposé : 124,90 €. Livraison incluse. Marque : à choisir.
 
 **Titre :** Masseur nuque et épaules chauffant, sans fil
 **Accroche :** Dix minutes pour toi. Des petites mains qui massent, une chaleur douce, et la journée est finie.
@@ -30,7 +30,7 @@ Voir la réponse du 26/12 : CE + batterie, coupure automatique, notice en franç
 ## Ordre
 1. Réponse du vendeur, CE vérifié par l'utilisateur.
 2. Un masseur de test, acheté par l'utilisateur : chaleur, bruit, autonomie, délai, vidéos.
-3. SIRET, puis boutique et DSers (offre gratuite « Basic », pas vérifié). Importer le produit en brouillon, départ Pologne (pas Chine), livraison gratuite, prix 79,90 €. Duo = quantité 2.
+3. SIRET, puis boutique et DSers (offre gratuite « Basic », pas vérifié). Importer le produit en brouillon, départ Pologne (pas Chine), livraison gratuite, prix 69,90 €. Duo = quantité 2.
 4. Commande d'essai, puis ouverture.
 DSers prépare les commandes, l'utilisateur paie AliExpress : prévoir l'avance de 31,63 € par vente avant que Shopify verse l'argent.
-Question ouverte : nouvelle boutique ou réutiliser Vander (ne rien toucher sans accord).
+Décidé : NOUVELLE boutique, Vander reste intacte. Nom de la marque à choisir.
