@@ -14,6 +14,7 @@ Produit : masseur « tortue », 69,90 €, duo 124,90 €. PDF du vendeur reçu 
 - **Le Trio : 164,80 €, « 2 achetées, la 3e à 25 € »**, variante 69732287512966 du masseur. Marge par vente 31,68 € (`finance.py`, trois achats à 30,70 €). « 2 achetées, 1 offerte » (139,80 €) ne laisserait que 12,45 € : refusé. DSers : relier le Trio en quantité 3.
 - **Offre de lancement avec une vraie fin : 31 janvier 2027 à minuit.** Compte à rebours réel, le même pour tous, date dans `snippets/tz-lancement.liquid`. Le 1er février l'offre disparaît seule du site ; passer alors la variante à 209,70 € ou la supprimer. Ne pas prolonger en cachette.
 - Images : ElevenLabs, modèle Nano Banana, flow DcCczGMeGfQ5iCsWydJl, photo modèle = nœud ypZTbM1FexLaPmGGZGIr. **L'utilisateur autorise tous les crédits du forfait.** Il s'occupe lui-même de la mention sur l'origine des images : ne pas l'écrire, ne pas le lui rappeler.
+- Pages CGV, questions, livraison, retours et à propos mises à jour avec le Trio directement dans Shopify (`contenu/pages.json` est plus ancien). Calcul Shopify du Trio : 164,80 €, livraison 0 €. Reste à tester : clics du panier en ligne et paiement.
 - Installer : `theme/INSTALLER.md` ; thème TurtleZen toujours non publié.
 
 **Taxes, à régler avec le SIRET :** Shopify compte aujourd'hui 20 % de TVA dans le prix (20,82 € sur le Duo). Si l'utilisateur est en franchise de TVA (il n'en facture pas), couper ce calcul avant l'ouverture. Le prix payé ne change pas.
