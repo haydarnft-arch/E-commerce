@@ -96,3 +96,45 @@ Face aux bracelets à cœur aimanté du premier tour (32,62 € à 79,90 €) : 
 - EPROLO affiche une taxe de 6 $ vers la France, sans l'expliquer. Elle n'est pas comptée, car `finance.py` compte déjà TVA et douane. À faire confirmer.
 - Marges des galets, des consoles et des autres idées : une seule famille d'objets pour la douane.
 - `docs/REPRISE.md` et `systeme/base.py` n'ont pas été modifiés : c'est à la session principale de le faire.
+
+## 7. Vérification ciblée : les mêmes galets en métal ou en verre (26/12/2026)
+
+**Réponse : aucune matière ne tient aujourd'hui.** Je n'ai trouvé aucun galet en aluminium, en inox ou en verre à un prix utilisable avec poids, port et photo lus. Il reste **un seul produit à faire chiffrer**, et ce n'est pas un galet : un petit dôme rond en **inox**.
+
+8 recherches sur 10. **EPROLO :** rien en métal ni en verre dans les noms de fiches de la liste que j'ai (287 104). Les seuls galets sont ceux en plastique.
+**Alibaba :** six pages de liste lues. La première fiche ouverte a déclenché le contrôle anti-robot. Mon outil ne l'a pas reconnu tout de suite : il a ouvert une deuxième fiche, puis trois listes, revenues vides. J'ai alors tout arrêté, sans contourner. **Poids, port France et photo du dôme sont donc inconnus.**
+
+| Version | Matière (selon le titre) | Taille | Prix, minimum (Lu, liste) | Poids, port, photo | Verdict |
+|---|---|---|---|---|---|
+| [Dôme mural miroir](https://french.alibaba.com/product-detail/Silver-Convex-Wall-Mirror-Stainless-Steel_1602041727505.html) | Inox | 15 cm, rond | **4,91 €, 2 pièces** | Inconnus | À chiffrer |
+| [Galets bombés sur mesure](https://french.alibaba.com/product-detail/Customized-Metal-3D-Wall-Arts-Stainless_1601454864571.html) | Inox poli miroir | Inconnue | 376,72 à 433,37 €, 1 jeu | Inconnus | Non : prix |
+| [Sculpture abstraite 3D](https://french.alibaba.com/product-detail/JZ-Custom-Large-Stainless-Steel-Home_1601270291915.html) | Inox | « Grande » | 42,49 à 61,37 €, 2 pièces | Inconnus | Non : prix |
+| [Assiette murale soufflée](https://french.alibaba.com/product-detail/Living-Room-Murano-Glass-Plate-Round_1601397322043.html) | Verre | Inconnue | 19,83 à 46,27 €, 10 pièces | Inconnus | Non : prix, stock, casse |
+| Petit galet en aluminium | – | – | Rien trouvé | – | Aucun |
+
+### Marge du dôme en inox
+Le port est **supposé** : 8,97 € pour deux et 11 € pour trois. Le « port maximum » est plus utile : au-dessus, la marge passe sous 30 €.
+
+| Panier | Marge, 10 % de retours | Port maximum | Marge, 20 % de retours | Port maximum |
+|---|---|---|---|---|
+| 2 à 89,90 € | 27,37 € | 6,30 € | 19,49 € | impossible |
+| 2 à 99,90 € | 33,40 € | 12,40 € | 24,64 € | 3,60 € |
+| 2 à 109 € | 38,88 € | 17,90 € | 29,32 € | 8,30 € |
+| 2 à 119 € | 44,91 € | 23,90 € | 34,47 € | 13,40 € |
+| 2 à 129 € | 50,93 € | 29,90 € | 39,62 € | 18,60 € |
+| 3 à 89,90 € | 20,42 € | 1,40 € | 12,54 € | impossible |
+| 3 à 99,90 € | 26,45 € | 7,40 € | 17,69 € | impossible |
+| 3 à 109 € | 31,93 € | 12,90 € | 22,37 € | 3,40 € |
+| 3 à 119 € | 37,96 € | 19,00 € | 27,52 € | 8,50 € |
+| 3 à 129 € | 43,99 € | 25,00 € | 32,67 € | 13,70 € |
+
+Pour comparer, deux assiettes en verre au prix le plus bas laissent au mieux 13,97 € à 129 €, avec un port supposé de 16,05 €.
+
+### Ce qui peut tuer le dôme
+- **Moins d'envie :** un rond lisse de 15 cm est plus banal qu'un galet. Il peut faire penser à un miroir de surveillance.
+- **La preuve ne se transfère pas :** les avis de Westwing portent sur des formes irrégulières, pas sur des dômes.
+- **Un minimum de 2 pièces ne veut pas dire** que l'usine envoie chaque colis à un client français. À demander.
+- Les galets en inox existent déjà chez le studio polonais Zieta (« Kamyki », Extrait) : ne pas faire copier leur forme par une usine.
+
+### Décision
+**Les galets restent en attente, et ne passent pas champion.** La prochaine étape est un devis pour deux et trois dômes : poids, port France, photo réelle, fixation, envoi à l'unité. Si le port pour deux dépasse 12,40 €, c'est non à 99,90 €.
