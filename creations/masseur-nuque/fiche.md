@@ -1,5 +1,7 @@
 # Masseur de nuque à « mains », proposé par l'utilisateur le 26/12/2026
 
+**Prix réel vu au paiement le 26/12 : 30,70 € (vert, départ Pologne, TVA incluse, livraison gratuite, 01 au 05/01, NexLiving Store), et non 27,65 €. Marge à 69,90 € : 20.07 / 22.01 € ; duo 124,90 € : 31.69 / 35.14 € (sans / avec Acre). Ces chiffres remplacent ceux de 27,65 €.**
+
 **MISE À JOUR 26/12 : le premier (31,63 €) est ÉLIMINÉ, pas de CE selon l'utilisateur. Nouveau choix : celui à 27,65 €, https://www.aliexpress.com/item/1005011801009700.html, 1 000+ vendus, 4,8/5. L'utilisateur y voit CE et le nom du fournisseur en bas de fiche. Reste à obtenir : la déclaration de conformité, l'arrêt automatique, les numéros EPR. Marge à 69,90 € : 23,12 / 25,06 € ; duo 124,90 € : 37,79 / 41,24 € (sans / avec Acre).**
 
 - AliExpress, départ UE (Pologne) : 31,63 € TVA incluse, livraison gratuite (04 au 09/01), retour gratuit 15 jours, 4,6/5, 2 000+ vendus : https://www.aliexpress.com/item/1005013164444785.html
