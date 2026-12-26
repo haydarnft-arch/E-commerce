@@ -16,3 +16,8 @@
 - 5 V, 10 W, batterie lithium 18650 de 2 000 mAh, charge 3 h par USB-C (câble inclus), autonomie 70 à 80 min, « Durée : 15 minutes » (sans doute l'arrêt automatique, à confirmer), 40 à 45 °C, 3 vitesses, 2 niveaux de chaleur. Silicone, tissu, ABS, cuir synthétique. Chiffres du vendeur, non vérifiés.
 - Conformité affichée : fabricant Pingyang Ouning Plastic Products Processing Factory ; responsable UE COOL BUYING SL (Malaga) ; identifiant 12000056609183013-X-Z8497G-ES. La barre de recherche diffère des autres captures : confirmer que c'est la même annonce.
 - **Aucun « CE » visible sur cette fenêtre : ce n'est pas la déclaration CE.** Signes à éclaircir : usine de « produits plastiques » pour un appareil électrique ; même e-mail pour le fabricant et le responsable UE.
+
+## Suite du 26/12 (15 h)
+- L'utilisateur dit avoir reçu le PDF du vendeur (contenu non lu ici, il ne souhaite pas partager les documents). Restent à confirmer par oui/non : bon modèle, bon fabricant, date et signature, directives 2014/30/UE et 2011/65/UE ; arrêt automatique.
+- Il lance la création de la boutique : nom en jeu de mots « tortue », duo mis en avant, section « Avis fournisseur » sans citer AliExpress. Travail confié à l'agent expert-ecommerce, boutique d'essai Shopify gratuite, fermée au public. Dossier : `creations/masseur-nuque/boutique/`.
+- Autonomie contradictoire chez le vendeur : 60 min sur l'image, 70 à 80 min dans le texte. On écrit 60.

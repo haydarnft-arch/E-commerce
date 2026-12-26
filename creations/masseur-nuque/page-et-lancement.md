@@ -33,5 +33,5 @@ Voir la réponse du 26/12 : CE + batterie, coupure automatique, notice en franç
 2. Un masseur de test, acheté par l'utilisateur : chaleur, bruit, autonomie, délai, vidéos.
 3. SIRET, puis boutique et DSers (offre gratuite « Basic », pas vérifié). Importer le produit en brouillon, départ Pologne (pas Chine), livraison gratuite, prix 69,90 €. Duo = quantité 2.
 4. Commande d'essai, puis ouverture.
-DSers prépare les commandes, l'utilisateur paie AliExpress : prévoir l'avance de 31,63 € par vente avant que Shopify verse l'argent.
+DSers prépare les commandes, l'utilisateur paie AliExpress : prévoir l'avance de 30,70 € par vente avant que Shopify verse l'argent.
 Décidé : NOUVELLE boutique, Vander reste intacte. Nom de la marque à choisir.
