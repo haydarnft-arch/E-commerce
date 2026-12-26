@@ -17,6 +17,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
 - [x] Toile photo : page produit et test d'échantillon en brouillon (`creations/toile-photo/`).
 - [x] Toile photo : fournisseur choisi, PrintKK (`creations/toile-photo/fournisseurs.md`).
+- [ ] PLATEFORME VIBRANTE (prioritaire, 26/12). Vérifier le fournisseur Pologne (prix réel, CE, notice, retours), message fournisseur et page en brouillon, sans promesse santé. Voir `kalodata-26-12.md`.
 - [ ] PAR DEUX. Deux rapports rendus, aucun champion validé. Piste : duo de couple aimanté, attend l'avis de l'utilisateur. Deuxième tour hors bijoux fini : aucun (`par-deux-hors-bijoux.md`). Troisième tour fini : galets muraux chromés, en réserve (plastique ; verre et métal trop chers).
 - [x] BRACELETS (en attente, duo refusé). Choix officiel de l'utilisateur ; bracelet homme parmi les plus vendus et pas cher (branche `claude/bracelets`), puis un seul modèle.
 - [x] WAOUH. Six experts lancés le 25/12 (`BRIEF-WAOUH.md`), puis cfo, contradicteur, directeur, un seul gagnant.
