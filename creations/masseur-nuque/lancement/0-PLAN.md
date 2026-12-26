@@ -81,6 +81,7 @@ Google annonce **3 à 5 jours ouvrés** pour la première validation ([Google](h
 - ☐ Test de 7 jours réussi. Notice **papier en français** dans la boîte.
 - ☐ Bloc « Sécurité et fabricant » sur la fiche ; le responsable européen a répondu.
 - ☐ Recyclage : réponse écrite, ou inscription faite.
+- ☐ TVA réglée dans Shopify selon ton statut : aujourd'hui 20 % sont comptés dans le prix (vérifié le 26/12).
 - ☐ Médiateur, assurance, pages légales et lien « Renoncer au contrat ici » en place.
 - ☐ Délai constaté et adresse de retour affichés. Retour payé par le client s'il change d'avis, par toi en cas de défaut.
 - ☑ **Avis fournisseur et photos d'acheteurs supprimés** (26/12). Aucun mot de santé.
