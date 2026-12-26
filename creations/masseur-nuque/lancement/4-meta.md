@@ -1,6 +1,6 @@
 # Étape Meta, après Google (BROUILLON, 26/12/2026)
 
-Rien n'est lancé ni payé. Aucun créateur n'est contacté. [NOM] = nom de la boutique. Meta = Facebook et Instagram.
+Rien n'est lancé ni payé. Aucun créateur n'est contacté. TurtleZen = nom de la boutique. Meta = Facebook et Instagram.
 
 **À confirmer avec le masseur de test avant de publier :** sans fil, chaleur, 3 vitesses, contenu de la boîte. Ces points viennent du vendeur (Tes notes, `../fiche.md`). Si l'un est faux, enlever la phrase. Ne promettre ni arrêt automatique ni délai de livraison.
 
@@ -21,10 +21,10 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 
 **Texte à envoyer avec chaque consigne :**
 > Tu reçois un masseur nuque et épaules. Lis la notice et ses précautions, puis utilise-le chez toi au moins 3 jours avant de donner ton avis. Dis ce que tu penses vraiment, avec tes mots, bon ou moins bon. Tu es payé pour la vidéo, pas pour un avis positif : le paiement ne change pas.
-> Ne parle pas de santé ni d'effet sur le corps. N'invente ni caractéristique, ni résultat, ni délai de livraison. Ne dis pas que tu l'as acheté : nous te l'avons envoyé. Affiche « Collaboration commerciale avec [NOM] » pendant toute la vidéo.
+> Ne parle pas de santé ni d'effet sur le corps. N'invente ni caractéristique, ni résultat, ni délai de livraison. Ne dis pas que tu l'as acheté : nous te l'avons envoyé. Affiche « Collaboration commerciale avec TurtleZen » pendant toute la vidéo.
 > Cheveux attachés, pas de collier, haut couvrant les épaules. Jamais au volant, ni en dormant. Arrête et préviens-nous si quelque chose te semble anormal. Vidéo verticale, vrai son, pas de musique, pas d'accéléré pendant le massage.
 
-**Comment lire les tableaux :** « Jeu » = petite scène que l'on peut demander. « Avis libre » = question ouverte, la réponse n'est jamais écrite d'avance. Durées après montage. Le texte à l'écran est ajouté par [NOM].
+**Comment lire les tableaux :** « Jeu » = petite scène que l'on peut demander. « Avis libre » = question ouverte, la réponse n'est jamais écrite d'avance. Durées après montage. Le texte à l'écran est ajouté par TurtleZen.
 
 ### Consigne 1. « Le nouvel employé » (humour, 20 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -33,7 +33,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 | 2-6 s | Jeu : tu lis son « CV » | Expérience : masser | À ta façon, présente-la comme une candidate |
 | 6-12 s | Tu l'essaies, plan de dos sans coupe | Période d'essai | Vrai son |
 | 12-17 s | Face caméra | Son avis, sans texte dicté | **Avis libre :** « Qu'est-ce qui t'a surpris, en bien ou en moins bien ? » |
-| 17-20 s | La tortue seule sur le bureau | [NOM]. 69,90 €, livraison incluse | Aucune |
+| 17-20 s | La tortue seule sur le bureau | TurtleZen. 69,90 €, livraison incluse | Aucune |
 
 ### Consigne 2. « L'entraînement » (humour et démonstration, 18 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -42,7 +42,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 | 2-6 s | Même geste, très près des doigts | Elle s'entraîne. | Aucune |
 | 6-12 s | Tu enlèves le coussin, tu la poses sur tes épaules | Vraie vitesse, vrai son | Aucune |
 | 12-16 s | Face caméra ou voix | | **Avis libre :** « Décris le mouvement à quelqu'un qui ne l'a jamais vu. » |
-| 16-18 s | Le coussin abandonné, puis le produit | [NOM]. 69,90 € | Aucune |
+| 16-18 s | Le coussin abandonné, puis le produit | TurtleZen. 69,90 € | Aucune |
 
 ### Consigne 3. « Il y a une main dans le colis » (cadeau, 22 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -51,7 +51,7 @@ Commencer par **A** : c'est ce qui distingue le plus l'objet. Le duo est la meil
 | 2-8 s | Tu sors tout, vue du dessus | C'est une tortue. Qui masse. | Dis ce que tu vois dans la boîte |
 | 8-13 s | Tu l'essaies | Contrôle qualité | Vrai son |
 | 13-19 s | Face caméra | | **Avis libre :** « Tu l'offrirais ? À qui, ou pourquoi pas ? » |
-| 19-22 s | La boîte refermée | L'idée cadeau de [NOM], 69,90 € | Aucune |
+| 19-22 s | La boîte refermée | L'idée cadeau de TurtleZen, 69,90 € | Aucune |
 
 Si le premier déballage est raté, le refaire sans feindre la surprise.
 
@@ -62,7 +62,7 @@ Si le premier déballage est raté, le refaire sans feindre la surprise.
 | 2-5 s | Chaussures, veste, lampe | Plus rien à faire. | Aucune |
 | 5-12 s | Tu t'assois, tu poses la tortue, un seul long plan | Dix minutes pour soi | Vrai son |
 | 12-17 s | Même place, ton calme | | **Avis libre :** « À quel moment de ta journée l'as-tu vraiment utilisé ? » |
-| 17-20 s | La tortue près de la lampe | [NOM]. 69,90 € | Aucune |
+| 17-20 s | La tortue près de la lampe | TurtleZen. 69,90 € | Aucune |
 
 ### Consigne 5, DUO. « Il n'y en a qu'un » (22 s)
 Un seul masseur suffit : l'histoire est qu'il en manque un. Les deux personnes l'ont vraiment essayé.
@@ -71,7 +71,7 @@ Un seul masseur suffit : l'histoire est qu'il en manque un. Les deux personnes l
 | 0-2 s | Jeu : une main tire la tortue hors de l'image | Rends-moi la tortue. | « Rends-moi la tortue. » |
 | 2-9 s | Jeu : chacun demande son tour, l'autre fait durer | « Deux minutes. » | Improvisez, à votre façon |
 | 9-16 s | Les deux sur le canapé, un seul la porte | Problème : il n'y en a qu'une. | **Avis libre :** « Vous vous le partageriez, ou un chacun ? » |
-| 16-22 s | La tortue seule | Le duo [NOM] : 2 masseurs, 124,90 € | Aucune |
+| 16-22 s | La tortue seule | Le duo TurtleZen : 2 masseurs, 124,90 € | Aucune |
 
 ### Consigne 6, DUO. « Le planning de la tortue » (20 s)
 | Temps | Image demandée | Texte à l'écran | Paroles |
@@ -206,6 +206,6 @@ Source : site officiel de Meta, lu **en extraits de recherche** le 26/12/2026 (s
 
 ### Vrai avis, avis payé ou scène jouée
 - Diffuser de faux avis ou de fausses recommandations est interdit ([Code de la consommation, L121-4, 27° et 28°](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563107), Officiel, extrait du 26/12/2026).
-- Le créateur donne son avis réel, mais il a reçu le produit et de l'argent : la mention **« Publicité » ou « Collaboration commerciale »** est obligatoire pour l'influence commerciale ([guide du ministère, 2026](https://www.economie.gouv.fr/files/files/2026/202601-guide-influence-commerciale.pdf), Officiel, extrait du 26/12/2026). Nous l'affichons aussi quand la vidéo passe en pub depuis le compte de [NOM].
+- Le créateur donne son avis réel, mais il a reçu le produit et de l'argent : la mention **« Publicité » ou « Collaboration commerciale »** est obligatoire pour l'influence commerciale ([guide du ministère, 2026](https://www.economie.gouv.fr/files/files/2026/202601-guide-influence-commerciale.pdf), Officiel, extrait du 26/12/2026). Nous l'affichons aussi quand la vidéo passe en pub depuis le compte de TurtleZen.
 - Ne jamais l'appeler « client », « avis vérifié », ni ajouter des étoiles. Ne pas mettre ses phrases dans la section des avis.
 - Un vrai témoignage client demande un vrai achat, un accord écrit et des mots non modifiés.

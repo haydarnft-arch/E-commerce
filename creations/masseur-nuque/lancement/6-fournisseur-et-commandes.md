@@ -100,22 +100,22 @@ Prix **affichés** pour la France, pas des devis. Livraison gratuite et « sans 
 ### Six réponses prêtes (remplacer les crochets)
 
 **1. « Où est mon colis ? »**
-> Bonjour [Prénom], merci pour votre message. Votre commande [n°] a été expédiée le [date]. Voici son suivi : [lien]. La livraison était annoncée pour le [date]. Le dernier passage indiqué est : [étape], le [date]. Si le suivi n'a pas bougé d'ici le [date], je contacte le transporteur et je vous réécris le jour même. Bonne journée, [Signature], [NOM]
+> Bonjour [Prénom], merci pour votre message. Votre commande [n°] a été expédiée le [date]. Voici son suivi : [lien]. La livraison était annoncée pour le [date]. Le dernier passage indiqué est : [étape], le [date]. Si le suivi n'a pas bougé d'ici le [date], je contacte le transporteur et je vous réécris le jour même. Bonne journée, [Signature], TurtleZen
 
 **2. Colis perdu, ou indiqué « livré » mais non reçu**
-> Bonjour [Prénom], je suis désolé, ce n'est pas normal. C'est à nous de régler ce problème avec le transporteur, pas à vous. Pouvez-vous me confirmer votre adresse, et me dire si un voisin ou un point relais a pu le recevoir ? Vous pouvez choisir : un nouvel envoi sans frais, ou le remboursement complet. Si vous préférez le remboursement, il sera lancé au plus tard le [date]. [Signature], [NOM]
+> Bonjour [Prénom], je suis désolé, ce n'est pas normal. C'est à nous de régler ce problème avec le transporteur, pas à vous. Pouvez-vous me confirmer votre adresse, et me dire si un voisin ou un point relais a pu le recevoir ? Vous pouvez choisir : un nouvel envoi sans frais, ou le remboursement complet. Si vous préférez le remboursement, il sera lancé au plus tard le [date]. [Signature], TurtleZen
 
 **3. Rupture de stock**
-> Bonjour [Prénom], je préfère vous le dire tout de suite : le masseur commandé le [date] n'est plus disponible chez notre fournisseur. Vous avez le choix : attendre le nouveau stock, prévu le [date confirmée, ou « date encore inconnue »], ou être remboursé de [montant] €. Sans réponse de votre part avant le [date], je vous rembourse. Toutes mes excuses pour ce contretemps. [Signature], [NOM]
+> Bonjour [Prénom], je préfère vous le dire tout de suite : le masseur commandé le [date] n'est plus disponible chez notre fournisseur. Vous avez le choix : attendre le nouveau stock, prévu le [date confirmée, ou « date encore inconnue »], ou être remboursé de [montant] €. Sans réponse de votre part avant le [date], je vous rembourse. Toutes mes excuses pour ce contretemps. [Signature], TurtleZen
 
 **4. Appareil en panne**
-> Bonjour [Prénom], je suis désolé que votre masseur ne fonctionne pas. Merci de ne plus l'utiliser. Pouvez-vous m'envoyer une photo de l'étiquette et une courte vidéo du problème ? Votre appareil est couvert par la garantie légale de conformité pendant 2 ans. Nous le réparons ou le remplaçons sans frais, au plus tard 30 jours après votre demande. Si un retour est nécessaire, il est à notre charge : attendez mes instructions avant d'envoyer quoi que ce soit. [Signature], [NOM]
+> Bonjour [Prénom], je suis désolé que votre masseur ne fonctionne pas. Merci de ne plus l'utiliser. Pouvez-vous m'envoyer une photo de l'étiquette et une courte vidéo du problème ? Votre appareil est couvert par la garantie légale de conformité pendant 2 ans. Nous le réparons ou le remplaçons sans frais, au plus tard 30 jours après votre demande. Si un retour est nécessaire, il est à notre charge : attendez mes instructions avant d'envoyer quoi que ce soit. [Signature], TurtleZen
 
 **5. Le client change d'avis** (seulement si les frais de retour étaient annoncés avant l'achat)
-> Bonjour [Prénom], votre demande du [date] pour la commande [n°] est bien enregistrée. Vous avez 14 jours à partir d'aujourd'hui pour renvoyer le masseur, avec ses accessoires, à : [adresse de retour en France]. Comme indiqué avant l'achat, les frais de retour sont à votre charge. Gardez la preuve d'envoi. Je vous rembourse [montant] €, livraison standard comprise, dans les 14 jours suivant votre demande, ou dès que je reçois l'appareil ou votre preuve d'envoi. [Signature], [NOM]
+> Bonjour [Prénom], votre demande du [date] pour la commande [n°] est bien enregistrée. Vous avez 14 jours à partir d'aujourd'hui pour renvoyer le masseur, avec ses accessoires, à : [adresse de retour en France]. Comme indiqué avant l'achat, les frais de retour sont à votre charge. Gardez la preuve d'envoi. Je vous rembourse [montant] €, livraison standard comprise, dans les 14 jours suivant votre demande, ou dès que je reçois l'appareil ou votre preuve d'envoi. [Signature], TurtleZen
 
 **6. Trop chaud, odeur ou batterie qui gonfle : répondre en premier**
-> Bonjour [Prénom], arrêtez tout de suite d'utiliser et de charger l'appareil. S'il est froid et que vous pouvez le faire sans danger, éloignez-le de ce qui peut brûler. Ne l'ouvrez pas et ne le renvoyez pas par la poste. En cas de fumée ou de feu, éloignez-vous et appelez le 18 ou le 112. Si vous êtes blessé, contactez un médecin ou le 15. Dites-moi ce qui s'est passé et envoyez une photo si c'est sans danger. Nous prenons en charge le remplacement ou le remboursement, à votre choix. [Signature], [NOM]
+> Bonjour [Prénom], arrêtez tout de suite d'utiliser et de charger l'appareil. S'il est froid et que vous pouvez le faire sans danger, éloignez-le de ce qui peut brûler. Ne l'ouvrez pas et ne le renvoyez pas par la poste. En cas de fumée ou de feu, éloignez-vous et appelez le 18 ou le 112. Si vous êtes blessé, contactez un médecin ou le 15. Dites-moi ce qui s'est passé et envoyez une photo si c'est sans danger. Nous prenons en charge le remplacement ou le remboursement, à votre choix. [Signature], TurtleZen
 
 ---
 

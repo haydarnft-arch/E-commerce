@@ -1,4 +1,4 @@
-# Étapes Kalodata, Trendtrack, Trybe/SideShift : masseur [NOM] (26/12/2026, BROUILLON)
+# Étapes Kalodata, Trendtrack, Trybe/SideShift : masseur TurtleZen (26/12/2026, BROUILLON)
 
 **Décision pour 600 € : Trybe, pas SideShift. Toi d'abord, au téléphone, avec le masseur de test. Puis un seul créateur, payé à la vente, si Trybe accepte la France et une boutique neuve. Risque de départ : 30,70 € (le vrai masseur envoyé), non compris dans les 600 €. Pour l'IA : Kling, seulement pour l'ambiance.**
 
@@ -73,7 +73,7 @@ Beaucoup de ces légendes parlent de douleur ou de soulagement : **ne rien en re
 ## 4. À envoyer au créateur
 
 ### Brief (une page)
-> **[NOM] : une vidéo courte avec notre masseur à petites mains**
+> **TurtleZen : une vidéo courte avec notre masseur à petites mains**
 >
 > **Le produit :** un masseur vert, sans fil, à poser sur la nuque et les épaules. Il pétrit avec ses petites mains et diffuse une chaleur douce. 69,90 € ; le duo 124,90 €. **Tu reçois le vrai masseur.**
 > **À qui on parle :** des personnes qui rentrent du travail et veulent dix minutes à elles, ou offrir un objet drôle et utile.
@@ -94,7 +94,7 @@ Beaucoup de ces légendes parlent de douleur ou de soulagement : **ne rien en re
 > **Si tu publies :** « Publicité » ou « Collaboration commerciale », visible et en français.
 
 ### Premier message
-> Bonjour [prénom], j'ai vu ta vidéo sur [sujet précis] et j'ai aimé [détail vrai]. Je lance [NOM], un masseur de nuque vert avec des petites mains, assez drôle. Je cherche une vidéo de 20 à 30 secondes. Je t'envoie le masseur, et tu touches [X] % sur les ventes que tu apportes. Tu donnes ton avis réel, sans texte imposé. Est-ce que cela t'intéresse, ou préfères-tu un forfait ? Dans ce cas, quel tarif avec droit d'utilisation de 6 mois sur notre site et en publicité ? Peux-tu m'envoyer 2 exemples et me dire si tu factures avec un SIRET ? Merci, [prénom]
+> Bonjour [prénom], j'ai vu ta vidéo sur [sujet précis] et j'ai aimé [détail vrai]. Je lance TurtleZen, un masseur de nuque vert avec des petites mains, assez drôle. Je cherche une vidéo de 20 à 30 secondes. Je t'envoie le masseur, et tu touches [X] % sur les ventes que tu apportes. Tu donnes ton avis réel, sans texte imposé. Est-ce que cela t'intéresse, ou préfères-tu un forfait ? Dans ce cas, quel tarif avec droit d'utilisation de 6 mois sur notre site et en publicité ? Peux-tu m'envoyer 2 exemples et me dire si tu factures avec un SIRET ? Merci, [prénom]
 
 ### Choisir : 5 oui sur 6
 Vit en France et parle naturellement | bon son et lumière du jour | les 3 premières secondes accrochent | a déjà montré un objet en main | n'a pas fait de fausses promesses santé | facture et accepte les droits par écrit.
