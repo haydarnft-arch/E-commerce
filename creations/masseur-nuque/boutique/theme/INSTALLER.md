@@ -21,8 +21,8 @@ Deux chemins :
 |---|---|
 | `assets/turtlezen.css` | non, sauf `--font-heading` et `--font-body` (polices) et `--color-*` dans l'en-tête |
 | `assets/tz-allume.js`, `assets/favicon.svg` | non |
-| `snippets/tz-allume.liquid`, `tz-logo.liquid`, `tz-paire.liquid` | non. `tz-allume` attend le titre et la phrase en paramètres |
-| `assets/tz-recit.js` | défilement animé de l'accueil |
+| `snippets/tz-allume.liquid`, `tz-logo.liquid`, `tz-partout.liquid` | non. `tz-allume` attend le titre et la phrase en paramètres |
+| `assets/tz-recit.js` | tortue du bas de page et bouton d'achat qui suit |
 | `logo/*.svg`, `contenu/*.json` | non |
 
 ## Fichiers de Base modifiés
@@ -45,5 +45,5 @@ Deux chemins :
 
 - Accueil animé : `tz-corps`, `tz-paume`, `tz-doigt1` à `tz-doigt4`, `tz-pouce`, `tz-haut`, `tz-bas` (.webp)
 - Duo : `tz-mini-corps`, `tz-mini-main` (.webp)
-- Produit : `turtlezen-face.jpg`, `turtlezen-duo.jpg`, `portee-epaule.jpg`, `dos-1.jpg`, `mollet.jpg`
+- Produit (dans `assets/`) : `tz-face.jpg`, `tz-nuque.jpg`, `tz-genou.jpg`, `tz-mollet.jpg`, `tz-duo.jpg`
 - Masquables, accord manquant : `client-duo`, `client-mains`, `client-boite`, `client-charge`, `client-jardin`, `client-main` (.jpg)

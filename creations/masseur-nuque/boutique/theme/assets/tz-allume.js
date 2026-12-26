@@ -173,12 +173,3 @@ class TzAllume extends HTMLElement {
   }
 }
 customElements.get('tz-allume') || customElements.define('tz-allume', TzAllume);
-
-// Le Duo à l'accueil : on touche les deux tortues, elles se tapent dans la main.
-document.addEventListener('click', (e) => {
-  const p = e.target.closest?.('button.tz-paire');
-  if (!p) return;
-  p.classList.remove('tape');
-  void p.offsetWidth;
-  p.classList.add('tape');
-});
