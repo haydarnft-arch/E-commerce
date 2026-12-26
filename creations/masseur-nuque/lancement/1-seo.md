@@ -112,7 +112,7 @@ Au plus un article par mois après l'ouverture. Google demande des textes [utile
 
 ## 6. Articles prêts à copier
 
-Avant publication : mettre les liens, relire, signer avec un vrai nom. Les articles 1 et 2 sont réécrits sur les nouveaux mots. L'article 3 est en réserve, prêt pour février.
+**Articles 1 et 2 enregistrés en brouillon dans la boutique le 26/12 (blog « Actualités »), liens posés, non publiés.** Avant publication : relire, ajouter une image. Les articles 1 et 2 sont réécrits sur les nouveaux mots. L'article 3 est en réserve, prêt pour février.
 
 ### Article 1. Comment choisir un masseur cou et nuque : 8 points à vérifier
 
@@ -184,7 +184,7 @@ Un masseur cou et nuque se pose sur les épaules, un peu comme une écharpe épa
 
 Son avantage : il reste en place sur la zone, même sans dossier. Sans fil, il te suit du canapé au bureau. Il est aussi pensé pour cette partie du corps, là où un coussin glisse facilement.
 
-Sa limite : il est moins à l'aise ailleurs. Pour le bas du dos, le coussin est plus simple. Et avec des sangles, tes mains sont souvent occupées. Si tu veux tricoter pendant le massage, pense au coussin.
+Sa limite : le bas du dos, où le coussin est plus simple. Certains modèles se posent aussi sur un mollet : regarde ce que la notice autorise. Et avec des sangles, tes mains sont souvent occupées. Si tu veux tricoter pendant le massage, pense au coussin.
 
 **Les différences en un coup d'œil**
 
@@ -205,7 +205,7 @@ Tu penses d'abord à ton cou et à tes épaules, tu changes souvent de place et 
 
 **Et si tu hésites encore**
 
-Pense à hier soir. Où étais-tu assis ? Y avait-il une prise ? Qu'est-ce que tu faisais de tes mains ? Ces trois réponses valent mieux qu'un long tableau de chiffres.
+Pense à hier soir. Tu étais où ? Y avait-il une prise ? Qu'est-ce que tu faisais de tes mains ? Ces trois réponses valent mieux qu'un long tableau de chiffres.
 
 **Ce que les deux ont en commun**
 
