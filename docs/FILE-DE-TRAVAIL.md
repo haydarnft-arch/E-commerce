@@ -17,7 +17,7 @@ Barème : `research_notes/Quete 8 sur 10/BRIEF.md`. La concurrence sert seulemen
 - [x] Q10. Frais obligatoires revus : 187 €, reste environ 102 € (`docs/LANCEMENT-CHARMS.md`)
 - [x] Toile photo : page produit et test d'échantillon en brouillon (`creations/toile-photo/`).
 - [x] Toile photo : fournisseur choisi, PrintKK (`creations/toile-photo/fournisseurs.md`).
-- [ ] MASSEUR DE NUQUE (prioritaire, choisi le 26/12). Page en brouillon faite ; nouvelle boutique, 69,90 € ; attend réponse du vendeur et nom de la marque.
+- [ ] MASSEUR DE NUQUE (prioritaire, choisi le 26/12). Page en brouillon faite ; nouvelle boutique, 69,90 € ; attend réponse du vendeur et nom de la marque. Budget, test et noms faits (`creations/masseur-nuque/test-budget-noms.md`).
 - [ ] PLATEFORME VIBRANTE (en réserve). Fournisseur choisi : la noire (rose en secours), voir `creations/plateforme-vibrante/fournisseur.md` ; message prêt, pas envoyé. Vérifier le fournisseur Pologne (prix réel, CE, notice, retours), message fournisseur et page en brouillon, sans promesse santé. Voir `kalodata-26-12.md`.
 - [ ] PAR DEUX. Deux rapports rendus, aucun champion validé. Piste : duo de couple aimanté, attend l'avis de l'utilisateur. Deuxième tour hors bijoux fini : aucun (`par-deux-hors-bijoux.md`). Troisième tour fini : galets muraux chromés, en réserve (plastique ; verre et métal trop chers).
 - [x] BRACELETS (en attente, duo refusé). Choix officiel de l'utilisateur ; bracelet homme parmi les plus vendus et pas cher (branche `claude/bracelets`), puis un seul modèle.
