@@ -13,6 +13,13 @@ D'ici là, préparatifs seulement. Le tableau « petit budget » ci-dessous rest
 
 **Sans SIRET le 12 janvier, on n'ouvre pas.**
 
+**RÉPONSES DE L'UTILISATEUR (26/12, priment sur la suite), déclarées par lui, documents non vus par Claude**
+- PDF du vendeur : même modèle, fabricant, date et signature, 2014/30/UE et 2011/65/UE : oui partout.
+- **Pas de masseur de test commandé** : il l'a déjà acheté autrefois et l'a trouvé bien. À savoir : l'a-t-il encore, pour filmer et vérifier la notice ?
+- Recyclage de l'appareil : Ecologic lui dit que ce n'est pas à sa charge. Garder la réponse écrite. Emballages et pile : à confirmer dans la même réponse.
+- TurtleZen : libre selon sa recherche à l'INPI. Domaine à vérifier.
+- Budget : colonne « recyclage couvert » sans masseur de test, soit 1 030,10 € avec Google, dont 191,20 € d'ouverture.
+
 ## VERSION PETIT BUDGET (plan de secours)
 **La semaine Google à 300 € est reportée** : l'argent disponible ne couvre pas à la fois l'ouverture, les commandes, les remboursements et la pub. L'ordre de la méthode reste le même, seule la date de Google change.
 

@@ -25,7 +25,7 @@ Produit : masseur « tortue », 69,90 €, duo 124,90 €. PDF du vendeur reçu 
 - Une seule réponse, pas des listes. Aucun achat, message à un tiers, publication ou dépense sans son accord. Lancement dans la semaine après le SIRET.
 
 ## Ce qui attend l'utilisateur
-SIRET ; cinq réponses oui/non sur le PDF du vendeur ; réponse du vendeur ; commande d'un masseur de test ; Ecologic ; INPI et domaine de TurtleZen ; devis assurance et médiateur ; question à Trybe.
+SIRET ; a-t-il encore son ancien masseur (pour filmer) ; réponse écrite d'Ecologic à garder, emballages compris ; domaine de TurtleZen ; devis assurance et médiateur ; dépôt GitHub en privé. Réglé selon lui le 26/12 : PDF conforme, recyclage de l'appareil pas à sa charge, nom libre à l'INPI. Pas de masseur de test : ne plus le demander.
 
 ## En changeant de compte
 - Le nouveau compte doit avoir accès à ce dépôt GitHub (public : n'y mettre ni donnée personnelle, ni lien de la boutique d'essai).
