@@ -243,7 +243,13 @@ Source : [Google Trends France, 5 ans](https://trends.google.com/trends/explore?
 - Service : massage à domicile, institut, salon, spa, formation, massage thaï, naturiste, érotique
 - Autre objet : coussin, pistolet, fauteuil, siège, tapis, table, pieds, yeux, crâne, rouleau, gua sha, huile, oreiller, minerve
 - Gratuit ou occasion : gratuit, occasion, leboncoin, réparation, notice, pièce détachée, pas cher, temu, aliexpress, shein, action, lidl
-- Autres marques : renpho, beurer, naipo, snailax, homedics, medisana, therabody
+- Autres marques : renpho, beurer, naipo, snailax, homedics, medisana, therabody, silvercrest, terraillon, scholl, skg, siaasoo, yoghi, donnerberg, « dr ho »
+- **Enseignes (ajout du 27/12)** : amazon, boulanger, darty, fnac, decathlon, ikea, gifi, aldi, leclerc, carrefour, cdiscount, « la chaise longue », « nature et découvertes », « la redoute », « essentiel b », costco, walmart, « canadian tire », « jean coutu »
+- **Autre usage (ajout du 27/12)** : ems, visage, tête, manuel, pharmacie, grenouille
+
+**D'où vient l'ajout :** relevé des suggestions Google du 27/12 avec `systeme/suggestions.py` (« masseur nuque » et « masseur cou », 137 suggestions, Lu sur la page). 44 citent une enseigne et 23 une marque. La première liste en écartait 22 sur 137, la nouvelle 79. **Ce sont des suggestions, pas des volumes** : on ne sait pas combien de clics cela évite.
+Mettre les noms de plusieurs mots entre guillemets, sinon Google peut écarter une recherche qui contient ces mots dans un autre ordre (Pas vérifié : à confirmer dans l'aide Google avant le lancement).
+**À ne pas exclure :** « avis », « comparatif », « meilleur », « vert », « main » (vraies recherches d'acheteurs, et notre masseur a des mains). Contrôle au jour 4 dans les recherches réelles.
 
 ### Ensuite : P-Max, seulement si TOUT est vrai
 - [ ] 30 achats mesurés sur 30 jours (supposé). Google conseille au moins 30 achats pour **juger** ses enchères automatiques ([Officiel](https://support.google.com/google-ads/answer/6268632?hl=en)) ; ce n'est pas un minimum d'entrée pour P-Max.

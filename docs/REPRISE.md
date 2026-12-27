@@ -28,6 +28,8 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 - Articles 1 et 2 du blog enregistrés en brouillon dans la vraie boutique (« Actualités »), à relire puis publier à l'ouverture.
 - Installer : `theme/INSTALLER.md` ; thème TurtleZen toujours non publié.
 
+**Mots à exclure de Google Ads (27/12, soir) :** liste de `lancement/2-google-ads.md` complétée avec les enseignes et marques que les gens tapent (relevé des suggestions Google). À recopier dans la campagne au moment de la créer.
+
 **Méthode Google Shopping d'une vidéo (captures de l'utilisateur, 26/12) :** ajoutée en partie 4 de `lancement/2-google-ads.md`. CPC manuel, clic maximum = clic moyen + 25 %, plafonné à 0,85 / 1,30 €. Images non mises dans le dépôt (public, personne reconnaissable).
 
 **Test « niche validée par Google Ads » (27/12) :** demande et vendeurs prouvés ; il manque la preuve que des boutiques paient Google Ads pour ce produit. Attendre 3 captures google.fr de l'utilisateur (seuil : 3 boutiques sponsorisées). Le site de transparence de Google bloque les robots : ne pas insister. Détail : haut de `lancement/2-google-ads.md`.
