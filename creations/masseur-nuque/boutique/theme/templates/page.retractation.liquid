@@ -1,0 +1,54 @@
+{%- comment -%} Fonction de rétractation : nom, commande, e-mail, bouton de confirmation. Shopify n'envoie pas d'accusé au client : il part à la main ou par une application. {%- endcomment -%}
+{% block 'container', class: 'tz-page' %}
+  {% block 'heading', tag: 'h1', class: 'tz-h2 mb-6' %}{{ page.title | escape }}{% endblock %}
+
+  {% form 'contact', id: 'retractation' %}
+    {%- if form.posted_successfully? -%}
+      <div role="status" tabindex="-1" autofocus class="mb-6 border-s-4 border-s-success bg-success/10 p-4 text-on-surface">
+        <p class="font-medium mb-1">Ta demande est bien envoyée.</p>
+        <p>On t'envoie un accusé de réception par e-mail. La suite est expliquée sur la page <a class="underline" href="/pages/retours">Retours</a>.</p>
+      </div>
+    {%- else -%}
+      {%- if page.content != blank -%}
+        <div class="richtext mb-6">{{ page.content }}</div>
+      {%- endif -%}
+
+      {%- if form.errors -%}
+        <div role="alert" tabindex="-1" autofocus class="mb-6 border-s-4 border-s-critical bg-critical/10 p-4 text-on-surface">
+          <p class="font-medium mb-1">{{ 'forms.form_errors_title' | t }}</p>
+          <ul class="list-disc ps-4">
+            {%- for field in form.errors -%}
+              <li>{{ form.errors.translated_fields[field] | escape }} {{ form.errors.messages[field] | escape }}</li>
+            {%- endfor -%}
+          </ul>
+        </div>
+      {%- endif -%}
+
+      <input type="hidden" name="contact[Objet]" value="RÉTRACTATION">
+      <input type="hidden" name="contact[body]" value="Je renonce au contrat pour la commande indiquée dans ce formulaire.">
+
+      <div class="flex flex-col gap-4">
+        <div class="space-y-1.5">
+          <label for="retractation-nom" class="block font-medium">Ton nom</label>
+          <input type="text" id="retractation-nom" name="contact[name]" class="border-on-surface" value="{{ form.name | default: customer.name | escape }}" autocomplete="name" required>
+        </div>
+        <div class="space-y-1.5">
+          <label for="retractation-commande" class="block font-medium">Ton numéro de commande</label>
+          <input type="text" id="retractation-commande" name="contact[Numéro de commande]" class="border-on-surface" autocomplete="off" aria-describedby="retractation-aide" required>
+          <p id="retractation-aide">Il est dans ton e-mail de confirmation, par exemple #1001.</p>
+        </div>
+        <div class="space-y-1.5">
+          <label for="retractation-email" class="block font-medium">Ton e-mail, pour recevoir l'accusé de réception</label>
+          <input type="email" id="retractation-email" name="contact[email]" class="border-on-surface" value="{{ form.email | default: customer.email | escape }}" autocomplete="email" autocapitalize="off" autocorrect="off" required>
+        </div>
+        <div class="space-y-1.5">
+          <label for="retractation-articles" class="block font-medium">Tu gardes une partie de la commande ? Dis-nous ce que tu renvoies (facultatif)</label>
+          <input type="text" id="retractation-articles" name="contact[Articles renvoyés]" class="border-on-surface" autocomplete="off">
+        </div>
+        <div>
+          <button type="submit" class="tz-btn tz-achat">Confirmer la rétractation</button>
+        </div>
+      </div>
+    {%- endif -%}
+  {% endform %}
+{% endblock %}
