@@ -67,6 +67,23 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "bracelet-garmin": {
+  "categorie": "accessoires montre",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "N° 1 Google Ads, 61/100. 24,51 € à 69,90 € avant pub, port estimé. Manque volume, annonces, prix livré. creations/produits-google-ads/DECISION.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Bracelet nylon compatible Garmin",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
+ },
  "bracelet-grave": {
   "categorie": "bijoux",
   "concurrents": [],
@@ -177,6 +194,23 @@
   "nom": "Chaise-hamac",
   "note": null,
   "premiere_detection": "2026-12-24",
+  "statut": "REJET"
+ },
+ "classeur-cartes": {
+  "categorie": "loisirs",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Une seule vraie boutique spécialisée, trop récente",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Classeur pour cartes à collectionner",
+  "note": null,
+  "premiere_detection": "2026-12-27",
   "statut": "REJET"
  },
  "coffret-bois-grave": {
@@ -296,6 +330,23 @@
   "premiere_detection": "2026-12-14",
   "statut": "A_SURVEILLER"
  },
+ "etui-iphone": {
+  "categorie": "téléphone",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Réserve : demande forte, mais modèles nouveaux chaque année et erreurs de modèle",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Étui portefeuille pour iPhone",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
+ },
  "etui-montres": {
   "categorie": "accessoire homme",
   "concurrents": [],
@@ -329,6 +380,23 @@
   "note": null,
   "premiere_detection": "2026-12-25",
   "statut": "REJET"
+ },
+ "griffoir-adhesif": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "N° 3 Google Ads, 51/100. 20,84 € à 69,90 € avant pub. Stock belge Flamingo à confirmer, colle à tester. creations/produits-google-ads/DECISION.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Griffoir adhésif pour canapé, rouleau",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
  },
  "harnais-chien": {
   "categorie": "animaux",
@@ -419,6 +487,23 @@
   "note": null,
   "premiere_detection": "2026-12-21",
   "statut": "REJET"
+ },
+ "laisse-mains-libres": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "N° 2 Google Ads, 54/100. 21,27 € à 69,90 € avant pub, port estimé. Mousqueton à tester. creations/produits-google-ads/DECISION.md",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Laisse chien mains libres",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
  },
  "legging-sculptant": {
   "categorie": "sport",
@@ -724,6 +809,40 @@
   "premiere_detection": "2026-12-24",
   "statut": "REJET"
  },
+ "rideau-thermique": {
+  "categorie": "maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Très cherché (49 500 par mois, Pas vérifié) mais boutiques qui importent notées 1,7 à 2,5 sur 5",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Rideau thermique occultant",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "REJET"
+ },
+ "sac-cabine-chat": {
+  "categorie": "animaux",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Réserve : très bonne envie d'achat, aucune petite boutique qui en vit, port lourd. À rouvrir avec un stock en Europe",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Sac de transport chat, dimensions cabine",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
+ },
  "sac-cabine-sous-vide": {
   "categorie": "voyage",
   "concurrents": [],
@@ -946,6 +1065,23 @@
   "nom": "Taie d'oreiller en soie",
   "note": null,
   "premiere_detection": "2026-12-23",
+  "statut": "REJET"
+ },
+ "tapis-bain-epais": {
+  "categorie": "maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Perd au taux d'achat médian même à 69,90 €. DOSSIER.md du 27/12",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Tapis de bain épais",
+  "note": null,
+  "premiere_detection": "2026-12-27",
   "statut": "REJET"
  },
  "tapis-mahjong": {

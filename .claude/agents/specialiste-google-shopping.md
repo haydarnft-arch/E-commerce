@@ -14,3 +14,4 @@ Pour chaque produit :
 5. **Règles Google** : produit limité ou interdit, santé, marque déposée, papiers.
 
 Ne lis jamais google.com/search, Google Shopping ni le centre de transparence par robot. Jamais facebook.com. Aucun compte, achat, dépense ou message. Chaque fait : lien, date, étiquette (Officiel, Lu, Extrait, Pas vérifié). Rien d'inventé. Français simple.
+Trustpilot interdit toute lecture par robot (`docs/recherches/acces-aux-donnees.md`) : ne pas ouvrir ses pages, passer par des extraits de recherche ou des captures de l'utilisateur.

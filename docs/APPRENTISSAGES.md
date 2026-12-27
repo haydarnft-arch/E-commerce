@@ -12,6 +12,9 @@
 6. **Sources fermées aux robots :** AliExpress, Google Shopping, Google Trends, transparence des pubs. Les captures de l'utilisateur vont plus vite.
 7. **Mesurer deux fois.** Les signaux affichés n'ont qu'un relevé : aucune accélération ne peut être prouvée.
 
+8. **Le port décide.** Tapis de bain et sac pour chat étaient demandés, le port les tue. Un stock en Europe vaut environ 15 € de marge par vente à prix d'achat égal.
+9. **Erreur du 27/12 :** des agents ont ouvert des pages Trustpilot alors que nos notes disent que ses conditions l'interdisent aux robots. Règle ajoutée aux compétences.
+
 **Règles**
 - Avant toute recherche : `grep` du produit dans tout le dépôt, pas seulement `base.py chercher`.
 - Tout produit étudié, même refusé, entre dans `base.py` le jour même.

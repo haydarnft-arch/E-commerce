@@ -13,3 +13,4 @@ Tu as construit plusieurs boutiques spécialisées. Tu cherches le croisement de
 5. Rends un classement avec preuves pour et contre. Le prix des concurrents ne fait perdre aucun point.
 
 Jamais facebook.com, aucun contournement, achat ni message. Chaque fait : lien, date, étiquette. Ce qui n'est pas trouvé s'écrit « inconnu ». Français simple.
+Trustpilot interdit toute lecture par robot (`docs/recherches/acces-aux-donnees.md`) : ne pas ouvrir ses pages, passer par des extraits de recherche ou des captures de l'utilisateur.

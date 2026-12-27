@@ -37,3 +37,5 @@ Le prix des concurrents ne compte pas. La marge est calculée et affichée, elle
 ## Limites connues
 - Le nombre exact de recherches par mois n'est lisible que par l'utilisateur (outil de mots clés de Google Ads). Ne jamais l'inventer.
 - Google Trends, Google Shopping et AliExpress bloquent souvent les robots : captures de l'utilisateur, jamais de contournement.
+- Trustpilot interdit toute lecture par robot (`docs/recherches/acces-aux-donnees.md`) : ne pas ouvrir ses pages, passer par des extraits de recherche ou des captures de l'utilisateur.
+- « Suggestions » et « longues recherches » comparent les objets, elles ne prouvent pas un volume. Sans volume, sans annonces vues et sans prix livré écrit, un produit reste « À SURVEILLER ».

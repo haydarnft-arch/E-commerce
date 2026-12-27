@@ -64,3 +64,4 @@ Toujours suivre aussi `CLAUDE.md` (origine de chaque info avec lien, mots simple
 ## Ce qu'on ne peut pas faire seul
 - Lire la bibliothèque Meta : pas de clé d'accès (formulaire refusé deux fois) et la lecture automatique du site facebook.com est interdite.
   C'est l'utilisateur qui filme l'écran ; extraire les images de la vidéo avec ffmpeg et relever annonceur, date de début, texte.
+- Trustpilot interdit toute lecture par robot (`docs/recherches/acces-aux-donnees.md`) : ne pas ouvrir ses pages, passer par des extraits de recherche ou des captures de l'utilisateur.
