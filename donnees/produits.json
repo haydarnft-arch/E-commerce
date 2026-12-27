@@ -442,6 +442,23 @@
   "premiere_detection": "2026-12-24",
   "statut": "REJET"
  },
+ "lunettes-soleil-polarisees": {
+  "categorie": "Accessoires",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Gros marché (445 M€ chez les opticiens en 2023), 23,44 € avant pub à 69,99 € (achat 4 $ et port 7 € supposés). Test en mars, papiers CE obligatoires",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Lunettes de soleil polarisées",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
+ },
  "marmite-norvegienne": {
   "categorie": "cuisine",
   "concurrents": [],
