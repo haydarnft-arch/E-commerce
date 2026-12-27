@@ -34,3 +34,16 @@ Ce pack existe déjà en France : [Boutique Salam](https://boutique-salam.fr/cof
 
 ## Décision attendue
 Pack Ramadan en premier, TurtleZen en pause (tout est gardé), un seul budget de 300 € : attendre l'accord de l'utilisateur et la réponse d'un grossiste.
+
+## Comparé au pack voiture et à TurtleZen (27/12, trois agents)
+| Projet | Note de l'agent expert | Marge par vente, 10 % de retours, sans pub |
+|---|---|---|
+| TurtleZen | 6/10 | environ 20 €, coût connu |
+| Pack Ramadan | 5/10, 7/10 avec un prix écrit d'un grossiste | 20,84 € si le coût complet est de 30 € (inconnu) |
+| Pack voiture | 3/10 | -13,86 € pour un kit de nettoyage + 2 rangements depuis la Chine (port 10 € et 3 catégories supposés) |
+
+- **Pourquoi le pack voiture perd :** 3 € + 2 € de douane par catégorie d'objet ([Douane](https://www.douane.gouv.fr/petits-colis-ce-qui-change-pour-vos-achats-en-ligne), Officiel, extrait), plus port et TVA. Regrouper les objets ne supprime pas ces frais.
+- **Seule piste voiture à garder :** un coffret de nettoyage intérieur déjà assemblé, une seule catégorie : 15,45 € avec port supposé de 10 € ([liste AliExpress](https://www.aliexpress.com/w/wholesale-car-detailing-interior-cleaning-kit.html), réf. 1005009649192301, 9,33 $, prix américain, Pas vérifié pour la France). À revoir après le Ramadan.
+- **Demande :** aucun volume ni pub prouvés, pour les deux. Le Ramadan a une date et des acheteurs récents ([Kiswa Thobes](https://fr.trustpilot.com/review/kiswathobes.com), extrait). Première plainte du secteur : la livraison ([Muslim Market](https://fr-be.trustpilot.com/review/muslimmarket.fr), 2,5/5, extrait).
+
+**Règle proposée :** si avant le **5 janvier** un grossiste français écrit « pack complet livré au client à 30 € maximum, tailles en stock, expédié en 48 à 72 h », le Ramadan prend les 300 € et TurtleZen attend. Sinon, TurtleZen ouvre le 12 janvier. Après le 5, on ne change plus avant la fin du test. (Remplace la « pause » immédiate conseillée plus haut : TurtleZen reste prêt tant qu'aucun prix n'est reçu.)
