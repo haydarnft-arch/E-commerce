@@ -8,6 +8,8 @@
 ## NOUVELLE PRIORITÉ (27/12) : pack Ramadan
 Demande de l'utilisateur : une boutique avec un pack qamis, musc, tapis, livre, prête avant le 8 février 2027. Lire `creations/pack-ramadan/DECISION.md`. Bloqué par : réponse d'un grossiste français (prix, envoi au client). Règle proposée : prix écrit de 30 € maximum avant le 5 janvier, sinon TurtleZen ouvre le 12. Pack voiture encore ouvert : 17,92 € de marge à 34,99 € si 6 € est le total livré, -7,91 € avec trois catégories de douane et le port en plus. Attend la capture du total AliExpress livré en France (sans payer, adresse cachée). Ne rien construire avant le prix. Il trouve le site TurtleZen réussi : garder ce niveau de soin. Recherche de stock en Europe : `creations/pack-voiture/RECHERCHE.md` (rien de confirmé, limite 20 € livré pour 49,99 €). Attend aussi les volumes de recherche Google de l’utilisateur. Lunettes de soleil polarisées : meilleur gros marché, test en mars, lire `creations/lunettes-soleil/DECISION.md`.
 
+**EN COURS (27/12, soir) : 3 produits pour Google Ads**, à lancer entre janvier et février. Demande de l'utilisateur : très recherchés, constants toute l'année ou en hausse, concurrence bienvenue, prix ignorés, aucune question à lui poser. Méthode : compétence `produit-google-ads`. Données : `archives/recherche-produit/Google Ads 27-12/`. Agents créés : `chasseur-de-niches`, `specialiste-google-shopping` (reconnus à la prochaine session).
+
 **Bilan du 27/12 : `docs/APPRENTISSAGES.md`.**
 
 ## ÉTAT ACTUEL (26/12, après-midi)
