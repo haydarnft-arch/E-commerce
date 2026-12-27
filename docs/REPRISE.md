@@ -27,6 +27,8 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 
 **Réglages vérifiés dans la vraie boutique (27/12) :** euros, français seul, France seule, livraison à 0 €. Nom encore « Ma boutique ».
 
+**Page de rétractation (27/12), À FINIR :** `templates/page.retractation.liquid` est dans le thème non publié (md5 vérifié). Reste : (1) `pageUpdate` de la page 735402164614 avec `templateSuffix: "retractation"` et le texte sans la phrase jaune « ÉBAUCHE » ; (2) `rebase`, puis capture téléphone ; (3) envoi d'essai ; (4) accusé automatique (application à choisir), sinon réponse 15 de `8-service-client.md` à la main. Les modifications Shopify attendent maintenant une autorisation à l'écran : ne pas les lancer la nuit, l'appel reste bloqué.
+
 **Indicateurs de campagne :** compétence `.claude/skills/verdict-campagne/` (choisis avec l'utilisateur le 26/12).
 
 **Rôles de Claude (26/12, demandés un par un par l'utilisateur) :** copywriting et CRO faits (fiche : tortue qui s'allume, 6 questions, rassurance ; panier : passage au Duo, code promo et note retirés) ; media buying : `2-google-ads.md` prêt, rien de lancé ; service client : `lancement/8-service-client.md` ; e-mails : `lancement/9-emails.md` et `lancement/emails/`, à coller à l'ouverture. **Créas : en dernier, avec l'utilisateur.**

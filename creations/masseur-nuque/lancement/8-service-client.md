@@ -33,7 +33,7 @@ Notre objectif : 24 h, même le week-end. **Ne l'afficher sur le site que si tu 
 
 **Jamais :** discuter la garantie, demander de retirer un avis, offrir quelque chose contre un bon avis, donner un conseil de santé, promettre une date qu'on n'a pas vue dans le suivi.
 
-## Les 14 réponses (remplacer les crochets)
+## Les 15 réponses (remplacer les crochets)
 
 **1. Danger : trop chaud, odeur, batterie qui gonfle**
 > Bonjour [Prénom], n'utilise plus et ne charge plus l'appareil, dès maintenant. S'il est froid et que tu peux le faire sans risque, éloigne-le de ce qui peut brûler. Ne l'ouvre pas et ne le renvoie pas par la poste. En cas de fumée ou de feu, éloigne-toi et appelle le 18 ou le 112. Si tu es blessé, appelle le 15. Quand tu es en sécurité, dis-nous ce qui s'est passé, avec une photo si c'est possible. On te le remplace ou on te le rembourse, à toi de choisir.
@@ -77,10 +77,13 @@ Notre objectif : 24 h, même le week-end. **Ne l'afficher sur le site que si tu 
 **14. Client en colère**
 > Bonjour [Prénom], tu as raison d'être agacé : [dire le problème en une phrase, sans excuse ni explication]. Voici ce qu'on fait aujourd'hui : [une action]. Tu auras une réponse au plus tard le [date], même si on n'a pas encore tout réglé.
 
+**15. Accusé de réception d'une rétractation** (à envoyer dès qu'une demande « RÉTRACTATION » arrive par le formulaire du site, avant la réponse 8)
+> Bonjour [Prénom Nom], nous avons bien reçu ta demande de rétractation le [date] à [heure]. Commande : [n°]. Articles : [toute la commande, ou la liste donnée]. Ton message : « Je renonce au contrat pour la commande indiquée dans ce formulaire. » Garde cet e-mail, c'est ta preuve. On t'écrit tout de suite après pour le retour et le remboursement.
+
 Finir chaque message par : « À bientôt, [prénom du signataire], TurtleZen ».
 
 ## À noter chaque semaine
 Nombre de messages, leur raison, remboursements sur commandes. **Au-dessus de 10 % de remboursements, la marge calculée ne tient plus.** La même question posée 3 fois = il manque une phrase sur le site : on l'ajoute.
 
 ## Ce qui manque avant l'ouverture
-Une adresse e-mail TurtleZen, l'adresse de retour en France, le prénom qui signe, et la vraie fonction « Renoncer au contrat ici ».
+Une adresse e-mail TurtleZen, l'adresse de retour en France, le prénom qui signe, et l'accusé de réception automatique de « Renoncer au contrat ici » (en attendant, réponse 15 à la main, le jour même).
