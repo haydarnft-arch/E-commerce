@@ -31,7 +31,7 @@ Demande de l'utilisateur : très recherché, constant toute l'année ou en hauss
 - Contre : adhésif qui tient mal selon des avis Zooplus (E) ; écarté le 22/12 pour la marge à 39,90 €.
 
 ## Finaliste 3. Tapis de bain épais
-- M : 375 longues recherches, 57 avec envie d'achat. Volume : 18 100 par mois, clic 0,57 € ([GClimb](https://gclimb.io/niches/linge-de-maison/fr), Pas vérifié, E).
+- M : 7 lettres, 375 longues recherches, 57 avec envie d'achat. Volume : 18 100 par mois, clic 0,57 € ([GClimb](https://gclimb.io/niches/linge-de-maison/fr), Pas vérifié, E).
 - Boutiques (L) : [La Berge](https://fr.trustpilot.com/review/laberge.fr) 4,8/5, 2 720 avis sur 12 mois, 8 avis par jour en décembre contre 7,5 en moyenne, dit fabriquer au Portugal ; [Moonstone](https://fr.trustpilot.com/review/moon-stone.co) 4,6/5, 105 avis.
 - Achat (L) : [5,99 $, 40 000+ vendus](https://www.aliexpress.com/item/1005005736220332.html) ; [épais 11,59 $, 182 vendus](https://www.aliexpress.us/item/3256808515988893.html) ; [lot de 3 à 14,09 $, 505 vendus](https://www.aliexpress.us/item/3256806762153678.html).
 - Contre : famille linge de maison à 60 % au creux ; [Capanna](https://fr.trustpilot.com/review/cloudcapanna.com), tapis envoyés de Chine, 1,9/5 ; écarté deux fois pour le prix ; IKEA et Action dans les suggestions.
@@ -45,3 +45,22 @@ Demande de l'utilisateur : très recherché, constant toute l'année ou en hauss
 
 ## Écartés dans cette recherche
 Arbre à chat (encombrant), tapis salon (lourd), horloge murale (un seul spécialiste lu, 1 avis), classeur de cartes (une seule vraie boutique), sacoche homme (refusée par l'utilisateur), peinture par numéros (proche de la toile refusée), collier anti-aboiement (loi en cours), couteau (transport, leader), hamac de fenêtre (chutes), ventilateur (été seulement).
+
+## Après l'attaque du contradicteur (27/12, soir)
+- **Tapis de bain : tombe.** Perd de l'argent au taux d'achat médian de la maison (2,24 %), même à 69,90 €. « Épais » n'apparaît que 2 fois sur 375 suites. La boutique qui envoie de Chine a 1,9/5.
+- **Remplaçant : laisse pour chien mains libres / multi-positions.** M : « laisse chien » 4 lettres, 291 longues recherches, « laisse chien main libre » en 2e place ; « laisse main libre » 44 longues recherches. Achat (L) : [4,33 $, 1 000+ vendus, 4,9/5](https://www.aliexpress.com/w/wholesale-hands-free-dog-leash.html?SortType=total_tranpro_desc).
+  Régularité (L) : avis sur la laisse chez [PeeweePaw](https://fr.trustpilot.com/review/peeweepaw.shop?search=laisse) en février, mars, avril, juin, juillet, août, novembre et décembre 2026 (fabrication française). [Inooko](https://fr.trustpilot.com/review/inooko.com?search=laisse) : 876 avis sur 12 mois, dont 10 lus sur la laisse.
+  Contre : la rupture d'une attache peut causer un accident ; troisième boutique spécialisée à trouver. Le harnais a été refusé par l'utilisateur, pas la laisse.
+- **Corrections :** « longues recherches » plafonne à une quinzaine par lettre, ce n'est pas une preuve de volume. Cinq avis des Razpoukets citent le griffoir ([L](https://fr.trustpilot.com/review/lesrazpoukets.com?search=griffoir)). « Protection canapé chat » : 12 lettres, 8 suggestions d'achat sur 16 (remesuré).
+- **Intention « bracelet garmin » :** sur 218 suites, 24 visent un bracelet connecté (Cirqa, Whoop), la grande majorité un modèle de montre, une matière ou une taille (tri du contradicteur).
+- **Marges par vente** (`finance.py`, retours 10 %, port supposé) :
+
+| Produit, achat, port supposé | 49,90 € | 59,90 € | 69,90 € |
+|---|---|---|---|
+| Bracelet acier, 4,19 $, port 5 € | 13,15 € | 19,18 € | 25,21 € |
+| Bracelet Garmin nylon, 8,82 $, port gratuit affiché | 13,82 € | 19,85 € | 25,88 € |
+| Laisse, 4,33 $, port 7 € | 11,02 € | 17,05 € | 23,08 € |
+| Griffoir, 4,59 $, port 7 € | 10,78 € | 16,81 € | 22,83 € |
+
+- Pub par vente au taux médian publié : animaux 12,52 à 17,46 € (clic 0,43 à 0,60 €), mode 22,38 € (clic 0,48 €), frais et TVA de la pub compris. **À 1 % d'acheteurs, tout perd.**
+- **Levier : un stock en Europe.** Environ 14 à 17 € de plus par vente si le prix d'achat est le même (hypothèse).
