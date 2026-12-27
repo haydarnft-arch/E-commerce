@@ -347,6 +347,23 @@
   "premiere_detection": "2026-12-23",
   "statut": "REJET"
  },
+ "housse-canape": {
+  "categorie": "Maison",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Boutiques qui importent de Chine notées 1,3 à 3,6 sur 5 (t4_housse_canape.md) ; la housse ne va pas au canapé",
+    "statut": "REJET"
+   }
+  ],
+  "nom": "Housse de canapé extensible",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "REJET"
+ },
  "kit-broderie-aiguille": {
   "categorie": "loisirs créatifs",
   "concurrents": [],
@@ -536,6 +553,40 @@
   "note": null,
   "premiere_detection": "2026-12-25",
   "statut": "REJET"
+ },
+ "pack-nettoyage-voiture": {
+  "categorie": "Auto",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Attend un coffret en stock UE à 20 € livré au plus, vendu 49,99 €",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Pack nettoyage intérieur voiture",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
+ },
+ "pack-ramadan": {
+  "categorie": "Mode",
+  "concurrents": [],
+  "derniere_observation": "2026-12-27",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-27",
+    "raison": "Attend le prix écrit d'un grossiste français, 30 € livré au plus, avant le 5 janvier 2027",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Pack Prêt pour le Ramadan",
+  "note": null,
+  "premiere_detection": "2026-12-27",
+  "statut": "A_SURVEILLER"
  },
  "pack-soiree-charms": {
   "categorie": "bijoux, cadeau de groupe",
