@@ -127,6 +127,6 @@ Sans aucune vente, avec l'arrêt à 120 € affichés, la perte est d'environ **
 2. Pas de notice en français, papiers d'un autre modèle, ou vendeur muet.
 3. Ecologic, assurance ou paiement Shopify qui répondent lentement (délais inconnus).
 4. Google qui demande des corrections. Ne jamais ouvrir un second compte.
-5. À demander avant fin janvier : la batterie est-elle démontable ? Une [règle européenne](https://eur-lex.europa.eu/eli/reg/2023/1542/oj?locale=fr) s'applique le **18/02/2027** ; pour ce masseur, effet inconnu.
+5. **Batterie, date limite le 17 février au soir.** Dès le 18/02/2027, un appareil neuf mis sur le marché doit avoir une batterie retirable ([règlement 2023/1542](https://eur-lex.europa.eu/eli/reg/2023/1542/2025-07-31/), Officiel, extrait). Le stock arrivé en Pologne avant cette date devrait rester vendable. Preuve écrite du vendeur, ou version conforme : sinon on passe en « épuisé ». À demander **avant de payer la pub**. Détail : fichier 7, risque 9.
 
 *Sites de Google, d'Ecologic et de l'État fermés à cette session : chiffres lus en extraits le 26/12/2026. Prix AliExpress non relu par moi : contrôle-le avant de payer.*

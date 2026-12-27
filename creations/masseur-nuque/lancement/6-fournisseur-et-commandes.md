@@ -125,7 +125,7 @@ Le PDF CE n'est pas redemandé.
 > 4. If a customer orders 2 units, do they ship together in one parcel?
 > 5. What is the exact model number on the device, the box and the manual? Is it N7?
 > 6. After how many minutes does it switch off automatically?
-> 7. Please send the battery test report. From 18 February 2027, will the battery be user-removable (EU 2023/1542, article 11)?
+> 7. Please send the battery test report. From 18 February 2027, will the battery be user-removable (EU 2023/1542, article 11)? If not, how many green units will already be in your Poland warehouse before that date, and can you send proof of the arrival date?
 > Thank you.
 
 > Hello, a few more points, please:
