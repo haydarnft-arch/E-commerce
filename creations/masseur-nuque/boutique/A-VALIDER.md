@@ -36,7 +36,7 @@ Règle : l'offre en ligne doit donner le fabricant, le responsable européen, l'
 | SIRET, puis nom, adresse, e-mail et téléphone dans Mentions légales, À propos, Contact, CGV et Confidentialité | non |
 | Nom « TurtleZen » : [INPI](https://data.inpi.fr), [TMview](https://www.tmdn.org/tmview/), nom de domaine. **Pas vérifié par nous** | non |
 | Modèle peut-être protégé : chercher « massager » dans [DesignView](https://www.tmdn.org/tmdsview-web/) | non |
-| **« Renoncer au contrat ici » : formulaire écrit et envoyé au thème (27/12), pas encore relié à la page ni testé ; Shopify n'envoie pas d'accusé automatique au client.** Installer et tester la vraie fonction : nom, numéro de commande, e-mail, confirmation, accusé de réception ([économie.gouv](https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation), Officiel, repris du document 7) | non |
+| **« Renoncer au contrat ici » : formulaire écrit et envoyé au thème (27/12), pas encore relié à la page ni testé ; l'accusé peut partir à la main le jour même (texte relu le 27/12, voir document 7).** Installer et tester la vraie fonction : nom, numéro de commande, e-mail, confirmation, accusé de réception ([économie.gouv](https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation), Officiel, repris du document 7) | non |
 | Frais et adresse de retour décidés | non |
 | Médiateur (personne neutre qui règle les litiges) signé et affiché | non |
 | Numéros de recyclage : appareils électriques, piles, emballages | non |

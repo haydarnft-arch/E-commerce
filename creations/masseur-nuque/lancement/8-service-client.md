@@ -86,4 +86,6 @@ Finir chaque message par : « À bientôt, [prénom du signataire], TurtleZen »
 Nombre de messages, leur raison, remboursements sur commandes. **Au-dessus de 10 % de remboursements, la marge calculée ne tient plus.** La même question posée 3 fois = il manque une phrase sur le site : on l'ajoute.
 
 ## Ce qui manque avant l'ouverture
-Une adresse e-mail TurtleZen, l'adresse de retour en France, le prénom qui signe, et l'accusé de réception automatique de « Renoncer au contrat ici » (en attendant, réponse 15 à la main, le jour même).
+Une adresse e-mail TurtleZen, l'adresse de retour en France, le prénom qui signe, et un essai du formulaire « Renoncer au contrat ici ».
+
+**Rétractation : aucune application à installer pour ouvrir.** La loi demande un accusé « dans un délai raisonnable », pas automatique ([article D221-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365), Officiel, extrait). Donc réponse 15 à la main, **le jour même**, avec la date et l'heure de la demande lues dans l'e-mail reçu. Si les demandes deviennent nombreuses : application [Revoq](https://apps.shopify.com/eu-withdrawal-form?locale=fr), forfait gratuit, accusé automatique, 4,9/5 (Pas vérifié : fiche de l'éditeur lue en extrait, nombre d'avis différent selon les pages). Le forfait gratuit affiche le nom de l'application. Elle lit les commandes : ne l'installer qu'avec ton accord.

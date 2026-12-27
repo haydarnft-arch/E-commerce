@@ -58,7 +58,18 @@
 
 ### 8. Rétractation : 14 jours, et un bouton obligatoire depuis juin 2026
 - **Règle :** depuis le 19/06/2026, le site doit offrir une fonction « renoncer au contrat ici » ([économie.gouv](https://www.economie.gouv.fr/particuliers/vente-distance-droit-retractation), Officiel, extrait). Amende jusqu'à 15 000 € (personne) ou 75 000 € (société) ([avocat](https://consultation.avocat.fr/barreau-rouen/blog/axelle-offroy/article-2979234-commerce-en-ligne-et-amp-consommation-obligation-d-integrer-une-fonctionnalite-de-retractation-sur-les-interfaces-en-ligne-a-compter-du-19-juin-2026.html), Pas vérifié). Client non informé : délai prolongé de **12 mois** (même page économie.gouv).
-- **Correction :** lien « Renoncer au contrat ici » dans le pied de page, sans compte à créer : nom, numéro de commande, e-mail, bouton « Confirmer la rétractation », accusé de réception automatique. Le formulaire Shopify de contact seul ne suffit probablement pas.
+- **Correction :** lien « Renoncer au contrat ici » dans le pied de page, sans compte à créer : nom, numéro de commande, e-mail, bouton « Confirmer la rétractation », puis accusé de réception par e-mail.
+- **Précision du 27/12, texte de loi relu ([article D221-5](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000053303365), Officiel, extrait) :** l'accusé est envoyé « dans un délai raisonnable », sur papier ou support durable (l'e-mail convient), avec le contenu de la demande, la date et l'heure. **Le mot « automatique » n'y est pas** : une réponse à la main le jour même (réponse 15 de `8-service-client.md`) répond au texte. Notre formulaire, comparé au texte :
+
+| Ce que demande le texte | Chez nous |
+|---|---|
+| Mots « renoncer au contrat ici » | Titre de la page et lien du pied de page |
+| Visible, direct, disponible pendant tout le délai | Pied de page, sans compte. **À voir en ligne** |
+| Nom, commande concernée, moyen de recevoir l'accusé | Trois champs obligatoires |
+| Validation « confirmer la rétractation » | Bouton « Confirmer la rétractation » |
+| Accusé avec contenu, date et heure | Réponse 15, à la main |
+
+  Ce n'est pas un avis de juriste. Reste à relier la page et à faire un essai.
 - **Texte à coller :**
 > Vous avez 14 jours après la réception pour changer d'avis, sans donner de raison. Pour un duo livré en deux colis, le délai part du dernier colis reçu. Nous remboursons le produit et la livraison standard. Les frais de retour sont à votre charge si vous changez d'avis, à la nôtre en cas de défaut ou d'erreur. Adresse de retour : [adresse].
 - Frais de retour : à ta charge si le client n'a pas été prévenu avant l'achat ([Europa](https://europa.eu/youreurope/citizens/consumers/shopping/returns/index_fr.htm), Officiel, extrait). Ne pas écrire « boîte ouverte = pas de remboursement ». Ne pas compter sur le retour AliExpress de 15 jours, qui part de ta commande et pas forcément des mêmes dates.

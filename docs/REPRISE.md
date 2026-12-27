@@ -38,7 +38,7 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 
 **Réglages vérifiés dans la vraie boutique (27/12) :** euros, français seul, France seule, livraison à 0 €. Nom encore « Ma boutique ».
 
-**Page de rétractation (27/12), À FINIR :** `templates/page.retractation.liquid` est dans le thème non publié (md5 vérifié). Reste : (1) `pageUpdate` de la page 735402164614 avec `templateSuffix: "retractation"` et le texte sans la phrase jaune « ÉBAUCHE » ; (2) `rebase`, puis capture téléphone ; (3) envoi d'essai ; (4) accusé automatique (application à choisir), sinon réponse 15 de `8-service-client.md` à la main. Les modifications Shopify attendent maintenant une autorisation à l'écran : ne pas les lancer la nuit, l'appel reste bloqué.
+**Page de rétractation (27/12), À FINIR :** `templates/page.retractation.liquid` est dans le thème non publié (md5 vérifié). Reste : (1) `pageUpdate` de la page 735402164614 avec `templateSuffix: "retractation"` et le texte sans la phrase jaune « ÉBAUCHE » ; (2) `rebase`, puis capture téléphone ; (3) envoi d'essai ; (4) accusé : réponse 15 de `8-service-client.md`, à la main le jour même. Aucune application nécessaire pour ouvrir (article D221-5 relu le 27/12 : « délai raisonnable », pas « automatique »). Les modifications Shopify attendent maintenant une autorisation à l'écran : ne pas les lancer la nuit, l'appel reste bloqué.
 
 **Indicateurs de campagne :** compétence `.claude/skills/verdict-campagne/` (choisis avec l'utilisateur le 26/12).
 
