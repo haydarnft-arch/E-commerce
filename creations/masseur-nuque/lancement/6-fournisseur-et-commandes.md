@@ -99,7 +99,7 @@ Prix **affichés** pour la France, pas des devis. Livraison gratuite et « sans 
 **Batterie gonflée, brûlante ou qui sent :** ne pas la faire renvoyer par la poste. Demander une photo, rembourser ou remplacer, **arrêter les ventes** et prévenir le vendeur et le responsable européen.
 
 ### Réponses prêtes
-Voir `8-service-client.md` (14 réponses, au même ton que le site).
+Voir `8-service-client.md` (15 réponses, au même ton que le site).
 
 ---
 
