@@ -28,6 +28,8 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 - Articles 1 et 2 du blog enregistrés en brouillon dans la vraie boutique (« Actualités »), à relire puis publier à l'ouverture.
 - Installer : `theme/INSTALLER.md` ; thème TurtleZen toujours non publié.
 
+**Notice en français (27/12, soir) :** brouillon de 3 petites pages dans `creations/masseur-nuque/lancement/notice/` (HTML et PDF). NE PAS l'envoyer : boutons, durée d'une séance, arrêt automatique, âge, nettoyage, référence et adresses manquent, en jaune. Il faut des photos de toutes les pages de la notice du fabricant (l'utilisateur en a peut-être une, ou le vendeur : message 4A, question 3).
+
 **Mots à exclure de Google Ads (27/12, soir) :** liste de `lancement/2-google-ads.md` complétée avec les enseignes et marques que les gens tapent (relevé des suggestions Google). À recopier dans la campagne au moment de la créer.
 
 **Méthode Google Shopping d'une vidéo (captures de l'utilisateur, 26/12) :** ajoutée en partie 4 de `lancement/2-google-ads.md`. CPC manuel, clic maximum = clic moyen + 25 %, plafonné à 0,85 / 1,30 €. Images non mises dans le dépôt (public, personne reconnaissable).
