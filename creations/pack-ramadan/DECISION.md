@@ -1,0 +1,36 @@
+# Pack « Prêt pour le Ramadan » (idée de l'utilisateur, 27/12/2026)
+
+**Objectif de l'utilisateur :** une boutique de produits pour musulmans, prête avant début février, avec un pack irrésistible : qamis, musc, tapis de prière, petit livre (abaya pour les femmes). Il trouve le site TurtleZen réussi.
+
+**Avis : OUI pour l'idée, à condition d'acheter chez un grossiste en France.** Rien à construire avant d'avoir son prix et son accord.
+
+## Dates
+- Ramadan : lundi 8 février 2027. Aïd el-Fitr : mardi 9 mars, dates attribuées au CFCM par [Observalgérie](https://www.observalgerie.com/2026/12/19/societe/ramadan-et-aid-el-fitr-en-france-le-cfcm-fixe-officiellement-les-dates/) (Pas vérifié à la source). D'autres sites disent le 7 février ou le 10 mars.
+- Nouvel An chinois : 6 février 2027, usines arrêtées autour du 30 janvier au 14 février ([guide](https://www.newbuyingagent.com/resources/chinese-new-year-2027-february-6-the-china-production-schedule-survival-guide), Pas vérifié).
+- Ventes utiles : 12 janvier au 4 février environ, puis deuxième vague cadeau pour l'Aïd jusqu'au 5 mars environ (supposé, dépend du délai réel).
+
+## Demande
+Ce pack existe déjà en France : [Boutique Salam](https://boutique-salam.fr/coffret-cadeau-homme/1971-coffret-cadeau-homme-musulman-qamis-tapis-priere-musc-citadelle.html) (qamis, tapis, musc, Citadelle ; 36,90 €), [Assmels](https://www.assmels-shop.com/products/coffret-complet-pour-homme) (149,90 €), [Oriental Discount](https://www.orientaldiscount.net/coffret-cadeau-musulman/14111-coffret-cadeau-homme-musulman-qamis-tapis-priere.html). Prix lus en extraits. Ventes réelles et pubs : inconnues.
+
+## Fournisseurs à contacter (extraits, pages non lues)
+- [Family Muslim](https://www.familymuslim.com/) : tapis, musc, qamis en gros ; sans minimum de commande et livraison en 48 à 72 h selon l'extrait.
+- [Orientica](https://www.orientica.com/catalogue.php?cp=1) : Paris, Argenteuil, Lyon ; livres et articles ; coffret tapis et chapelet à 12,90 €.
+- Aucun ne dit clairement qu'il expédie directement au client.
+
+## Marge par vente (`finance.py`, 10 % de retours, sans pub)
+« Coût » = tous les objets + boîte + port jusqu'au client, taxes comprises. **Coût réel inconnu.**
+
+| Prix de vente | Coût 25 € | Coût 30 € | Coût 35 € |
+|---|---|---|---|
+| 69,99 € | 25,84 € | 20,84 € | 15,84 € |
+| 79,99 € | 33,54 € | 28,54 € | 23,54 € |
+
+## Points à régler
+- Musc = cosmétique : flacon d'une marque de l'UE déjà étiquetée, jamais un musc d'AliExpress.
+- Livre : acheté à un éditeur ou grossiste, jamais copié ni écrit par Claude.
+- Qamis : tailles, donc échanges. Un seul modèle, une seule couleur, S à XXL.
+- Plusieurs vendeurs AliExpress = plusieurs colis à des dates différentes : ce n'est plus un pack.
+- SIRET obligatoire, comme pour TurtleZen. Vander intouchable.
+
+## Décision attendue
+Pack Ramadan en premier, TurtleZen en pause (tout est gardé), un seul budget de 300 € : attendre l'accord de l'utilisateur et la réponse d'un grossiste.
