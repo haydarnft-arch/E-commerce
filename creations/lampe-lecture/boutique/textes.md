@@ -1,0 +1,39 @@
+# Textes de la boutique (BROUILLON, 28/12/2026)
+
+Prix : pack de 2 à 44,99 € (choix de l'utilisateur), soit 22,50 € la lampe. Lampe seule : prix à décider, 34,99 € envisagé.
+[Crochets] = à confirmer par le vendeur. Rien n'est publié.
+
+## Accueil
+**Encore une page.**
+Deux petites lampes de lecture : une pour toi, une pour l'autre côté du lit.
+**44,99 € les deux, livraison incluse** · Bouton : *Prendre les deux*
+
+**L'un lit, l'autre dort.** Tu éclaires ta page, pas toute la chambre. La grande lumière reste éteinte.
+
+**Elle te suit partout.** Au lit, dans le train, sous la tente. Aucun câble, aucune recharge à attendre.
+
+**Pourquoi deux ?** Parce que la première finit toujours sur l'autre table de nuit.
+
+## Fiche
+**Nom :** Pagelune, duo de lampes de lecture à pince [pince à confirmer pour le modèle A8]
+**Phrase :** Lis tard sans réveiller personne.
+
+- **Sans fil, prête en dix secondes.** Tu mets des piles [type et nombre], tu lis. Pas de câble, pas de chargeur.
+- **Légère.** Elle se fait oublier [poids].
+- **Orientable.** Tu tournes la tête de la lampe vers ta page [à confirmer].
+- **Tu choisis la lumière** [nombre de niveaux].
+
+Sous le bouton, visible sans ouvrir de volet : **Dans la boîte : 2 lampes et la notice. Fonctionne avec [2 piles AAA] par lampe, non fournies.**
+
+## Questions
+**Elle se recharge ?** Non, et c'est le but : quand elle faiblit, tu changes les piles et tu continues ton chapitre.
+**Les piles sont fournies ?** Non. Il faut [2 piles AAA] par lampe.
+**Ça va réveiller la personne à côté ?** La lumière est dirigée vers ton livre. La chambre reste bien plus sombre qu'avec la grande lampe.
+**Et si elle ne me plaît pas ?** Tu as 14 jours après la réception. Le retour est à ta charge, on te rembourse le reste.
+**Et si elle tombe en panne ?** Tu es couvert pendant 2 ans.
+
+## Google
+- **Titre Shopping :** Lampe de lecture à pince pour livre, sans fil, lot de 2
+- **Description :** commence par l'usage, puis « Fonctionne avec [2 piles AAA] par lampe, non fournies. »
+- **Accueil :** Pagelune : lampe de lecture pour lire au lit sans réveiller personne
+- Ne jamais écrire « rechargeable ».

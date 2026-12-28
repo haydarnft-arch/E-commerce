@@ -1,0 +1,52 @@
+{% doc %}
+  Date de livraison calculée chaque jour. Saute les dimanches et les jours fériés français.
+  Délais : réglages pl_livraison_min et pl_livraison_max (jours après la commande).
+
+  @param {string} mode - "debut" : à partir du 2 janvier. "complet" : entre le 2 et le 7 janvier. "court" : 2 au 7 janv.
+
+  @example
+  {% render 'pl-livraison', mode: 'debut' %}
+{% enddoc %}
+{%- liquid
+  assign mois = 'janvier,février,mars,avril,mai,juin,juillet,août,septembre,octobre,novembre,décembre' | split: ','
+  assign courts = 'janv.,févr.,mars,avr.,mai,juin,juil.,août,sept.,oct.,nov.,déc.' | split: ','
+  assign feries = '01-01,05-01,05-08,07-14,08-15,11-01,11-11,12-25,2027-03-29,2027-05-06,2027-05-17,2028-04-17,2028-05-25,2028-06-05' | split: ','
+  assign jour_min = settings.pl_livraison_min | default: 6
+  assign jour_max = settings.pl_livraison_max | default: 12
+  assign maintenant = 'now' | date: '%s' | plus: 0
+  assign debut = jour_min | times: 86400 | plus: maintenant
+  assign fin = jour_max | times: 86400 | plus: maintenant
+  for i in (1..5)
+    assign md = debut | date: '%m-%d'
+    assign amd = debut | date: '%Y-%m-%d'
+    assign js = debut | date: '%w'
+    if js == '0' or feries contains md or feries contains amd
+      assign debut = debut | plus: 86400
+    endif
+    assign md = fin | date: '%m-%d'
+    assign amd = fin | date: '%Y-%m-%d'
+    assign js = fin | date: '%w'
+    if js == '0' or feries contains md or feries contains amd
+      assign fin = fin | plus: 86400
+    endif
+  endfor
+  assign d_jour = debut | date: '%-d'
+  assign f_jour = fin | date: '%-d'
+  if d_jour == '1'
+    assign d_jour = '1er'
+  endif
+  if f_jour == '1'
+    assign f_jour = '1er'
+  endif
+  assign d_index = debut | date: '%-m' | minus: 1
+  assign f_index = fin | date: '%-m' | minus: 1
+  assign d_mois = mois[d_index]
+  assign f_mois = mois[f_index]
+-%}
+{%- if mode == 'complet' -%}
+entre le {{ d_jour }}{% if d_mois != f_mois %} {{ d_mois }}{% endif %} et le {{ f_jour }} {{ f_mois }}
+{%- elsif mode == 'court' -%}
+{{ d_jour }}{% if d_mois != f_mois %} {{ courts[d_index] }}{% endif %} au {{ f_jour }} {{ courts[f_index] }}
+{%- else -%}
+à partir du {{ d_jour }} {{ d_mois }}
+{%- endif -%}

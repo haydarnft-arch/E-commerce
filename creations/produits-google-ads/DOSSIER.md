@@ -90,3 +90,6 @@ Données : `donnees/mots-cles/lampe-lecture-2026-12-28.csv`, 418 mots, décembre
 - **Pays à confirmer** : l'export ne l'écrit pas, et « bureau en gros » (enseigne du Québec) y figure. Volumes à relire si la France n'était pas seule sélectionnée.
 - Pack à 44,99 €, 210 € affichés (259,56 € payés) : à 0,20 € le clic, -85 € / +3 € / +90 € pour 1 / 1,5 / 2 acheteurs sur 100 ; à 0,25 €, -120 / -50 / +20 € ; à 0,41 €, -174 / -132 / -89 €.
 - **Décision proposée :** test jouable avec un clic maximum réglé à 0,20 € au départ, jamais plus de 0,27 €. Restent : pays, PDF de conformité, type de pile, même annonce que le prix de 14,97 €.
+- **Confirmé par l'utilisateur le 28/12 au soir :** outil réglé sur la France ; même annonce que le pack à 14,97 €. Il dit que le CE est bon (document non vu par Claude).
+- **Piles, règle gardée :** absentes du titre Google, mais écrites sous le bouton d'achat et dans la description (caractéristique principale, [article L121-3](https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000044563111), Officiel, extrait). Coût des remboursements à 44,99 € : marge 16,64 € à 10 %, 12,70 € à 20 %, 8,75 € à 30 %. Clic maximum à 1,5 acheteur sur 100 : 0,20 / 0,15 / 0,11 €.
+- Brouillon de boutique : `creations/lampe-lecture/`.
