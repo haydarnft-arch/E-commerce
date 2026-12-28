@@ -131,12 +131,12 @@ if (demande) {
   const vides = new Set('les des une est elle que qui quoi pour dans avec sur est-ce quel quelle quelles comment combien peut lampe lampes'.split(' '));
   const sens = { rechargeable: 'alimente', batterie: 'alimente', usb: 'alimente', recharge: 'alimente', charge: 'alimente', autonomie: 'alimente', pile: 'alimente', piles: 'alimente', lourde: 'legere', poids: 'legere', delai: 'livraison', recevoir: 'livraison', arrive: 'livraison', rembourse: 'retour', couleur: 'teinte', conjoint: 'gener', dort: 'gener', casse: 'defaut' };
   const dit = demande.querySelector('[role=status]');
-  demande.addEventListener('submit', (e) => {
-    e.preventDefault();
+  const reponses = document.querySelectorAll('.pl-plis-a > details, .richtext details');
+  const cherche = () => {
     const mots = net(demande.q.value).split(/[^a-z0-9]+/).filter((m) => m.length > 2 && !vides.has(m)).flatMap((m) => [m, ...(sens[m] || '').split(' ')]).filter(Boolean).map((m) => m.slice(0, 6));
     let mieux = null;
     let max = 0;
-    document.querySelectorAll('.pl-plis-a > details').forEach((d) => {
+    reponses.forEach((d) => {
       const titre = net(d.querySelector('summary').textContent);
       const texte = net(d.textContent);
       const n = mots.reduce((s, m) => s + (titre.includes(m) ? 3 : texte.includes(m) ? 1 : 0), 0);
@@ -145,7 +145,11 @@ if (demande) {
     dit.hidden = !!mieux;
     if (mieux) ouvre(mieux);
     else dit.innerHTML = 'Pas de réponse ici. <a href="/pages/pagelune-contact">Écris-nous</a>, on te répond.';
-  });
+  };
+  // Sur une page sans questions, le formulaire part vers la page Questions, qui cherche en arrivant.
+  demande.addEventListener('submit', (e) => { if (reponses.length) { e.preventDefault(); cherche(); } });
+  const deja = new URLSearchParams(location.search).get('q');
+  if (deja && reponses.length) { demande.q.value = deja; cherche(); }
 }
 
 // Envoyer le lien de la page.
@@ -168,4 +172,15 @@ if (onglets.length) {
   };
   addEventListener('scroll', suis, { passive: true });
   suis();
+}
+
+// Les bannières de l'accueil passent seules, tant que personne n'y touche.
+const ban = document.querySelector('[data-bannieres]');
+if (ban && !calme.matches) {
+  const tour = setInterval(() => {
+    if (document.hidden || ban.matches(':hover')) return;
+    const i = Math.round(ban.scrollLeft / ban.clientWidth) + 1;
+    ban.scrollTo({ left: (i % ban.children.length) * ban.clientWidth, behavior: 'smooth' });
+  }, 5500);
+  ['pointerdown', 'wheel', 'focusin', 'touchstart'].forEach((t) => ban.addEventListener(t, () => clearInterval(tour), { passive: true, once: true }));
 }

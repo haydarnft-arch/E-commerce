@@ -23,7 +23,6 @@
 
   <body class="flex flex-col min-h-svh bg-surface text-on-surface font-body antialiased">
     {% render 'skip-link' %}
-    {%- if settings.pl_bandeau != blank -%}<div class="pl-bandeau"><a href="{{ all_products['lampe-de-lecture-pagelune'].url }}">{{ settings.pl_bandeau | escape }}</a></div>{%- endif -%}
     {% block 'header', class: 'pl-haut' %}
       <div
         class="flex items-center justify-between min-h-16 px-margin py-2 max-w-page mx-auto w-full"
@@ -46,6 +45,11 @@
 
           <a href="{{ routes.root_url }}" class="pl-logo">{% render 'pl-logo' %}</a>
         </div>
+          <form class="pl-demande" action="/pages/pagelune-questions" role="search" data-demande>
+            <input type="search" name="q" aria-label="Pose une question sur la lampe" placeholder="Pose une question sur la lampe" autocomplete="off" enterkeyhint="search">
+            <button type="submit" aria-label="Chercher la réponse"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg></button>
+            <p role="status" hidden></p>
+          </form>
 
         {%- capture mobile_nav_close_button -%}
           {%- capture nav_close_button_attrs -%}aria-label="{{ 'general.close' | t | escape }}"{%- endcapture -%}
@@ -126,6 +130,7 @@
             line-item properties) cannot terminate this <script> early. {%- endcomment -%}
           <script type="application/json" data-view-event-payload>{{ cart | standard_event_data: 'view', context: 'dialog' }}</script>
           {% if cart.item_count > 0 %}
+            {% render 'pl-compte', bravo: true %}
             <div class="divide-y divide-border">
               {% for item in cart.items %}
                 {%- comment -%} Drawer images lazy — display:none until opened, 64px thumbs defer imperceptibly {%- endcomment -%}
@@ -144,6 +149,7 @@
               {% endfor %}
             </div>
             {% render 'pl-mieux' %}
+            {% render 'pl-rassure' %}
           {% else %}
             <p class="text-on-surface-secondary text-sm py-8 text-center">{{ 'cart.empty' | t }}</p>
           {% endif %}
@@ -158,13 +164,14 @@
           {%- comment -%} The footer has its own s-cart so discount input events and disclosure state stay locally owned while this pinned region refreshes. {%- endcomment -%}
           <s-cart class="block" id="cart-drawer-summary" data-partials="cart-drawer,cart-count,cart-drawer-count,cart-drawer-footer">
             {% form 'cart', cart, class: 'flex flex-col gap-3' %}
+              {% render 'pl-compte' %}
               {% render 'cart-discount-list', cart: cart %}
               <div class="flex items-center justify-between">
                 <span class="text-sm font-medium text-on-surface">{{ 'cart.total_label' | t }}</span>
                 <span class="text-base font-medium text-on-surface [view-transition-name:cart-total]" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
               </div>
-              <p class="pl-petit m-0">Livraison incluse, estimée {{ quand }}. 14 jours pour changer d'avis, garantie 2 ans.</p>
-              {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'h-11 px-4 text-sm rounded-button w-full' %}Payer, {{ cart.total_price | money_without_currency }} €{% endblock %}
+              
+              {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'h-11 px-4 text-sm rounded-button w-full' %}Passer la commande ({{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}){% endblock %}
               <p class="pl-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
 
               {%- comment -%} Additional checkout buttons are server-rendered by Shopify when accelerated checkout methods are available. The platform class is required by Shopify's injected markup. {%- endcomment -%}
@@ -202,6 +209,8 @@
         attributes: 'aria-labelledby="cart-drawer-title"'
       %}
     {% endblock %}
+    {%- if request.page_type != 'cart' -%}<a class="pl-livre" href="/pages/pagelune-livraison"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 6h12v10H2zM14 9h4l4 4v3h-8z"/><circle cx="7" cy="18" r="2"/><circle cx="17.500" cy="18" r="2"/></svg><span>Livraison incluse, <strong>{{ quand }}</strong></span></a>{%- endif -%}
+    {%- if settings.pl_bandeau != blank -%}<div class="pl-bandeau"><a href="{{ all_products['lampe-de-lecture-pagelune'].url }}">{{ settings.pl_bandeau | escape }}</a></div>{%- endif -%}
 
     <main class="flex-1" id="main-content" tabindex="-1" data-template="{{ request.page_type }}">
       {{ content_for_layout }}
@@ -209,6 +218,7 @@
 
     {% render 'sr-announcer' %}
 
+    <a class="pl-retour-haut" href="#">Retour en haut</a>
     {% block 'footer', class: 'pl-pied' %}
       <div class="pl-pied-grille">
         <div>

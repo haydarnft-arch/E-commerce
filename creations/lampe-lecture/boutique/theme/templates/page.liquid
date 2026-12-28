@@ -1,6 +1,14 @@
+{%- assign aides = 'pagelune-questions,pagelune-livraison,pagelune-retours,pagelune-precautions,pagelune-contact' | split: ',' -%}
 {% block 'container', class: 'pl-page' %}
+  {%- if aides contains page.handle -%}<nav class="pl-fil" aria-label="Fil d'Ariane"><a href="/pages/pagelune-questions">Aide</a> <span aria-hidden="true">›</span> {{ page.title | escape }}</nav>{%- endif -%}
   {% block 'heading', tag: 'h1', class: 'pl-h2 mb-6' %}{{ page.title | escape }}{% endblock %}
   {%- if page.content != blank -%}
     <div class="richtext">{{ page.content }}</div>
+  {%- endif -%}
+  {%- if aides contains page.handle -%}
+    <nav class="pl-aide" aria-labelledby="aide-suite">
+      <h2 id="aide-suite">Besoin d'autre chose ?</h2>
+      <ul role="list">{% for link in linklists['pagelune-pied'].links %}{% unless link.url contains page.handle %}<li><a href="{{ link.url }}">{{ link.title | escape }}</a></li>{% endunless %}{% endfor %}</ul>
+    </nav>
   {%- endif -%}
 {% endblock %}

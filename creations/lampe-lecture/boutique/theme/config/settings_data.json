@@ -16,14 +16,14 @@
       "accent": "#23305C",
       "interactive": "#23305C"
     },
-    "type_primary_font": "figtree_n4",
-    "type_heading_font": "fraunces_n6",
+    "type_primary_font": "fira_sans_n4",
+    "type_heading_font": "fira_sans_n4",
     "border_radius_buttons": "rounded",
     "border_radius_cards": "rounded",
     "border_radius_forms": "rounded",
     "storefront_name": "PageLune",
     "pl_livraison_min": 7,
     "pl_livraison_max": 12,
-    "pl_bandeau": "Le duo : 2 lampes, 44,99 €, livraison incluse"
+    "pl_bandeau": ""
   }
 }

@@ -1,0 +1,40 @@
+{% doc %}
+  « Choisis ton lot » : le duo, deux duos, une seule lampe. Accueil et panier vide.
+
+  @example
+  {% render 'pl-etal' %}
+{% enddoc %}
+{%- liquid
+  assign lampe = all_products['lampe-de-lecture-pagelune']
+  assign v_duo = lampe.variants[0]
+  assign v_un = lampe.variants[1]
+  assign par_lampe = v_duo.price | plus: 1 | divided_by: 2
+  assign double_duo = v_duo.price | times: 2
+  assign url_un = lampe.url | append: '?variant=' | append: v_un.id
+-%}
+<section class="pl-rayon">
+  <h2>Choisis ton lot</h2>
+  <div class="pl-etal" tabindex="0" role="region" aria-label="Les lots">
+    <form method="post" action="{{ routes.cart_add_url }}">
+      <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-duo.jpg', sizes: '(min-width: 800px) 300px, 60vw' %}<span>PageLune, lot de 2 lampes de lecture à pince</span></a>
+      {% render 'pl-prix', cents: v_duo.price %}
+      <p>{{ par_lampe | money_without_currency }} € la lampe</p>
+      <p>Livraison incluse</p>
+      <input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button>
+    </form>
+    <form method="post" action="{{ routes.cart_add_url }}">
+      <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-cadeau.jpg', sizes: '(min-width: 800px) 300px, 60vw' %}<span>2 duos PageLune : un à garder, un à offrir</span></a>
+      {% render 'pl-prix', cents: double_duo %}
+      <p>4 lampes, {{ par_lampe | money_without_currency }} € la lampe</p>
+      <p>Livraison incluse</p>
+      <input type="hidden" name="id" value="{{ v_duo.id }}"><input type="hidden" name="quantity" value="2"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button>
+    </form>
+    <form method="post" action="{{ routes.cart_add_url }}">
+      <a href="{{ url_un }}">{% render 'pl-img', nom: 'pagelune-une.jpg', sizes: '(min-width: 800px) 300px, 60vw' %}<span>PageLune, une seule lampe de lecture à pince</span></a>
+      {% render 'pl-prix', cents: v_un.price %}
+      <p>Rien que pour toi</p>
+      <p>Livraison incluse</p>
+      <input type="hidden" name="id" value="{{ v_un.id }}"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button>
+    </form>
+  </div>
+</section>

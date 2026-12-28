@@ -63,10 +63,10 @@
   },
   "cart": {
     "checkout": "Passer au paiement",
-    "title": "Ta prochaine nuit blanche",
+    "title": "Ton panier",
     "remove": "Supprimer : {{ title }}",
-    "empty": "Ton panier dort encore.",
-    "empty_description": "Réveille-le avec deux petites lampes.",
+    "empty": "Ton panier PageLune est vide.",
+    "empty_description": "Le duo : 2 lampes de lecture, livraison incluse.",
     "icon_label": {
       "one": "Panier (1 article)",
       "other": "Panier ({{ count }} articles)"

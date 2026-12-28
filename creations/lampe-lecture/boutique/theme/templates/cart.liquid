@@ -1,5 +1,5 @@
 {%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
-{% block 'container', class: 'w-full max-w-page mx-auto px-margin' %}
+{% block 'container', class: 'pl-panier w-full max-w-page mx-auto px-margin' %}
 <s-cart class="block py-12" id="cart" data-partials="cart-items,cart-count">
 {% partial 'cart-items' %}
 {%- comment -%} standard_event_data encodes the less-than character as <,
@@ -15,10 +15,11 @@
 </div>
 
 {% if cart.item_count > 0 %}
+  {% render 'pl-compte', bravo: true %}
   {% form 'cart', cart %}
     <div class="flex flex-col lg:grid lg:grid-cols-[1fr_400px] lg:gap-12 lg:items-start">
       {%- comment -%} Cart items {%- endcomment -%}
-      <div class="divide-y divide-border">
+      <div class="pl-lignes divide-y divide-border">
         {% for item in cart.items %}
           {%- comment -%} First 3 rows eager, rest lazy — above-the-fold threshold {%- endcomment -%}
           {%- if forloop.index <= 3 -%}{%- assign cart_lazy = false -%}{%- else -%}{%- assign cart_lazy = true -%}{%- endif -%}
@@ -39,9 +40,10 @@
       </div>
 
       {%- comment -%} Order summary panel {%- endcomment -%}
-      <div class="mt-10 lg:mt-0 lg:sticky lg:top-8 [view-transition-name:cart-total]">
+      <div class="pl-somme lg:sticky lg:top-8 [view-transition-name:cart-total]">
         <div class="bg-surface-secondary p-6 lg:p-8">
           {% render 'pl-mieux' %}
+          {% render 'pl-compte' %}
           {% render 'cart-discount-list', cart: cart, class: 'mb-4' %}
 
           {%- comment -%} Estimated total row {%- endcomment -%}
@@ -50,10 +52,10 @@
             <span class="text-xl font-medium" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
           </div>
 
-          <p class="pl-petit pb-4 m-0">Livraison incluse, estimée {{ quand }}.<br>14 jours pour changer d'avis, garantie 2 ans.</p>
+          <p class="pl-petit pb-4 m-0">Livraison estimée <strong>{{ quand }}</strong></p>
           {%- comment -%} Checkout button {%- endcomment -%}
           <span id="checkout-description" class="sr-only">{{ 'cart.checkout_description' | t }}</span>
-          {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}Payer, {{ cart.total_price | money_without_currency }} €{% endblock %}
+          {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}Passer la commande ({{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}){% endblock %}
           <p class="pl-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
 
           {%- comment -%} Additional checkout buttons are server-rendered by Shopify when accelerated checkout methods are available. The platform class is required by Shopify's injected markup. {%- endcomment -%}
@@ -67,15 +69,17 @@
       </div>
     </div>
   {% endform %}
+  {% render 'pl-suite-panier' %}
 {% else %}
-  <div class="flex flex-col items-center justify-center py-16 text-center">
-    <div class="mb-6">
-      <span class="inline-flex items-center justify-center shrink-0 size-6 text-on-surface-secondary" aria-hidden="true">{{- 'icon-cart.svg' | inline_asset_content -}}</span>
+  <div class="pl-vide">
+    {% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Les deux lampes PageLune', sizes: '180px' %}
+    <div>
+      {% block 'text', variant: 'lg' %}{{ 'cart.empty' | t }}{% endblock %}
+      {% block 'text', variant: 'md' %}{{ 'cart.empty_description' | t }}{% endblock %}
+      {% block 'button', url: all_products['lampe-de-lecture-pagelune'].url, variant: 'button-primary', class: 'pl-btn pl-achat' %}{{- 'cart.continue_shopping' | t -}}{% endblock %}
     </div>
-    {% block 'text', variant: 'lg', class: 'text-on-surface mb-2' %}{{ 'cart.empty' | t }}{% endblock %}
-    {% block 'text', variant: 'md', class: 'text-on-surface-secondary mb-8' %}{{ 'cart.empty_description' | t }}{% endblock %}
-    {% block 'button', url: all_products['lampe-de-lecture-pagelune'].url, variant: 'button-primary', class: 'pl-btn pl-achat' %}{{- 'cart.continue_shopping' | t -}}{% endblock %}
   </div>
+  {% render 'pl-etal' %}
 {% endif %}
 {% endpartial %}
 </s-cart>

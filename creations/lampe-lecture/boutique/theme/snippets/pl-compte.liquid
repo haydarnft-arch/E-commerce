@@ -1,0 +1,39 @@
+{% doc %}
+  Le calcul du panier : prix à l'unité barré, avantage du duo, livraison.
+
+  @param {boolean} [bravo] - true pour le bandeau vert seul, sans le détail
+
+  @example
+  {% render 'pl-compte', bravo: true %}
+{% enddoc %}
+{%- liquid
+  assign lampe = all_products['lampe-de-lecture-pagelune']
+  assign v_duo = lampe.variants[0]
+  assign v_un = lampe.variants[1]
+  assign duos = 0
+  assign nb = 0
+  for ligne in cart.items
+    if ligne.variant_id == v_duo.id
+      assign duos = duos | plus: ligne.quantity
+      assign ajout = ligne.quantity | times: 2
+      assign nb = nb | plus: ajout
+    elsif ligne.variant_id == v_un.id
+      assign nb = nb | plus: ligne.quantity
+    endif
+  endfor
+  assign seules = nb | times: v_un.price
+  assign gain = v_un.price | times: 2 | minus: v_duo.price | times: duos
+-%}
+{%- if bravo -%}
+{%- if gain > 0 -%}
+<div class="pl-bravo"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="11"/><path d="m7 12.500 3.500 3.500L17 9"/></svg><p><strong>Bon choix : tu économises {{ gain | money_without_currency }} €</strong><span><s>{{ seules | money_without_currency }} €</s> à l'unité, tu paies {{ cart.total_price | money_without_currency }} €</span></p></div>
+{%- endif -%}
+{%- else -%}
+<dl class="pl-compte">
+  {%- if gain > 0 -%}
+  <div><dt>{{ nb }} lampes, prix à l'unité</dt><dd><s>{{ seules | money_without_currency }} €</s></dd></div>
+  <div class="pl-gain"><dt>Avantage duo</dt><dd>- {{ gain | money_without_currency }} €</dd></div>
+  {%- endif -%}
+  <div><dt>Livraison</dt><dd>Incluse</dd></div>
+</dl>
+{%- endif -%}

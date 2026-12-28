@@ -1,0 +1,13 @@
+{% doc %}
+  Dans le panier, pour un duo : le prix des mêmes lampes achetées à l'unité, barré.
+
+  @param {line_item} item - La ligne du panier
+
+  @example
+  {% render 'pl-barre', item: item %}
+{% enddoc %}
+{%- assign lampe = all_products['lampe-de-lecture-pagelune'] -%}
+{%- if item.variant_id == lampe.variants[0].id -%}
+{%- assign seules = lampe.variants[1].price | times: 2 | times: item.quantity -%}
+{%- if seules > item.line_price %}<span class="pl-avant"><span class="visually-hidden">au lieu de</span> <s>{{ seules | money_without_currency }} €</s> à l'unité</span>{% endif -%}
+{%- endif -%}

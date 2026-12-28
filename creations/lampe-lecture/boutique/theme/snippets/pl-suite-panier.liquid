@@ -1,0 +1,40 @@
+{% doc %}
+  Sous le panier plein : ce que la lampe va changer, le duo à offrir, les garanties, les questions.
+
+  @example
+  {% render 'pl-suite-panier' %}
+{% enddoc %}
+{%- assign v_duo = all_products['lampe-de-lecture-pagelune'].variants[0] -%}
+{%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
+<div class="pl-suite-panier">
+  <section class="pl-envie">
+    {% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Au lit, une personne dort et l'autre lit à la lumière de la lampe", sizes: '(min-width: 800px) 50vw, 100vw' %}
+    <div>
+      <h2>Bientôt, tu finis ton chapitre</h2>
+      <ul class="pl-coches"><li>Ta page éclairée, la grande lumière éteinte</li><li>Une lumière chaude, froide ou mélangée</li><li>Pincée sur ton livre, sur ton gilet, ou posée</li></ul>
+    </div>
+  </section>
+  <section class="pl-panneau">
+    <h2>Commande l'esprit tranquille</h2>
+    {% render 'pl-rassure' %}
+  </section>
+  {%- if v_duo.available -%}
+  <form class="pl-panneau pl-encore" method="post" action="{{ routes.cart_add_url }}">
+    {% render 'pl-img', nom: 'pagelune-cadeau.jpg', alt: 'Deux lampes PageLune sur du papier cadeau', sizes: '160px' %}
+    <div>
+      <h2>Un duo à offrir ?</h2>
+      <p>2 lampes pour quelqu'un qui lit tard.</p>
+      <p><strong>{{ v_duo.price | money_without_currency }} €</strong>, livraison incluse</p>
+      <input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-contour">Ajouter un duo</button>
+    </div>
+  </form>
+  {%- endif -%}
+  <section class="pl-panneau">
+    <h2>Avant de commander</h2>
+    <div class="pl-plis">
+      <details><summary>Je la reçois quand ?</summary><div>Si tu commandes aujourd'hui, la livraison est estimée {{ quand }}. Tu reçois un e-mail quand ton colis part.</div></details>
+      <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
+      <details><summary>Et si elle a un défaut ?</summary><div>La garantie légale de conformité te couvre pendant 2 ans, et on paie le retour.</div></details>
+    </div>
+  </section>
+</div>

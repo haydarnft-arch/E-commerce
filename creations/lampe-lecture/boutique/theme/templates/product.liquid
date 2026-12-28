@@ -7,6 +7,7 @@
   assign par_lampe = v_duo.price | plus: 1 | divided_by: 2
   assign ecart = v_duo.price | minus: v_un.price
   assign gain = v_un.price | times: 2 | minus: v_duo.price
+  assign seules = v_un.price | times: 2
   assign double_duo = v_duo.price | times: 2
   assign note = product.metafields.reviews.rating.value
   assign nb_avis = product.metafields.reviews.rating_count.value
@@ -21,11 +22,6 @@
 
 {% block 'container', class: 'pl-fiche' %}
   <s-view-event class="block" view-event-trigger="connect" view-event-payload="{{ product | standard_event_data: 'view', context: 'page' | escape }}">
-  <form class="pl-demande" action="/pages/pagelune-questions" role="search" data-demande>
-    <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.500" cy="10.500" r="6.500"/><path d="m15.500 15.500 5 5"/></svg>
-    <input type="search" name="q" aria-label="Pose une question sur la lampe" placeholder="Pose une question sur la lampe" autocomplete="off" enterkeyhint="search">
-    <p role="status" hidden></p>
-  </form>
   <div class="pl-produit" id="haut">
     <div class="pl-tete">
       <p class="pl-marque"><a href="/pages/pagelune-a-propos">Découvrir PageLune</a>{% if nb_avis > 0 %}<a href="#avis">{{ note.rating }} sur {{ note.scale_max }} ({{ nb_avis }} avis)</a>{% else %}<span>Nouveau</span>{% endif %}</p>
@@ -97,11 +93,10 @@
         {% partial 'product-form' %}
         <script type="application/json" data-product-view-payload>{{ product | standard_event_data: 'view' }}</script>
         {%- assign product_form_error_id = 'product-form-error-' | append: product.id -%}
-        {%- assign morceaux = current_variant.price | money_without_currency | split: ',' -%}
         {% form 'product', product %}
-          <p class="pl-prix-a"><span class="visually-hidden">{{ current_variant.price | money_without_currency }} €</span><span aria-hidden="true">{{ morceaux[0] }}<sup>{{ morceaux[1] | default: '00' }} €</sup></span></p>
+          {% render 'pl-prix', cents: current_variant.price %}
           <p class="pl-ligne"><a href="/pages/pagelune-retours">14 jours pour changer d'avis</a></p>
-          {% if est_duo %}<p class="pl-ligne"><mark class="pl-vert">{{ gain | money_without_currency }} € de moins</mark> que 2 lampes prises à l'unité</p>{% endif %}
+          {% if est_duo %}<p class="pl-ligne">2 lampes à l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Tu économises {{ gain | money_without_currency }} €</mark></p>{% endif %}
           <p class="pl-ligne">Livraison <strong>incluse</strong>, estimée <strong>{{ quand }}</strong>. <a href="/pages/pagelune-livraison">Détails</a></p>
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
             <fieldset class="pl-formats">
@@ -206,9 +201,10 @@
   <p>La garantie légale de conformité te couvre pendant 2 ans. Si la lampe a un défaut, on paie le retour. <a href="/pages/pagelune-retours">Voir plus</a></p>
   <h3>Contacts</h3>
   <dl class="pl-contacts">
-    <dt>Fabricant</dt><dd>Lanxi Baocheng Electric Technology Co., Ltd., Lanxi City, Zhejiang, Chine <mark>[contact à compléter]</mark></dd>
-    <dt>Responsable dans l'Union européenne</dt><dd>SUCCESS COURIER SL, Calle Rio Tormes 1, planta 1, derecha oficina 3, 28947 Fuenlabrada, Madrid, Espagne <mark>[e-mail à compléter]</mark></dd>
+    <dt>Fabricant</dt><dd>Lanxi Baocheng Electric Technology Co., Ltd., Qiyi Village, Lanjiang Street, Lanxi City, Zhejiang, Chine, runtoworld@163.com</dd>
+    <dt>Responsable dans l'Union européenne</dt><dd>SUCCESS COURIER SL, Calle Rio Tormes 1, planta 1, derecha oficina 3, 28947 Fuenlabrada, Madrid, Espagne, successservice2@hotmail.com</dd>
     <dt>Lot</dt><dd>20250801-P</dd>
+    <dt>Référence</dt><dd>12000053426529719-W0006-01</dd>
   </dl>
   <h3>Documents de sécurité</h3>
   <p>Hors de portée des enfants de moins de 3 ans. <a href="/pages/pagelune-precautions">Toutes les précautions</a></p>
@@ -270,5 +266,4 @@
 </section>
 </div>
 
-{% render 'pl-fin', prix: p_duo %}
 <div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}2 lampes, {{ p_duo }}{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span>Livraison incluse</span></p></div>
