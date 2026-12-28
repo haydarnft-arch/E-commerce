@@ -6,10 +6,9 @@ Rien n'est créé ni dépensé. Réglages de base : `creations/masseur-nuque/lan
 |---|---|
 | Campagne | Shopping standard, créée en pause |
 | Budget total | 210 € affichés sur 7 jours, environ 259,56 € payés |
-| Clic maximum | 0,27 € (décision de l'utilisateur, 28/12 au soir ; remplace 0,40 €) ; c'est un plafond. Proposé, pas encore validé : 0,40 € si le budget du jour ne part pas après 2 jours |
+| Clic maximum | 0,40 € en CPC manuel, dès le premier jour (décision finale de l'utilisateur, 28/12 au soir) ; c'est un plafond |
 | Pause | 100 clics sans vente (proposé, pas encore validé : 300 clics) |
 | But de la semaine | Un test : voir si ça vend. L'utilisateur accepte de perdre le budget (259,56 € au plus). Prix gardé : duo à 44,99 € |
-| Verdict à 0,27 € (jusqu'à 777 clics) | équilibre vers 16 ventes, soit 2 acheteurs sur 100 |
 | Verdict à 0,40 € (525 clics) | moins de 8 ventes : problème ; 8 à 15 : clic trop cher ; 16 ou plus : rentable |
 
 ## L'annonce Shopping (choix de l'utilisateur, 28/12 au soir)
@@ -17,6 +16,7 @@ Rien n'est créé ni dépensé. Réglages de base : `creations/masseur-nuque/lan
 - Titre : « Lot de 2 lampes de lecture à pince, sans fil, 3 teintes de lumière, PageLune ». À poser sur la variante « Le duo, 2 lampes », dans Google Merchant Center. Ne pas renommer le produit Shopify : la variante « Une seule lampe » porterait alors « Lot de 2 ».
 - Photo : `pagelune-duo.jpg`, gardée après contrôle en petite taille (les 2 lampes se voient tout de suite, fond clair).
 - Lot fait par nous : indiquer « multipack 2 ». Vérifier au moment de créer la fiche les règles Google sur les images créées par IA.
+- Phrase à côté du prix, gardée : « Tu économises 24,99 € » avec 69,98 € barré. Ne pas reproposer « La 2e lampe pour 10 € de plus ».
 - Retours : 30 jours sur tout le site. Le retour reste à la charge du client.
 
 ## Mots à exclure : aucun
