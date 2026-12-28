@@ -1,0 +1,27 @@
+{% doc %}
+  La lampe qu'on touche. Trois photos superposées : éteinte, chaude, froide. Géré par assets/pl-boutique.js.
+
+  @param {boolean} [reglages] - true pour montrer les teintes et l'intensité
+  @param {boolean} [vite] - true si la scène est en haut de la page
+
+  @example
+  {% render 'pl-scene', reglages: true %}
+{% enddoc %}
+<div class="pl-scene">
+  {% render 'pl-img', nom: 'pagelune-eteinte.jpg', alt: 'Un livre ouvert sur un lit, la nuit, avec deux lampes de lecture PageLune', vite: vite %}
+  {% render 'pl-img', nom: 'pagelune-allumee.jpg', class: 'pl-calque chaud', vite: vite %}
+  {% render 'pl-img', nom: 'pagelune-froide.jpg', class: 'pl-calque froid' %}
+  <button type="button" class="pl-touche une" data-lampe aria-pressed="false" aria-label="Allumer ou éteindre les lampes"></button>
+  <button type="button" class="pl-touche deux" data-lampe tabindex="-1" aria-hidden="true"></button>
+</div>
+{% if reglages %}
+<div class="pl-reglages">
+  <div class="pl-teintes" role="group" aria-label="Teinte de la lumière">
+    <button type="button" data-teinte="chaude" aria-pressed="true">Chaude</button>
+    <button type="button" data-teinte="froide" aria-pressed="false">Froide</button>
+    <button type="button" data-teinte="deux" aria-pressed="false">Les deux</button>
+  </div>
+  <label class="pl-force"><span>Intensité</span><input type="range" min="25" max="100" value="100" data-force></label>
+</div>
+{% endif %}
+<p class="visually-hidden" role="status" data-dit></p>

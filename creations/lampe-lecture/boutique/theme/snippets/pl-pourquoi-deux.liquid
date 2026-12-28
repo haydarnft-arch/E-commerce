@@ -1,0 +1,20 @@
+{% doc %}
+  « La première finit toujours sur l'autre table de nuit. » Trois raisons de prendre le duo.
+
+  @param {string} url - Où mène le bouton
+
+  @example
+  {% render 'pl-pourquoi-deux', url: '#choix' %}
+{% enddoc %}
+{% block 'container', class: 'pl-nuit pl-pourquoi' %}
+  <div class="pl-pourquoi-photo">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte au lit, chacune avec sa lampe pincée sur son livre' %}</div>
+  <div class="pl-pourquoi-texte">
+    {% block 'heading', tag: 'h2', class: 'pl-titre' %}La première finit toujours sur l'autre table de nuit.{% endblock %}
+    <dl>
+      <div><dt>Vous lisez à deux ?</dt><dd>Une chacun.</dd></div>
+      <div><dt>Tu lis seul ?</dt><dd>Une au lit, une dans le sac.</dd></div>
+      <div><dt>Tu offres ?</dt><dd>Une à offrir, une à garder.</dd></div>
+    </dl>
+    <p class="pl-achat-zone"><a class="pl-btn pl-achat" href="{{ url }}">Prendre les deux</a></p>
+  </div>
+{% endblock %}

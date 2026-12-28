@@ -1,0 +1,17 @@
+{% doc %}
+  Dernière section : « Encore une page ? » et le bouton d'achat.
+
+  @param {string} url - Où mène le bouton
+  @param {string} prix - Prix du duo
+
+  @example
+  {% render 'pl-fin', url: '#choix', prix: '44,99 €' %}
+{% enddoc %}
+{% block 'container', class: 'pl-nuit pl-tableau pl-fin' %}
+  {% render 'pl-img', nom: 'pagelune-une-heure-du-matin.jpg', alt: 'Une personne lit cachée sous la couette, le réveil indique une heure du matin' %}
+  <div>
+    {% block 'heading', tag: 'h2', class: 'pl-geant' %}Juste un chapitre.{% endblock %}
+    {% block 'text', class: 'pl-lead' %}On ne juge pas. On éclaire.{% endblock %}
+    <p class="pl-achat-zone"><a class="pl-btn pl-achat" href="{{ url }}">Prendre les deux, {{ prix }}</a><span class="pl-petit">2 lampes, livraison incluse</span></p>
+  </div>
+{% endblock %}

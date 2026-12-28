@@ -1,43 +1,42 @@
 {% doc %}
-  Dans le panier : propose le lot quand il revient moins cher que les tortues déjà choisies, ou le Duo quand il n'y en a qu'une.
-  Le clic est géré dans assets/pl-boutique.js (ajoute le lot, puis retire les unités).
+  Dans le panier : propose le duo quand il y a 1 ou 2 lampes à l'unité, puis rappelle les piles.
+  Le clic est géré dans assets/pl-boutique.js (ajoute le duo, puis retire les unités).
 
   @example
   {% render 'pl-mieux' %}
 {% enddoc %}
 {%- liquid
-  assign tortue = all_products['masseur-nuque-epaules']
-  assign v_un = tortue.variants[0]
-  assign v_duo = tortue.variants[1]
+  assign lampe = all_products['lampe-de-lecture-pagelune']
+  assign v_duo = lampe.variants[0]
+  assign v_un = lampe.variants[1]
   assign unites = 0
-  assign autres = 0
+  assign duos = 0
   for ligne in cart.items
     if ligne.variant_id == v_un.id
       assign unites = unites | plus: ligne.quantity
-    else
-      assign autres = autres | plus: ligne.quantity
+    elsif ligne.variant_id == v_duo.id
+      assign duos = duos | plus: ligne.quantity
     endif
   endfor
-  assign lot = false
-  if autres == 0 and unites == 1
-    assign lot = v_duo
-    assign ecart = v_duo.price | minus: v_un.price
-  elsif autres == 0 and unites == 2
-    assign lot = v_duo
-    assign ecart = v_un.price | times: 2 | minus: v_duo.price
-  endif
+  assign lampes = duos | times: 2 | plus: unites
+  assign piles = lampes | times: 2
+  assign ecart = v_duo.price | minus: v_un.price
+  assign moins = v_un.price | times: 2 | minus: v_duo.price
 -%}
-{%- if lot and lot.available -%}
+{%- if duos == 0 and unites > 0 and unites < 3 and v_duo.available -%}
 <div class="pl-mieux">
-  <img src="{{ 'pl-duo.jpg' | asset_url }}" alt="" width="96" height="96" loading="lazy">
+  {% render 'pl-img', nom: 'pagelune-duo.jpg', sizes: '96px' %}
   <div>
     {%- if unites == 1 -%}
-      <p><strong>On va te la piquer.</strong> La deuxième pour {{ ecart | money_without_currency }} € de plus.</p>
+      <p><strong>Et l'autre côté du lit ?</strong> La deuxième pour {{ ecart | money_without_currency | remove: ',00' }} € de plus.</p>
     {%- else -%}
-      <p><strong>{{ unites }} tortues ? Prends le lot.</strong> C'est pareil, avec {{ ecart | money_without_currency }} € de moins.</p>
+      <p><strong>Prends plutôt le duo.</strong> Les mêmes lampes, {{ moins | money_without_currency }} € de moins.</p>
     {%- endif -%}
-    <button type="button" class="pl-btn" data-mieux="{{ lot.id }}" data-retire="{{ v_un.id }}">Passer au Duo, {{ lot.price | money_without_currency }} €</button>
-    <p class="pl-mieux-rate" role="alert" hidden>Ça n'a pas marché. Réessaie, ton panier n'a pas bougé.</p>
+    <button type="button" class="pl-btn" data-mieux="{{ v_duo.id }}" data-retire="{{ v_un.id }}">Passer au duo, {{ v_duo.price | money_without_currency }} €</button>
+    <p class="pl-rate" role="alert" hidden>Ça n'a pas marché. Réessaie, ton panier n'a pas bougé.</p>
   </div>
 </div>
+{%- elsif duos > 0 -%}
+<p class="pl-bravo">Bon choix : une chacun, et {{ moins | times: duos | money_without_currency }} € de moins que deux lampes à l'unité.</p>
 {%- endif -%}
+{%- if piles > 0 -%}<p class="pl-piles">Pense aux piles : {{ piles }} AAA pour ta commande. Elles ne sont pas fournies.</p>{%- endif -%}

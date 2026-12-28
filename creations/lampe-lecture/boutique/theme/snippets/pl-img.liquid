@@ -1,0 +1,16 @@
+{% doc %}
+  Une photo rangée dans Contenu > Fichiers, servie à la bonne taille.
+
+  @param {string} nom - Nom du fichier, par exemple pagelune-gilet.jpg
+  @param {string} [alt] - Ce que montre la photo. Vide si elle est décorative.
+  @param {string} [class] - Classes CSS
+  @param {string} [sizes] - Largeur affichée
+  @param {boolean} [vite] - true pour la première photo de la page
+
+  @example
+  {% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe sur un gilet' %}
+{% enddoc %}
+{%- assign img = images[nom] -%}
+{%- if img -%}
+<img src="{{ img | image_url: width: 900 }}" srcset="{{ img | image_url: width: 480 }} 480w, {{ img | image_url: width: 800 }} 800w, {{ img | image_url: width: 1200 }} 1200w, {{ img | image_url: width: 1500 }} 1500w" sizes="{{ sizes | default: '(min-width: 800px) 50vw, 100vw' }}" width="{{ img.width }}" height="{{ img.height }}" alt="{{ alt | escape }}"{% if class != blank %} class="{{ class }}"{% endif %} loading="{% if vite %}eager{% else %}lazy{% endif %}"{% if vite %} fetchpriority="high"{% endif %} decoding="async">
+{%- endif -%}

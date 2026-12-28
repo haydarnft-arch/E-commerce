@@ -1,0 +1,72 @@
+{%- comment -%} Accueil PageLune : la nuit s'éclaire, le duo, l'un lit l'autre dort, partout, pourquoi deux, les questions. {%- endcomment -%}
+{%- liquid
+  assign lampe = all_products['lampe-de-lecture-pagelune']
+  assign v_duo = lampe.variants[0]
+  assign v_un = lampe.variants[1]
+  assign par_lampe = v_duo.price | plus: 1 | divided_by: 2
+  assign ecart = v_duo.price | minus: v_un.price
+  assign moins = v_un.price | times: 2 | minus: v_duo.price
+-%}
+{%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
+
+{% block 'container', class: 'pl-nuit pl-heros', attributes: 'data-nuit="1100"' %}
+  <div class="pl-heros-grille">
+    <div class="pl-heros-texte">
+      {% block 'heading', tag: 'h1', class: 'pl-geant' %}Encore une page.{% endblock %}
+      {% block 'text', class: 'pl-lead' %}Deux petites lampes de lecture à pince : une pour toi, une pour l'autre côté du lit.{% endblock %}
+    </div>
+    <div class="pl-heros-scene">{% render 'pl-scene', vite: true %}</div>
+    <div class="pl-heros-achat pl-achat-zone">
+      {% block 'button', url: lampe.url, variant: 'button-primary', class: 'pl-btn pl-achat' %}Prendre les deux, {{ p_duo }}{% endblock %}
+      {% block 'text', class: 'pl-petit' %}Livraison incluse, estimée {% render 'pl-livraison', mode: 'complet' %}.{% endblock %}
+    </div>
+  </div>
+{% endblock %}
+
+{% block 'container', class: 'pl-duo' %}
+  <a class="pl-duo-photo" href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Les deux lampes de lecture PageLune, blanches, avec leur pince et leur col souple' %}</a>
+  <div class="pl-duo-texte pl-achat-zone">
+    {% block 'heading', tag: 'h2', class: 'pl-h2' %}Le duo{% endblock %}
+    <p class="pl-gros-prix">{{ p_duo }} <span>les deux, livraison incluse</span></p>
+    <ul class="pl-liste">
+      <li>Une pince large, un col souple que tu tournes vers ta ligne.</li>
+      <li>Lumière chaude, froide, ou les deux mélangées. Intensité réglable.</li>
+      <li>Aucun câble : 2 piles AAA par lampe, non fournies.</li>
+    </ul>
+    <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-btn pl-achat">Prendre les deux</button></form>
+    <p class="pl-petit">{{ par_lampe | money_without_currency }} € la lampe. Une seule te suffit ? <a href="{{ lampe.url }}?variant={{ v_un.id }}">{{ v_un.price | money_without_currency }} €</a>, donc la deuxième coûte {{ ecart | money_without_currency | remove: ',00' }} € de plus.</p>
+  </div>
+{% endblock %}
+
+{% block 'container', class: 'pl-nuit pl-tableau' %}
+  {% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Dans un lit, une personne dort sous la couette et l'autre lit à la lumière de la lampe" %}
+  <div>
+    {% block 'heading', tag: 'h2', class: 'pl-titre' %}L'un lit, l'autre dort.{% endblock %}
+    {% block 'text', class: 'pl-lead' %}Tu éclaires ta page, pas toute la chambre. La grande lumière reste éteinte.{% endblock %}
+  </div>
+{% endblock %}
+
+{% block 'container', class: 'pl-drap pl-cote' %}
+  {% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre, dans un fauteuil' %}
+  <div>
+    {% block 'heading', tag: 'h2', class: 'pl-h2' %}Elle te suit partout.{% endblock %}
+    {% block 'text', class: 'pl-p' %}Sur ton livre, sur ton gilet, ou debout toute seule sur sa pince. Au lit, dans le train, sous la tente : pas de prise à chercher, pas de recharge à attendre.{% endblock %}
+  </div>
+{% endblock %}
+
+{% render 'pl-pourquoi-deux', url: lampe.url %}
+
+{% block 'container', class: 'pl-blanc pl-sec', attributes: 'aria-labelledby="titre-faq"' %}
+  <div class="pl-etroit">
+    {% block 'heading', tag: 'h2', class: 'pl-h2', attributes: 'id="titre-faq"' %}Avant d'éteindre la grande lumière{% endblock %}
+    <div class="pl-plis">
+      <details><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
+      <details><summary>Les piles sont fournies ?</summary><div>Non. Il te faut 2 piles AAA par lampe, soit 4 pour le duo.</div></details>
+      <details><summary>Elle arrive quand ?</summary><div>Pour une commande passée aujourd'hui, elle est estimée {% render 'pl-livraison', mode: 'complet' %}. La livraison est incluse.</div></details>
+      <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
+    </div>
+  </div>
+{% endblock %}
+
+{% render 'pl-fin', url: lampe.url, prix: p_duo %}
+<div class="pl-suit" inert><p><strong>2 lampes, {{ p_duo }}</strong><span>Livraison incluse</span></p>{% block 'button', url: lampe.url, variant: 'button-primary', class: 'pl-btn pl-achat' %}Voir le duo{% endblock %}</div>

@@ -1,0 +1,6 @@
+{% block 'container', class: 'pl-page' %}
+  {% block 'heading', tag: 'h1', class: 'pl-h2 mb-6' %}{{ page.title | escape }}{% endblock %}
+  {%- if page.content != blank -%}
+    <div class="richtext">{{ page.content }}</div>
+  {%- endif -%}
+{% endblock %}
