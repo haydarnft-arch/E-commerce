@@ -1,0 +1,48 @@
+# Thème, fiche et panier
+
+Lire d'abord la compétence `Shopify:editing-themes`.
+
+## Choisir la base
+- **Plusieurs produits, vêtements** : base Horizon + morceaux Vander (`boutique/outils/theme-vander/`, assemblés par `boutique/outils/build_theme.py`).
+- **Un seul objet** : base du thème TurtleZen (`creations/masseur-nuque/boutique/theme/`). Ordre et dépendances : `INSTALLER.md` du même dossier. **Ce code ne marche pas tel quel dans Horizon.**
+
+## Morceaux réutilisables
+| Besoin | TurtleZen (`theme/`) | Vander (`theme-vander/`) |
+|---|---|---|
+| Date de livraison calculée, sans dimanche ni férié | `snippets/tz-livraison.liquid` | `snippets/vander-livraison.liquid` |
+| Étapes de livraison dans le panier | `snippets/tz-etapes.liquid` | |
+| Passer de l'unité au lot dans le panier | `snippets/tz-mieux.liquid` + `assets/tz-boutique.js` | |
+| Gain du lot en euros | `snippets/tz-gain.liquid` | |
+| Bouton d'achat qui suit | `assets/tz-boutique.js` | |
+| Formulaire de rétractation | `templates/page.retractation.liquid` | |
+| Barre « livraison offerte dès X € » | | `snippets/vander-seuil.liquid` |
+| Article assorti dans le panier | | `snippets/vander-complete-look.liquid` |
+| Rassurance sous le bouton | | `snippets/vander-rassurance.liquid` |
+| Guide des tailles | | `blocks/vander-guide-tailles.liquid` |
+| Vrai stock bas | | `snippets/vander-stock-carte.liquid` |
+
+`demarrer.py` copie les morceaux TurtleZen, et ceux de Vander avec `--vetement`. Les morceaux Vander s'appuient sur des fichiers d'Horizon (icônes) : les essayer avant de compter dessus dans un autre thème.
+**Ne jamais reprendre `tz-essai.liquid`** : faux avis et prix barrés, essai privé seulement.
+
+## Avant d'écrire dans Shopify
+1. `shop { name }` : est-ce la bonne boutique ? La liaison a déjà pointé vers Vander.
+2. Travailler sur un thème **non publié**. Jamais `theme_publish` sans un oui.
+3. Les écritures demandent un accord à l'écran : ne pas les lancer quand l'utilisateur dort.
+
+## Ordre d'installation
+Images dans Fichiers (noms exacts) → produits (unité = première variante, lot = deuxième) → pages → menus → thème → captures → réglages.
+
+## Pièges déjà payés
+- **La publication renvoie toute la copie de travail.** Le 15/12, un ancien `config/settings_data.json` a effacé le chat. Comparer ce fichier avec celui de Shopify avant, le relire après, garder `current.blocks`.
+- **Tout affiché « Épuisé »** : le tarif de livraison du marché n'était rattaché à aucun entrepôt (`originLocationsToAdd` dans `marketUpdate`).
+- La livraison se règle dans le **marché France**. Le seuil « offerte dès » est écrit aussi dans le thème : changer les deux.
+- Shopify refuse en silence un modèle dont un réglage sort de sa plage.
+- Une section n'accepte qu'un réglage « produit » : en mettre plusieurs dans une liste.
+- Le lot existe à deux endroits (variante et fiche) : même prix partout, un seul envoyé à Google.
+- Vérifier l'anglais oublié : bouton « Submit », e-mails, politique de confidentialité.
+- Dans le panier : ajouter le lot d'abord, retirer l'unité ensuite. Il n'est jamais vide.
+
+## Qualité
+- Un seul grand mouvement par page, coupé si le visiteur demande moins d'animations (`prefers-reduced-motion`).
+- Éviter le style « tout fait » : cartes identiques partout, dégradés, petits titres en majuscules au-dessus de chaque section.
+- Capture téléphone **et** ordinateur de l'accueil, de la fiche et du panier **rempli**. Puis clics réels : choix, ajout, passage au lot, paiement.

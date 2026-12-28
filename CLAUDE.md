@@ -31,3 +31,4 @@
 - Bibliothèque publicitaire Meta : pas de lecture automatique de facebook.com. Passer par l'accès officiel ou par les captures de l'utilisateur.
 - Reprise depuis un autre compte : lire `docs/REPRISE.md`. Le mettre à jour, puis commit et push, à chaque étape finie (demande de l'utilisateur, 24/12/2026).
 - Trouver un produit à vendre par Google Ads (très recherché, toute l'année) : compétence `produit-google-ads` (décision de l'utilisateur, 27/12/2026). Comparer les recherches : `systeme/suggestions.py`.
+- Monter une nouvelle boutique, ou une seule de ses étapes (marque, textes, thème, images, SEO, e-mails, ouverture) : compétence `nouvelle-boutique`, qui reprend les méthodes de Vander et TurtleZen (demande de l'utilisateur, 28/12/2026). Y ajouter chaque leçon apprise.

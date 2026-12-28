@@ -12,6 +12,8 @@ Demande de l'utilisateur : une boutique avec un pack qamis, musc, tapis, livre, 
 
 **Lampe de lecture à pince (proposée par l'utilisateur, 28/12) : À SURVEILLER.** Prix livré réel : 11,58 € taxes comprises (capture), soit 31,50 € de marge à 59,90 €. Manque : type de batterie et papiers CE. L'utilisateur doute qu'elle se vende cher (28/12) : 59,90 € seule n'est pas crédible, aucun vendeur vu à ce prix ; prix réaliste 25 à 35 €. Ne passe donc PAS devant le bracelet Garmin. Demande nette, mais batterie retirable obligatoire dès le 18/02/2027. Il faut une version à piles ou à batterie retirable, avec papiers et prix livré écrits. Si oui, elle passe devant la laisse. Détail : fin de `creations/produits-google-ads/DOSSIER.md`.
 
+**Nouvelle boutique (28/12) :** compétence `.claude/skills/nouvelle-boutique/` : méthodes Vander et TurtleZen, 5 guides et `demarrer.py`, qui prépare le dossier d'une nouvelle marque (essayé hors Shopify seulement).
+
 **Bilan du 27/12 : `docs/APPRENTISSAGES.md`.**
 
 ## ÉTAT ACTUEL (26/12, après-midi)
