@@ -14,6 +14,7 @@ document.querySelectorAll('[data-nuit]').forEach((n) => {
     n.style.setProperty('--ombre', 0.5 * (1 - f));
     lampes.forEach((l) => l.setAttribute('aria-pressed', String(e.on)));
     n.querySelectorAll('[data-teinte]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.teinte === e.teinte)));
+    n.parentElement.querySelectorAll('[data-texte]').forEach((t) => { t.hidden = t.dataset.texte !== e.teinte; });
   };
   let touche = false;
   lampes.forEach((l) => l.addEventListener('click', () => {
@@ -50,10 +51,14 @@ document.querySelectorAll('[data-nuit]').forEach((n) => {
 const vues = document.querySelector('[data-vues]');
 if (vues) {
   const b = [...document.querySelectorAll('[data-aller]')];
-  b.forEach((x) => x.addEventListener('click', () => vues.scrollTo({ left: x.dataset.aller * vues.clientWidth, behavior: calme.matches ? 'auto' : 'smooth' })));
+  b.forEach((x) => x.addEventListener('click', () => {
+    vues.scrollTo({ left: x.dataset.aller * vues.clientWidth, behavior: 'instant' });
+    if (!x.closest('.pl-vignettes')) vues.scrollIntoView({ block: 'center' });
+  }));
   vues.addEventListener('scroll', () => {
     const i = Math.round(vues.scrollLeft / vues.clientWidth);
-    b.forEach((x, k) => x.setAttribute('aria-current', String(k === i)));
+    vues.parentElement.toggleAttribute('data-suite', i > 0);
+    document.querySelectorAll('.pl-vignettes [data-aller]').forEach((x) => x.setAttribute('aria-current', String(Number(x.dataset.aller) === i)));
   }, { passive: true });
 }
 
@@ -72,7 +77,6 @@ if (suit) {
     const r = e.target.closest?.('input[name=Formule]');
     if (!r) return;
     suit.querySelector('[data-suit-nom]').textContent = r.dataset.nom;
-    suit.querySelector('button').textContent = r.dataset.bouton;
   });
 }
 
@@ -101,3 +105,67 @@ document.addEventListener('click', async (e) => {
   }
   location.assign(`${racine}cart`);
 });
+
+// Depuis la photo : on descend jusqu'à la lampe et elle s'allume dans la teinte choisie.
+document.querySelectorAll('[data-montre]').forEach((b) => b.addEventListener('click', () => {
+  document.querySelector('.pl-essaie')?.scrollIntoView({ block: 'center' });
+  document.querySelector(`.pl-essaie [data-teinte="${b.dataset.montre}"]`)?.click();
+}));
+
+// Une question touchée s'ouvre.
+const ouvre = (d) => {
+  if (!d) return;
+  d.open = true;
+  d.scrollIntoView({ block: 'center' });
+  d.querySelector('summary').focus({ preventScroll: true });
+};
+document.querySelectorAll('a[href^="#q-"]').forEach((a) => a.addEventListener('click', (e) => {
+  e.preventDefault();
+  ouvre(document.querySelector(a.hash));
+}));
+
+// Le champ « Pose une question » cherche la réponse dans la page.
+const demande = document.querySelector('[data-demande]');
+if (demande) {
+  const net = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const vides = new Set('les des une est elle que qui quoi pour dans avec sur est-ce quel quelle quelles comment combien peut lampe lampes'.split(' '));
+  const sens = { rechargeable: 'alimente', batterie: 'alimente', usb: 'alimente', recharge: 'alimente', charge: 'alimente', autonomie: 'alimente', pile: 'alimente', piles: 'alimente', lourde: 'legere', poids: 'legere', delai: 'livraison', recevoir: 'livraison', arrive: 'livraison', rembourse: 'retour', couleur: 'teinte', conjoint: 'gener', dort: 'gener', casse: 'defaut' };
+  const dit = demande.querySelector('[role=status]');
+  demande.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const mots = net(demande.q.value).split(/[^a-z0-9]+/).filter((m) => m.length > 2 && !vides.has(m)).flatMap((m) => [m, ...(sens[m] || '').split(' ')]).filter(Boolean).map((m) => m.slice(0, 6));
+    let mieux = null;
+    let max = 0;
+    document.querySelectorAll('.pl-plis-a > details').forEach((d) => {
+      const titre = net(d.querySelector('summary').textContent);
+      const texte = net(d.textContent);
+      const n = mots.reduce((s, m) => s + (titre.includes(m) ? 3 : texte.includes(m) ? 1 : 0), 0);
+      if (n > max) { max = n; mieux = d; }
+    });
+    dit.hidden = !!mieux;
+    if (mieux) ouvre(mieux);
+    else dit.innerHTML = 'Pas de réponse ici. <a href="/pages/pagelune-contact">Écris-nous</a>, on te répond.';
+  });
+}
+
+// Envoyer le lien de la page.
+document.querySelectorAll('[data-partage]').forEach((b) => b.addEventListener('click', async () => {
+  const lien = { title: document.title, url: location.href };
+  try {
+    if (navigator.share) return await navigator.share(lien);
+    await navigator.clipboard.writeText(lien.url);
+    if (b.textContent.trim()) b.textContent = 'Lien copié';
+    b.setAttribute('aria-label', 'Lien copié');
+  } catch { /* partage annulé */ }
+}));
+
+// Les onglets suivent la lecture.
+const onglets = [...document.querySelectorAll('.pl-onglets a:not(.haut)')];
+if (onglets.length) {
+  const suis = () => {
+    const ici = onglets.filter((a) => document.querySelector(a.hash).getBoundingClientRect().top < innerHeight * 0.4).pop() || onglets[0];
+    onglets.forEach((a) => (a === ici ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current')));
+  };
+  addEventListener('scroll', suis, { passive: true });
+  suis();
+}
