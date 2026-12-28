@@ -20,6 +20,24 @@ D'ici là, préparatifs seulement. Le tableau « petit budget » ci-dessous rest
 - TurtleZen : libre selon sa recherche à l'INPI. Domaine à vérifier.
 - Budget : colonne « recyclage couvert » sans masseur de test, soit 1 030,10 € avec Google, dont 191,20 € d'ouverture.
 
+## OUVRIR OU PAS : la réponse de NexLiving décide (28/12/2026)
+**Fait nouveau :** la règle batterie du 18 février (fichier 7, risque 9). Sans stock prouvé en Pologne ni version conforme, on vend du 12 janvier au 17 février, soit 37 jours. Google ne valide qu'au jour 9 à 14 : il reste **3 à 4 semaines de pub**.
+
+Calcul : `systeme/finance.py`, 80 % unités et 20 % duos, 22,47 € de marge moyenne, 10 % de retours, 297,60 € de pub payée par semaine, ouverture à 191,20 €.
+
+| Ventes par semaine | Gain par semaine, pub payée | Après 3 semaines, ouverture payée |
+|---|---|---|
+| 8 (attendu) | -117,88 € | -544,83 € |
+| 14 (test « gagnant ») | 16,92 € | **-140,44 €** |
+| 17 | 84,32 € | 61,75 € |
+| 25 | 264,04 € | 600,92 € |
+
+Il faut 17 ventes par semaine, dès la première semaine, pour ne rien perdre en 3 semaines. Un test « gagnant » à 14 ne suffit pas.
+
+- **NexLiving garantit la suite (preuve écrite) :** on ouvre TurtleZen le 12 janvier, comme prévu.
+- **Il ne garantit rien ou ne répond pas avant le 8 janvier :** avis de Claude, **on ne dépense rien pour TurtleZen**. On garde le site, et le budget va au bracelet Garmin, sans batterie, dès que ses preuves arrivent (`creations/produits-google-ads/DECISION.md`). Médiateur et Shopify servent aux deux.
+- La date du 8 janvier est une proposition ; l'utilisateur décide.
+
 ## VERSION PETIT BUDGET (plan de secours)
 **La semaine Google à 300 € est reportée** : l'argent disponible ne couvre pas à la fois l'ouverture, les commandes, les remboursements et la pub. L'ordre de la méthode reste le même, seule la date de Google change.
 

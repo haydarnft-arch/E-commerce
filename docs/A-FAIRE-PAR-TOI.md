@@ -5,7 +5,7 @@ Tout ce qui attend une action de ta part, en un seul endroit. Les messages se co
 ## Cette semaine, pour ouvrir le 12 janvier
 
 ### 1. Écrire à NexLiving, le vendeur du masseur (10 min) : le plus urgent
-Sans sa réponse, on ne sait pas si on peut vendre après le 17 février (batterie), ni s'il y a une notice en français. Où : AliExpress, l'annonce du masseur, « Contacter le vendeur ».
+Sans sa réponse, on ne sait pas si on peut vendre après le 17 février (batterie), ni s'il y a une notice en français. Où : AliExpress, l'annonce du masseur, « Contacter le vendeur ». **Il me faut sa réponse avant le 8 janvier** : sans garantie écrite pour après le 17 février, mon avis est de ne rien dépenser pour TurtleZen et de lancer le bracelet Garmin à la place.
 
 Message 1 :
 ```
