@@ -95,7 +95,7 @@
         {%- assign product_form_error_id = 'product-form-error-' | append: product.id -%}
         {% form 'product', product %}
           {% render 'pl-prix', cents: current_variant.price %}
-          <p class="pl-ligne"><a href="/pages/pagelune-retours">14 jours pour changer d'avis</a></p>
+          <p class="pl-ligne"><a href="/pages/pagelune-retours">30 jours pour changer d'avis</a></p>
           {% if est_duo %}<p class="pl-ligne">2 lampes à l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Tu économises {{ gain | money_without_currency }} €</mark></p>{% endif %}
           <p class="pl-ligne">Livraison <strong>incluse</strong>, estimée <strong>{{ quand }}</strong>. <a href="/pages/pagelune-livraison">Détails</a></p>
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
@@ -125,7 +125,7 @@
       </div>
       <ul class="pl-vendu">
         <li>Vendu par <a href="/pages/pagelune-a-propos">PageLune</a></li>
-        <li><a href="/pages/pagelune-retours">Retours sous 14 jours et garantie légale de 2 ans</a></li>
+        <li><a href="/pages/pagelune-retours">Retours sous 30 jours et garantie légale de 2 ans</a></li>
         <li>Un défaut ? On paie le retour</li>
         <li><a href="/pages/pagelune-contact">Une vraie personne te répond</a></li>
       </ul>
@@ -186,7 +186,7 @@
     {%- assign videos = product.media | where: 'media_type', 'video' -%}
     {% if videos.size > 0 %}<details><summary>Vidéos</summary><div>{% for v in videos %}{{ v | video_tag: controls: true, image_size: '800x' }}{% endfor %}</div></details>{% endif %}
     <details><summary>Contenu du carton</summary><div>2 lampes blanches avec le duo, 1 lampe si tu en prends une seule, et la notice en français.</div></details>
-    <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
+    <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 30 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
   </div>
 </section>
 
@@ -250,7 +250,7 @@
     <details id="q-poids"><summary>Est-elle légère sur le livre ?</summary><div>Des acheteurs du même modèle la trouvent très légère. Pince la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
     <details id="q-pince"><summary>La pince tient vraiment ?</summary><div>Oui, sur la couverture et quelques pages. Si tu prends trop d'épaisseur, elle peut lâcher.</div></details>
     <details id="q-energie"><summary>Comment elle s'alimente ? Elle se branche ?</summary><div>Elle marche avec 2 piles AAA. Aucun câble, aucune prise à chercher.</div></details>
-    <details id="q-retour"><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
+    <details id="q-retour"><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 30 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
     <details id="q-defaut"><summary>Et si elle a un défaut ou tombe en panne ?</summary><div>La garantie légale de conformité te couvre pendant 2 ans, et on paie le retour.</div></details>
   </div>
 </section>

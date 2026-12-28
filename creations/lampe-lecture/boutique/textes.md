@@ -39,7 +39,7 @@ Sous le bouton, visible sans ouvrir de volet : **Dans la boîte : 2 lampes et la
 **Elle se recharge ?** Non, et c'est le but : quand elle faiblit, tu changes les piles et tu continues ton chapitre.
 **Les piles sont fournies ?** Non. Il faut [2 piles AAA] par lampe.
 **Ça va réveiller la personne à côté ?** La lumière est dirigée vers ton livre. La chambre reste bien plus sombre qu'avec la grande lampe.
-**Et si elle ne me plaît pas ?** Tu as 14 jours après la réception. Le retour est à ta charge, on te rembourse le reste.
+**Et si elle ne me plaît pas ?** Tu as 30 jours après la réception. Le retour est à ta charge, on te rembourse le reste.
 **Et si elle tombe en panne ?** Tu es couvert pendant 2 ans.
 
 ## Google
