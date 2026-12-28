@@ -33,7 +33,7 @@ Sous le bouton, visible sans ouvrir de volet : **Dans la boîte : 2 lampes et la
 **Et si elle tombe en panne ?** Tu es couvert pendant 2 ans.
 
 ## Google
-- **Titre Shopping :** Lampe de lecture à pince pour livre, sans fil, lot de 2
+- **Titre Shopping :** Lot de 2 lampes de lecture à pince pour livre, sans fil
 - **Description :** commence par l'usage, puis « Fonctionne avec [2 piles AAA] par lampe, non fournies. »
 - **Accueil :** Pagelune : lampe de lecture pour lire au lit sans réveiller personne
 - Ne jamais écrire « rechargeable ».

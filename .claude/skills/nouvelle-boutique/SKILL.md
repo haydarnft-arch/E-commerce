@@ -45,7 +45,7 @@ Les étapes 2 à 7 ne demandent pas de SIRET (numéro d'entreprise). Demander d�
 3. La marge à 10 % de retours, seul et en lot. Le lot est souvent ce qui paie la pub.
 4. La question « **qui paierait ce prix, et pourquoi ?** ». Une belle marge à un prix que personne ne paie ne vaut rien (erreur du 28/12 sur la lampe).
 5. Papiers : CE, batterie, peau, enfant. Un doute = réponse écrite du fournisseur d'abord.
-Trouver un produit : compétence `produit-google-ads`.
+Trouver un produit : compétence `produit-google-ads`. Offre, prix, argumentaire et lancement : compétence `techniques-commerciales`.
 
 ## Manière de travailler
 - Choisir une direction et la montrer finie. L'utilisateur juge sur capture, surtout sur téléphone.
