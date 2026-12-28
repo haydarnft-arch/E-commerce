@@ -1,6 +1,6 @@
 # 20 argumentaires pour les créas de la lampe (BROUILLON, 28/12/2026)
 
-L'utilisateur en choisira quelques-uns. Accroche = grand texte sur l'image. Appui = petite ligne dessous.
+**Choisis par l'utilisateur le 28/12 : 5, 6, 1, 4** (place de chacun : `../boutique/textes.md`). Les autres restent en réserve. Accroche = grand texte sur l'image. Appui = petite ligne dessous.
 (P) = suppose la pince, (T) = suppose la tête orientable : à confirmer par le vendeur pour le modèle A8.
 
 | N° | Accroche | Appui | Image |

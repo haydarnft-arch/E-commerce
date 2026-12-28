@@ -25,6 +25,16 @@ Deux petites lampes de lecture : une pour toi, une pour l'autre côté du lit.
 
 Sous le bouton, visible sans ouvrir de volet : **Dans la boîte : 2 lampes et la notice. Fonctionne avec [2 piles AAA] par lampe, non fournies.**
 
+## Images de la fiche (phrases choisies par l'utilisateur, 28/12 : 5, 6, 1, 4)
+| Image | Grand texte | Petite ligne | Scène |
+|---|---|---|---|
+| 1 | aucun | aucune | Les 2 lampes, fond simple (sert aussi à Google) |
+| 2 | Encore une page. | Promis, la dernière. | Page éclairée dans le noir |
+| 3 | Il dort. Toi, tu en es au chapitre 12. | Ta page éclairée, la grande lumière éteinte. | Lit, un dort, l'autre lit |
+| 4 | Chacun son livre. Chacun sa lumière. | Le duo pour lire à deux. | Deux personnes lisent, une lampe chacune |
+| 5 | Juste un chapitre. (Il est 1 h du matin.) | On ne juge pas. On éclaire. | Réveil et livre |
+| 6 | aucun | taille réelle et contenu de la boîte | Lampe dans une main |
+
 ## Questions
 **Elle se recharge ?** Non, et c'est le but : quand elle faiblit, tu changes les piles et tu continues ton chapitre.
 **Les piles sont fournies ?** Non. Il faut [2 piles AAA] par lampe.
