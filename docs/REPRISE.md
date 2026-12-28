@@ -11,6 +11,7 @@ Demande de l'utilisateur : thème neuf, fiche soignée, duo mis en avant. Thème
 - 10 pages `pagelune-…`, 3 menus `pagelune-menu`, `pagelune-pied`, `pagelune-legal`. Pages, menus et produits TurtleZen intacts.
 - Fichiers : `creations/lampe-lecture/boutique/theme/` (identiques au thème, md5 vérifiés), photos réduites dans `boutique/images/`, règles de design dans `theme/DESIGN.md`.
 - **Piles (demande de l'utilisateur, 28/12) : aucun avertissement « non fournies » sur la fiche, l'accueil, le panier, les questions, la description.** Restent une mention neutre (« 2 piles AAA par lampe ») et la phrase des conditions de vente. Ne pas remettre d'avertissement.
+- **Fiche refaite dans l'ordre d'une fiche Amazon (demande de l'utilisateur, 28/12, captures Gritin) :** champ de question, titre long, « Notre choix », photo et 3 teintes, questions en bulles, prix, format, quantité, deux boutons, onglets Détails / Explorer / Avis, lots « Acheter les deux », détails, galerie, sécurité, description illustrée, questions, avis. Non repris car faux chez nous : 4,8 étoiles, « 5 k achetés », « Choix d'Amazon », rechargeable, 90 h, lumière bleue. La note s'affichera seule dès que de vrais avis existent.
 - Relu par `shopify-growth` et `contradicteur`, corrections faites.
 - Reste avant d'ouvrir : contacts du fabricant et du responsable européen, délai réel, SIRET et textes jaunes, moyens de paiement, nom de la boutique, essai d'achat en vrai. Anciens fichiers `tz-…` du thème : inutilisés, à supprimer dans l'éditeur de code (outil bloqué).
 

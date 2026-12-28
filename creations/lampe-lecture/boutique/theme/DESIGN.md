@@ -9,3 +9,6 @@ Une petite boutique, un seul objet : le duo de lampes de lecture à pince. « En
 - Pas de petit titre au-dessus des titres, pas de mot en italique ou coloré, pas de majuscules.
 - Le duo est toujours choisi en premier. Prix et bouton lisibles sans attendre l'animation.
 - Jamais : avis inventé, prix barré, faux stock, compte à rebours, « rechargeable », promesse sur les yeux ou le sommeil.
+
+## Fiche produit (28/12/2026)
+Structure d'une fiche Amazon, demandée par l'utilisateur : dense, fond blanc, liens bleus, deux boutons arrondis (jaune : panier, orange : achat direct), onglets collés en haut. Nos couleurs, nos photos et nos textes. Ne pas revenir aux grandes sections plein écran au-dessus des détails.
