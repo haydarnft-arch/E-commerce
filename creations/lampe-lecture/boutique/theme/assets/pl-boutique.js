@@ -65,6 +65,7 @@ if (vues) {
 // La vidéo de la galerie : sans son, elle joue seulement quand on la voit.
 document.querySelectorAll('.pl-film video').forEach((v) => {
   v.muted = true;
+  document.querySelectorAll('[data-film]').forEach((x) => x.addEventListener('click', () => v.play().catch(() => {})));
   if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
   let stop = false;
   let moi = false;

@@ -76,7 +76,8 @@
         <div class="pl-bulles">
           {% assign teintes = 'froide,deux,chaude' | split: ',' %}{% for t in teintes %}{% if t == 'froide' %}{% assign tn = 'froide' %}{% elsif t == 'deux' %}{% assign tn = 'mélangée' %}{% else %}{% assign tn = 'chaude' %}{% endif %}<button type="button" data-montre="{{ t }}" aria-label="Essayer la lumière {{ tn }}">{% if t != 'chaude' %}<img src="{{ images['pagelune-froide.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}{% if t != 'froide' %}<img src="{{ images['pagelune-allumee.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}</button>{% endfor %}
         </div>
-        <button type="button" class="pl-pilule" data-montre="chaude">Allumer la lampe <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>
+        {%- assign film = -1 -%}{%- for m in product.media -%}{%- if m.media_type == 'video' and film < 0 -%}{%- assign film = forloop.index0 -%}{%- endif -%}{%- endfor -%}
+        {% if film >= 0 %}<button type="button" class="pl-pilule pl-voir" data-aller="{{ film }}" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg> Voir la vidéo</button>{% else %}<button type="button" class="pl-pilule" data-montre="chaude">Allumer la lampe <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>{% endif %}
       </div>
       <div class="pl-sous-photo">
       {% if product.media.size > 1 %}
