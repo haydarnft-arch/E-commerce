@@ -36,6 +36,10 @@
     assign og_image = product.featured_image
   endif
 
+  if request.page_type == 'index'
+    assign og_image = images['pagelune-allumee.jpg']
+  endif
+
   if og_image
     assign og_image_alt = og_image.alt | default: og_title
   endif

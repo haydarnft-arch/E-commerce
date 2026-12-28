@@ -58,8 +58,8 @@ mark{background:#ffe58a;color:var(--encre);padding:.1em .35em;border-radius:4px;
 
 /* accueil : le héros */
 .pl-heros-texte{padding:30px 20px 0}
-.pl-heros-scene{margin-top:-92px}
-.pl-heros-achat{padding:0 20px 34px;margin-top:-44px;text-align:center}
+.pl-heros-scene{margin-top:-142px}
+.pl-heros-achat{padding:0 20px 34px;margin-top:-66px;text-align:center}
 .pl-heros-achat .pl-btn{width:100%}
 .pl-heros-achat .pl-petit{margin:12px auto 0}
 
@@ -103,11 +103,13 @@ mark{background:#ffe58a;color:var(--encre);padding:.1em .35em;border-radius:4px;
 
 /* fiche */
 .pl-fiche{background:#fff;color:var(--encre)}
-.pl-vues{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:var(--drap)}
+.pl-vues{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;background:#dfe4eb}
 .pl-vues::-webkit-scrollbar{display:none}
-.pl-vues figure{flex:0 0 100%;margin:0;position:relative;scroll-snap-align:center;aspect-ratio:1;max-height:42svh;width:100%;overflow:hidden}
+.pl-vues figure{flex:0 0 100%;margin:0;position:relative;scroll-snap-align:center;aspect-ratio:1;max-height:44svh;min-height:270px;width:100%;overflow:hidden}
 .pl-vues img{width:100%;height:100%;object-fit:cover;object-position:50% 72%;display:block}
-.pl-vues figure:first-child img{object-position:50% 50%}
+.pl-vues figure:not(:has(figcaption)) img{width:auto;max-width:100%;margin-inline:auto;object-fit:cover;object-position:50% 50%;-webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+@media(min-width:800px){.pl-vues figure:not(:has(figcaption)) img{width:100%;-webkit-mask-image:none;mask-image:none}}
+@media(max-width:799px){.pl-vues figure img{object-position:50% var(--y,82%)}.pl-vues figcaption{inset:auto 0 0;padding:52px 20px 16px;background:linear-gradient(transparent,rgb(13 19 40/.78) 46%,rgb(13 19 40/.92))}}
 .pl-vues figcaption{position:absolute;inset:0 0 auto;padding:18px 20px 44px;color:var(--drap);background:linear-gradient(rgb(13 19 40/.82),rgb(13 19 40/.55) 60%,transparent)}
 .pl-vues figcaption strong{display:block;font-family:var(--font-heading);font-weight:600;font-size:clamp(1.400rem,5.800vw,2.300rem);line-height:1.1;letter-spacing:-.02em;text-wrap:balance}
 .pl-vues figcaption span{display:block;margin-top:5px;font-size:var(--t-petit);line-height:1.4}
@@ -146,7 +148,7 @@ mark{background:#ffe58a;color:var(--encre);padding:.1em .35em;border-radius:4px;
 
 /* essaie-la */
 .pl-essaie-texte{padding:56px 20px 0}
-.pl-essaie-scene{margin-top:-60px;padding-bottom:44px}
+.pl-essaie-scene{margin-top:-118px;padding-bottom:44px}
 .pl-reglages{padding:0 20px;margin-top:-20px}
 .pl-teintes{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
 .pl-teintes button{min-height:52px;border:2px solid var(--drap);border-radius:12px;background:var(--nuit);color:var(--drap);font-family:var(--font-body);font-size:1rem;font-weight:700;cursor:pointer;transition:transform .2s var(--courbe)}

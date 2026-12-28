@@ -1,0 +1,16 @@
+{% doc %}
+  Les trois gestes, en photos : pince, touche, lis.
+
+  @example
+  {% render 'pl-gestes' %}
+{% enddoc %}
+<div class="pl-blanc pl-sec">
+  <div class="pl-wrap">
+    <h2 class="pl-h2">Pince. Touche. Lis.</h2>
+    <ol class="pl-gestes">
+      <li>{% render 'pl-img', nom: 'pagelune-pince.jpg', alt: "La pince tient la couverture et quelques pages d'un livre", sizes: '(min-width: 800px) 370px, 45vw' %}<div><h3>Pince quelques pages</h3><p>Ou ton gilet. Pas tout le livre : elle tient mieux sur quelques pages.</p></div></li>
+      <li>{% render 'pl-img', nom: 'pagelune-en-main.jpg', alt: 'La lampe dans une main, avec son bouton rond au centre de la tête', sizes: '(min-width: 800px) 370px, 45vw' %}<div><h3>Touche le bouton</h3><p>Il est au centre de la tête. Pas de câble, pas d'application.</p></div></li>
+      <li>{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: "Une main tourne la page d'un roman éclairé par la lampe", sizes: '(min-width: 800px) 370px, 45vw' %}<div><h3>Tourne le col vers ta ligne</h3><p>Il est souple : tu l'orientes, il reste où tu le laisses.</p></div></li>
+    </ol>
+  </div>
+</div>

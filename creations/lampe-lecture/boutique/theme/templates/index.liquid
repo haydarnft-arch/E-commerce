@@ -9,6 +9,7 @@
 -%}
 {%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
 
+{%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
 {% block 'container', class: 'pl-nuit pl-heros', attributes: 'data-nuit="1100"' %}
   <div class="pl-heros-grille">
     <div class="pl-heros-texte">
@@ -18,7 +19,7 @@
     <div class="pl-heros-scene">{% render 'pl-scene', vite: true %}</div>
     <div class="pl-heros-achat pl-achat-zone">
       {% block 'button', url: lampe.url, variant: 'button-primary', class: 'pl-btn pl-achat' %}Prendre les deux, {{ p_duo }}{% endblock %}
-      {% block 'text', class: 'pl-petit' %}Livraison incluse, estimée {% render 'pl-livraison', mode: 'complet' %}.{% endblock %}
+      {% block 'text', class: 'pl-petit' %}Livraison incluse, estimée {{ quand }}.{% endblock %}
     </div>
   </div>
 {% endblock %}
@@ -46,6 +47,8 @@
   </div>
 {% endblock %}
 
+{% render 'pl-gestes' %}
+
 {% block 'container', class: 'pl-drap pl-cote' %}
   {% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre, dans un fauteuil' %}
   <div>
@@ -62,7 +65,7 @@
     <div class="pl-plis">
       <details><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
       <details><summary>Les piles sont fournies ?</summary><div>Non. Il te faut 2 piles AAA par lampe, soit 4 pour le duo.</div></details>
-      <details><summary>Elle arrive quand ?</summary><div>Pour une commande passée aujourd'hui, elle est estimée {% render 'pl-livraison', mode: 'complet' %}. La livraison est incluse.</div></details>
+      <details><summary>Elle arrive quand ?</summary><div>Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. La livraison est incluse.</div></details>
       <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
     </div>
   </div>

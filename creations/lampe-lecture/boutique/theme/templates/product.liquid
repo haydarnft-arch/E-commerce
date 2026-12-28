@@ -13,6 +13,7 @@
 -%}
 {%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
 {%- capture p_un -%}{{ v_un.price | money_without_currency }} €{%- endcapture -%}
+{%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
 {%- capture b_duo -%}Prendre les deux, {{ p_duo }}{%- endcapture -%}
 {%- capture b_un -%}Prendre une lampe, {{ p_un }}{%- endcapture -%}
 
@@ -26,9 +27,11 @@
             assign src = media.preview_image.src
             assign grand = ''
             assign petit = ''
+            assign y = '82%'
             if src contains 'encore-une-page'
               assign grand = 'Encore une page.'
               assign petit = 'Promis, la dernière.'
+              assign y = '48%'
             elsif src contains 'il-dort'
               assign grand = 'Il dort. Toi, tu en es au chapitre 12.'
               assign petit = 'Ta page éclairée, la grande lumière éteinte.'
@@ -38,9 +41,10 @@
             elsif src contains 'une-heure'
               assign grand = 'Juste un chapitre. (Il est 1 h du matin.)'
               assign petit = 'On ne juge pas. On éclaire.'
+              assign y = '92%'
             endif
           -%}
-          <figure>
+          <figure style="--y:{{ y }}">
             <img src="{{ media.preview_image | image_url: width: 1000 }}" srcset="{{ media.preview_image | image_url: width: 500 }} 500w, {{ media.preview_image | image_url: width: 800 }} 800w, {{ media.preview_image | image_url: width: 1200 }} 1200w" sizes="(min-width: 800px) 620px, 100vw" alt="{{ media.alt | escape }}" width="{{ media.preview_image.width }}" height="{{ media.preview_image.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
             {% if grand != '' %}<figcaption><strong>{{ grand }}</strong><span>{{ petit }}</span></figcaption>{% endif %}
           </figure>
@@ -106,16 +110,7 @@
   </div>
 {% endblock %}
 
-{% block 'container', class: 'pl-blanc pl-sec' %}
-  <div class="pl-wrap">
-    {% block 'heading', tag: 'h2', class: 'pl-h2' %}Pince. Touche. Lis.{% endblock %}
-    <ol class="pl-gestes">
-      <li>{% render 'pl-img', nom: 'pagelune-pince.jpg', alt: "La pince tient la couverture et quelques pages d'un livre", sizes: '(min-width: 800px) 370px, 45vw' %}<div><h3>Pince quelques pages</h3><p>Ou ton gilet. Pas tout le livre : elle tient mieux sur quelques pages.</p></div></li>
-      <li>{% render 'pl-img', nom: 'pagelune-en-main.jpg', alt: 'La lampe dans une main, avec son bouton rond au centre de la tête', sizes: '(min-width: 800px) 370px, 45vw' %}<div><h3>Touche le bouton</h3><p>Il est au centre de la tête. Pas de câble, pas d'application.</p></div></li>
-      <li>{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: "Une main tourne la page d'un roman éclairé par la lampe", sizes: '(min-width: 800px) 370px, 45vw' %}<div><h3>Tourne le col vers ta ligne</h3><p>Il est souple : tu l'orientes, il reste où tu le laisses.</p></div></li>
-    </ol>
-  </div>
-{% endblock %}
+{% render 'pl-gestes' %}
 
 {% block 'container', class: 'pl-nuit pl-essaie', attributes: 'data-nuit="3500"' %}
   <div class="pl-essaie-grille">
@@ -188,7 +183,7 @@
         <dt>Dimensions, poids</dt><dd><mark>[à confirmer]</mark></dd>
       </dl></div></details>
       <details><summary>Précautions</summary><div><ul><li>Hors de portée des enfants de moins de 3 ans.</li><li>Pas dans un endroit chaud ou humide.</li><li>Retire les piles si tu ne t'en sers pas pendant longtemps.</li></ul><a href="/pages/pagelune-precautions">Toutes les précautions</a></div></details>
-      <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {% render 'pl-livraison', mode: 'complet' %}. Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
+      <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
       <details><summary>Fabricant et sécurité</summary><div><dl class="bloc">
         <div><dt>Lot</dt><dd>20250801-P</dd></div>
         <div><dt>Fabricant</dt><dd>Lanxi Baocheng Electric Technology Co., Ltd., Lanxi City, Zhejiang, Chine <mark>[contact à compléter]</mark></dd></div>
