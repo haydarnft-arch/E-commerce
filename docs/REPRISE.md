@@ -28,6 +28,8 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 - Articles 1 et 2 du blog enregistrés en brouillon dans la vraie boutique (« Actualités »), à relire puis publier à l'ouverture.
 - Installer : `theme/INSTALLER.md` ; thème TurtleZen toujours non publié.
 
+**CE QUI ATTEND L'UTILISATEUR (28/12) : une seule liste, `docs/A-FAIRE-PAR-TOI.md`**, avec les messages à copier. La tenir à jour au lieu de disperser les demandes.
+
 **BATTERIE, À SAVOIR AVANT D'OUVRIR (27/12) :** dès le 18 février 2027, la batterie d'un appareil neuf doit être retirable. Le stock déjà en Pologne avant cette date devrait rester vendable (considérant 12, Officiel, extrait). Il faut la réponse écrite de NexLiving (message 4A, question 7, complétée) : version conforme, ou nombre de masseurs en stock avant cette date avec preuve. Sinon, « épuisé » le 17 février au soir. Détail : `lancement/7-risques-et-corrections.md`, risque 9. Les trois produits Google Ads n'ont pas de batterie.
 
 **Notice en français (27/12, soir) :** brouillon de 3 petites pages dans `creations/masseur-nuque/lancement/notice/` (HTML et PDF). NE PAS l'envoyer : boutons, durée d'une séance, arrêt automatique, âge, nettoyage, référence et adresses manquent, en jaune. Il faut des photos de toutes les pages de la notice du fabricant (l'utilisateur en a peut-être une, ou le vendeur : message 4A, question 3).

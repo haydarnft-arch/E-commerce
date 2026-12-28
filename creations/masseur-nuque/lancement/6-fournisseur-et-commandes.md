@@ -118,7 +118,7 @@ La notice vue sur la photo est en anglais (`../boutique/img/client-boite.jpg`). 
 ### 4A. À envoyer à NexLiving (par toi, deux messages dans la messagerie)
 Le PDF CE n'est pas redemandé.
 
-> Hello, thank you for the document you sent. I plan to sell your green neck and shoulder massager (item 1005011801009700) in France, one parcel per customer, shipped from Poland. Before I order a sample, please confirm:
+> Hello, thank you for the document you sent. I plan to sell your green neck and shoulder massager (item 1005011801009700) in France, one parcel per customer, shipped from Poland. Before my first customer order, please confirm:
 > 1. All my orders will ship from your Poland stock, never from China. How many green units are in stock?
 > 2. No price, no invoice and no advertising in the parcel. Please keep the CE marking and the manufacturer and EU responsible person labels.
 > 3. A printed French user manual is in every box. If not, can you add one? Please send me the file.
@@ -137,7 +137,7 @@ Le PDF CE n'est pas redemandé.
 > Thank you.
 
 ### 4B. À envoyer aux vendeurs de secours
-> Hello, I am looking for a supplier for this massager, one parcel per customer, shipped from Poland to France. Please send: a real photo of the green version, the box and the label; the exact model number and manufacturer; the EU declaration of conformity and battery test report for this model; the French manual; your French EPR numbers (electronics, batteries, packaging); your current stock in Poland; and your policy for faulty units. No price, invoice or advertising in the parcel. I will order one sample first. Thank you.
+> Hello, I am looking for a supplier for this massager, one parcel per customer, shipped from Poland to France. Please send: a real photo of the green version, the box and the label; the exact model number and manufacturer; the EU declaration of conformity and battery test report for this model; the French manual; your French EPR numbers (electronics, batteries, packaging); your current stock in Poland; and your policy for faulty units. No price, invoice or advertising in the parcel. I will start with one order. Thank you.
 
 ---
 

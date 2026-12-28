@@ -11,7 +11,7 @@ Prendre la première tâche non cochée et faisable, la finir, vérifier, cocher
 - [ ] 7. Notice en français : brouillon écrit le 27/12 (`creations/masseur-nuque/lancement/notice/`). Reste à remplir les passages jaunes avec la notice du fabricant, puis à la faire mettre dans la boîte par le vendeur
 
 ## Bloqué, attend l'utilisateur
-Voir `docs/REPRISE.md`.
+Voir `docs/A-FAIRE-PAR-TOI.md`.
 
 ## Interdit
 Boutique Vander (dont les prix barrés), achats, dépenses, crédits payants, messages, publications, lancement de pubs. facebook.com.
