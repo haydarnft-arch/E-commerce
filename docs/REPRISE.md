@@ -10,7 +10,7 @@ Demande de l'utilisateur : une boutique avec un pack qamis, musc, tapis, livre, 
 
 **3 PRODUITS GOOGLE ADS CHOISIS (27/12, soir)** : 1. bracelet nylon compatible Garmin ; 2. laisse chien mains libres ; 3. griffoir adhésif de canapé. Meilleurs candidats, mais PAS validés pour dépenser : manquent les recherches par mois, les annonces Google et le prix livré écrit. Tout est dans `creations/produits-google-ads/DECISION.md` (calendrier, messages fournisseurs, marges). Attendre 2 captures de l'utilisateur : outil de mots clés Google Ads et Google Shopping sur « bracelet garmin », « laisse chien main libre », « griffoir chat canapé ». TurtleZen reste prévu le 12 janvier. Agents créés : `chasseur-de-niches`, `specialiste-google-shopping`. Ne plus faire lire Trustpilot par robot.
 
-**Lampe de lecture à pince (proposée par l'utilisateur, 28/12) : À SURVEILLER.** Demande nette, mais batterie retirable obligatoire dès le 18/02/2027. Il faut une version à piles ou à batterie retirable, avec papiers et prix livré écrits. Si oui, elle passe devant la laisse. Détail : fin de `creations/produits-google-ads/DOSSIER.md`.
+**Lampe de lecture à pince (proposée par l'utilisateur, 28/12) : À SURVEILLER.** Prix livré réel : 11,58 € taxes comprises (capture), soit 31,50 € de marge à 59,90 €. Manque : type de batterie et papiers CE. Demande nette, mais batterie retirable obligatoire dès le 18/02/2027. Il faut une version à piles ou à batterie retirable, avec papiers et prix livré écrits. Si oui, elle passe devant la laisse. Détail : fin de `creations/produits-google-ads/DOSSIER.md`.
 
 **Bilan du 27/12 : `docs/APPRENTISSAGES.md`.**
 
