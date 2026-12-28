@@ -1,5 +1,5 @@
 {% doc %}
-  Dans le panier : propose le duo quand il y a 1 ou 2 lampes à l'unité, puis rappelle les piles.
+  Dans le panier : propose le duo quand il y a 1 ou 2 lampes à l'unité.
   Le clic est géré dans assets/pl-boutique.js (ajoute le duo, puis retire les unités).
 
   @example
@@ -18,8 +18,6 @@
       assign duos = duos | plus: ligne.quantity
     endif
   endfor
-  assign lampes = duos | times: 2 | plus: unites
-  assign piles = lampes | times: 2
   assign ecart = v_duo.price | minus: v_un.price
   assign moins = v_un.price | times: 2 | minus: v_duo.price
 -%}
@@ -39,4 +37,3 @@
 {%- elsif duos > 0 -%}
 <p class="pl-bravo">Bon choix : une chacun, et {{ moins | times: duos | money_without_currency }} € de moins que deux lampes à l'unité.</p>
 {%- endif -%}
-{%- if piles > 0 -%}<p class="pl-piles">Pense aux piles : {{ piles }} AAA pour ta commande. Elles ne sont pas fournies.</p>{%- endif -%}

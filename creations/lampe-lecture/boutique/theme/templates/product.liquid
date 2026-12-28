@@ -126,7 +126,7 @@
   {% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre, dans un fauteuil' %}
   <div>
     {% block 'heading', tag: 'h2', class: 'pl-h2' %}Elle te suit partout.{% endblock %}
-    {% block 'text', class: 'pl-p' %}Sur ton livre, sur ton gilet, ou debout toute seule sur sa pince. Au lit, dans le train, sous la tente : pas de prise à chercher, pas de recharge à attendre. Quand la lumière faiblit, tu changes les piles et tu continues ton chapitre.{% endblock %}
+    {% block 'text', class: 'pl-p' %}Sur ton livre, sur ton gilet, ou debout toute seule sur sa pince. Au lit, dans le train, sous la tente : pas de prise à chercher, pas de recharge à attendre.{% endblock %}
   </div>
 {% endblock %}
 
@@ -140,7 +140,6 @@
       <tbody><tr><th colspan="3" scope="colgroup">Ce qu'elle éclaire</th></tr><tr><td>Surtout ta page</td><td>Souvent aussi autour du lit</td><td>Là où tu la diriges</td></tr></tbody>
       <tbody><tr><th colspan="3" scope="colgroup">Mains libres</th></tr><tr><td>Oui</td><td>Oui</td><td>Non, sauf si tu le cales</td></tr></tbody>
       <tbody><tr><th colspan="3" scope="colgroup">Te suit dans le train</th></tr><tr><td>Oui</td><td>Non</td><td>Oui</td></tr></tbody>
-      <tbody><tr><th colspan="3" scope="colgroup">Énergie</th></tr><tr><td>2 piles AAA à changer</td><td>Souvent une prise</td><td>La batterie du téléphone</td></tr></tbody>
       <tbody><tr><th colspan="3" scope="colgroup">Prix</th></tr><tr><td>{{ par_lampe | money_without_currency }} € dans le duo</td><td>0 € si tu l'as déjà</td><td>0 € si tu l'as déjà</td></tr></tbody>
     </table>
     {% block 'text', class: 'pl-p mt-6' %}Tu lis seul, au lit, sans gêner personne ? Ta lampe de chevet suffit peut-être.{% endblock %}
@@ -156,10 +155,8 @@
     </div>
     <div class="pl-plis">
       <details open><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
-      <details><summary>Les piles sont fournies ?</summary><div>Non. Il te faut 2 piles AAA par lampe, soit 4 pour le duo.</div></details>
-      <details><summary>Elle se branche ?</summary><div>Non, elle marche seulement avec des piles. Pas de câble et rien à recharger.</div></details>
-      <details><summary>Les piles durent combien de temps ?</summary><div>On n'a pas de durée vérifiée, donc on ne t'en promet pas.</div></details>
-      <details><summary>Elle est lourde sur le livre ?</summary><div>Elle est petite, en plastique, avec ses piles dans la pince. Pince la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
+      <details><summary>Elle se branche ?</summary><div>Non. Aucun câble, aucune prise à chercher : tu la pinces et tu lis.</div></details>
+      <details><summary>Elle est lourde sur le livre ?</summary><div>Non, elle est toute légère. Pince la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
       <details><summary>La pince tient vraiment ?</summary><div>Oui, sur la couverture et quelques pages. Si tu prends trop d'épaisseur, elle peut lâcher.</div></details>
       <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
       <details><summary>Et si elle a un défaut ?</summary><div>La garantie légale de conformité te couvre pendant 2 ans, et le retour est pour nous.</div></details>
@@ -171,18 +168,18 @@
   <div class="pl-deux">
     {% block 'heading', tag: 'h2', class: 'pl-h2' %}Tout ce qu'il faut savoir{% endblock %}
     <div class="pl-plis">
-      <details open><summary>Dans la boîte</summary><div>Avec le duo : 2 lampes blanches et la notice en français. Les piles ne sont pas fournies.</div></details>
+      <details open><summary>Dans la boîte</summary><div>Avec le duo : 2 lampes blanches et la notice en français.</div></details>
       <details><summary>Caractéristiques</summary><div><dl>
         <dt>Lumière</dt><dd>3 teintes : chaude, froide, mélangée</dd>
         <dt>Intensité</dt><dd>réglable</dd>
         <dt>Col</dt><dd>souple, à orienter</dd>
         <dt>Fixation</dt><dd>pince large, qui sert aussi de pied</dd>
-        <dt>Énergie</dt><dd>2 piles AAA par lampe, non fournies</dd>
+        <dt>Énergie</dt><dd>2 piles AAA par lampe</dd>
         <dt>Matière</dt><dd>plastique ABS</dd>
         <dt>Couleur</dt><dd>blanc</dd>
         <dt>Dimensions, poids</dt><dd><mark>[à confirmer]</mark></dd>
       </dl></div></details>
-      <details><summary>Précautions</summary><div><ul><li>Hors de portée des enfants de moins de 3 ans.</li><li>Pas dans un endroit chaud ou humide.</li><li>Retire les piles si tu ne t'en sers pas pendant longtemps.</li></ul><a href="/pages/pagelune-precautions">Toutes les précautions</a></div></details>
+      <details><summary>Précautions</summary><div><ul><li>Hors de portée des enfants de moins de 3 ans.</li><li>Pas dans un endroit chaud ou humide.</li></ul><a href="/pages/pagelune-precautions">Toutes les précautions</a></div></details>
       <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
       <details><summary>Fabricant et sécurité</summary><div><dl class="bloc">
         <div><dt>Lot</dt><dd>20250801-P</dd></div>

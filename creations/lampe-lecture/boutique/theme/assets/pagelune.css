@@ -214,7 +214,7 @@ summary::-webkit-details-marker{display:none}
 .pl-mieux .pl-btn{width:100%;min-height:48px;padding:10px 12px;margin-top:10px;font-size:1rem;background:var(--drap);color:var(--encre)}
 .pl-mieux .pl-btn:disabled{opacity:.6}
 .pl-mieux .pl-rate{margin-top:8px;font-size:var(--t-petit)}
-.pl-bravo,.pl-piles{margin:0 0 10px;font-size:var(--t-petit);line-height:1.45}
+.pl-bravo{margin:0 0 10px;font-size:var(--t-petit);line-height:1.45}
 .pl-bravo{font-weight:700}
 .pl-pied{--color-on-surface:var(--drap);background:#111a33;color:var(--drap);padding:48px 20px 36px}
 .pl-pied-grille{max-width:1160px;margin-inline:auto;display:grid;gap:30px}
@@ -241,7 +241,7 @@ body:has(.pl-suit) .pl-pied{padding-bottom:64px}
 .pl-tableau{grid-template-columns:1fr 1fr;align-items:center;max-width:1440px;margin-inline:auto}
 .pl-nuit.pl-tableau{max-width:none;padding-inline:max(0px,calc(50vw - 720px))}
 .pl-tableau>img{grid-area:1/2;margin:0;max-height:860px;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent,#000 24%);mask-image:linear-gradient(90deg,transparent,#000 24%)}
-.pl-tableau>div{grid-area:1/1;padding:40px 0 40px clamp(40px,6vw,100px);align-self:center}
+.pl-tableau>div{grid-area:1/1;padding:40px 0 40px clamp(40px,calc(50vw - 580px),140px);align-self:center}
 .pl-fin{padding-bottom:0}
 .pl-fin .pl-achat-zone{position:static;margin-top:30px;text-align:left}
 .pl-fin .pl-btn{width:auto}
