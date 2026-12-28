@@ -65,7 +65,7 @@ Sur google.fr, onglet Shopping : « masseur nuque », « masseur cou », « mass
 ## Quand tu veux, pour les 3 produits Google Ads
 
 ### 8. Deux séries de captures (10 min)
-Outil de mots clés de Google Ads (France, 12 mois), puis Google Shopping, pour : « bracelet garmin », « laisse chien main libre », « griffoir chat canapé ».
+Outil de mots clés de Google Ads (France, 12 mois), puis Google Shopping, pour : « bracelet garmin », « laisse chien main libre », « griffoir chat canapé », et « lampe de lecture » (ajoutée le 28/12).
 
 ### 9. Trois messages aux fournisseurs (10 min)
 **Garmin, [Shenzhen Xinyuan](https://www.alibaba.com/product-detail/Quick-Fit-22mm-26mm-Nylon-Watch_1601450757786.html)**

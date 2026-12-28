@@ -505,6 +505,23 @@
   "premiere_detection": "2026-12-27",
   "statut": "A_SURVEILLER"
  },
+ "lampe-lecture-pince": {
+  "categorie": "accessoires lecture",
+  "concurrents": [],
+  "derniere_observation": "2026-12-28",
+  "fournisseurs": [],
+  "historique": [
+   {
+    "date": "2026-12-28",
+    "raison": "Proposé par l'utilisateur le 28/12. Demande nette (270 suites Google, 60 avec envie d'achat). Bloqué par la batterie : retirable obligatoire dès le 18/02/2027. Il faut une version à batterie retirable, papiers et prix livré écrits. 17,32 / 23,35 € à 59,90 / 69,90 € avant pub, port estimé.",
+    "statut": "A_SURVEILLER"
+   }
+  ],
+  "nom": "Lampe de lecture à pince rechargeable",
+  "note": null,
+  "premiere_detection": "2026-12-28",
+  "statut": "A_SURVEILLER"
+ },
  "legging-sculptant": {
   "categorie": "sport",
   "concurrents": [],

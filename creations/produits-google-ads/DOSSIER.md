@@ -64,3 +64,12 @@ Arbre à chat (encombrant), tapis salon (lourd), horloge murale (un seul spécia
 
 - Pub par vente au taux médian publié : animaux 12,52 à 17,46 € (clic 0,43 à 0,60 €), mode 22,38 € (clic 0,48 €), frais et TVA de la pub compris. **À 1 % d'acheteurs, tout perd.**
 - **Levier : un stock en Europe.** Environ 14 à 17 € de plus par vente si le prix d'achat est le même (hypothèse).
+
+## Proposé par l'utilisateur le 28/12 : lampe de lecture à pince
+Statut : À SURVEILLER. Pas de lancement avec une batterie fixe.
+- **Demande** : capture Amazon de l'utilisateur, 44 511 avis, 4,8/5, « plus de 5 k achetés » sur un mois, celui de Noël. Mesure `suggestions.py` : 5 lettres, 270 suites, 60 avec envie d'achat (beaucoup d'enseignes : Action, Cultura, Fnac, Darty). Laisse mains libres : 44 et 6. C'est un signe, pas un volume.
+- **Boutiques spécialisées trouvées (extraits, activité non vérifiée)** : [accessoire-lecture.com](https://accessoire-lecture.com/collections/lampe-de-lecture/), [lectureconfort.com](https://lectureconfort.com/), [laplumerouge.fr](https://www.laplumerouge.fr/), [luniversdulecteur.com](https://www.luniversdulecteur.com/). Annonces Google : pas vues.
+- **Blocage** : appareil à batterie, donc même règle que le masseur dès le 18/02/2027 ([règlement 2023/1542, article 11](https://eur-lex.europa.eu/eli/reg/2023/1542), Officiel, extrait). Aucune exception pour les lampes trouvée. Plus CE et éco-organismes, comme le masseur. Une version à piles ou à batterie retirable passe cette règle.
+- **Marge par vente** (`finance.py`, TVA import prudente, retours 10 %, port supposé 5,42 €) : achat 5,73 $ ([AliExpress, modèle 9 LED, extrait](https://www.aliexpress.com/category/39050501/book-lights.html)) → 29,90 € : -0,76 € ; 39,90 € : 5,27 € ; 59,90 € : 17,32 € ; 69,90 € : 23,35 €. Prix du modèle 19 LED : inconnu ; à 9 $ (hypothèse) : 14,26 € et 20,29 €.
+- **À ne pas reprendre** : les photos (elles sont à Gritin), « protection des yeux », « bloque 99,9 % de la lumière bleue » (aucune preuve en main).
+- **Débloque** : version à batterie retirable ou à piles, papiers CE, prix livré en France, le tout écrit ; puis capture des volumes sur 12 mois.
