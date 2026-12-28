@@ -36,7 +36,7 @@
 
     <div class="pl-vitrine">
       <div class="pl-cadre">
-      <div class="pl-vues" role="region" aria-label="Photos des lampes" tabindex="0" data-vues>
+      <div class="pl-vues" role="region" aria-label="Photos et vidéo des lampes" tabindex="0" data-vues>
         {% for media in product.media %}
           {%- liquid
             assign photo = media.preview_image
@@ -65,10 +65,12 @@
               assign y = '78%'
             endif
           -%}
+          {% if media.media_type == 'video' %}<figure class="pl-film">{{ media | video_tag: controls: true, muted: true, loop: true, playsinline: true, preload: 'none', image_size: '1000x', class: 'pl-video' }}</figure>{% else %}
           <figure style="--y:{{ y }}">
             <img src="{{ photo | image_url: width: 1000 }}" srcset="{{ photo | image_url: width: 500 }} 500w, {{ photo | image_url: width: 800 }} 800w, {{ photo | image_url: width: 1200 }} 1200w" sizes="(min-width: 800px) 620px, 100vw" alt="{{ alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
             {% if grand != '' %}<figcaption><strong>{{ grand }}</strong><span>{{ petit }}</span></figcaption>{% endif %}
           </figure>
+          {% endif %}
         {% endfor %}
       </div>
         <div class="pl-bulles">
@@ -79,7 +81,7 @@
       <div class="pl-sous-photo">
       {% if product.media.size > 1 %}
       <div class="pl-vignettes">
-        {% for media in product.media %}{% assign photo = media.preview_image %}{% if forloop.first and est_duo == false %}{% assign photo = images['pagelune-une.jpg'] %}{% endif %}<button type="button" data-aller="{{ forloop.index0 }}" aria-label="Voir la photo {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"><img src="{{ photo | image_url: width: 160, height: 160, crop: 'center' }}" alt="" width="80" height="80" loading="lazy"></button>{% endfor %}
+        {% for media in product.media %}{% assign photo = media.preview_image %}{% if forloop.first and est_duo == false %}{% assign photo = images['pagelune-une.jpg'] %}{% endif %}<button type="button" data-aller="{{ forloop.index0 }}" {% if media.media_type == 'video' %}class="pl-v-film" aria-label="Voir la vidéo"{% else %}aria-label="Voir la photo {{ forloop.index }}"{% endif %} aria-current="{% if forloop.first %}true{% else %}false{% endif %}"><img src="{{ photo | image_url: width: 160, height: 160, crop: 'center' }}" alt="" width="80" height="80" loading="lazy"></button>{% endfor %}
       </div>
       {% endif %}
         <button type="button" class="pl-partage" data-partage aria-label="Envoyer cette page à quelqu'un"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 15V3m-4 4 4-4 4 4M7 11H5v10h14V11h-2"/></svg></button>
@@ -184,7 +186,7 @@
     </dl></div></details>
     <details><summary>À propos de la marque</summary><div>PageLune vient d'ouvrir, avec une seule idée : te laisser finir ton chapitre sans réveiller personne. On ne vend qu'une lampe, et on répond nous-mêmes à tes messages. <a href="/pages/pagelune-a-propos">En savoir plus</a></div></details>
     {%- assign videos = product.media | where: 'media_type', 'video' -%}
-    {% if videos.size > 0 %}<details><summary>Vidéos</summary><div>{% for v in videos %}{{ v | video_tag: controls: true, image_size: '800x' }}{% endfor %}</div></details>{% endif %}
+    {% if videos.size > 0 %}<details><summary>Vidéos</summary><div>{% for v in videos %}{{ v | video_tag: controls: true, muted: true, playsinline: true, preload: 'none', image_size: '800x', class: 'pl-video-bas' }}{% endfor %}</div></details>{% endif %}
     <details><summary>Contenu du carton</summary><div>2 lampes blanches avec le duo, 1 lampe si tu en prends une seule, et la notice en français.</div></details>
     <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 30 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
   </div>

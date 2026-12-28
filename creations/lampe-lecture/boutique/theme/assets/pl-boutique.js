@@ -62,6 +62,21 @@ if (vues) {
   }, { passive: true });
 }
 
+// La vidéo de la galerie : sans son, elle joue seulement quand on la voit.
+document.querySelectorAll('.pl-film video').forEach((v) => {
+  v.muted = true;
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  let stop = false;
+  let moi = false;
+  v.addEventListener('pause', () => { if (!moi) stop = true; moi = false; });
+  v.addEventListener('play', () => { stop = false; });
+  new IntersectionObserver((es) => {
+    const vue = es[es.length - 1].isIntersecting;
+    if (vue && !stop) v.play().catch(() => {});
+    else if (!vue && !v.paused) { moi = true; v.pause(); }
+  }, { threshold: 0.6 }).observe(v);
+});
+
 // Le bouton qui suit, sauf quand un autre bouton d'achat est déjà à l'écran.
 const suit = document.querySelector('.pl-suit');
 if (suit) {
