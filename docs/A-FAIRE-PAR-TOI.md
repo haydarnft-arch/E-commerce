@@ -88,8 +88,13 @@ Textes, e-mails, réponses aux clients, pages, réglages Google : c'est prêt ou
 
 ### 10. Trois réponses (10 min)
 1. ~~Prix du clic, pays, même annonce~~ : reçu le 28/12.
-2. Le nom « Pagelune » te plaît ? Si oui, le vérifier sur data.inpi.fr et TMview.
+2. Nom « PageLune » validé le 28/12 : le vérifier sur data.inpi.fr et TMview.
 3. Message au vendeur, Runtow Party Store :
 ```
 Hello, for lamp model A8: 1) Please send the EU Declaration of Conformity (PDF, signed and dated) and the EMC and RoHS test reports. 2) Which batteries does it use, and how many? 3) Do you own the product photos, and may I use them on my website in France?
 ```
+
+### 11. Pour ouvrir PageLune (site monté le 28/12, rien en ligne)
+- Regarder le thème « PageLune » dans Shopify, Boutique en ligne, Thèmes, Aperçu, puis dire oui ou ce qu'il faut changer.
+- Adresse postale et e-mail du fabricant et du responsable européen (sur la notice ou la boîte), délai de livraison réel.
+- Adresse e-mail de contact, SIRET, activation des paiements : les textes surlignés en jaune des pages PageLune.

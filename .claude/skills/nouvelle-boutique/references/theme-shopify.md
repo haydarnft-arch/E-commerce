@@ -46,3 +46,14 @@ Images dans Fichiers (noms exacts) → produits (unité = première variante, lo
 - Un seul grand mouvement par page, coupé si le visiteur demande moins d'animations (`prefers-reduced-motion`).
 - Éviter le style « tout fait » : cartes identiques partout, dégradés, petits titres en majuscules au-dessus de chaque section.
 - Capture téléphone **et** ordinateur de l'accueil, de la fiche et du panier **rempli**. Puis clics réels : choix, ajout, passage au lot, paiement.
+
+## Leçons de PageLune (28/12/2026)
+- Charger un thème vite : pousser les fichiers sur GitHub, puis `themeFilesUpsert` avec `body: {type: URL, value: <adresse raw du commit>}`. Attendre `job.done`, comparer les `checksumMd5`, puis `theme_bash` avec `action: rebase` avant toute capture.
+- `{% block %}` est refusé dans un snippet, sans message d'erreur : le fichier manque simplement. Écrire du HTML simple.
+- `productSet` ne met pas le produit en boutique : `publishablePublish`, sinon page 404.
+- `{%- capture` au milieu d'une phrase mange l'espace d'avant : calculer plus haut, puis `{{ quand }}`.
+- Bouton qui suit : surveiller le vrai bouton, pas toute la zone d'achat.
+- Un bouton « Prendre les deux » ajoute vraiment les deux au panier, il ne remonte pas la page.
+- Photos sur téléphone : la phrase va en bas, sinon elle cache le produit.
+- Photo en trois états (éteinte, chaude, froide) alignés au pixel : la page s'éclaire au toucher, et seule après quelques secondes.
+- Captures Shopify limitées : une à la fois, environ une par minute.

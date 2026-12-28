@@ -5,6 +5,15 @@
 ## Message à coller dans une nouvelle session
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
+## PAGELUNE : SITE MONTÉ (28/12, nuit), thème NON publié
+Demande de l'utilisateur : thème neuf, fiche soignée, duo mis en avant. Thème « PageLune » `217351356806` dans la vraie boutique (copie de TurtleZen entièrement réécrite). Rien n'est en ligne : boutique fermée par mot de passe. Ne pas publier sans son oui.
+- Produit `16862378197382` (`lampe-de-lecture-pagelune`) : le duo 44,99 € en premier, une lampe 34,99 €. Actif, nécessaire pour l'aperçu.
+- 10 pages `pagelune-…`, 3 menus `pagelune-menu`, `pagelune-pied`, `pagelune-legal`. Pages, menus et produits TurtleZen intacts.
+- Fichiers : `creations/lampe-lecture/boutique/theme/` (identiques au thème, md5 vérifiés), photos réduites dans `boutique/images/`, règles de design dans `theme/DESIGN.md`.
+- **Piles (demande de l'utilisateur, 28/12) : aucun avertissement « non fournies » sur la fiche, l'accueil, le panier, les questions, la description.** Restent une mention neutre (« 2 piles AAA par lampe ») et la phrase des conditions de vente. Ne pas remettre d'avertissement.
+- Relu par `shopify-growth` et `contradicteur`, corrections faites.
+- Reste avant d'ouvrir : contacts du fabricant et du responsable européen, délai réel, SIRET et textes jaunes, moyens de paiement, nom de la boutique, essai d'achat en vrai. Anciens fichiers `tz-…` du thème : inutilisés, à supprimer dans l'éditeur de code (outil bloqué).
+
 ## NOUVELLE PRIORITÉ (27/12) : pack Ramadan
 Demande de l'utilisateur : une boutique avec un pack qamis, musc, tapis, livre, prête avant le 8 février 2027. Lire `creations/pack-ramadan/DECISION.md`. Bloqué par : réponse d'un grossiste français (prix, envoi au client). Règle proposée : prix écrit de 30 € maximum avant le 5 janvier, sinon TurtleZen ouvre le 12. Pack voiture encore ouvert : 17,92 € de marge à 34,99 € si 6 € est le total livré, -7,91 € avec trois catégories de douane et le port en plus. Attend la capture du total AliExpress livré en France (sans payer, adresse cachée). Ne rien construire avant le prix. Il trouve le site TurtleZen réussi : garder ce niveau de soin. Recherche de stock en Europe : `creations/pack-voiture/RECHERCHE.md` (rien de confirmé, limite 20 € livré pour 49,99 €). Attend aussi les volumes de recherche Google de l’utilisateur. Lunettes de soleil polarisées : meilleur gros marché, test en mars, lire `creations/lunettes-soleil/DECISION.md`.
 
