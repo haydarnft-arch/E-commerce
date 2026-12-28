@@ -53,7 +53,7 @@ Les sites officiels sont bloqués depuis cette session. **Je n'ai lu aucune page
 ### Mentions légales
 - À afficher : prénom, nom, mention « EI » ou « Entrepreneur individuel », adresse, SIREN ou SIRET, e-mail, téléphone, nom, adresse et téléphone de l'hébergeur (Shopify).
 - Sanction citée : jusqu'à 1 an de prison et 75 000 € d'amende.
-- Sans numéro de TVA, écrire « TVA non applicable, art. 293 B du CGI ». Cette phrase vient de tes notes et de blogs, je n'ai pas relu l'article.
+- Sans numéro de TVA, écrire « TVA non applicable, art. 293 B du CGI ». Relevé du 28/12. **Mention à écrire en 2027, si tu es en franchise :** « TVA non applicable, article 293 B du CGI ». La loi change de numérotation, mais l'ancienne mention reste acceptée jusqu'au 31/12/2027 ([service-public](https://entreprendre.service-public.gouv.fr/vosdroits/F36244?lang=en), Officiel, lu en extrait). Ne pas recopier « L. 223-3 » ou « L. 233-3 » : les blogs se contredisent (Pas vérifié). À relire avant la première facture.
 - Officiel : [economie.gouv](https://www.economie.gouv.fr/entreprises/developper-son-entreprise/innover-et-numeriser-son-entreprise/mentions-sur-votre-site-internet-les-obligations-respecter), [service-public](https://entreprendre.service-public.gouv.fr/vosdroits/F37351)
 
 ### CGV et commande
