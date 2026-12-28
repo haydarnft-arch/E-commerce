@@ -83,3 +83,13 @@ Hello, I am setting up a French online pet store. Is Sticka Roll 562044 (200 x 4
 
 ## Tu n'as pas à le faire
 Textes, e-mails, réponses aux clients, pages, réglages Google : c'est prêt ou c'est pour moi. Détail du plan : `creations/masseur-nuque/lancement/0-PLAN.md`.
+
+## Lampe de lecture, avant toute dépense (28/12)
+
+### 10. Trois réponses (10 min)
+1. Capture du prix du clic pour « lampe de lecture » (point 8).
+2. C'est la même annonce que ton pack de 2 à 14,97 € livré ?
+3. Message au vendeur, Runtow Party Store :
+```
+Hello, for lamp model A8: 1) Please send the EU Declaration of Conformity (PDF, signed and dated) and the EMC and RoHS test reports. 2) Which batteries does it use, and how many? 3) Do you own the product photos, and may I use them on my website in France?
+```
