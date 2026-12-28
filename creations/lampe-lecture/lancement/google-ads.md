@@ -7,7 +7,8 @@ Rien n'est créé ni dépensé. Réglages de base : `creations/masseur-nuque/lan
 | Campagne | Shopping standard, créée en pause |
 | Budget total | 210 € affichés sur 7 jours, environ 259,56 € payés |
 | Clic maximum | 0,40 € en CPC manuel, dès le premier jour (décision finale de l'utilisateur, 28/12 au soir) ; c'est un plafond |
-| Pause | 100 clics sans vente (proposé, pas encore validé : 300 clics) |
+| Pause | Aucune : la campagne tourne les 7 jours complets à 0,40 €, sans arrêt (décision de l'utilisateur, 29/12). Budget au plus : 259,56 € payés |
+| Zone | France seulement |
 | But de la semaine | Un test : voir si ça vend. L'utilisateur accepte de perdre le budget (259,56 € au plus). Prix gardé : duo à 44,99 € |
 | Verdict à 0,40 € (525 clics) | moins de 8 ventes : problème ; 8 à 15 : clic trop cher ; 16 ou plus : rentable |
 
