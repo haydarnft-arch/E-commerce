@@ -151,6 +151,7 @@
         </s-cart>
       {%- endcapture -%}
 
+      {%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
       {%- capture cart_drawer_footer -%}
         {% partial 'cart-drawer-footer' %}
         {% if cart.item_count > 0 %}
@@ -162,7 +163,7 @@
                 <span class="text-sm font-medium text-on-surface">{{ 'cart.total_label' | t }}</span>
                 <span class="text-base font-medium text-on-surface [view-transition-name:cart-total]" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
               </div>
-              <p class="pl-petit m-0">Livraison incluse, estimée {%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}{{ quand }}. 14 jours pour changer d'avis, garantie 2 ans.</p>
+              <p class="pl-petit m-0">Livraison incluse, estimée {{ quand }}. 14 jours pour changer d'avis, garantie 2 ans.</p>
               {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'h-11 px-4 text-sm rounded-button w-full' %}Payer, {{ cart.total_price | money_without_currency }} €{% endblock %}
               <p class="pl-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
 

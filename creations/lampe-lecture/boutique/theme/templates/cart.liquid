@@ -1,3 +1,4 @@
+{%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
 {% block 'container', class: 'w-full max-w-page mx-auto px-margin' %}
 <s-cart class="block py-12" id="cart" data-partials="cart-items,cart-count">
 {% partial 'cart-items' %}
@@ -49,7 +50,7 @@
             <span class="text-xl font-medium" data-cart-total><bdi>{{ cart.total_price | money_without_currency }} €</bdi></span>
           </div>
 
-          <p class="pl-petit pb-4 m-0">Livraison incluse, estimée {%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}{{ quand }}.<br>14 jours pour changer d'avis, garantie 2 ans.</p>
+          <p class="pl-petit pb-4 m-0">Livraison incluse, estimée {{ quand }}.<br>14 jours pour changer d'avis, garantie 2 ans.</p>
           {%- comment -%} Checkout button {%- endcomment -%}
           <span id="checkout-description" class="sr-only">{{ 'cart.checkout_description' | t }}</span>
           {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}Payer, {{ cart.total_price | money_without_currency }} €{% endblock %}

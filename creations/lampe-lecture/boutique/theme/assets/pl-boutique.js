@@ -93,6 +93,11 @@ document.addEventListener('click', async (e) => {
     rate.hidden = false;
     return;
   }
-  await envoie('update', { updates: { [b.dataset.retire]: 0 } }).catch(() => {});
+  const retire = await envoie('update', { updates: { [b.dataset.retire]: 0 } }).catch(() => null);
+  if (!retire?.ok) {
+    rate.textContent = 'Le duo est ajouté. Retire maintenant la lampe seule de ton panier.';
+    rate.hidden = false;
+    return;
+  }
   location.assign(`${racine}cart`);
 });

@@ -57,18 +57,18 @@
   </div>
 {% endblock %}
 
-{% render 'pl-pourquoi-deux', url: lampe.url %}
+{% render 'pl-pourquoi-deux' %}
 
 {% block 'container', class: 'pl-blanc pl-sec', attributes: 'aria-labelledby="titre-faq"' %}
   <div class="pl-etroit">
     {% block 'heading', tag: 'h2', class: 'pl-h2', attributes: 'id="titre-faq"' %}Avant d'éteindre la grande lumière{% endblock %}
     <div class="pl-plis">
       <details><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
-      <details><summary>Elle arrive quand ?</summary><div>Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. La livraison est incluse.</div></details>
+      <details><summary>Elle arrive quand ?</summary><div>Si tu commandes aujourd'hui, la livraison est estimée {{ quand }}. Elle est incluse dans le prix.</div></details>
       <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
     </div>
   </div>
 {% endblock %}
 
-{% render 'pl-fin', url: lampe.url, prix: p_duo %}
+{% render 'pl-fin', prix: p_duo %}
 <div class="pl-suit" inert><p><strong>2 lampes, {{ p_duo }}</strong><span>Livraison incluse</span></p>{% block 'button', url: lampe.url, variant: 'button-primary', class: 'pl-btn pl-achat' %}Voir le duo{% endblock %}</div>

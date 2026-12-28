@@ -24,7 +24,13 @@
       <div class="pl-vues" role="region" aria-label="Photos des lampes" tabindex="0" data-vues>
         {% for media in product.media %}
           {%- liquid
-            assign src = media.preview_image.src
+            assign photo = media.preview_image
+            assign alt = media.alt
+            if forloop.first and est_duo == false
+              assign photo = images['pagelune-une.jpg']
+              assign alt = 'Une lampe de lecture blanche à pince, tête ronde allumée et col souple'
+            endif
+            assign src = photo.src
             assign grand = ''
             assign petit = ''
             assign y = '82%'
@@ -45,14 +51,14 @@
             endif
           -%}
           <figure style="--y:{{ y }}">
-            <img src="{{ media.preview_image | image_url: width: 1000 }}" srcset="{{ media.preview_image | image_url: width: 500 }} 500w, {{ media.preview_image | image_url: width: 800 }} 800w, {{ media.preview_image | image_url: width: 1200 }} 1200w" sizes="(min-width: 800px) 620px, 100vw" alt="{{ media.alt | escape }}" width="{{ media.preview_image.width }}" height="{{ media.preview_image.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
+            <img src="{{ photo | image_url: width: 1000 }}" srcset="{{ photo | image_url: width: 500 }} 500w, {{ photo | image_url: width: 800 }} 800w, {{ photo | image_url: width: 1200 }} 1200w" sizes="(min-width: 800px) 620px, 100vw" alt="{{ alt | escape }}" width="{{ photo.width }}" height="{{ photo.height }}" loading="{% if forloop.first %}eager{% else %}lazy{% endif %}"{% if forloop.first %} fetchpriority="high"{% endif %}>
             {% if grand != '' %}<figcaption><strong>{{ grand }}</strong><span>{{ petit }}</span></figcaption>{% endif %}
           </figure>
         {% endfor %}
       </div>
       {% if product.media.size > 1 %}
       <div class="pl-vignettes">
-        {% for media in product.media %}<button type="button" data-aller="{{ forloop.index0 }}" aria-label="Voir la photo {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"><img src="{{ media.preview_image | image_url: width: 160, height: 160, crop: 'center' }}" alt="" width="80" height="80" loading="lazy"></button>{% endfor %}
+        {% for media in product.media %}{% assign photo = media.preview_image %}{% if forloop.first and est_duo == false %}{% assign photo = images['pagelune-une.jpg'] %}{% endif %}<button type="button" data-aller="{{ forloop.index0 }}" aria-label="Voir la photo {{ forloop.index }}" aria-current="{% if forloop.first %}true{% else %}false{% endif %}"><img src="{{ photo | image_url: width: 160, height: 160, crop: 'center' }}" alt="" width="80" height="80" loading="lazy"></button>{% endfor %}
       </div>
       {% endif %}
     </div>
@@ -61,12 +67,12 @@
       {%- comment -%} Les partiels product-title et product-form sont rechargés par s-variant-picker.js : garder leurs noms. {%- endcomment -%}
       {% partial 'product-title' %}
         <div>
-          {% block 'heading', tag: 'h1', class: 'pl-nom' %}{{ product.title | escape }}{% endblock %}
-          {% block 'text', class: 'pl-p' %}Une pour toi, une pour l'autre côté du lit.{% endblock %}
+          {% block 'heading', tag: 'h1', class: 'pl-nom' %}{% if est_duo %}{{ product.title | escape }}{% else %}PageLune, la lampe de lecture à pince{% endif %}{% endblock %}
+          {% block 'text', class: 'pl-p' %}{% if est_duo %}Une pour toi, une pour l'autre côté du lit. 3 teintes, intensité réglable, sans câble.{% else %}Elle se pince sur ton livre. 3 teintes, intensité réglable, sans câble.{% endif %}{% endblock %}
         </div>
       {% endpartial %}
 
-      <div class="pl-acheter pl-achat-zone" id="choix">
+      <div class="pl-acheter" id="choix">
       <s-product-form class="block" data-product-form data-product-id="{{ product.id }}" data-error-message="{{ 'cart.update_error' | t | escape }}">
         {% partial 'product-form' %}
         <script type="application/json" data-product-view-payload>{{ product | standard_event_data: 'view' }}</script>
@@ -92,6 +98,8 @@
         {% endform %}
         {% endpartial %}
       </s-product-form>
+      {%- comment -%} Repère : le bouton qui suit disparaît quand le vrai bouton est à l'écran. {%- endcomment -%}
+      <div class="pl-achat-zone" style="height:1px" aria-hidden="true"></div>
       </div>
       {% render 'pl-rassure' %}
       <p class="pl-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
@@ -130,7 +138,7 @@
   </div>
 {% endblock %}
 
-{% render 'pl-pourquoi-deux', url: '#choix' %}
+{% render 'pl-pourquoi-deux' %}
 
 {% block 'container', class: 'pl-blanc pl-sec' %}
   <div class="pl-etroit">
@@ -140,23 +148,23 @@
       <tbody><tr><th colspan="3" scope="colgroup">Ce qu'elle éclaire</th></tr><tr><td>Surtout ta page</td><td>Souvent aussi autour du lit</td><td>Là où tu la diriges</td></tr></tbody>
       <tbody><tr><th colspan="3" scope="colgroup">Mains libres</th></tr><tr><td>Oui</td><td>Oui</td><td>Non, sauf si tu le cales</td></tr></tbody>
       <tbody><tr><th colspan="3" scope="colgroup">Te suit dans le train</th></tr><tr><td>Oui</td><td>Non</td><td>Oui</td></tr></tbody>
-      <tbody><tr><th colspan="3" scope="colgroup">Prix</th></tr><tr><td>{{ par_lampe | money_without_currency }} € dans le duo</td><td>0 € si tu l'as déjà</td><td>0 € si tu l'as déjà</td></tr></tbody>
+      <tbody><tr><th colspan="3" scope="colgroup">Couleur de la lumière</th></tr><tr><td>Chaude, froide ou mélangée</td><td>Celle de ton ampoule</td><td>Celle du téléphone</td></tr></tbody>
     </table>
-    {% block 'text', class: 'pl-p mt-6' %}Tu lis seul, au lit, sans gêner personne ? Ta lampe de chevet suffit peut-être.{% endblock %}
+    {% block 'text', class: 'pl-p mt-6' %}Ta page éclairée, les mains libres, la grande lumière éteinte.{% endblock %}
   </div>
 {% endblock %}
 
 {% block 'container', class: 'pl-drap pl-sec', attributes: 'id="questions"' %}
   <div class="pl-deux">
     <div>
-      {% block 'heading', tag: 'h2', class: 'pl-h2' %}On débute, alors on te dit tout.{% endblock %}
-      {% block 'text', class: 'pl-p mt-4' %}PageLune vient d'ouvrir. Pas encore d'avis : on attend les vrais. En attendant, voici les réponses franches.{% endblock %}
-      <p class="mt-4"><a class="pl-lien" href="/pages/pagelune-contact">Une autre question ? Écris-nous</a></p>
+      {% block 'heading', tag: 'h2', class: 'pl-h2' %}Tes questions, nos réponses franches.{% endblock %}
+      {% block 'text', class: 'pl-p mt-4' %}PageLune vient d'ouvrir. Une question qui n'est pas ici ? Une vraie personne te répond.{% endblock %}
+      <p class="mt-4"><a class="pl-lien" href="/pages/pagelune-contact">Nous écrire</a></p>
     </div>
     <div class="pl-plis">
       <details open><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
-      <details><summary>Elle se branche ?</summary><div>Non. Aucun câble, aucune prise à chercher : tu la pinces et tu lis.</div></details>
-      <details><summary>Elle est lourde sur le livre ?</summary><div>Non, elle est toute légère. Pince la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
+      <details><summary>Elle se branche ?</summary><div>Non, elle marche avec des piles AAA. Aucun câble, aucune prise à chercher.</div></details>
+      <details><summary>Elle est lourde sur le livre ?</summary><div>Des acheteurs du même modèle la trouvent très légère. Pince la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
       <details><summary>La pince tient vraiment ?</summary><div>Oui, sur la couverture et quelques pages. Si tu prends trop d'épaisseur, elle peut lâcher.</div></details>
       <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 14 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
       <details><summary>Et si elle a un défaut ?</summary><div>La garantie légale de conformité te couvre pendant 2 ans, et le retour est pour nous.</div></details>
@@ -168,7 +176,7 @@
   <div class="pl-deux">
     {% block 'heading', tag: 'h2', class: 'pl-h2' %}Tout ce qu'il faut savoir{% endblock %}
     <div class="pl-plis">
-      <details open><summary>Dans la boîte</summary><div>Avec le duo : 2 lampes blanches et la notice en français.</div></details>
+      <details open><summary>Dans la boîte</summary><div>2 lampes blanches avec le duo, 1 lampe si tu en prends une seule, et la notice en français.</div></details>
       <details><summary>Caractéristiques</summary><div><dl>
         <dt>Lumière</dt><dd>3 teintes : chaude, froide, mélangée</dd>
         <dt>Intensité</dt><dd>réglable</dd>
@@ -177,7 +185,6 @@
         <dt>Énergie</dt><dd>2 piles AAA par lampe</dd>
         <dt>Matière</dt><dd>plastique ABS</dd>
         <dt>Couleur</dt><dd>blanc</dd>
-        <dt>Dimensions, poids</dt><dd><mark>[à confirmer]</mark></dd>
       </dl></div></details>
       <details><summary>Précautions</summary><div><ul><li>Hors de portée des enfants de moins de 3 ans.</li><li>Pas dans un endroit chaud ou humide.</li></ul><a href="/pages/pagelune-precautions">Toutes les précautions</a></div></details>
       <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 14 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
@@ -190,5 +197,5 @@
   </div>
 {% endblock %}
 
-{% render 'pl-fin', url: '#choix', prix: p_duo %}
+{% render 'pl-fin', prix: p_duo %}
 <div class="pl-suit" inert><p><strong data-suit-nom>{% if est_duo %}2 lampes, {{ p_duo }}{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span>Livraison incluse</span></p><button type="button" class="pl-btn pl-achat">{% if est_duo %}Prendre les deux{% else %}Prendre une lampe{% endif %}</button></div>

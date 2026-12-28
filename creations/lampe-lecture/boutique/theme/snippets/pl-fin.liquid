@@ -1,17 +1,16 @@
 {% doc %}
   Dernière section : « Encore une page ? » et le bouton d'achat.
 
-  @param {string} url - Où mène le bouton
   @param {string} prix - Prix du duo
 
   @example
-  {% render 'pl-fin', url: '#choix', prix: '44,99 €' %}
+  {% render 'pl-fin', prix: '44,99 €' %}
 {% enddoc %}
 <div class="pl-nuit pl-tableau pl-fin">
   {% render 'pl-img', nom: 'pagelune-une-heure-du-matin.jpg', alt: 'Une personne lit cachée sous la couette, le réveil indique une heure du matin' %}
   <div>
     <h2 class="pl-geant">Juste un chapitre.</h2>
     <p class="pl-lead">On ne juge pas. On éclaire.</p>
-    <p class="pl-achat-zone"><a class="pl-btn pl-achat" href="{{ url }}">Prendre les deux, {{ prix }}</a><span class="pl-petit">2 lampes, livraison incluse</span></p>
+    <form class="pl-achat-zone" method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ all_products['lampe-de-lecture-pagelune'].variants[0].id }}"><button type="submit" class="pl-btn pl-achat">Prendre les deux, {{ prix }}</button><span class="pl-petit">2 lampes, livraison incluse</span></form>
   </div>
 </div>
