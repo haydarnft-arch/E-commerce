@@ -81,3 +81,12 @@ Statut : À SURVEILLER. Pas de lancement avec une batterie fixe.
 - Fabricant Lanxi Baocheng Electric Technology et responsable européen SUCCESS COURIER SL (Espagne) affichés, mêmes noms dans la notice. Notice en français, mal traduite. « CE, EMC, ROHS » seulement écrit : il manque la déclaration de conformité (PDF daté et signé, modèle A8). Flux lumineux vide.
 - À confirmer : même annonce que les captures à 14,97 € le pack de 2.
 - Avis : 44,99 € est un peu cher pour une lampe à piles non rechargeable, mais c'est le prix minimum utile avec Google Ads. Le conseil à 49,99 € est abandonné pour ce modèle (fait nouveau : piles, non incluses). Test : 30 € affichés par jour, 7 jours, 259,56 € payés, 16 ventes pour ne rien perdre, 239,52 € à avancer au fournisseur. Ne pas augmenter avant des ventes rentables.
+
+### Prix du clic (export de l'outil de mots clés, envoyé par l'utilisateur le 28/12, 19 h 08)
+Données : `donnees/mots-cles/lampe-lecture-2026-12-28.csv`, 418 mots, décembre 2025 à novembre 2026 (Google, Officiel). Recherches en ordre de grandeur seulement.
+- « lampe de lecture » : ordre de 50 000 recherches par mois, clic de 0,10 à 0,41 €. « lampe pour livre » : 5 000, 0,09 à 0,32 €. « lampe de lecture à pince » : 500, 0,11 à 0,42 €. « lampe de lecture tour de cou » : 5 000, 0,07 à 0,39 €.
+- 81 mots livre / pince / clip : médiane 0,11 à 0,41 €. Ce sont des enchères d'annonces de texte ; Shopping peut différer.
+- « rechargeable » : 500 ; « à pile » : 50. La version à piles est moins demandée.
+- **Pays à confirmer** : l'export ne l'écrit pas, et « bureau en gros » (enseigne du Québec) y figure. Volumes à relire si la France n'était pas seule sélectionnée.
+- Pack à 44,99 €, 210 € affichés (259,56 € payés) : à 0,20 € le clic, -85 € / +3 € / +90 € pour 1 / 1,5 / 2 acheteurs sur 100 ; à 0,25 €, -120 / -50 / +20 € ; à 0,41 €, -174 / -132 / -89 €.
+- **Décision proposée :** test jouable avec un clic maximum réglé à 0,20 € au départ, jamais plus de 0,27 €. Restent : pays, PDF de conformité, type de pile, même annonce que le prix de 14,97 €.

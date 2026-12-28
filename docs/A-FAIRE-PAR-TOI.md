@@ -87,7 +87,7 @@ Textes, e-mails, réponses aux clients, pages, réglages Google : c'est prêt ou
 ## Lampe de lecture, avant toute dépense (28/12)
 
 ### 10. Trois réponses (10 min)
-1. Capture du prix du clic pour « lampe de lecture » (point 8).
+1. ~~Prix du clic~~ reçu le 28/12. Reste à confirmer que l'outil était réglé sur la France seule.
 2. C'est la même annonce que ton pack de 2 à 14,97 € livré ?
 3. Message au vendeur, Runtow Party Store :
 ```
