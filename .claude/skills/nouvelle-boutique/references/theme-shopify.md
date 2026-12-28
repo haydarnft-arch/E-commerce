@@ -57,3 +57,6 @@ Images dans Fichiers (noms exacts) → produits (unité = première variante, lo
 - Photos sur téléphone : la phrase va en bas, sinon elle cache le produit.
 - Photo en trois états (éteinte, chaude, froide) alignés au pixel : la page s'éclaire au toucher, et seule après quelques secondes.
 - Captures Shopify limitées : une à la fois, environ une par minute.
+- Panier plein : impossible à capturer avec l'outil. Le rendre en local (liquidjs + `@tailwindcss/browser`), puis demander à l'utilisateur d'ajouter un article sur son téléphone.
+- Prix barré d'un lot : la somme des vrais prix à l'unité, calculée par le thème, avec « à l'unité » écrit à côté. Le montrer sur la fiche, dans le panier et dans la fenêtre du panier.
+- `pageUpdate` : le corps de page se déclare `String!`, pas `HTML!`. Un texte caché en position absolue dans une bande qui défile élargit la page : mettre `position:relative` sur son bloc.

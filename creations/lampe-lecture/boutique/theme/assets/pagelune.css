@@ -636,3 +636,4 @@ main:has(.pl-panier){background:var(--gris)}
 .pl-tete{padding-top:14px}
 #cart h1{font-size:1.625rem}
 @media(min-width:800px){.pl-tete{padding-top:0}}
+.pl-prix-a sup{line-height:1.1}
