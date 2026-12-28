@@ -6,7 +6,7 @@ Rien n'est créé ni dépensé. Réglages de base : `creations/masseur-nuque/lan
 |---|---|
 | Campagne | Shopping standard, créée en pause |
 | Budget total | 210 € affichés sur 7 jours, environ 259,56 € payés |
-| Clic maximum | 0,20 € les 2 premiers jours ; 0,40 € si les 30 € par jour ne partent pas |
+| Clic maximum | 0,40 € dès le premier jour (décision de l'utilisateur, 28/12) ; c'est un plafond, jamais plus |
 | Pause | 100 clics sans vente |
 | Verdict à 0,40 € (525 clics) | moins de 8 ventes : problème ; 8 à 15 : clic trop cher ; 16 ou plus : rentable |
 
