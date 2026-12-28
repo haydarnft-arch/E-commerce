@@ -49,7 +49,7 @@ Seuils de perte zéro, à 10 % de remboursements, sans Acre :
 |---|---|---|---|
 | Recyclage appareils | 0 € | 240 € | 200 € HT minimum par an, 2026 et 2027 ([Ecologic 2027](https://www.ecologic-france.com/storage/uploads/6abd1f04dbf68/260924_428_Ecologic_Bareme_Simplifie_EEE_Menagers_FR_06_CA-(1).pdf), Officiel, extrait) |
 | Emballages | 0 € | 132 € | Pas vérifié, `../test-budget-noms.md` |
-| Médiateur | 150 € | 150 € | 48 à 150 €, Pas vérifié, haut retenu |
+| Médiateur | 150 € | 150 € | 48 à 150 €, Pas vérifié, haut retenu. Le 28/12, trois guides citent 48 € pour 3 ans chez CM2C : peut-être 102 € de moins, à confirmer par devis |
 | Shopify + adresse internet | 16,20 € | 16,20 € | Offre à 1 € ; si elle est refusée, +42 €. Détail dessous |
 | Assurance professionnelle, premier mois | 25 € | 25 € | 100 à 300 € par an ([LegalPlace](https://www.legalplace.fr/guides/assurance-e-commerce/), Pas vérifié), haut retenu, paiement au mois supposé |
 | Masseur de test | 30,70 € | 30,70 € | Prix affiché |

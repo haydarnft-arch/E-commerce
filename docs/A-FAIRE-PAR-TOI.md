@@ -48,7 +48,8 @@ Bonjour, je prépare une boutique en ligne en France, en micro-entreprise. Je ve
 ```
 Bonjour, j'ouvre une boutique en ligne en France, en micro-entreprise, vente à des particuliers. Quel est votre tarif pour la première année, tout compris ? Y a-t-il un coût par dossier ? Sous combien de temps puis-je afficher vos coordonnées sur mon site ? Merci.
 ```
-Vérifie qu'il est sur la liste officielle des médiateurs de la consommation avant de signer.
+Par qui commencer : **CM2C**. Trois guides donnent 48 € pour 3 ans pour une petite entreprise, plus environ 36 € par dossier ([exemple](https://mediateur-de-la-consommation.fr/professionnels/prix/combien-coute-mediateur/), Pas vérifié : demande leur grille). Compare avec un deuxième.
+Avant de signer, vérifie qu'il est dans l'[annuaire officiel](https://data.economie.gouv.fr/explore/assets/mediation-consommation-annuaire-des-mediateurs/view/), secteur « Vente en ligne, vente à distance » (Officiel, extrait). Je n'ai pas pu confirmer que CM2C couvre bien ce secteur : pose-leur la question.
 
 **Assurance professionnelle** :
 ```

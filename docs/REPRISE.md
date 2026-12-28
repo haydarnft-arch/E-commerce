@@ -30,7 +30,7 @@ Produit : masseur « tortue », 69,99 €, duo 124,99 €. PDF du vendeur reçu 
 
 **OUVRIR TURTLEZEN OU PAS (28/12, proposition, attend l'utilisateur) :** si NexLiving ne garantit pas par écrit les ventes après le 17 février avant le 8 janvier, ne rien dépenser pour TurtleZen et passer le budget au bracelet Garmin. En 3 semaines de pub, même 14 ventes par semaine laissent -140,44 €. Calcul : haut de `lancement/0-PLAN.md`.
 
-**CE QUI ATTEND L'UTILISATEUR (28/12) : une seule liste, `docs/A-FAIRE-PAR-TOI.md`**, avec les messages à copier. La tenir à jour au lieu de disperser les demandes.
+**CE QUI ATTEND L'UTILISATEUR (28/12) : une seule liste, `docs/A-FAIRE-PAR-TOI.md`**, avec les messages à copier. Médiateur : piste CM2C, 48 € pour 3 ans au lieu de 150 € prévus (Pas vérifié). La tenir à jour au lieu de disperser les demandes.
 
 **BATTERIE, À SAVOIR AVANT D'OUVRIR (27/12) :** dès le 18 février 2027, la batterie d'un appareil neuf doit être retirable. Le stock déjà en Pologne avant cette date devrait rester vendable (considérant 12, Officiel, extrait). Il faut la réponse écrite de NexLiving (message 4A, question 7, complétée) : version conforme, ou nombre de masseurs en stock avant cette date avec preuve. Sinon, « épuisé » le 17 février au soir. Détail : `lancement/7-risques-et-corrections.md`, risque 9. Les trois produits Google Ads n'ont pas de batterie.
 
