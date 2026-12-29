@@ -71,3 +71,9 @@ Reste avant pub, port offert (optimiste), 5 % de retours, marquage dos et poitri
 | 6 Legging | 59,99 € | 27,92 € | 17,86 € |
 Marquage des articles 1 et 2 supposé au même tarif que le coupe-vent (4,85 €).
 Softshell adulte : https://www.teamprinted.eu/product/softshell-z-wasnym-nadrukiem/
+
+## Suite du 29/12/2026 : vraie veste et 4 faces
+- Prix vus par l'utilisateur : nom + numéro au dos 28,18 €, un seul petit logo 26,58 €. Impression possible : devant, dos, deux manches. Largeur maximale devant : 285 mm.
+- Dos + devant + 2 manches : 30,03 à 33,03 € estimés (à confirmer au panier). Reste avant pub à 79,95 €, port offert, 5 % de retours : 28,98 à 31,98 €.
+- Dessins rejetés par l'utilisateur : premiers Maroc, Palestine et Scooter. Gardés : Algérie, Quartier, Ronin. Dix nouveaux à valider.
+- Photos de veste de TeamPrinted dans la maquette : demander leur accord avant de les mettre en boutique.

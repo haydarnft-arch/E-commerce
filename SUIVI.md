@@ -34,3 +34,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 : Plan C vestes (TeamPrinted) étudié, prix et marge relevés, rien de construit.
 - 29/12/2026 : Plan C, 6 articles choisis par l'utilisateur et chiffrés. Copie des logos du concurrent refusée. Attend : accord sur dessins originaux.
 - 29/12/2026 : maquette du personnalisateur et 6 dos originaux dans `creations/vestes/` (source `src.html`, page finale `personnalisateur.html`). L'utilisateur veut aussi les logos connus (OM, Jul...) même recolorés : refusé sans autorisation écrite. Attend : son avis sur les dessins.
+- 29/12/2026 : maquette refaite sur les photos du vrai coupe-vent, 4 faces, 13 dessins dont 10 nouveaux (`creations/vestes/`). Attend : tri des dessins par l'utilisateur, prix exact au panier.
