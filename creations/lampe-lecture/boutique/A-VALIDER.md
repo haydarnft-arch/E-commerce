@@ -6,7 +6,7 @@ Réglages Shopify pas à pas et textes types : `boutique/MONTER-LA-BOUTIQUE.md`.
 ## Bloquant : le produit
 - [ ] Papiers du **même modèle** : fabricant, date, signature. CE et référence vus sur l'appareil si électrique.
 - [ ] Batterie : règle du 18 février 2027 (batterie retirable) réglée par écrit, ou produit sans batterie.
-- [ ] Notice et avertissements en français.
+- [x] Notice et avertissements en français (captures du 28/12 ; l'avertissement moins de 3 ans n'y est qu'en anglais, il est en français sur le site).
 - [ ] Sur la fiche : fabricant, responsable dans l'Union européenne, image, avertissements.
 - [ ] Accord écrit pour les photos. Aucune photo de client.
 
