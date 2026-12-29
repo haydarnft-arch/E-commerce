@@ -25,3 +25,4 @@ L'e-mail, l'adresse et le téléphone vont **dans Shopify seulement**, jamais da
 - 29/12 : une classe reprise pour deux usages (`-voir`, bouton vidéo et liens de l'accueil) a transformé les liens en gros blocs bleus. **Après un changement de style, revoir toutes les pages**, pas seulement celle qu'on modifie.
 - 29/12 : passer au vouvoiement allonge les textes et fait déborder les cartes étroites. Refaire les captures après toute réécriture.
 - 29/12 : un titre du panier tutoyait encore. Chercher aussi les ordres (« Commande », « Choisis », « Touche »), pas seulement « tu ».
+- 29/12 : vidéo envoyée dès le forfait Basic : `stagedUploadsCreate`, envoi du fichier, `productUpdate`, `productReorderMedia`. Compter environ 2 minutes de préparation.

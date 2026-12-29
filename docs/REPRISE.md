@@ -29,7 +29,7 @@ Demande de l'utilisateur : une boutique avec un pack qamis, musc, tapis, livre, 
 
 **PageLune revue dans Shopify (29/12 au soir) :** accueil et fiche (téléphone et ordinateur) et page Questions (téléphone) propres après le vouvoiement. Reste à voir : panier plein (capture de l'utilisateur), paiement, vidéo.
 
-**Essai gratuit Shopify fini le 29/12 au soir (« 0 jour restant », « Abonnez-vous pour 1 € », capture de l'utilisateur).** Sans forfait : boutique en pause, données gardées (Officiel, extrait). Conseil donné : Basic au mois, vérifier la durée de l'offre avant de valider, garder le mot de passe. Sa réponse attendue. Dès le forfait : ajouter la vidéo PageLune.
+**Forfait Basic pris par l'utilisateur sur « Ma boutique » (29/12 au soir, vérifié). Vidéo PageLune ajoutée au produit, 2e place, prête ; « Voir la vidéo » s'affiche sur la fiche.** Lecture à essayer sur son téléphone. Vander : autre boutique, autre abonnement, à prendre seulement au moment de la lancer (conseil donné). Reste avant ouverture : SIRET, Shopify Payments, pages légales, panier plein, commande d'essai, publication du thème avec son oui.
 
 **Nouvelle boutique (28/12) :** compétence `.claude/skills/nouvelle-boutique/` : méthodes Vander et TurtleZen, 5 guides et `demarrer.py`, qui prépare le dossier d'une nouvelle marque (essayé hors Shopify seulement).
 
