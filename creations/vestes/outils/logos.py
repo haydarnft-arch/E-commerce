@@ -52,8 +52,15 @@ def lune(cx,cy,r,seed=2):
     a=[np.radians(t) for t in range(48,313,12)];m=coup([(cx+r*np.cos(t),cy+r*np.sin(t)) for t in a],r*.42,.35,seed,2)
     return m
 def etoile(cx,cy,r,rot=-14): return rugueux(poly([(cx+(r if i%2==0 else r*.42)*np.cos(np.radians(rot-90+36*i)),cy+(r if i%2==0 else r*.42)*np.sin(np.radians(rot-90+36*i))) for i in range(10)]),7,2.6)
+AX=142                                      # axe vertical commun à tous les logos
+def milieu(m,o=15):
+    """milieu visuel : on enlève les pointes et éclaboussures, puis moyenne boîte / masse"""
+    k=cv2.resize(m.astype(np.uint8),(500,500),interpolation=cv2.INTER_AREA);q=cv2.morphologyEx(k,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(o,o)))
+    q=q if q.any() else k;xs=np.where(q.any(0))[0];return ((xs[0]+xs[-1]+1)/2*.5+np.where(q)[1].mean()*.5)-60
+def axe(m,o=15):
+    d=int(round((AX-milieu(m,o))*4));return np.roll(m,d,1)
 def cale(b,r):
-    ys,xs=np.where(b|r);y0,y1,x0,x1=ys.min(),ys.max()+1,xs.min(),xs.max()+1;k=1160/max(y1-y0,x1-x0);M=np.float32([[k,0,600-k*(x0+x1)/2],[0,k,600-k*(y0+y1)/2]])
+    t=b|r;ys,xs=np.where(t);y0,y1=ys.min(),ys.max()+1;c=(AX+60)*4;dx=max(c-xs.min(),xs.max()+1-c);k=1160/max(y1-y0,2*dx);M=np.float32([[k,0,600-k*c],[0,k,600-k*(y0+y1)/2]])
     return [cv2.warpAffine(m.astype(np.float32),M,(1200,1200),flags=cv2.INTER_LINEAR)>.5 for m in(b,r)]
 def disque(x,y,r):
     a=np.zeros((D,D),np.uint8);cv2.circle(a,(int((x+60)*4),int((y+110)*4)),int(r*4),1,-1);return rugueux(a>0,7,3)
@@ -89,27 +96,34 @@ def barbele(P,seed=0,n=9,e=2.1):
             c,s_=np.cos(g+d),np.sin(g+d);k=9.5
             cv2.fillPoly(a,[np.int32((np.array([(x[i]+k*c,y[i]+k*s_),(x[i]-1.5*s_,y[i]+1.5*c),(x[i]-k*c,y[i]-k*s_),(x[i]+1.5*s_,y[i]-1.5*c)])+OF)*4)],1)
     return a>0
+def nd_net(m):
+    n,l,s,_=cv2.connectedComponentsWithStats(m.astype(np.uint8));return np.isin(l,[i for i in range(1,n) if s[i,4]>900 and s[i,0]>8 and s[i,0]+s[i,2]<D-8])
 LG={}
 def A(k,n,b,r=None): LG[k]=(n,*cale(b,r if r is not None else Z()))
-A('c95','95 la tour',pose(tour(20,-14,112,288,seed=4),nb('95',62,98,150,30,seed=5)))
-f=pose(bloc([(28,-34),(92,-52),(122,206),(-10,206)],10,14)|Z(),bloc([(196,-46),(252,-30),(288,206),(176,206)],10,15),9);f=pose(f,bloc([(112,-84),(178,-84),(204,206),(86,206)],12,16),9)
-n=nb('94',14,104,172,36,seed=9);f=taches(f,3);A('c94','94 les tours',f&~gros(n,21)|n)
-n=nb('93',46,104,150,33,seed=12);A('c93','93 les blocs',pose(pose(tour(34,40,78,220,seed=7,et=9),tour(196,18,76,244,.55,10,8)),n))
-f=pose(bloc([(150,-44),(206,-64),(232,206),(120,206)],11,84,.55),bloc([(44,-88),(136,-70),(168,206),(6,206)],13,81,.36),9)
-n=nb('91',36,104,172,36,seed=21);A('c91','91 la dalle',taches(f,6,34)&~gros(n,21)|n)
-A('c75','75 Paname',pose(eiffel(74,-46,210,330),nb('75',50,134,142,31,seed=31)))
-f=pose(bloc([(-6,-20),(56,-40),(84,206),(-40,206)],10,54),bloc([(206,-34),(262,-14),(310,206),(190,206)],10,55),9);f=pose(f,bloc([(84,-74),(162,-74),(192,206),(56,206)],12,56),9)
-n=coulures(nb('13',34,98,178,39,seed=44),70,220,170,8,5);w=barbele([(-46,222),(70,250),(190,222),(316,244)],2,10,2.6);n&=~gros(w,10);A('c13','13 quartiers nord',taches(f,12,30)&~gros(n,21)&~gros(w,10)|w|n)
-f=pose(bloc([(26,-52),(100,-74),(130,206),(-16,206)],12,24,.5),bloc([(156,-74),(230,-52),(272,206),(126,206)],12,25,.5),9)
-n=nb('78',22,104,172,36,seed=52);A('c78','78 les jumelles',taches(pose(f,n,20),5))
-f=bloc([(-34,-6),(160,-52),(176,206),(-34,206)],8,34,.3);f=pose(f,bloc([(200,-66),(262,-46),(300,206),(186,206)],11,35),9)
-n=nb('77',10,98,176,36,seed=61);A('c77','77 barbelé',taches(pose(pose(f,n,22),barbele([(-44,246),(60,212),(170,234),(310,196)],1,10,2.6),10),4,30))
-f=pose(bloc([(-14,2),(38,-14),(56,206),(-44,206)],9,41),bloc([(196,-18),(250,0),(286,206),(180,206)],9,42),9);f=pose(f,bloc([(128,-54),(188,-40),(210,206),(110,206)],11,43),9);f=pose(f,bloc([(44,-96),(112,-104),(134,206),(26,206)],14,44),9)
-n=nb('92',26,104,170,36,seed=71);A('c92','92 les hauteurs',taches(pose(f,n,21),9))
-b=nb('RIEN',26,10,84,27,rot=-3,seed=81)|nb('RIEN',36,206,84,27,rot=-3,seed=83);r=nb('100',62,104,84,28,rot=-3,seed=82);A('rien100','Rien 100 Rien',b&~gros(r,9),r)
-b=nb('V',6,70,150,34,rot=-4,seed=91)|nb('V',192,62,150,34,rot=-4,seed=93);r=nb('2',98,62,150,35,rot=-4,seed=92);A('v2v','V2V',b&~gros(r,10),r)
-w=nb('MAGHREBI',2,134,68,29,rot=-6,esp=-6,seed=101);r=(lune(166,122,132)|etoile(206,60,40))&~gros(w,15);A('maghrebi','Maghrebi',w,r)
-w=nb('3ORBI',22,66,104,29,rot=-4,esp=-4,seed=111);r=nb('SPOW',62,182,86,28,rot=-4,esp=-4,seed=112);A('orbi','3orbi Spow',w&~gros(r,9),r)
+T=lambda x0,x1,y,et,sd,p=.5,b0=206,ev=17:bloc([(x0,y),(x1,y),(x1+ev,b0),(x0-ev,b0)],et,sd,p)   # tour vue d'en bas
+def pile(*t):
+    f=t[0]
+    for u in t[1:]: f=pose(f,u,9)
+    return f
+def dep(k,n,f,num,g=21,sd=None,nt=30,dv=0):
+    num=axe(num); f=taches(f,sd,nt) if sd else f; A(k,n,f&~gros(num,g)|num)
+dep('c95','95 la tour',T(80,204,-70,13,4,.5,214,20),nb('95',62,104,172,36,seed=5),sd=2,nt=34)
+dep('c94','94 les tours',pile(T(14,78,-34,10,14),T(206,270,-34,10,15),T(104,180,-88,12,16)),nb('94',14,104,172,36,seed=9),sd=3)
+dep('c93','93 les blocs',pile(T(18,112,-50,11,7,.5),T(172,266,-50,11,8,.5)),nb('93',46,104,168,36,seed=12),sd=8)
+dep('c91','91 la dalle',T(44,240,-62,11,81,.5,206,22),nb('91',36,104,172,37,seed=21),sd=6)
+dep('c75','75 Paname',eiffel(37,-60,210,344),nb('75',50,128,150,34,seed=31),g=15)
+w=barbele([(-34,226),(48,250),(142,232),(236,250),(318,226)],2,10,2.6);n=axe(nb('13',34,98,178,39,seed=44))&~gros(w,10)
+f=pile(T(-18,54,-22,10,54),T(230,302,-22,10,55),T(94,190,-80,12,56))
+A('c13','13 quartiers nord',taches(f,12,30)&~gros(n,21)&~gros(w,10)|w|n)
+dep('c78','78 les jumelles',pile(T(34,116,-76,12,24),T(168,250,-76,12,25)),nb('78',22,104,172,36,seed=52),g=20,sd=5)
+w=barbele([(-40,214),(50,240),(142,220),(234,240),(324,214)],1,10,2.6);n=axe(nb('77',10,98,176,36,seed=61))
+f=pile(T(110,174,-88,12,35),T(-10,294,2,8,34,.5,206,8));A('c77','77 barbelé',taches(pose(f&~gros(n,22)|n,w,10),4,30))
+dep('c92','92 les hauteurs',pile(T(-14,38,8,9,41),T(246,298,8,9,42),T(40,96,-42,11,43),T(188,244,-42,11,45),T(104,180,-98,14,44)),nb('92',26,104,170,36,seed=71),sd=9)
+R=lambda t,y,h,ep,s,**k:axe(nb(t,-50 if len(t)>6 else 26,y,h,ep,seed=s,**k),9)
+b=R('RIEN',8,84,28,81)|R('RIEN',200,84,28,83);r=R('100',104,84,29,82);A('rien100','Rien 100 Rien',b&~gros(r,9),r)
+r=axe(nb('2',98,64,150,36,seed=92));b=np.roll(axe(nb('V',98,64,150,35,seed=91)),-96*4,1)|np.roll(axe(nb('V',98,64,150,35,seed=93)),96*4,1);A('v2v','V2V',b&~gros(r,10),r)
+w=R('MAGHREBI',128,70,30,101,esp=-6);w=nd_net(w);r=(lune(142,122,128)|etoile(172,62,38))&~gros(w,15);A('maghrebi','Maghrebi',w,r)
+w=R('3ORBI',62,106,30,111,esp=-4);r=R('SPOW',180,88,29,112,esp=-4);A('orbi','3orbi Spow',w&~gros(r,9),r)
 def svg(m):
     import potrace;m=cv2.resize(m.astype(np.float32),(900,900),interpolation=cv2.INTER_AREA)>.5
     f=lambda p:f'{p.x/3:.1f} {p.y/3:.1f}'
@@ -122,6 +136,7 @@ if len(sys.argv)<2:
     for k,(n,b,r) in LG.items():
         i=np.full((1200,1200,3),22,np.uint8);i[b]=245;i[r]=(36,28,224);t.append(cv2.resize(i,(400,400),interpolation=cv2.INTER_AREA))
     while len(t)%5:t.append(t[0]*0+22)
+    pass
     cv2.imwrite('logos.png',np.vstack([np.hstack(t[i:i+5]) for i in range(0,len(t),5)]))
 else:
     J={k:{'n':n,'c':'cite','h':1,'s':f'<path fill="var(--i)" fill-rule="evenodd" d="{svg(b)}"/>'+(f'<path fill="var(--r)" fill-rule="evenodd" d="{svg(r)}"/>' if r.any() else '')} for k,(n,b,r) in LG.items()}
