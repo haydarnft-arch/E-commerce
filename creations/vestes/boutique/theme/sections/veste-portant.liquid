@@ -83,17 +83,20 @@
         <div class="vs__familles" role="group" aria-label="{{ section.settings.titre_dos | escape }}">
           <button type="button" data-famille="cite" aria-pressed="true">{{ section.settings.famille_cite }}</button>
           <button type="button" data-famille="pays" aria-pressed="false">{{ section.settings.famille_pays }}</button>
+          {%- for b in motifs -%}{%- if b.settings.famille == 'test' -%}<button type="button" data-famille="test" aria-pressed="false">{{ section.settings.famille_test }}</button>{%- break -%}{%- endif -%}{%- endfor -%}
           <button type="button" data-famille="perso" aria-pressed="false">{{ section.settings.famille_perso }}</button>
         </div>
-        {%- for f in (1..2) -%}
+        {%- for f in (1..3) -%}
           {%- liquid
             if f == 1
               assign nf = 'cite'
-            else
+            elsif f == 2
               assign nf = 'pays'
+            else
+              assign nf = 'test'
             endif
           -%}
-          <div class="vs__grille" data-panneau="{{ nf }}" {% if f == 2 %}hidden{% endif %}>
+          <div class="vs__grille" data-panneau="{{ nf }}" {% if f > 1 %}hidden{% endif %}>
             {%- for b in motifs -%}{%- if b.settings.famille != nf -%}{%- continue -%}{%- endif -%}
               <label class="vs__tuile" {{ b.shopify_attributes }}>
                 <input type="radio" name="vs-dos" value="{{ b.settings.nom | escape }}" {% if b.id == depart.id %}checked{% endif %}
@@ -180,6 +183,7 @@
     { "type": "text", "id": "titre_dos", "label": "Titre du dos", "default": "Dans le dos" },
     { "type": "text", "id": "famille_cite", "label": "Famille 1", "default": "Cité" },
     { "type": "text", "id": "famille_pays", "label": "Famille 2", "default": "Pays" },
+    { "type": "text", "id": "famille_test", "label": "Famille de test (cachée si vide)", "default": "Thaïlande" },
     { "type": "text", "id": "famille_perso", "label": "Famille 3", "default": "Mon logo" },
     { "type": "text", "id": "fichier_bouton", "label": "Bouton d'envoi", "default": "Choisir mon image" },
     { "type": "text", "id": "fichier_aide", "label": "Aide d'envoi", "default": "PNG, JPG ou SVG, 20 Mo maximum. Envoie une image qui est à toi." },
@@ -220,7 +224,7 @@
     ] },
     { "type": "motif", "name": "Flocage", "settings": [
       { "type": "text", "id": "nom", "label": "Nom" },
-      { "type": "select", "id": "famille", "label": "Famille", "options": [ { "value": "cite", "label": "Famille 1" }, { "value": "pays", "label": "Famille 2" } ], "default": "cite" },
+      { "type": "select", "id": "famille", "label": "Famille", "options": [ { "value": "cite", "label": "Famille 1" }, { "value": "pays", "label": "Famille 2" }, { "value": "test", "label": "Famille de test" } ], "default": "cite" },
       { "type": "image_picker", "id": "image_claire", "label": "Image (blanc)" },
       { "type": "image_picker", "id": "image_sombre", "label": "Image (noir)", "info": "Vide : l'image blanche est passée en noir toute seule." },
       { "type": "image_picker", "id": "image_unie", "label": "Image (tout blanc)" },
