@@ -9,8 +9,6 @@
 {%- liquid
   assign couleurs = section.blocks | where: 'type', 'couleur'
   assign motifs = section.blocks | where: 'type', 'motif'
-  assign cites = motifs | where_exp: 'b', "b.settings.famille == 'cite'"
-  assign pays = motifs | where_exp: 'b', "b.settings.famille == 'pays'"
   assign depart = motifs[0]
   for m in motifs
     if m.settings.nom == section.settings.motif_depart
@@ -70,19 +68,16 @@
       <button type="button" data-vue="ouverte" aria-pressed="false">{{ section.settings.vue_ouverte }}</button>
     </div>
   </div>
-
   <div class="vs__choix">
     {%- form 'product', product, id: form_id, class: 'vs__form', novalidate: 'novalidate' -%}
       <input type="hidden" name="id" value="{{ v0.id }}">
       <input type="hidden" name="quantity" value="1">
       <input type="hidden" name="properties[{{ section.settings.prop_dos | escape }}]" data-prop="dos">
       <input type="hidden" name="properties[{{ section.settings.prop_coeur | escape }}]" data-prop="coeur">
-
       <div class="vs__tete">
         <h1 class="vs__titre">{{ product.title }}</h1>
         <p class="vs__prix">{{ v0.price | money }}</p>
       </div>
-
       <fieldset class="vs__bloc">
         <legend><span class="vs__q">{{ section.settings.titre_dos }}</span> <output data-dit="dos"></output></legend>
         <div class="vs__familles" role="group" aria-label="{{ section.settings.titre_dos | escape }}">
@@ -93,15 +88,13 @@
         {%- for f in (1..2) -%}
           {%- liquid
             if f == 1
-              assign liste = cites
               assign nf = 'cite'
             else
-              assign liste = pays
               assign nf = 'pays'
             endif
           -%}
           <div class="vs__grille" data-panneau="{{ nf }}" {% if f == 2 %}hidden{% endif %}>
-            {%- for b in liste -%}
+            {%- for b in motifs -%}{%- if b.settings.famille != nf -%}{%- continue -%}{%- endif -%}
               <label class="vs__tuile" {{ b.shopify_attributes }}>
                 <input type="radio" name="vs-dos" value="{{ b.settings.nom | escape }}" {% if b.id == depart.id %}checked{% endif %}
                   data-clair="{{ b.settings.image_claire | image_url: width: 700 }}"
@@ -120,18 +113,16 @@
           <p class="vs__aide">{{ section.settings.fichier_aide }}</p>
         </div>
       </fieldset>
-
       <div class="vs__bloc">
         <label class="vs__q" for="vs-mot-{{ section.id }}">{{ section.settings.titre_texte }}</label>
         <input class="vs__champ" id="vs-mot-{{ section.id }}" type="text" name="properties[{{ section.settings.prop_texte | escape }}]" maxlength="{{ section.settings.texte_max }}" placeholder="{{ section.settings.texte_exemple | escape }}" autocomplete="off" data-mot>
       </div>
-
       <fieldset class="vs__bloc">
         <legend><span class="vs__q">{{ section.settings.titre_coeur }}</span> <output data-dit="coeur"></output></legend>
         <div class="vs__bande">
           <label class="vs__tuile vs__tuile--mot"><input type="radio" name="vs-coeur" value="rien" data-nom="{{ section.settings.coeur_rien | escape }}" checked><span>{{ section.settings.coeur_rien }}</span></label>
           <label class="vs__tuile vs__tuile--mot"><input type="radio" name="vs-coeur" value="meme" data-nom="{{ section.settings.coeur_meme | escape }}"><span>{{ section.settings.coeur_meme }}</span></label>
-          {%- for b in pays -%}
+          {%- for b in motifs -%}{%- if b.settings.famille != 'pays' -%}{%- continue -%}{%- endif -%}
             <label class="vs__tuile">
               <input type="radio" name="vs-coeur" value="{{ b.settings.nom | escape }}" data-nom="{{ b.settings.nom | escape }}" data-clair="{{ b.settings.image_claire | image_url: width: 400 }}" data-sombre="{{ b.settings.image_claire | image_url: width: 400 }}" data-uni="{{ b.settings.image_claire | image_url: width: 400 }}">
               <img src="{{ b.settings.image_claire | image_url: width: 180 }}" width="180" height="180" alt="{{ b.settings.nom | escape }}" loading="lazy">
@@ -139,7 +130,6 @@
           {%- endfor -%}
         </div>
       </fieldset>
-
       <fieldset class="vs__bloc">
         <legend><span class="vs__q">{{ section.settings.titre_couleur }}</span> <output data-dit="couleur"></output></legend>
         <div class="vs__couleurs">
@@ -150,7 +140,6 @@
           {%- endfor -%}
         </div>
       </fieldset>
-
       <fieldset class="vs__bloc" data-tailles>
         <legend><span class="vs__q">{{ section.settings.titre_taille }}</span> <output data-dit="taille"></output></legend>
         <div class="vs__tailles">
@@ -159,7 +148,6 @@
           {%- endfor -%}
         </div>
       </fieldset>
-
       <div class="vs__achat">
         <button type="submit" class="vs__ajouter" data-texte="{{ section.settings.bouton | escape }}" data-attente="{{ section.settings.bouton_attente | escape }}" data-epuise="{{ section.settings.bouton_epuise | escape }}"><span data-libelle>{{ section.settings.bouton }}</span> <span data-prix>{{ v0.price | money }}</span></button>
         <p class="vs__etat" role="status" data-taille="{{ section.settings.erreur_taille | escape }}" data-fichier="{{ section.settings.erreur_fichier | escape }}" data-type="{{ section.settings.erreur_type | escape }}" data-echec="{{ section.settings.erreur_ajout | escape }}"></p>
@@ -170,7 +158,6 @@
   <script type="application/json" data-variantes>[{%- for v in product.variants -%}{"id":{{ v.id }},"c":{{ v.option1 | json }},"t":{{ v.option2 | json }},"p":{{ v.price | money | strip_html | json }},"d":{{ v.available }}}{%- unless forloop.last -%},{%- endunless -%}{%- endfor -%}]</script>
   <script type="application/json" data-ombres>{"dos":{{ section.settings.ombre_dos | image_url: width: 1000 | json }},"face":{{ section.settings.ombre_face | image_url: width: 1000 | json }}}</script>
 </veste-portant>
-
 {% schema %}
 {
   "name": "Veste sur portant",

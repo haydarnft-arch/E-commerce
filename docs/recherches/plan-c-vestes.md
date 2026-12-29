@@ -93,3 +93,10 @@ Source : https://www.teamprinted.eu/product/custom-windbreaker/ (fournisseur)
 - Chaque face en plus de la première : 1,15 €. Largeur maximale : 285 mm devant et dos, 90 mm manches.
 - Le motif est une image envoyée : sa couleur est libre.
 - Astuce : au dos, choisir « texte + grand motif » (0 €) plutôt que « grand motif » seul (3 €).
+
+## Fiche produit Shopify (29/12/2026)
+- Thème non publié 217416827270, copie du thème en ligne. Sections : `veste-portant` (choix), `veste-portee` (photos), `veste-details` (questions), modèle `product.veste`. Tout se règle dans l'éditeur : une couleur ou un flocage = un bloc.
+- Images de vestes et photos portées faites par IA d'après les photos du fournisseur : à remplacer par des photos de la vraie veste test avant toute pub. L'intérieur gris de la veste ouverte est à confirmer.
+- « Rien 100 Rien » : titre d'un album de Jul (Pas vérifié). Hors pub tant que la marque n'est pas vérifiée.
+- La commande porte en clair : dos, texte, côté cœur, image envoyée. Elle est à recopier à la main chez TeamPrinted.
+- Non testé : ajout au panier sur la vraie boutique (adresse non accessible d'ici). Testé sur une copie locale de la page.
