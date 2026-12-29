@@ -132,3 +132,17 @@ Demande de l'utilisateur : une veste imprimée à la demande plus belle, proche 
 - Écartés. Printful 615 : proche, mais 40,79 $ et envoyé de Chine. Printful 629 et bombers : États-Unis seulement. Printful 661 (Europe) : broderie poitrine seulement, pas de grand dos. TeamPrinted : aucune autre veste à capuche en toile. Source : https://api.printful.com/products
 - Wordans : non retenu, photos et marquage du dos non vérifiés.
 - À vérifier par une veste test noire : noir profond ou gris, couleur de l'intérieur, tailles, blanc du motif, lavage.
+
+## Yoycol écarté, deuxième recherche (29/12/2026)
+L'utilisateur trouve Yoycol bizarre (« la mise en disposition »). Recherche d'une vraie veste déjà teintée, puis marquée.
+- **La plus belle : Elevate Dinlas 38329** (capuche à cordons, zips gris foncé sur la noire, doublée, XS à 3XL, noir et marine chez Wordans ; blanche à zips noirs vue en photo, disponibilité à confirmer) : https://en.wordans.fr/elevate-essentials-38329-dinlas-men-s-lightweight-jacket-538017
+  - Nue, à l'unité : 36,70 € (tarif 1 à 7 pièces lu dans la page) ; 35,28 € dès 8 ; 27,23 € dès 288. Dépôt en Pologne. Marquage : devis gratuit sous 48 h.
+  - Okavengo : 45,54 € HT l'unité, marquage en plus : https://www.okavengo.fr/objets-publicitaires/veste-legere-dinlas-pour-homme
+  - Reste avant pub à 79,95 €, port 5 € (hypothèse), 5 % de retours : 20,31 € si le tout coûte 36,70 € ; 12,01 € à 45 €. Aucun service d'envoi à l'unité au client trouvé.
+- **La plus simple : Tapstitch R00156**, 12,84 $ + 2,99 $ par face marquée (transfert DTF) : https://www.tapstitch.com/custom/1562506434174971904 . M à 2XL, 3 couleurs, 130 g/m². Plus fine, sans cordons de capuche, côtés ajourés ; seule la blanche est en photo.
+  - Port France lu dans leur calculateur : 10,65 $ (7 à 9 jours) ; fabrication 1 à 3 jours ; envoi de Chine. Annonce « frais d'import à 0 $ », TVA française non précisée : https://www.tapstitch.com/help-center/notifications/detail/No-More-Import-Fees
+  - Reste avant pub à 79,95 €, dos + poitrine : 18,04 € (TVA sur la vente) à 25,64 € (TVA sur l'achat).
+- Écartés : Hoplix (marquage 15 x 15 cm seulement), PrintKK (imprimée partout, comme Yoycol), Malfini 538 (68,18 € l'unité).
+
+Message à envoyer à Wordans (devis) et à TeamPrinted :
+> Bonjour, je lance une boutique de vestes personnalisées. Pouvez-vous fournir la veste Elevate Dinlas homme (réf. 38329), noire, avec un marquage DTF dos 28 x 35 cm et un petit marquage poitrine 8 cm ? Merci de me donner : 1) le prix TTC tout compris pour 1, 10 et 50 pièces ; 2) si vous acceptez des commandes à l'unité, avec un motif différent à chaque fois ; 3) si vous envoyez directement à mon client en France, sans votre logo, et à quel prix ; 4) les délais ; 5) les couleurs en stock, dont la blanche ; 6) le prix d'une veste test. Merci.
