@@ -32,3 +32,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 ## Journal
 - 24/12/2026 : les 8 branches de travail sont regroupées dans `main`. Aucune branche supprimée.
 - 29/12/2026 : Plan C vestes (TeamPrinted) étudié, prix et marge relevés, rien de construit.
+- 29/12/2026 : Plan C, 6 articles choisis par l'utilisateur et chiffrés. Copie des logos du concurrent refusée. Attend : accord sur dessins originaux.

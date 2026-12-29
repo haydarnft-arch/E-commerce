@@ -54,3 +54,20 @@ Port 0 € = lecture optimiste des conditions ; 8 € = hypothèse.
 1. Réponse de TeamPrinted : revente, prix, port France, colis neutre.
 2. Une veste test commandée, lavée, filmée.
 3. Demande sur les dessins originaux : non prouvée.
+
+## Choix de l'utilisateur (29/12/2026)
+Six articles : 1 Musai Ubora, 2 haut zippé, 3 softshell (premium, 99,99 €), 4 coupe-vent et 6 legging (têtes d'affiche), 5 t-shirt technique.
+Il voulait les mêmes logos que Quartier Thailande (Jul, Yamaha, Audi, OM, fédérations...). Refusé par Claude : contrefaçon, aucun droit obtenu.
+
+Reste avant pub, port offert (optimiste), 5 % de retours, marquage dos et poitrine sauf legging nu. Seul le prix de l'article 3 vient de l'utilisateur ; 79,95 € est celui du concurrent, les autres sont des hypothèses.
+| Article | Vente | Achat TTC | Reste |
+|---|---|---|---|
+| 1 Musai | 49,99 € | 32,53 € | 5,12 € |
+| 2 Haut zippé | 59,99 € | 24,77 € | 21,01 € |
+| 3 Nebraska **Kids, tailles 4 à 16 ans** | 99,99 € | 73,18 € | 5,13 € |
+| 3 bis Softshell adulte S à 3XL, 46,90 € nu | 99,99 € | 51,75 € | 26,56 € |
+| 4 Coupe-vent | 79,95 € | 31,43 € | 30,58 € |
+| 5 T-shirt technique | 34,99 € | 15,13 € | 10,32 € |
+| 6 Legging | 59,99 € | 27,92 € | 17,86 € |
+Marquage des articles 1 et 2 supposé au même tarif que le coupe-vent (4,85 €).
+Softshell adulte : https://www.teamprinted.eu/product/softshell-z-wasnym-nadrukiem/
