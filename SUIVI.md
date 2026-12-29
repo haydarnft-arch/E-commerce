@@ -40,3 +40,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 : personnalisateur v5 limité aux 17 modèles exacts de TeamPrinted (retour utilisateur : pas d'option absente chez le fournisseur). Coût affiché au récapitulatif.
 - 29/12/2026 : familles « Cœurs et gothique » et « Sport » retirées (rejetées par l'utilisateur). Restent 77 motifs : jungle, manga, rue et villes, pays.
 - 29/12/2026 : flocages recentrés sur l'axe réel de la veste (mesuré), contrôle automatique dans `creations/vestes/outils/centre.js`.
+- 29/12/2026 : 13 logos « Cité » peints au pinceau (95, 94, 93, 92, 91, 78, 77, 75, 13, Rien 100 Rien, V2V, Maghrebi, 3orbi Spow), dessinés trait par trait, inspirés du style de l'associé (flockwear78). Joint non repris sur le 94. À vérifier : droits sur « Rien 100 Rien », sens de V2V, orthographe de « 3orbi Spow ».

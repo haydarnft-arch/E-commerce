@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Veste à personnaliser</title>
-<meta name="claude:search" content="Maquette de boutique pour créer un coupe-vent personnalisé : 77 motifs (jungle, manga, rue, pays), texte, couleur du motif et image perso sur les modèles d'impression du fournisseur, face par face, avec un rendu réaliste sur la veste. Personnalisateur, configurateur de veste.">
+<meta name="claude:search" content="Maquette de boutique pour créer un coupe-vent personnalisé : 90 motifs (cité, jungle, manga, rue, pays), texte, couleur du motif et image perso sur les modèles d'impression du fournisseur, face par face, avec un rendu réaliste sur la veste. Personnalisateur, configurateur de veste.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @FONTS@
@@ -24,7 +24,7 @@ label>input[type=radio]{position:absolute;inset:0;width:100%;height:100%;margin:
 input:focus-visible+*{outline:3px solid #0a3cff!important}
 .g{display:grid;grid-template-columns:repeat(auto-fill,minmax(82px,1fr));gap:9px;max-height:390px;overflow:auto;padding:3px;overscroll-behavior:contain}
 .g label{font-size:12.5px;font-weight:600;text-align:center;line-height:1.2}
-.g svg,.g .x{display:grid;place-items:center;width:100%;aspect-ratio:1;background:#17171a;color:#fff;border-radius:9px;padding:11%;margin-bottom:4px;--i:#fff;--t:#17171a;outline:3px solid transparent;font-size:15px}
+.g svg,.g .x{display:grid;place-items:center;width:100%;aspect-ratio:1;background:#17171a;color:#fff;border-radius:9px;padding:11%;margin-bottom:4px;--i:#fff;--r:#e01b24;--t:#17171a;outline:3px solid transparent;font-size:15px}
 .g input:checked+*{outline-color:#fff!important;background:#5b1a00;--t:#5b1a00}
 .c{display:flex;flex-wrap:wrap;gap:8px}
 .c i{display:block;width:40px;height:40px;border-radius:50%;border:2px solid #140a04;font:700 12px/36px system-ui;text-align:center}
@@ -98,7 +98,7 @@ tunisie:['Tunisie',()=>`<g fill="var(--i)">${Array.from({length:16},(_,i)=>`<pat
 const M=@MOTIFS@;
 const mien={kitsune:'manga',ronin:'manga',casque:'rue',cagoule:'rue',quartier:'rue',marseille:'rue',paris:'rue',algerie:'pays',maroc:'pays',tunisie:'pays',palestine:'pays'};
 for(const k in mien)M[k]={n:D[k][0],c:mien[k],s:D[k][1](),h:k=='quartier'?.42:1};
-const CAT={jungle:'Jungle',manga:'Manga',rue:'Rue et villes',pays:'Pays'};
+const CAT={cite:'Cité',jungle:'Jungle',manga:'Manga',rue:'Rue et villes',pays:'Pays'};
 const {ph:PH,rel:REL}=@DATA@;
 const C=[['Noir','#17171a',1,'black'],['Marine','#14204a',1,'navy-blue'],['Bleu','#1f55b0',1,'royal-blue'],['Rouge','#d92431',1,'red'],['Rose','#c93a80',0,'fluor-pink'],['Jaune','#e9ef1c',0,'fluor-yellow'],['Vert fluo','#66e01c',1,'fluor-green']]; // 1 = texte blanc chez TeamPrinted
 const INK=[['Auto',''],['Blanc','#f6f5f1'],['Noir','#141416'],['Rouge','#d81e2c'],['Orange','#ff7a1a'],['Jaune','#ffd21f'],['Vert','#1fae4b'],['Bleu ciel','#4cc3ff'],['Bleu','#1d49c9'],['Violet','#7b3fe4'],['Rose','#ff5fa8'],['Beige','#d8b77a']];
@@ -108,7 +108,7 @@ front:[[12,'Motif et nom',0,[['d',391,248,111],['t1',625,321,150,36]]],[4,'Nom e
 const manche=x=>[[1,'Motif',0,[['d',x,190,132]]],[2,'Texte et motif',0,[['t1',x,212,132,22],['d',x,220,106]]]];G.left=manche(520);G.right=manche(480);
 const V={back:'Dos',front:'Devant',left:'Manche G',right:'Manche D'};
 const neuf=o=>({g:0,d:'roi',d2:'g_cobra',ink:'',t1:'',t2:'',img:null,img2:null,...o});
-const E={c:0,v:'back',cat:'jungle',s:'d',F:{back:neuf({g:27,t1:'MARSEILLE',t2:'13'}),front:neuf({g:12,t1:'YANIS',t2:'13'}),left:neuf({g:1,d:'g_cobra'}),right:neuf()}};
+const E={c:0,v:'back',cat:'cite',s:'d',F:{back:neuf({g:27,d:'c13',t1:'MARSEILLE',t2:'13'}),front:neuf({g:12,t1:'YANIS',t2:'13'}),left:neuf({g:1,d:'g_cobra'}),right:neuf()}};
 const mod=(v=E.v)=>G[v].find(m=>m[0]==E.F[v].g),a=(k,v)=>!!mod(v)?.[3].some(e=>e[0]==k),fente=()=>a('d2')?E.s:'d',imgk=()=>fente()=='d2'?'img2':'img';
 const radios=(id,name,l,h)=>{$(id).innerHTML=l.map(([v,t,x])=>`<label${x||''}><input type="radio" name="${name}" value="${v}">${h?h(v,t):`<b>${t}</b>`}</label>`).join('')};
 radios('v','v',Object.entries(V));radios('cats','cat',Object.entries(CAT));
@@ -126,7 +126,7 @@ $('perso').hidden=!Object.keys(V).some(v=>['d','d2'].some(k=>a(k,v)&&E.F[v][k]==
 const S=1100,cv=$('veste'),cx=cv.getContext('2d'),mk=(n=S)=>{const c=document.createElement('canvas');c.width=c.height=n;return c.getContext('2d',{willReadFrequently:true})};
 const im=u=>new Promise((ok,ko)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=ko;i.src=u}),cache={},once=(k,f)=>cache[k]??=f();
 const relief=v=>once('r'+v,async()=>{const c=mk();c.drawImage(await im(REL[v]),0,0,S,S);const d=c.getImageData(0,0,S,S).data,r=new Float32Array(S*S);for(let i=0;i<r.length;i++)r[i]=(d[i*4]-128)/420;return r});
-const motif=k=>once('d'+k,async()=>{const i=await im('data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 300 300" color="#fff">${M[k].s.replaceAll('var(--i)','#fff').replaceAll('var(--t)','#000').replaceAll('currentColor','#fff')}</svg>`)),c=mk(900);c.drawImage(i,0,0,900,900);const z=c.getImageData(0,0,900,900),d=z.data;for(let j=0;j<d.length;j+=4){d[j+3]=d[j]*d[j+3]/255;d[j]=d[j+1]=d[j+2]=255}c.putImageData(z,0,0);return c.canvas});
+const motif=(k,R)=>once((R?'r':'d')+k,async()=>{const i=await im('data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 300 300" color="#fff">${M[k].s.replaceAll('var(--i)',R?'#000':'#fff').replaceAll('var(--r)',R?'#fff':'#000').replaceAll('var(--t)','#000').replaceAll('currentColor','#fff')}</svg>`)),c=mk(900);c.drawImage(i,0,0,900,900);const z=c.getImageData(0,0,900,900),d=z.data;for(let j=0;j<d.length;j+=4){d[j+3]=d[j]*d[j+3]/255;d[j]=d[j+1]=d[j+2]=255}c.putImageData(z,0,0);return c.canvas});
 const cadre=c=>{if(c.cadre)return c.cadre;const d=c.getContext('2d').getImageData(0,0,900,900).data;let l=900,r=0,h=900,b=0;for(let y=0;y<900;y+=2)for(let x=0;x<900;x+=2)if(d[(y*900+x)*4+3]>40){if(x<l)l=x;if(x>r)r=x;if(y<h)h=y;if(y>b)b=y}return c.cadre=r>l?[l,h,r-l+2,b-h+2]:[0,0,900,900]};
 const teinte=(src,col)=>{const c=mk(900);c.drawImage(src,0,0);c.globalCompositeOperation='source-in';c.fillStyle=col;c.fillRect(0,0,900,900);return c.canvas};
 const photo=i=>{const c=mk(900),k=900/Math.max(i.width,i.height),w=i.width*k,h=i.height*k;c.drawImage(i,(900-w)/2,(900-h)/2,w,h);{const z=c.getImageData(0,0,900,900),d=z.data;for(let j=0;j<d.length;j+=4){const m=Math.min(d[j],d[j+1],d[j+2]);if(m>225)d[j+3]*=Math.max(0,(250-m)/25)}c.putImageData(z,0,0)}return c.canvas};
@@ -137,7 +137,7 @@ const moi=++tour,v=E.v,f=E.F[v],[,,blanc,ph]=C[E.c],L=mod()?.[3]||[];$('recap').
 const src=k=>a(k)?f[k]=='perso'?photo(f[k=='d'?'img':'img2']):motif(f[k]):null;
 const [veste,r,s1,s2]=await Promise.all([once(ph+v,()=>im(PH[ph+'_'+v])),relief(v),src('d'),src('d2'),document.fonts.load('20px Flo','AİĞ1')]);if(moi!=tour)return;
 const auto=blanc?'#f6f5f1':'#141416',p=mk();p.scale(1.1,1.1);
-for(const[k,x,y,w,h]of L)if(k[0]=='t')mot(p,f[k],x,y,w,h,auto);else{const s=k=='d'?s1:s2,[l,o,m,n]=cadre(s),z=Math.min(w/m,w/n)*.97,W=m*z,H=n*z;p.drawImage(f[k]=='perso'?s:teinte(s,f.ink||auto),l,o,m,n,x-W/2,mod()[0]==27?y:y+(w-H)/2,W,H)}
+for(const[k,x,y,w,h]of L)if(k[0]=='t')mot(p,f[k],x,y,w,h,auto);else{const s=k=='d'?s1:s2,deux=f[k]!='perso'&&M[f[k]].s.includes('var(--r)'),[l,o,m,n]=deux?[0,0,900,900]:cadre(s),z=Math.min(w/m,w/n)*.97,W=m*z,H=n*z;const pos=[l,o,m,n,x-W/2,mod()[0]==27?y:y+(w-H)/2,W,H];p.drawImage(f[k]=='perso'?s:teinte(s,f.ink||auto),...pos);if(deux){const m2=await motif(f[k],1);if(moi!=tour)return;p.drawImage(teinte(m2,f.ink=='#d81e2c'||E.c==4?'#f6f5f1':E.c==3?'#141416':'#e01b24'),...pos)}}
 const g=mk();g.drawImage(veste,0,0,S,S);const Z=g.getImageData(0,0,S,S),o=Z.data,q=p.getImageData(0,0,S,S).data;
 let x0=S,x1=0,y0=S,y1=0;for(let y=0;y<S;y+=2)for(let x=0;x<S;x+=2)if(q[(y*S+x)*4+3]){if(x<x0)x0=x;if(x>x1)x1=x;if(y<y0)y0=y;if(y>y1)y1=y}
 const A=(x,y)=>{const X=x|0,Y=y|0,a=x-X,b=y-Y,i=(Y*S+X)*4+3;return ((q[i]*(1-a)+q[i+4]*a)*(1-b)+(q[i+S*4]*(1-a)+q[i+S*4+4]*a)*b)/255};
