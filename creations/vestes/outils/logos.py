@@ -1,16 +1,16 @@
 from pinceau import *
 import json,sys
-D=2000
+D=2000;OF=np.array([60,110])
 Z=lambda:np.zeros((D,D),bool)
 def ic(n,x,y,w,rot=0,flip=False):
     a=cv2.imread(f'i_{n}.png',0);a=a[:,::-1].copy() if flip else a
     ys,xs=np.where(a>128);a=a[ys.min():ys.max()+1,xs.min():xs.max()+1];k=w*4/a.shape[1]
-    M=cv2.getRotationMatrix2D((a.shape[1]/2,a.shape[0]/2),rot,k);M[0,2]+=(x+60)*4+w*2-a.shape[1]/2;M[1,2]+=(y+60)*4+a.shape[0]*k/2-a.shape[0]/2
+    M=cv2.getRotationMatrix2D((a.shape[1]/2,a.shape[0]/2),rot,k);M[0,2]+=(x+60)*4+w*2-a.shape[1]/2;M[1,2]+=(y+110)*4+a.shape[0]*k/2-a.shape[0]/2
     return cv2.warpAffine(a,M,(D,D),flags=cv2.INTER_AREA)>128
 gros=lambda m,r:cv2.dilate(m.astype(np.uint8),cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(2*r+1,2*r+1)))>0
 def poly(*P):
     a=np.zeros((D,D),np.uint8)
-    for p in P: cv2.fillPoly(a,[np.int32((np.array(p)+60)*4)],1)
+    for p in P: cv2.fillPoly(a,[np.int32((np.array(p)+OF)*4)],1)
     return a>0
 def pose(base,haut,r=13): return (base&~gros(haut,r))|haut
 def rugueux(m,s=5,a=2.2,seed=0):
@@ -39,14 +39,14 @@ def eiffel(x,y,w,h):
     for v0,v1,n in((.24,.52,5),(.57,.74,3)):               # croisillons
         for i in range(n):
             a0=v0+(v1-v0)*i/n;a1=v0+(v1-v0)*(i+1)/n;l0,l1=lar(a0)*.62,lar(a1)*.62;ym=y+h*(a0+a1)/2;g=.9
-            for P in([(cx-l0*.6,y+h*a0+g),(cx+l0*.6,y+h*a0+g),(cx,ym-g)],[(cx-l1*.6,y+h*a1-g),(cx+l1*.6,y+h*a1-g),(cx,ym+g)]): cv2.fillPoly(t,[np.int32((np.array(P)+60)*4)],1)
-    cv2.ellipse(t,(int((cx+60)*4),int((y+h+60)*4)),(int(w*.27*4),int(h*.17*4)),0,180,360,1,-1)
+            for P in([(cx-l0*.6,y+h*a0+g),(cx+l0*.6,y+h*a0+g),(cx,ym-g)],[(cx-l1*.6,y+h*a1-g),(cx+l1*.6,y+h*a1-g),(cx,ym+g)]): cv2.fillPoly(t,[np.int32((np.array(P)+OF)*4)],1)
+    cv2.ellipse(t,(int((cx+60)*4),int((y+h+110)*4)),(int(w*.27*4),int(h*.17*4)),0,180,360,1,-1)
     t|=poly([(cx-lar(.66)*.0,0)]*3).astype(np.uint8)
     m&=~(t>0)
     for v,e in((.545,2.4),(.765,3)): m|=poly([(cx-lar(v)*1.22,y+h*v-e),(cx+lar(v)*1.22,y+h*v-e),(cx+lar(v)*1.22,y+h*v+e),(cx-lar(v)*1.22,y+h*v+e)])
     return rugueux(m|poly([(cx-1.3,y-14),(cx+1.3,y-14),(cx+1.6,y+30),(cx-1.6,y+30)]),6,1.4)
 def coup(P,w,q=.5,seed=1,sec=2.2):
-    a=np.zeros((D,D),np.float32);trait(a,[((x+60)*4,(y+60)*4) for x,y in P],w*4,q,np.random.default_rng(seed),sec);return lisse(a)
+    a=np.zeros((D,D),np.float32);trait(a,[((x+60)*4,(y+110)*4) for x,y in P],w*4,q,np.random.default_rng(seed),sec);return lisse(a)
 def nb(t,x,y,h,ep=30,**k): return mot(t,x,y,h,ep,**k)[0]
 def lune(cx,cy,r,seed=2):
     a=[np.radians(t) for t in range(48,313,12)];m=coup([(cx+r*np.cos(t),cy+r*np.sin(t)) for t in a],r*.42,.35,seed,2)
@@ -56,22 +56,59 @@ def cale(b,r):
     ys,xs=np.where(b|r);y0,y1,x0,x1=ys.min(),ys.max()+1,xs.min(),xs.max()+1;k=1160/max(y1-y0,x1-x0);M=np.float32([[k,0,600-k*(x0+x1)/2],[0,k,600-k*(y0+y1)/2]])
     return [cv2.warpAffine(m.astype(np.float32),M,(1200,1200),flags=cv2.INTER_LINEAR)>.5 for m in(b,r)]
 def disque(x,y,r):
-    a=np.zeros((D,D),np.uint8);cv2.circle(a,(int((x+60)*4),int((y+60)*4)),int(r*4),1,-1);return rugueux(a>0,7,3)
+    a=np.zeros((D,D),np.uint8);cv2.circle(a,(int((x+60)*4),int((y+110)*4)),int(r*4),1,-1);return rugueux(a>0,7,3)
+def contre(m,box,q):
+    """vue d'en bas : tord le rectangle box=(x,y,w,h) vers les 4 coins q (hg,hd,bd,bg)"""
+    x,y,w,h=box;a=np.float32([(x,y),(x+w,y),(x+w,y+h),(x,y+h)]);M=cv2.getPerspectiveTransform(np.float32((a+OF)*4),np.float32((np.float32(q)+OF)*4))
+    return cv2.warpPerspective(m.astype(np.float32),M,(D,D),flags=cv2.INTER_AREA)>.5
+def bloc(q,et=11,seed=0,p=.42): return contre(tour(100,40,110,240,p,et,seed),(100,40,110,240),q)
+def griffes(m,x,y,h,n=3,ec=15,seed=0,w=5):
+    g=Z()
+    for i in range(n): g|=coup([(x+i*ec+h*.42,y+i*3),(x+i*ec+h*.2,y+h*.5),(x+i*ec,y+h+i*4)],w,.55,seed+i,2)
+    return m&~g
+def taches(b,seed,n=46):
+    r=np.random.default_rng(seed);ys,xs=np.where(b);a=np.zeros((D,D),np.uint8);cx,cy=xs.mean(),ys.mean()
+    for _ in range(n):
+        i=r.integers(len(xs));dx,dy=xs[i]-cx,ys[i]-cy;k=1+r.random()*.32;R=r.gamma(1.5,3.2)+2
+        cv2.ellipse(a,(int(cx+dx*k),int(cy+dy*k)),(int(R*(1.2+r.random())),int(R)),np.degrees(np.arctan2(dy,dx)),0,360,1,-1)
+    return b|(rugueux(a>0,4,1.5,seed)&~gros(b,7))
+def coulures(b,x0,x1,y0,seed,n=5):
+    r=np.random.default_rng(seed);o=b.copy()
+    for x in np.linspace(x0,x1,n)+r.normal(0,4,n):
+        c=int((x+60)*4);col=np.where(b[int((y0+110)*4):,c])[0]
+        if len(col):
+            y=col[-1]+int((y0+110)*4)-10;l=int(r.uniform(40,130));w=r.uniform(3.5,6);a=np.zeros((D,D),np.uint8);cv2.line(a,(c,y),(c,y+l),1,int(w*1.6));cv2.circle(a,(c,y+l),int(w*1.35),1,-1);o|=a>0
+    return o
+def barbele(P,seed=0,n=9,e=2.1):
+    from scipy.interpolate import splprep,splev
+    tk,_=splprep(np.array(P,float).T,s=0,k=min(3,len(P)-1));u=np.linspace(0,1,700);x,y=map(np.array,splev(u,tk));a=np.zeros((D,D),np.uint8)
+    for ph in(0,np.pi): cv2.polylines(a,[np.int32(np.c_[x+60,y+110+1.9*np.sin(u*n*9+ph)]*4)],False,1,int(e*4))
+    for t in np.linspace(.04,.96,n):
+        i=int(t*699);g=np.arctan2(y[min(i+3,699)]-y[max(i-3,0)],x[min(i+3,699)]-x[max(i-3,0)])
+        for d in(.95,-.95,1.9): 
+            c,s_=np.cos(g+d),np.sin(g+d);k=9.5
+            cv2.fillPoly(a,[np.int32((np.array([(x[i]+k*c,y[i]+k*s_),(x[i]-1.5*s_,y[i]+1.5*c),(x[i]-k*c,y[i]-k*s_),(x[i]+1.5*s_,y[i]-1.5*c)])+OF)*4)],1)
+    return a>0
 LG={}
 def A(k,n,b,r=None): LG[k]=(n,*cale(b,r if r is not None else Z()))
 A('c95','95 la tour',pose(tour(20,-14,112,288,seed=4),nb('95',62,98,150,30,seed=5)))
-A('c94','94 en feu',pose(ic('wildfires',52,2,196),nb('94',34,106,152,33,seed=9)))
+f=pose(bloc([(28,-34),(92,-52),(122,206),(-10,206)],10,14)|Z(),bloc([(196,-46),(252,-30),(288,206),(176,206)],10,15),9);f=pose(f,bloc([(112,-84),(178,-84),(204,206),(86,206)],12,16),9)
+n=nb('94',14,104,172,36,seed=9);f=taches(f,3);A('c94','94 les tours',f&~gros(n,17),n)
 n=nb('93',46,104,150,33,seed=12);A('c93','93 les blocs',pose(pose(tour(34,40,78,220,seed=7,et=9),tour(196,18,76,244,.55,10,8)),n))
 n=nb('91',56,122,146,32,seed=21);A('c91','91 roue arrière',pose(ic('motorcycle',86,-4,150,-28),n,9))
 A('c75','75 Paname',pose(eiffel(74,-46,210,330),nb('75',50,134,142,31,seed=31)))
-A('c13','13 soleil',pose(disque(146,92,96)&~gros(ic('palm-tree',84,8,132),3),nb('13',50,122,152,33,seed=44)))
-A('c78','78 le son',pose(ic('boombox',36,-52,226),nb('78',42,124,146,31,seed=52)))
-A('c77','77 le poing',pose(ic('fist',78,-46,150),nb('77',42,104,150,32,seed=61)))
-A('c92','92 couronne',pose(coup([(34,272),(140,262),(276,246)],16,.6,4),nb('92',40,92,150,33,seed=71))|ic('crown',84,6,120,8))
+f=pose(bloc([(-6,-20),(56,-40),(84,206),(-40,206)],10,54),bloc([(206,-34),(262,-14),(310,206),(190,206)],10,55),9);f=pose(f,bloc([(84,-74),(162,-74),(192,206),(56,206)],12,56),9)
+f=pose(f,ic('raven',206,-98,60,0,True),6);n=coulures(nb('13',34,98,178,39,seed=44),70,220,170,8,5);w=barbele([(-46,222),(70,250),(190,222),(316,244)],2,10,2.6);n&=~gros(w,10);A('c13','13 quartiers nord',taches(f,12,30)&~gros(n,17)&~gros(w,10)|w,n)
+f=pose(bloc([(38,-60),(100,-34),(112,206),(-24,206)],11,24,.6),bloc([(186,-34),(248,-60),(312,206),(176,206)],11,25,.4),9);f=pose(f,ic('hood',74,-58,140),9)
+n=coulures(nb('78',18,104,172,36,seed=52),60,230,170,7,5);A('c78','78 capuche',taches(pose(f,n,20),5))
+f=bloc([(-34,-6),(160,-52),(176,206),(-34,206)],8,34,.3);f=pose(f,bloc([(200,-66),(262,-46),(300,206),(186,206)],11,35),9)
+n=nb('77',10,98,176,36,seed=61);A('c77','77 barbelé',taches(pose(pose(f,n,22),barbele([(-44,246),(60,212),(170,234),(310,196)],1,10,2.6),10),4,30))
+f=bloc([(20,-70),(104,-82),(150,206),(-34,206)],12,44);f=pose(f,ic('hound',138,-44,150),10)
+n=nb('92',26,104,170,36,seed=71);A('c92','92 chien de garde',taches(pose(f,n,21),9))
 b=nb('RIEN',26,10,84,27,rot=-3,seed=81)|nb('RIEN',36,206,84,27,rot=-3,seed=83);r=nb('100',62,104,84,28,rot=-3,seed=82);A('rien100','Rien 100 Rien',b&~gros(r,9),r)
 b=nb('V',6,70,150,34,rot=-4,seed=91)|nb('V',192,62,150,34,rot=-4,seed=93);r=nb('2',98,62,150,35,rot=-4,seed=92);A('v2v','V2V',b&~gros(r,10),r)
 w=nb('MAGHREBI',2,134,68,29,rot=-6,esp=-6,seed=101);r=(lune(166,122,132)|etoile(206,60,40))&~gros(w,15);A('maghrebi','Maghrebi',w,r)
-w=nb('3ORBI',22,66,104,29,rot=-4,esp=-4,seed=111);r=nb('SPOW',62,182,86,28,rot=-4,esp=-4,seed=112);A('orbi','3orbi Spow',w&~gros(r,9)|ic('crown',78,0,84,-6),r)
+w=nb('3ORBI',22,66,104,29,rot=-4,esp=-4,seed=111);r=nb('SPOW',62,182,86,28,rot=-4,esp=-4,seed=112);A('orbi','3orbi Spow',w&~gros(r,9),r)
 def svg(m):
     import potrace;m=cv2.resize(m.astype(np.float32),(900,900),interpolation=cv2.INTER_AREA)>.5
     f=lambda p:f'{p.x/3:.1f} {p.y/3:.1f}'

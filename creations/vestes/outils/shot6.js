@@ -7,7 +7,7 @@ const planche=async(L,out,W,n)=>{const p=await ouvrir({viewport:{width:1300,heig
 await p.setViewportSize({width:W*n,height:Math.round(W*1.05*Math.ceil(L.length/n))});await p.setContent(`<body style="margin:0;display:grid;grid-template-columns:repeat(${n},${W}px)">`+R.map(x=>`<div style="${BG};height:${W*1.05}px;display:grid;place-items:center"><img src="${x}" style="width:96%"></div>`).join(''));await p.waitForTimeout(300);await p.screenshot({path:D+out,type:'jpeg',quality:90});await p.close()};
 const k='k_'+'龍'.codePointAt(0);
 const N=(c,d,o)=>[c,'back',{g:14,d,...o}];
-const A=[[0,'back',{g:27,d:'c13',t1:'MARSEILLE'}],N(0,'c95'),N(0,'c94',{ink:'#ff7a1a'}),N(1,'c93'),N(0,'rien100'),N(0,'v2v'),N(1,'maghrebi'),N(0,'orbi')];
+const A=[N(0,'c94'),N(0,'c77'),N(0,'c78'),N(0,'c92'),[0,'back',{g:27,d:'c13',t1:'MARSEILLE'}],N(1,'c13'),N(3,'c94'),N(0,'orbi')];
 const B=[N(2,'c75'),N(4,'rien100'),N(3,'v2v'),N(0,'c91'),N(6,'c78'),N(5,'c92'),[0,'front',{g:4,d:'maghrebi',t1:'YANIS'}],[0,'left',{g:1,d:'c95'}]];
 await Promise.all([planche(A,'p6a.jpg',620,4),planche(B,'p6b.jpg',620,4),(async()=>{const p=await ouvrir({viewport:{width:390,height:844},deviceScaleFactor:2});
 const pret=async()=>{await p.waitForTimeout(700)};

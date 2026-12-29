@@ -61,7 +61,7 @@ def mot(t,x,y,h,ep=26,esp=0,pente=.12,rot=0,dim=2000,seed=1,sec=1.5,sauts=None):
         la,tr=L[ch];dy=(sauts[i] if sauts else 0)
         for p,w,q,_ in tr:
             P=[(cx+(a+pente*(130-b))*k-x,(b+dy)*k) for a,b in p]
-            P=[((x+60+a*np.cos(r)-b*np.sin(r))*f,(y+60+a*np.sin(r)+b*np.cos(r))*f) for a,b in P]
+            P=[((x+60+a*np.cos(r)-b*np.sin(r))*f,(y+110+a*np.sin(r)+b*np.cos(r))*f) for a,b in P]
             trait(im,P,ep*w*k*f,q,rng,sec)
         cx+=(la+ep*.55+esp)*k
     return lisse(im),cx-x
