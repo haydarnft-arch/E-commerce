@@ -77,3 +77,10 @@ Softshell adulte : https://www.teamprinted.eu/product/softshell-z-wasnym-nadruki
 - Dos + devant + 2 manches : 30,03 à 33,03 € estimés (à confirmer au panier). Reste avant pub à 79,95 €, port offert, 5 % de retours : 28,98 à 31,98 €.
 - Dessins rejetés par l'utilisateur : premiers Maroc, Palestine et Scooter. Gardés : Algérie, Quartier, Ronin. Dix nouveaux à valider.
 - Photos de veste de TeamPrinted dans la maquette : demander leur accord avant de les mettre en boutique.
+
+## Personnalisateur v4 (29/12/2026)
+- 102 motifs en 6 familles, réglables face par face (motif, couleur, taille, position, rotation, 2 textes, 5 écritures, image du client).
+- Sources des motifs : game-icons.net (CC BY 3.0 : vente permise, citer les auteurs), Fluent Emoji (MIT), le reste dessiné ici.
+- Refusés : logo de l'équipage de Luffy et Super Saiyan (droits). Remplacés par Équipage, Capitaine, Aura, kanjis.
+- Jeunes et TikTok : 13,5 millions de publications #Anime et #Manga par les jeunes adultes sur l'année, monde entier (rapport TikTok 2026, vu en extrait seulement). Aucune source trouvée sur « Mowgli » ni sur les motifs de flocage préférés.
+- À faire : si un client envoie son image, vérifier les droits avant impression.
