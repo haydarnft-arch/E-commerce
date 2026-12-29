@@ -1,0 +1,27 @@
+# Mettre le site dans Shopify
+
+Lire d'abord `Shopify:editing-themes` et les pièges de `nouvelle-boutique/references/theme-shopify.md`.
+
+## La base
+Ce thème **ne marche pas dans Horizon**. Il lui faut les fichiers du thème de PageLune, non publié, dans « Ma boutique » : nos fichiers ne sont que ceux qu'on a changés.
+Donc : copier ce thème (`themeDuplicate`), vérifier que la copie est non publiée, lui donner le nom de la marque, puis y charger les nouveaux fichiers. Demander avant de copier. Les anciens fichiers `pl-…` et `tz-…` de la copie ne servent plus : l'outil ne peut pas les supprimer, l'utilisateur le fait dans l'éditeur de code.
+Dans une autre boutique Shopify : télécharger ce thème depuis l'admin, puis l'importer. Pas encore essayé.
+
+## L'ordre
+1. `shop { name }` : la bonne boutique ? **Jamais Vander.**
+2. Photos dans Fichiers, avec les noms exacts donnés par `rendu.js`.
+3. Produit : adresse exacte, le lot en première variante, statut actif, mis en vente sur la boutique en ligne (sinon page introuvable).
+4. Dix pages `<marque>-…` : contact, questions, livraison, retours, rétractation, précautions, à propos, mentions légales, conditions, confidentialité. Partir de celles de PageLune dans Shopify, sans leurs coordonnées.
+5. Trois menus : `<marque>-menu`, `<marque>-pied`, `<marque>-legal`.
+6. Thème : commit et push, puis `themeFilesUpsert` avec l'adresse GitHub de chaque fichier. Attendre 95 à 140 secondes, comparer les empreintes md5, puis `theme_bash` avec `action: rebase`.
+7. Captures dans Shopify : une à la fois, environ une par minute.
+8. Vidéo : seulement avec un forfait payant, en 2e place. Le bouton « Voir la vidéo » apparaît seul.
+
+## À vérifier en vrai
+Choix du format, ajout, passage de l'unité au lot, quantité, paiement. Le panier plein ne se capture pas avec l'outil : demander une capture à l'utilisateur.
+L'e-mail, l'adresse et le téléphone vont **dans Shopify seulement**, jamais dans ce dépôt public.
+
+## Leçons (à compléter à chaque site)
+- 29/12 : une classe reprise pour deux usages (`-voir`, bouton vidéo et liens de l'accueil) a transformé les liens en gros blocs bleus. **Après un changement de style, revoir toutes les pages**, pas seulement celle qu'on modifie.
+- 29/12 : passer au vouvoiement allonge les textes et fait déborder les cartes étroites. Refaire les captures après toute réécriture.
+- 29/12 : un titre du panier tutoyait encore. Chercher aussi les ordres (« Commande », « Choisis », « Touche »), pas seulement « tu ».

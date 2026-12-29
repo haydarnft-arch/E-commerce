@@ -1,0 +1,53 @@
+---
+name: amazon
+description: Monter un site Shopify « style Amazon » pour un seul objet vendu en lot, exactement comme PageLune (police, couleurs, fiche produit, lot mis en avant, prix barré, panier, bouton qui suit, questions, livraison datée). À utiliser dès que l'utilisateur dit « skill Amazon », « style Amazon », « le même site que PageLune », « fais-moi un site » pour un nouveau produit, ou veut refaire une fiche ou un panier de cette façon.
+---
+
+# Site style Amazon
+
+Demandé par l'utilisateur le 29/12/2026 : le site PageLune lui plaît (« il est trop bien »), il veut le même pour chaque nouveau produit sans tout réexpliquer. `CLAUDE.md` prime.
+**Ce n'est pas prouvé par des ventes** : PageLune n'a encore rien vendu. Après les 7 jours de pub, corriger ce guide avec les vrais chiffres.
+
+## Les réponses qu'on a déjà : ne pas reposer ces questions
+- Tout le site dans ce style, pas seulement la fiche. Boutons jaune et orange gardés (décision du 29/12).
+- **Vouvoiement partout**, sans exception.
+- **Le lot est choisi d'avance** et mis en avant partout. L'unité reste en vente, plus chère à la pièce.
+- Livraison incluse, France métropolitaine, date calculée. Retours 30 jours à la charge du client, réponse sous 48 h.
+- « Vous économisez X € » à côté de la somme des prix à l'unité, barrée.
+- Vidéo : bouton « Voir la vidéo » en bas à droite de la photo.
+- **Aucun avis repris du fournisseur**, même annoncé comme tel (décision du 29/12 : ça tuerait la crédibilité). Les vrais avis s'affichent seuls quand ils existent.
+- Rien qui fasse fuir sur la fiche (exemple : « piles non fournies »). Ce qui manque est dit une fois, simplement, dans les conditions de vente.
+
+## Ce qu'il faut avoir avant
+Appliquer l'étape 1 de `nouvelle-boutique` : prix livré, marge du lot et de l'unité (`systeme/finance.py`), papiers, demande. Puis demander **en un seul message** ce qui manque : lien et captures de l'annonce, notice, photos permises, prix du lot et de l'unité. **Chercher d'abord dans le dépôt et dans les captures déjà reçues.**
+
+## Les étapes
+1. **Préparer** (une commande, le modèle n'est pas touché) :
+   ```
+   python3 .claude/skills/amazon/outils/demarrer.py <dossier> <Marque> <adresse-du-produit>
+   ```
+   Crée `creations/<dossier>/boutique/` avec tout le thème au nouveau nom, `A-CHANGER.md` (chaque ligne qui parle encore de la lampe) et `A-VALIDER.md` (ouverture).
+2. **Marque** : nom, 4 couleurs, logo → `references/design.md`.
+3. **Textes et lot** : `references/vente.md`, puis vider `A-CHANGER.md` ligne par ligne.
+4. **Page par page** : `references/pages.md`. Vérifier que chaque bloc a sa raison d'être pour CE produit.
+5. **Photos** : l'outil de l'étape 6 donne la liste exacte. Méthode : `nouvelle-boutique/references/images-et-videos.md`.
+6. **Voir le résultat avant Shopify** : prix et noms dans `boutique.json`, puis
+   ```
+   cd <dossier temporaire> && npm i liquidjs @fontsource/fira-sans @tailwindcss/browser
+   node /home/user/E-commerce/.claude/skills/amazon/outils/rendu.js <dossier boutique> <dossier des captures>
+   ```
+   10 captures : accueil, fiche, panier et fenêtre du panier. **Les regarder toutes**, l'outil ne voit que les débordements, les trous et les erreurs.
+7. **Shopify**, sur un thème non publié → `references/installer.md`.
+8. Google, e-mails, loi, ouverture : suite de `nouvelle-boutique`.
+
+## Fini quand
+- [ ] `A-CHANGER.md` vide, plus un mot de la lampe, plus un « [À REMPLIR] ».
+- [ ] Les 10 captures sont propres, puis les mêmes pages dans Shopify, téléphone et ordinateur.
+- [ ] En 3 secondes sur téléphone : ce que c'est, combien, comment l'acheter.
+- [ ] Prix identiques sur l'accueil, la fiche, le lot, le panier et la fenêtre du panier.
+- [ ] Aucun tutoiement, y compris les titres du panier et les messages du script.
+- [ ] Rien de faux (liste dans `references/vente.md`).
+- [ ] L'utilisateur l'a vu sur son téléphone. Rien n'est publié sans son oui clair.
+
+## Le risque à connaître
+Copier l'allure d'un site connu peut être reproché en France (parasitisme : profiter de la réputation d'un autre). L'utilisateur le sait et garde ce style. **Ne pas lui refaire la leçon**, mais ne jamais ajouter : le nom ou le logo d'Amazon, « Prime », « Choix d'Amazon », leur police, leurs textes ou leurs images. Si Amazon écrit un jour : lui dire de montrer le message, et corriger tout de suite.

@@ -477,9 +477,10 @@ body{line-height:1.4}
 .pl-cartons{position:relative;z-index:2;margin-top:-92px;padding:0 10px;display:grid;gap:10px;max-width:1480px;margin-inline:auto}
 .pl-carton{background:#fff;padding:18px 16px 12px;display:flex;flex-direction:column;border-radius:4px;min-width:0}
 .pl-carton img,.pl-etal img{display:block;width:100%;height:auto;aspect-ratio:1;object-fit:cover}
-.pl-carton-achat{display:grid;grid-template-columns:46% 1fr;column-gap:14px;padding-bottom:18px}
+.pl-carton-achat{display:grid;grid-template-columns:43% minmax(0,1fr);column-gap:14px;padding-bottom:18px}
 .pl-carton-achat>:is(h2,form){grid-column:1/-1}
 .pl-carton-achat p{font-size:var(--t-petit);margin-top:8px}
+.pl-carton-achat .pl-vert{padding-inline:6px;letter-spacing:-.01em}
 .pl-carton-achat .pl-choix-b{margin-top:0}
 .pl-carton-achat form{margin-top:16px}
 .pl-carton .pl-btn,.pl-etal .pl-btn{width:100%}
@@ -642,5 +643,5 @@ main:has(.pl-panier){background:var(--gris)}
 .pl-video-bas{width:100%;max-width:420px;height:auto;border-radius:12px;display:block}
 .pl-vignettes .pl-v-film{position:relative}
 @media(min-width:800px){.pl-vignettes .pl-v-film:after{content:"";position:absolute;inset:0;margin:auto;width:26px;height:26px;border-radius:50%;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M9 6v12l9-6z' fill='%23182342'/%3E%3C/svg%3E") center/20px}}
-.pl-voir{background:var(--encre);color:#fff;font-weight:600;border-color:#fff}
+.pl-pilule.pl-voir{background:var(--encre);color:#fff;font-weight:600;border-color:#fff}
 @media(min-width:800px){.pl-sous-photo .pl-vignettes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}}

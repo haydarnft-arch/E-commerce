@@ -32,5 +32,6 @@
 - Reprise depuis un autre compte : lire `docs/REPRISE.md`. Le mettre à jour, puis commit et push, à chaque étape finie (demande de l'utilisateur, 24/12/2026).
 - Trouver un produit à vendre par Google Ads (très recherché, toute l'année) : compétence `produit-google-ads` (décision de l'utilisateur, 27/12/2026). Comparer les recherches : `systeme/suggestions.py`.
 - Monter une nouvelle boutique, ou une seule de ses étapes (marque, textes, thème, images, SEO, e-mails, ouverture) : compétence `nouvelle-boutique`, qui reprend les méthodes de Vander et TurtleZen (demande de l'utilisateur, 28/12/2026). Y ajouter chaque leçon apprise.
+- Faire un site « style Amazon » comme PageLune pour un nouveau produit : compétence `amazon` (demande de l'utilisateur, 29/12/2026). C'est le modèle par défaut quand il demande un site pour un seul objet.
 - Vendre, construire une offre ou un prix, animer (promotions, temps forts), lancer un produit : compétence `techniques-commerciales` (demande de l'utilisateur, 28/12/2026).
 - Accompagner, ne pas imposer (demande de l'utilisateur, 28/12/2026) : sur ses choix commerciaux (budget, clic, mots-clés, prix), donner l'avis une fois, puis appliquer sa décision sans refaire la leçon. Google Ads de la lampe : aucun mot exclu sans son accord.

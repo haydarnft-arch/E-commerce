@@ -4,7 +4,8 @@ Lire d'abord la compétence `Shopify:editing-themes`.
 
 ## Choisir la base
 - **Plusieurs produits, vêtements** : base Horizon + morceaux Vander (`boutique/outils/theme-vander/`, assemblés par `boutique/outils/build_theme.py`).
-- **Un seul objet** : base du thème TurtleZen (`creations/masseur-nuque/boutique/theme/`). Ordre et dépendances : `INSTALLER.md` du même dossier. **Ce code ne marche pas tel quel dans Horizon.**
+- **Un seul objet, vendu en lot** : compétence `amazon` (site PageLune, choix par défaut de l'utilisateur depuis le 29/12/2026).
+- **Un seul objet, autre style** : base du thème TurtleZen (`creations/masseur-nuque/boutique/theme/`). Ordre et dépendances : `INSTALLER.md` du même dossier. **Ce code ne marche pas tel quel dans Horizon.**
 
 ## Morceaux réutilisables
 | Besoin | TurtleZen (`theme/`) | Vander (`theme-vander/`) |
