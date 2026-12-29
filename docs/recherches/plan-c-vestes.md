@@ -100,3 +100,8 @@ Source : https://www.teamprinted.eu/product/custom-windbreaker/ (fournisseur)
 - « Rien 100 Rien » : titre d'un album de Jul (Pas vérifié). Hors pub tant que la marque n'est pas vérifiée.
 - La commande porte en clair : dos, texte, côté cœur, image envoyée. Elle est à recopier à la main chez TeamPrinted.
 - Non testé : ajout au panier sur la vraie boutique (adresse non accessible d'ici). Testé sur une copie locale de la page.
+
+## Symboles de pays et cité 2 (29/12/2026)
+- Goût de l'utilisateur : pas de drapeaux en couleur, pas de vert. Flocage d'une seule couleur (blanc, ou noir sur rose et jaune).
+- Scripts : `outils/pays.py`, `outils/cite2.py`, `outils/lettres2.py`. Un motif sans image noire est noirci par la page.
+- Origine : tête d'éléphant de game-icons.net (licence CC BY 3.0, auteur à citer dans les mentions légales avant de vendre), aigle albanais de flag-icons (MIT), cartes Natural Earth (domaine public). Le reste est dessiné par nos scripts.
