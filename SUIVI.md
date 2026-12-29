@@ -42,3 +42,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 : flocages recentrés sur l'axe réel de la veste (mesuré), contrôle automatique dans `creations/vestes/outils/centre.js`.
 - 29/12/2026 : 13 logos « Cité » peints au pinceau (95, 94, 93, 92, 91, 78, 77, 75, 13, Rien 100 Rien, V2V, Maghrebi, 3orbi Spow), dessinés trait par trait, inspirés du style de l'associé (flockwear78). Joint non repris sur le 94. À vérifier : droits sur « Rien 100 Rien », sens de V2V, orthographe de « 3orbi Spow ».
 - 29/12/2026 : 94, 77, 78, 92 et 13 refaits version rue (tours vues d'en bas, barbelés, capuche, chien muselé, corbeau) : l'utilisateur ne veut pas de motifs « jolis ». Couronne retirée de 3orbi Spow.
+- 29/12/2026 : départements tout en blanc, uniquement immeubles + pinceau. Règle utilisateur : pas d'animaux, moto ni capuche (« motifs de petits »).
