@@ -27,7 +27,7 @@ Appliquer l'étape 1 de `nouvelle-boutique` : prix livré, marge du lot et de l'
    python3 .claude/skills/amazon/outils/demarrer.py <dossier> <Marque> <adresse-du-produit>
    ```
    Crée `creations/<dossier>/boutique/` avec tout le thème au nouveau nom, `A-CHANGER.md` (chaque ligne qui parle encore de la lampe) et `A-VALIDER.md` (ouverture).
-2. **Marque** : nom, 4 couleurs, logo → `references/design.md`.
+2. **Marque** : nom vérifié par l'utilisateur d'abord (adresse .fr et .com, INPI, TMview), puis 4 couleurs, logo → `references/design.md`.
 3. **Textes et lot** : `references/vente.md`, puis vider `A-CHANGER.md` ligne par ligne.
 4. **Page par page** : `references/pages.md`. Vérifier que chaque bloc a sa raison d'être pour CE produit.
 5. **Photos** : l'outil de l'étape 6 donne la liste exacte. Méthode : `nouvelle-boutique/references/images-et-videos.md`.

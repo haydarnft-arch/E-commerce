@@ -26,3 +26,4 @@ L'e-mail, l'adresse et le téléphone vont **dans Shopify seulement**, jamais da
 - 29/12 : passer au vouvoiement allonge les textes et fait déborder les cartes étroites. Refaire les captures après toute réécriture.
 - 29/12 : un titre du panier tutoyait encore. Chercher aussi les ordres (« Commande », « Choisis », « Touche »), pas seulement « tu ».
 - 29/12 : vidéo envoyée dès le forfait Basic : `stagedUploadsCreate`, envoi du fichier, `productUpdate`, `productReorderMedia`. Compter environ 2 minutes de préparation.
+- 29/12 : le site était fini avant de vérifier le nom, et « Pagelune » était déjà une librairie en ligne. **Vérifier le nom AVANT de construire** : adresse .fr et .com, INPI, TMview, puis recherche web du nom seul et de « nom.fr ».
