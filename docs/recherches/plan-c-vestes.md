@@ -1,0 +1,56 @@
+# Plan C : vestes personnalisées avec TeamPrinted (29/12/2026)
+
+**Verdict : NON avec Jul, Dragon Ball, logos de clubs et de marques. À TESTER avec des dessins à nous et le texte du client.** Rien n'est construit.
+
+## Fournisseur (TeamPrinted, Pologne), pages lues le 29/12/2026
+- Coupe-vent Roly dès 26,58 € TVA comprise, tailles S à XXL et enfant : https://www.teamprinted.eu/product/custom-windbreaker/
+- Marquage lu dans les données de cette page : grand dos 3,00 €, poitrine 0 à 0,70 €, 2e emplacement 1,15 €. Total estimé : 31,43 €. À confirmer au panier.
+- Pas de minimum. Fabrication 5 à 7 jours ouvrés + 2 à 5 jours de port ; clubs inscrits jusqu'à -40 % : https://www.teamprinted.eu/help/
+- La fiche produit annonce d'autres délais (3 à 5 ou 7 à 10 jours ouvrés). « Delivery costs are included in the order price » : https://www.teamprinted.eu/regulamin/ . Port vers la France à confirmer.
+- Commandes transmissibles par programme (API), pensée pour les clubs : https://www.teamprinted.eu/developers/ . Aucun lien Shopify trouvé. L'exemple ne montre pas d'adresse de livraison.
+- Le client doit cocher « I confirm I have the rights to print this image ».
+- Non trouvé : remise pour un revendeur, colis sans leur marque, qualité réelle, coloris exacts.
+
+## Concurrent : Quartier Thailande
+- Coupe-vent 79,95 €, barré 110 € : https://quartierthailande.com/products/windbreaker-v2-mint . Les 301 avis viennent d'un groupe de produits (écrit sur la page).
+- Trustpilot 4,1/5, 38 avis (extrait de recherche) : https://www.trustpilot.com/review/quartierthailande.com
+- TikTok : 7 558 j'aime, 1 018 enregistrements, 695 partages en 2 jours (captures de l'utilisateur). Intérêt, pas preuve de ventes.
+
+## Marge (`systeme/finance.py`, achat 31,43 € TVA comprise, 5 % de retours)
+```
+== prix 69.90 achat 31.43 port 0
+Reste avant pub : 22,41 €
+Ventes ÷ pub à dépasser : 3.12
+  pub à 15 € par vente → 7,41 €
+  pub à 30 € par vente → -7,59 €
+  pub à 45 € par vente → -22,59 €
+== prix 79.95 achat 31.43 port 0
+Reste avant pub : 30,58 €
+Ventes ÷ pub à dépasser : 2.61
+  pub à 15 € par vente → 15,58 €
+  pub à 30 € par vente → 0,58 €
+  pub à 45 € par vente → -14,42 €
+== prix 79.95 achat 31.43 port 8
+Reste avant pub : 22,58 €
+Ventes ÷ pub à dépasser : 3.54
+  pub à 15 € par vente → 7,58 €
+  pub à 30 € par vente → -7,42 €
+  pub à 45 € par vente → -22,42 €
+== prix 89.90 achat 31.43 port 8
+Reste avant pub : 30,67 €
+Ventes ÷ pub à dépasser : 2.93
+  pub à 15 € par vente → 15,67 €
+  pub à 30 € par vente → 0,67 €
+  pub à 45 € par vente → -14,33 €
+```
+Port 0 € = lecture optimiste des conditions ; 8 € = hypothèse.
+
+## Droits
+- Vendre sous une marque contrefaite : jusqu'à 4 ans de prison et 400 000 € d'amende (art. L716-9) ; œuvre copiée : 3 ans et 300 000 € (art. L335-2). Montants lus en extraits, à relire sur Légifrance.
+- Meta interdit la promotion de contrefaçons : https://transparency.meta.com/fr-fr/policies/community-standards/intellectual-property/
+- Mowgli : texte de Kipling dans le domaine public (Wikisource), dessins Disney protégés.
+
+## Avant de construire
+1. Réponse de TeamPrinted : revente, prix, port France, colis neutre.
+2. Une veste test commandée, lavée, filmée.
+3. Demande sur les dessins originaux : non prouvée.
