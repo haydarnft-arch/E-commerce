@@ -1,5 +1,7 @@
 # Plan C : vestes personnalisées avec TeamPrinted (29/12/2026)
 
+> **ABANDONNÉ le 29/12/2026 par l'utilisateur. Ne plus proposer.** Aucune veste trouvée ne lui plaît à un prix qui laisse une marge. Fichiers retirés de `creations/vestes/`, encore dans l'historique git (commit 5089261).
+
 **Verdict : NON avec Jul, Dragon Ball, logos de clubs et de marques. À TESTER avec des dessins à nous et le texte du client.** Rien n'est construit.
 
 ## Fournisseur (TeamPrinted, Pologne), pages lues le 29/12/2026

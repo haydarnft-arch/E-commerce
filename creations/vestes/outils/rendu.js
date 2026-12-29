@@ -1,6 +1,0 @@
-const {chromium}=require('playwright'),fs=require('fs');(async()=>{const b=await chromium.launch(),p=await b.newPage({viewport:{width:1200,height:1200}});
-const J=JSON.parse(fs.readFileSync('br/cite.json'));
-for(const [k,v] of Object.entries(J))for(const [s,i,r] of [['blanc','#f6f6f4','#dd2222'],['noir','#101012','#c91a1a']]){await p.setContent(`<style>*{margin:0}svg{display:block;width:1200px;height:1200px;--i:${i};--r:${r}}</style><svg viewBox="0 0 300 300">${v.s}</svg>`);await p.screenshot({path:`logo/${k}_${s}.png`,omitBackground:true})}
-const M=[0,1,2,3].map(k=>'data:image/png;base64,'+fs.readFileSync(`logo/masque${k}.png`,'base64'));let n=0;
-for(const c of process.argv[2].split(',')){const s=fs.readFileSync(`web/fl/package/flags/4x3/${c}.svg`,'base64');await p.setContent(`<style>*{margin:0}body{width:1200px;height:1200px;display:grid;place-items:center}div{width:1160px;height:870px;background:url(data:image/svg+xml;base64,${s}) center/100% 100%;-webkit-mask:url(${M[n++%4]}) center/100% 100%;mask-mode:luminance;-webkit-mask-source-type:luminance}</style><div></div>`);await p.waitForTimeout(60);await p.screenshot({path:`logo/p_${c}.png`,omitBackground:true})}
-await b.close()})()

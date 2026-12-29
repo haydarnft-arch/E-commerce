@@ -3,7 +3,7 @@
 Fichier de passage de relais entre les deux comptes Claude. À lire en premier, à mettre à jour avant chaque fin de travail.
 Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 
-**Dernière mise à jour :** 29/12/2026, Yoycol écarté par l'utilisateur, veste Elevate Dinlas proposée, attend son avis.
+**Dernière mise à jour :** 29/12/2026, plan C vestes abandonné et supprimé.
 
 ## Projet en cours
 **Pack sacoche + portefeuille homme** (`docs/PRODUIT-CHOISI.md`). Décision du 24/12 : plus de recherche ouverte, échantillon d'abord.
@@ -17,15 +17,14 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - Envoyer le message de `docs/PRODUIT-CHOISI.md` à 5 vendeurs Alibaba
 - Réponses de IKAO, Frilivin et du fournisseur chinois (Vander)
 - SIRET
-- Plan C vestes : accord sur des dessins originaux, puis message à TeamPrinted (`docs/recherches/plan-c-vestes.md`)
-- Vestes : avis sur la Dinlas, puis envoyer le message de devis (`docs/recherches/plan-c-vestes.md`, fin)
+- Supprimer le thème Shopify « Vestes – fiche produit » (suppression impossible depuis Claude)
 - Dire si les 14 pièces Vander affichées en stock existent
 
 ## Les autres projets du dépôt
 | Projet | État | Où |
 |---|---|---|
 | Vander (ensembles réversibles homme) | Plan B, note 35/100, à surveiller | `docs/DECISION-VANDER.md`, `boutique/`, `creations/vander/` |
-| Plan C : vestes personnalisées TeamPrinted | Non avec Jul, Dragon Ball et logos ; à tester avec dessins originaux | `docs/recherches/plan-c-vestes.md` |
+| Plan C : vestes personnalisées | **Abandonné le 29/12/2026, ne plus proposer** | `docs/recherches/plan-c-vestes.md` |
 | Ronronde (canapé pour chat) | Boutique préparée, dernier travail le 22/12 | `ronronde/` |
 | OMBRE (matcha) | Ancien projet, boutique transformée en Vander ; dernier suivi fournisseurs le 15/12 | `docs/01-` à `docs/05-`, `brand/`, `prospection/`, `shopify/`, `finance/` |
 | Ecommerce OS (premier audit) | Ancien, 22/11 | `TASKS.md`, `docs/PROJECT_OVERVIEW.md`, `docs/archives/` |
@@ -52,3 +51,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 (nuit) : site de Quartier Thailande démonté (voir plan-c-vestes.md). Onglet « Thaïlande » passé à 42 logos, lu par une liste de fichiers : il apparaît tout seul quand l'utilisateur dépose les images du zip dans Contenu > Fichiers.
 - 29/12/2026 (nuit) : l'utilisateur trouve la veste TeamPrinted moche et veut la coupe de Quartier Thaïlande. Trouvé : Yoycol 3MPSDM02, 14,19 $ + 12,57 $ de port, imprimée partout. Boutique non modifiée. Attend : son avis et une veste test.
 - 29/12/2026 (nuit) : Yoycol écarté. Proposées : Elevate Dinlas (la plus proche, mais 36,70 € nue à l'unité, devis de marquage à demander) et Tapstitch R00156 (simple, 12,84 $ + marquage). Boutique non modifiée.
+- 29/12/2026 (nuit) : plan C vestes abandonné par l'utilisateur. Produit Shopify « Coupe-vent personnalisé » supprimé, dossier `creations/vestes/` retiré. Reste le thème non publié, à supprimer par l'utilisateur.
