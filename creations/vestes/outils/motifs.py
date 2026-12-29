@@ -42,8 +42,6 @@ for cat,l in {
 'jungle':'tiger-head:Tigre gorilla:Gorille monkey:Singe cobra:Cobra snake:Serpent wolf-head:Loup lion:Lion saber-toothed-cat-head:Fauve bear-head:Ours jungle:Jungle palm-tree:Palmier monstera-leaf:Feuille tribal-mask:Masque totem-mask:Totem scorpion:Scorpion eagle-head:Aigle shark-jaws:Requin',
 'manga':'oni:Oni mighty-force:Aura fire-silhouette:Aura_feu fire-punch:Poing_de_feu pirate-flag:Pavillon shinto-shrine:Torii shuriken:Shuriken ninja-heroic-stance:Shinobi ~ogre:Yōkai samurai-helmet:Samouraï katana:Katana ninja-head:Ninja sea-dragon:Dragon double-dragon:Dragons ~phoenix-bird:Phénix ~cherry-blossom:Sakura lotus:Lotus running-ninja:Course third-eye:3e_œil yin-yang:Yin-yang',
 'rue':'scooter:Scooter ~motorcycle:Moto full-motorcycle-helmet:Pilote robber-mask:Masqué money-stack:Billets ~crown:Couronne cut-diamond:Diamant card-ace-spades:As lightning-trio:Éclairs ~teddy-bear:Nounours ~alien-monster:Pixel ghost:Fantôme',
-'dark':'~heart-on-fire:Cœur_feu pierced-heart:Flèche broken-heart:Brisé chained-heart:Enchaîné bleeding-heart:Épines dagger-rose:Rose_dague rose:Rose barbed-wire:Barbelé burning-skull:Crâne_feu crowned-skull:Crâne_roi thunder-skull:Foudre angel-wings:Ange winged-emblem:Ailes ~butterfly:Papillon evil-bat:Démon hanging-spider:Araignée raven:Corbeau celebration-fire:Flammes star-formation:Étoiles moon:Lune',
-'sport':'soccer-ball:Ballon soccer-kick:Frappe boxing-glove:Boxe kimono:Combat basketball-ball:Basket',
 }.items():
     for q in l.split():
         a,b=q.split(':'); 

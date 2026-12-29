@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
 <title>Veste à personnaliser</title>
-<meta name="claude:search" content="Maquette de boutique pour créer un coupe-vent personnalisé : plus de 90 motifs (jungle, manga, rue, cœurs et gothique, sport, pays), texte, couleur du motif et image perso sur les modèles d'impression du fournisseur, face par face, avec un rendu réaliste sur la veste. Personnalisateur, configurateur de veste.">
+<meta name="claude:search" content="Maquette de boutique pour créer un coupe-vent personnalisé : 77 motifs (jungle, manga, rue, pays), texte, couleur du motif et image perso sur les modèles d'impression du fournisseur, face par face, avec un rendu réaliste sur la veste. Personnalisateur, configurateur de veste.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @FONTS@
@@ -98,7 +98,7 @@ tunisie:['Tunisie',()=>`<g fill="var(--i)">${Array.from({length:16},(_,i)=>`<pat
 const M=@MOTIFS@;
 const mien={kitsune:'manga',ronin:'manga',casque:'rue',cagoule:'rue',quartier:'rue',marseille:'rue',paris:'rue',algerie:'pays',maroc:'pays',tunisie:'pays',palestine:'pays'};
 for(const k in mien)M[k]={n:D[k][0],c:mien[k],s:D[k][1](),h:k=='quartier'?.42:1};
-const CAT={jungle:'Jungle',manga:'Manga',rue:'Rue et villes',dark:'Cœurs et gothique',sport:'Sport',pays:'Pays'};
+const CAT={jungle:'Jungle',manga:'Manga',rue:'Rue et villes',pays:'Pays'};
 const {ph:PH,rel:REL}=@DATA@;
 const C=[['Noir','#17171a',1,'black'],['Marine','#14204a',1,'navy-blue'],['Bleu','#1f55b0',1,'royal-blue'],['Rouge','#d92431',1,'red'],['Rose','#c93a80',0,'fluor-pink'],['Jaune','#e9ef1c',0,'fluor-yellow'],['Vert fluo','#66e01c',1,'fluor-green']]; // 1 = texte blanc chez TeamPrinted
 const INK=[['Auto',''],['Blanc','#f6f5f1'],['Noir','#141416'],['Rouge','#d81e2c'],['Orange','#ff7a1a'],['Jaune','#ffd21f'],['Vert','#1fae4b'],['Bleu ciel','#4cc3ff'],['Bleu','#1d49c9'],['Violet','#7b3fe4'],['Rose','#ff5fa8'],['Beige','#d8b77a']];
