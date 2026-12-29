@@ -1,0 +1,25 @@
+{%- doc -%} Photos portées. Le bouton remet la fiche produit sur la couleur et le flocage de la photo. {%- enddoc -%}
+<div class="vp2">
+  {%- if section.settings.titre != blank -%}<div class="vp2__haut"><h2>{{ section.settings.titre }}</h2></div>{%- endif -%}
+  <div class="vp2__rang" tabindex="0" role="group" aria-label="{{ section.settings.titre | escape }}">
+    {%- for b in section.blocks -%}
+      <figure class="vp2__photo" {{ b.shopify_attributes }}>
+        {%- if b.settings.image != blank -%}{{ b.settings.image | image_url: width: 1500 | image_tag: widths: '500, 800, 1100, 1500', sizes: '(min-width: 990px) 33vw, 84vw', loading: 'lazy' }}{%- endif -%}
+        <figcaption><span>{{ b.settings.legende }}</span>
+          {%- if b.settings.couleur != blank and section.settings.bouton != blank -%}<button type="button" data-choisir-couleur="{{ b.settings.couleur | escape }}" data-choisir-motif="{{ b.settings.motif | escape }}">{{ section.settings.bouton }}</button>{%- endif -%}
+        </figcaption>
+      </figure>
+    {%- endfor -%}
+  </div>
+</div>
+{% schema %}
+{ "name": "Veste portée", "tag": "section", "settings": [
+  { "type": "text", "id": "titre", "label": "Titre", "default": "Ton 94, ton 13, ton 95 dans le dos" },
+  { "type": "text", "id": "bouton", "label": "Bouton", "default": "Je veux celle-là" } ],
+  "blocks": [ { "type": "photo", "name": "Photo", "settings": [
+    { "type": "image_picker", "id": "image", "label": "Photo" },
+    { "type": "text", "id": "legende", "label": "Légende" },
+    { "type": "text", "id": "couleur", "label": "Couleur à choisir" },
+    { "type": "text", "id": "motif", "label": "Flocage à choisir" } ] } ],
+  "presets": [ { "name": "Veste portée" } ] }
+{% endschema %}

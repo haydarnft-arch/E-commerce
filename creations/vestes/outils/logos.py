@@ -122,7 +122,7 @@ dep('c92','92 les hauteurs',pile(T(-14,38,8,9,41),T(246,298,8,9,42),T(40,96,-42,
 R=lambda t,y,h,ep,s,**k:axe(nb(t,-50 if len(t)>6 else 26,y,h,ep,seed=s,**k),9)
 b=R('RIEN',8,84,28,81)|R('RIEN',200,84,28,83);r=R('100',104,84,29,82);A('rien100','Rien 100 Rien',b&~gros(r,9),r)
 r=axe(nb('2',98,64,150,36,seed=92));b=np.roll(axe(nb('V',98,64,150,35,seed=91)),-96*4,1)|np.roll(axe(nb('V',98,64,150,35,seed=93)),96*4,1);A('v2v','V2V',b&~gros(r,10),r)
-w=R('MAGHREBI',128,70,30,101,esp=-6);w=nd_net(w);r=(lune(142,122,128)|etoile(172,62,38))&~gros(w,15);A('maghrebi','Maghrebi',w,r)
+w=R('MAGHREBI',132,58,25,101,esp=-6);r=(lune(142,122,128)|etoile(172,62,38))&~gros(w,15);A('maghrebi','Maghrebi',w,r)
 w=R('3ORBI',62,106,30,111,esp=-4);r=R('SPOW',180,88,29,112,esp=-4);A('orbi','3orbi Spow',w&~gros(r,9),r)
 def svg(m):
     import potrace;m=cv2.resize(m.astype(np.float32),(900,900),interpolation=cv2.INTER_AREA)>.5

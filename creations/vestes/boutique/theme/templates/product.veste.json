@@ -1,0 +1,502 @@
+{
+ "sections": {
+  "main": {
+   "type": "veste-portant",
+   "blocks": {
+    "c_noir": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Noir",
+      "teinte": "#1D1D20",
+      "encre": "clair",
+      "image_dos": "shopify://shop_images/veste-noir-dos.webp",
+      "image_face": "shopify://shop_images/veste-noir-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-noir-ouverte.webp"
+     }
+    },
+    "c_bleu_royal": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Bleu royal",
+      "teinte": "#1148B4",
+      "encre": "clair",
+      "image_dos": "shopify://shop_images/veste-bleu-royal-dos.webp",
+      "image_face": "shopify://shop_images/veste-bleu-royal-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-bleu-royal-ouverte.webp"
+     }
+    },
+    "c_rouge": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Rouge",
+      "teinte": "#D8232F",
+      "encre": "uni",
+      "image_dos": "shopify://shop_images/veste-rouge-dos.webp",
+      "image_face": "shopify://shop_images/veste-rouge-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-rouge-ouverte.webp"
+     }
+    },
+    "c_vert_fluo": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Vert fluo",
+      "teinte": "#5FF01E",
+      "encre": "clair",
+      "image_dos": "shopify://shop_images/veste-vert-fluo-dos.webp",
+      "image_face": "shopify://shop_images/veste-vert-fluo-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-vert-fluo-ouverte.webp"
+     }
+    },
+    "c_marine": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Marine",
+      "teinte": "#18264A",
+      "encre": "clair",
+      "image_dos": "shopify://shop_images/veste-marine-dos.webp",
+      "image_face": "shopify://shop_images/veste-marine-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-marine-ouverte.webp"
+     }
+    },
+    "c_rose_fluo": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Rose fluo",
+      "teinte": "#DB2C78",
+      "encre": "sombre",
+      "image_dos": "shopify://shop_images/veste-rose-fluo-dos.webp",
+      "image_face": "shopify://shop_images/veste-rose-fluo-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-rose-fluo-ouverte.webp"
+     }
+    },
+    "c_jaune_fluo": {
+     "type": "couleur",
+     "settings": {
+      "nom": "Jaune fluo",
+      "teinte": "#F0EE22",
+      "encre": "sombre",
+      "image_dos": "shopify://shop_images/veste-jaune-fluo-dos.webp",
+      "image_face": "shopify://shop_images/veste-jaune-fluo-face.webp",
+      "image_ouverte": "shopify://shop_images/veste-jaune-fluo-ouverte.webp"
+     }
+    },
+    "m_c94": {
+     "type": "motif",
+     "settings": {
+      "nom": "94",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c94-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c94-noir.webp"
+     }
+    },
+    "m_c13": {
+     "type": "motif",
+     "settings": {
+      "nom": "13",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c13-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c13-noir.webp"
+     }
+    },
+    "m_c93": {
+     "type": "motif",
+     "settings": {
+      "nom": "93",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c93-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c93-noir.webp"
+     }
+    },
+    "m_c95": {
+     "type": "motif",
+     "settings": {
+      "nom": "95",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c95-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c95-noir.webp"
+     }
+    },
+    "m_c91": {
+     "type": "motif",
+     "settings": {
+      "nom": "91",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c91-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c91-noir.webp"
+     }
+    },
+    "m_c92": {
+     "type": "motif",
+     "settings": {
+      "nom": "92",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c92-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c92-noir.webp"
+     }
+    },
+    "m_c78": {
+     "type": "motif",
+     "settings": {
+      "nom": "78",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c78-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c78-noir.webp"
+     }
+    },
+    "m_c77": {
+     "type": "motif",
+     "settings": {
+      "nom": "77",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c77-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c77-noir.webp"
+     }
+    },
+    "m_c75": {
+     "type": "motif",
+     "settings": {
+      "nom": "75",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c75-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-c75-noir.webp"
+     }
+    },
+    "m_rien100": {
+     "type": "motif",
+     "settings": {
+      "nom": "Rien 100 Rien",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-rien100-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-rien100-noir.webp",
+      "image_unie": "shopify://shop_images/logo-rien100-uni.webp"
+     }
+    },
+    "m_v2v": {
+     "type": "motif",
+     "settings": {
+      "nom": "V2V",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-v2v-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-v2v-noir.webp",
+      "image_unie": "shopify://shop_images/logo-v2v-uni.webp"
+     }
+    },
+    "m_maghrebi": {
+     "type": "motif",
+     "settings": {
+      "nom": "Maghrebi",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-maghrebi-b-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-maghrebi-b-noir.webp",
+      "image_unie": "shopify://shop_images/logo-maghrebi-uni.webp"
+     }
+    },
+    "m_orbi": {
+     "type": "motif",
+     "settings": {
+      "nom": "3orbi Spow",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-orbi-blanc.webp",
+      "image_sombre": "shopify://shop_images/logo-orbi-noir.webp",
+      "image_unie": "shopify://shop_images/logo-orbi-uni.webp"
+     }
+    },
+    "p_dz": {
+     "type": "motif",
+     "settings": {
+      "nom": "Algérie",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-dz.webp"
+     }
+    },
+    "p_ma": {
+     "type": "motif",
+     "settings": {
+      "nom": "Maroc",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-ma.webp"
+     }
+    },
+    "p_tn": {
+     "type": "motif",
+     "settings": {
+      "nom": "Tunisie",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-tn.webp"
+     }
+    },
+    "p_tr": {
+     "type": "motif",
+     "settings": {
+      "nom": "Turquie",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-tr.webp"
+     }
+    },
+    "p_al": {
+     "type": "motif",
+     "settings": {
+      "nom": "Albanie",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-al.webp"
+     }
+    },
+    "p_sn": {
+     "type": "motif",
+     "settings": {
+      "nom": "Sénégal",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-sn.webp"
+     }
+    },
+    "p_ml": {
+     "type": "motif",
+     "settings": {
+      "nom": "Mali",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-ml.webp"
+     }
+    },
+    "p_ci": {
+     "type": "motif",
+     "settings": {
+      "nom": "Côte d'Ivoire",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-ci.webp"
+     }
+    },
+    "p_cm": {
+     "type": "motif",
+     "settings": {
+      "nom": "Cameroun",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-cm.webp"
+     }
+    },
+    "p_cd": {
+     "type": "motif",
+     "settings": {
+      "nom": "RD Congo",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-cd.webp"
+     }
+    },
+    "p_cg": {
+     "type": "motif",
+     "settings": {
+      "nom": "Congo",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-cg.webp"
+     }
+    },
+    "p_gn": {
+     "type": "motif",
+     "settings": {
+      "nom": "Guinée",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-gn.webp"
+     }
+    },
+    "p_km": {
+     "type": "motif",
+     "settings": {
+      "nom": "Comores",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-km.webp"
+     }
+    },
+    "p_cv": {
+     "type": "motif",
+     "settings": {
+      "nom": "Cap-Vert",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-cv.webp"
+     }
+    },
+    "p_ht": {
+     "type": "motif",
+     "settings": {
+      "nom": "Haïti",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-ht.webp"
+     }
+    },
+    "p_ps": {
+     "type": "motif",
+     "settings": {
+      "nom": "Palestine",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-ps.webp"
+     }
+    },
+    "p_pt": {
+     "type": "motif",
+     "settings": {
+      "nom": "Portugal",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-pt.webp"
+     }
+    },
+    "p_it": {
+     "type": "motif",
+     "settings": {
+      "nom": "Italie",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-it.webp"
+     }
+    },
+    "p_es": {
+     "type": "motif",
+     "settings": {
+      "nom": "Espagne",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-es.webp"
+     }
+    },
+    "p_fr": {
+     "type": "motif",
+     "settings": {
+      "nom": "France",
+      "famille": "pays",
+      "image_claire": "shopify://shop_images/drapeau-fr.webp"
+     }
+    }
+   },
+   "block_order": [
+    "c_noir",
+    "c_bleu_royal",
+    "c_rouge",
+    "c_vert_fluo",
+    "c_marine",
+    "c_rose_fluo",
+    "c_jaune_fluo",
+    "m_c94",
+    "m_c13",
+    "m_c93",
+    "m_c95",
+    "m_c91",
+    "m_c92",
+    "m_c78",
+    "m_c77",
+    "m_c75",
+    "m_rien100",
+    "m_v2v",
+    "m_maghrebi",
+    "m_orbi",
+    "p_dz",
+    "p_ma",
+    "p_tn",
+    "p_tr",
+    "p_al",
+    "p_sn",
+    "p_ml",
+    "p_ci",
+    "p_cm",
+    "p_cd",
+    "p_cg",
+    "p_gn",
+    "p_km",
+    "p_cv",
+    "p_ht",
+    "p_ps",
+    "p_pt",
+    "p_it",
+    "p_es",
+    "p_fr"
+   ],
+   "settings": {
+    "mur": "shopify://shop_images/mur-beton.jpg",
+    "ombre_dos": "shopify://shop_images/ombre-dos.webp",
+    "ombre_face": "shopify://shop_images/ombre-face.webp",
+    "motif_depart": "94",
+    "note": "<p>Imprimée pour toi à la commande : pas de retour si tu changes d'avis.</p>"
+   }
+  },
+  "portee": {
+   "type": "veste-portee",
+   "blocks": {
+    "b0": {
+     "type": "photo",
+     "settings": {
+      "image": "shopify://shop_images/porte-94-noir.jpg",
+      "legende": "94, noir",
+      "couleur": "Noir",
+      "motif": "94"
+     }
+    },
+    "b1": {
+     "type": "photo",
+     "settings": {
+      "image": "shopify://shop_images/porte-13-bleu-royal.jpg",
+      "legende": "13, bleu royal",
+      "couleur": "Bleu royal",
+      "motif": "13"
+     }
+    },
+    "b2": {
+     "type": "photo",
+     "settings": {
+      "image": "shopify://shop_images/porte-95-rouge.jpg",
+      "legende": "95, rouge",
+      "couleur": "Rouge",
+      "motif": "95"
+     }
+    }
+   },
+   "block_order": [
+    "b0",
+    "b1",
+    "b2"
+   ],
+   "settings": {}
+  },
+  "details": {
+   "type": "veste-details",
+   "blocks": {
+    "b0": {
+     "type": "question",
+     "settings": {
+      "question": "La veste",
+      "reponse": "<p>Coupe-vent léger à capuche. Zip sur toute la longueur, deux poches zippées, poignets et bas élastiqués, bord clair autour de la capuche.</p>"
+     }
+    },
+    "b1": {
+     "type": "question",
+     "settings": {
+      "question": "Le flocage",
+      "reponse": "<p>Ton dessin est imprimé à la commande : grand dans le dos, petit côté cœur. L'aperçu te montre la place exacte et la bonne proportion.</p>"
+     }
+    },
+    "b2": {
+     "type": "question",
+     "settings": {
+      "question": "Mon propre logo",
+      "reponse": "<p>Envoie une image PNG, JPG ou SVG, la plus grande possible. Elle doit être à toi : pas de logo de marque, de club ou d'artiste.</p>"
+     }
+    },
+    "b3": {
+     "type": "question",
+     "settings": {
+      "question": "Retour et échange",
+      "reponse": "<p>Chaque veste est faite pour toi : elle ne se rend pas si tu changes d'avis. S'il y a un défaut ou une erreur de notre part, on la refait ou on te rembourse.</p>"
+     }
+    }
+   },
+   "block_order": [
+    "b0",
+    "b1",
+    "b2",
+    "b3"
+   ],
+   "settings": {
+    "image": "shopify://shop_images/porte-ouverte-noir.jpg",
+    "titre": "La veste de près"
+   }
+  }
+ },
+ "order": [
+  "main",
+  "portee",
+  "details"
+ ]
+}
