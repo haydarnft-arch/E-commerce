@@ -3,7 +3,7 @@
 Fichier de passage de relais entre les deux comptes Claude. À lire en premier, à mettre à jour avant chaque fin de travail.
 Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 
-**Dernière mise à jour :** 29/12/2026, fiche produit des vestes faite dans un nouveau thème Shopify (non publié).
+**Dernière mise à jour :** 29/12/2026, nouvelle veste trouvée (Yoycol), attend une veste test.
 
 ## Projet en cours
 **Pack sacoche + portefeuille homme** (`docs/PRODUIT-CHOISI.md`). Décision du 24/12 : plus de recherche ouverte, échantillon d'abord.
@@ -18,6 +18,7 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - Réponses de IKAO, Frilivin et du fournisseur chinois (Vander)
 - SIRET
 - Plan C vestes : accord sur des dessins originaux, puis message à TeamPrinted (`docs/recherches/plan-c-vestes.md`)
+- Vestes : commander une veste test noire chez Yoycol (`docs/recherches/plan-c-vestes.md`, fin), avant de changer la fiche
 - Dire si les 14 pièces Vander affichées en stock existent
 
 ## Les autres projets du dépôt
@@ -49,3 +50,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 (nuit) : à la demande de l'utilisateur (essai privé, pas de vente), onglet « Thaïlande » ajouté au code de la fiche et testé en local avec 11 logos de marques. Envoi des logos vers Shopify bloqué par une règle de la session : attend son accord. Logos gardés hors du dépôt public.
 - 29/12/2026 (nuit) : 22 logos « Thaïlande » prêts (JUL, PNL, QLF, MDLR, Treize Organisé dessinés par nous + 17 marques), essai privé. Envoi vers Shopify refusé deux fois par la sécurité de la session malgré l'accord de l'utilisateur : zip donné à l'utilisateur, à déposer dans Contenu > Fichiers. Ensuite : ajouter les blocs « t_* » (famille test, images thai-*.webp) au modèle product.veste.json.
 - 29/12/2026 (nuit) : site de Quartier Thailande démonté (voir plan-c-vestes.md). Onglet « Thaïlande » passé à 42 logos, lu par une liste de fichiers : il apparaît tout seul quand l'utilisateur dépose les images du zip dans Contenu > Fichiers.
+- 29/12/2026 (nuit) : l'utilisateur trouve la veste TeamPrinted moche et veut la coupe de Quartier Thaïlande. Trouvé : Yoycol 3MPSDM02, 14,19 $ + 12,57 $ de port, imprimée partout. Boutique non modifiée. Attend : son avis et une veste test.

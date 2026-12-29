@@ -120,3 +120,15 @@ Source : https://www.teamprinted.eu/product/custom-windbreaker/ (fournisseur)
 - Autres leviers : carte à gratter « 5 % », livraison offerte, « Featured on » avec des noms d'artistes. Production 3 à 6 jours, livraison 7 à 10 jours annoncées.
 - Avis : 301 affichés, mais la page écrit qu'ils viennent d'un groupe de produits, pas de cette veste. À ne pas imiter.
 - Notre onglet « Thaïlande » (essai privé) : liste « Nom|fichier » dans le réglage `logos_test`, images hors du dépôt public.
+
+## Remplacer la veste (29/12/2026) : Yoycol 3MPSDM02
+Demande de l'utilisateur : une veste imprimée à la demande plus belle, proche de celle de Quartier Thaïlande (capuche à cordons, zips noirs, sans liseré blanc).
+- **Choix à tester : Yoycol, veste coupe-vent à capuche**, 14,19 $ à l'unité, sans minimum, S à 5XL, 140 g/m², 100 % polyester, imprimée partout (la couleur de fond est donc libre) : https://www.yoycol.com/product_detail/3MPSDM02/All-Over-Print-Mens-Hooded-Zipper-Windproof-Jacket
+- Différence vue sur photo : pas de couture sur la poitrine. Photos = images du fournisseur, qualité réelle inconnue.
+- Port zone GB/DE/FR (calculateur du site, taille S) : 12,57 $ en 8 à 15 jours ouvrés, 16,85 $ en 5 à 8. Fabrication : 4 jours pour 90 % des commandes.
+- TVA : Yoycol la facture et déclare le colis avec son numéro européen, https://www.yoycol.com/helpcenter/10/186 . Calculée sur le prix produit seul (page 179). Les droits et frais de douane 2026 n'y sont pas mentionnés : à demander.
+- Reste avant pub à 79,95 €, port 10,94 €, 5 % de retours (`systeme/finance.py`) : 20,40 € (TVA sur le prix de vente, prudent), 28,47 € (TVA sur l'achat).
+- Avis Yoycol : environ 4,4/5, 177 avis Trustpilot (extrait de recherche, Pas vérifié). Plaintes : délai, placement du motif, coutures.
+- Écartés. Printful 615 : proche, mais 40,79 $ et envoyé de Chine. Printful 629 et bombers : États-Unis seulement. Printful 661 (Europe) : broderie poitrine seulement, pas de grand dos. TeamPrinted : aucune autre veste à capuche en toile. Source : https://api.printful.com/products
+- Wordans : non retenu, photos et marquage du dos non vérifiés.
+- À vérifier par une veste test noire : noir profond ou gris, couleur de l'intérieur, tailles, blanc du motif, lavage.
