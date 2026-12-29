@@ -59,7 +59,16 @@ def bat():
     return taches(d|rugueux(p,6,1.8)|n,11,24)&~gros(g,16)|g
 def zone():
     f=T(20,264,-96,12,91,.5,206,26);w=R('ZONE',52,150,40,261);return taches(f,18,30)&~gros(w,22)|w
+def trident():
+    # trident peint, tracé par nous : deux croissants effilés, une lame, manche en pointe
+    X=142;an=np.radians(np.linspace(0,90,24))
+    ext=[(X+100*np.cos(t)**.8,-10+92*np.sin(t)) for t in an];inn=[(X+64*np.cos(t)**.8,-10+58*np.sin(t)) for t in an]
+    P=[(X+112,-88),(X+128,-26),(X+100,-34)]+ext+[(X,60)]+inn[::-1]+[(X+66,-34),(X+44,-22)]
+    m=poly(P)|poly([(2*X-x,y) for x,y in P])|poly([(X-11,60),(X-10,-38),(X-32,-30),(X,-102),(X+32,-30),(X+10,-38),(X+11,60)])
+    m|=poly([(X-13,60),(X+13,60),(X+9,170),(X,284),(X-9,170)])|poly([(X-46,104),(X,92),(X+46,104),(X+30,120),(X,112),(X-30,120)])
+    return axe(taches(rugueux(m,7,1.8,8),41,18),1)
 O={
+'trident':('Trident',trident),
 'hlm':('HLM',hlm),'tess':('La tess',tess),'tieks':('Tieks',tieks),'miff':('La miff',miff),'hess':('Rue de la hess',plaque),'pitie':('Sans pitié',pitie),'zone':('Zone',zone),
 'c69':('69',lambda:dep(pile(T(-10,50,-20,9,111),T(234,294,-20,9,112),T(60,124,-70,12,113),T(160,224,-70,12,114)),nb('69',40,104,170,36,seed=301),21)),
 'c59':('59',lambda:dep(pile(T(-12,118,-6,8,121,.4),T(120,184,-92,13,122),T(190,296,-6,8,123,.6)),nb('59',40,104,170,36,seed=302),22)),

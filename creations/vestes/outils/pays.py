@@ -61,8 +61,17 @@ E_={
 'fr':('33','FRANCE',lambda:carte('fr',215))}
 def sauve(m,f,c=(242,242,239)):
     a=cv2.resize(m.astype(np.float32),(900,900),interpolation=cv2.INTER_AREA);o=np.zeros((900,900,4),np.uint8);o[...,:3]=c;o[...,3]=a*255;Image.fromarray(o).save(f,quality=92)
+SANS='tr al ht ps pt it es fr'.split()  # hors Afrique : emblème et nom, pas d'indicatif
+def pays_nom(k,nom,f):
+    e=f();xs=np.where(e.any(0))[0];e=np.roll(e,int((AX+60)*4-(xs[0]+xs[-1])/2),1)
+    h=62 if len(nom)<8 else 54;t=mot(nom,0,0,h,28,seed=int(E_[k][0]),esp=2)[0]
+    ys=np.where(t.any(1))[0];xs=np.where(t.any(0))[0];b=np.where(e.any(1))[0][-1]
+    t=np.roll(np.roll(t,int((AX+60)*4-(xs[0]+xs[-1])/2),1),b+60-ys[0],0)
+    z=Z();sauve(cale(e|t,z)[0],f'../n2/out/pays-{k}.webp');return k
 def pays(k):
-    num,nom,f=E_[k];e=axe(f(),1) if k in('al','ma','tn','ci','pt','cv') else f()
+    num,nom,f=E_[k]
+    if k in SANS: return pays_nom(k,nom,f)
+    e=axe(f(),1) if k in('al','ma','tn','ci','pt','cv') else f()
     if k not in('al','ma','tn','ci','pt','cv'):
         xs=np.where(e.any(0))[0];e=np.roll(e,int((AX+60)*4-(xs[0]+xs[-1])/2),1)
     n=axe(nb(num,20,92,128,31,seed=300+int(num)))

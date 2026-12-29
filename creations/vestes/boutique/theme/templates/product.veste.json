@@ -222,7 +222,7 @@
      "settings": {
       "nom": "Turquie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-tr.webp",
+      "image_claire": "shopify://shop_images/pays-tr-nom.webp",
       "image_coeur": "shopify://shop_images/pays-tr-coeur.webp"
      }
     },
@@ -231,7 +231,7 @@
      "settings": {
       "nom": "Albanie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-al.webp",
+      "image_claire": "shopify://shop_images/pays-al-nom.webp",
       "image_coeur": "shopify://shop_images/pays-al-coeur.webp"
      }
     },
@@ -321,7 +321,7 @@
      "settings": {
       "nom": "Haïti",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-ht.webp",
+      "image_claire": "shopify://shop_images/pays-ht-nom.webp",
       "image_coeur": "shopify://shop_images/pays-ht-coeur.webp"
      }
     },
@@ -330,7 +330,7 @@
      "settings": {
       "nom": "Palestine",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-ps.webp",
+      "image_claire": "shopify://shop_images/pays-ps-nom.webp",
       "image_coeur": "shopify://shop_images/pays-ps-coeur.webp"
      }
     },
@@ -339,7 +339,7 @@
      "settings": {
       "nom": "Portugal",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-pt.webp",
+      "image_claire": "shopify://shop_images/pays-pt-nom.webp",
       "image_coeur": "shopify://shop_images/pays-pt-coeur.webp"
      }
     },
@@ -348,7 +348,7 @@
      "settings": {
       "nom": "Italie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-it.webp",
+      "image_claire": "shopify://shop_images/pays-it-nom.webp",
       "image_coeur": "shopify://shop_images/pays-it-coeur.webp"
      }
     },
@@ -357,7 +357,7 @@
      "settings": {
       "nom": "Espagne",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-es.webp",
+      "image_claire": "shopify://shop_images/pays-es-nom.webp",
       "image_coeur": "shopify://shop_images/pays-es-coeur.webp"
      }
     },
@@ -366,7 +366,7 @@
      "settings": {
       "nom": "France",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/pays-fr.webp",
+      "image_claire": "shopify://shop_images/pays-fr-nom.webp",
       "image_coeur": "shopify://shop_images/pays-fr-coeur.webp"
      }
     },
@@ -386,22 +386,6 @@
       "image_claire": "shopify://shop_images/logo-c59.webp"
      }
     },
-    "m_c31": {
-     "type": "motif",
-     "settings": {
-      "nom": "31",
-      "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-c31.webp"
-     }
-    },
-    "m_c38": {
-     "type": "motif",
-     "settings": {
-      "nom": "38",
-      "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-c38.webp"
-     }
-    },
     "m_hlm": {
      "type": "motif",
      "settings": {
@@ -410,52 +394,21 @@
       "image_claire": "shopify://shop_images/logo-hlm.webp"
      }
     },
-    "m_tess": {
+    "m_singes": {
      "type": "motif",
      "settings": {
-      "nom": "La tess",
+      "nom": "3 singes",
       "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-tess.webp"
+      "image_claire": "shopify://shop_images/logo-singes.webp",
+      "image_sombre": "shopify://shop_images/logo-singes-noir.webp"
      }
     },
-    "m_tieks": {
+    "m_trident": {
      "type": "motif",
      "settings": {
-      "nom": "Tieks",
+      "nom": "Trident",
       "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-tieks.webp"
-     }
-    },
-    "m_miff": {
-     "type": "motif",
-     "settings": {
-      "nom": "La miff",
-      "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-miff.webp"
-     }
-    },
-    "m_hess": {
-     "type": "motif",
-     "settings": {
-      "nom": "Rue de la hess",
-      "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-hess.webp"
-     }
-    },
-    "m_pitie": {
-     "type": "motif",
-     "settings": {
-      "nom": "Sans pitié",
-      "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-pitie.webp"
-     }
-    },
-    "m_zone": {
-     "type": "motif",
-     "settings": {
-      "nom": "Zone",
-      "famille": "cite",
-      "image_claire": "shopify://shop_images/logo-zone.webp"
+      "image_claire": "shopify://shop_images/logo-trident.webp"
      }
     }
    },
@@ -477,15 +430,9 @@
     "m_c75",
     "m_c69",
     "m_c59",
-    "m_c31",
-    "m_c38",
     "m_hlm",
-    "m_tess",
-    "m_tieks",
-    "m_miff",
-    "m_hess",
-    "m_pitie",
-    "m_zone",
+    "m_singes",
+    "m_trident",
     "m_rien100",
     "m_v2v",
     "m_maghrebi",

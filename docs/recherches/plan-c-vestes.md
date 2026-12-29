@@ -105,3 +105,10 @@ Source : https://www.teamprinted.eu/product/custom-windbreaker/ (fournisseur)
 - Goût de l'utilisateur : pas de drapeaux en couleur, pas de vert. Flocage d'une seule couleur (blanc, ou noir sur rose et jaune).
 - Scripts : `outils/pays.py`, `outils/cite2.py`, `outils/lettres2.py`. Un motif sans image noire est noirci par la page.
 - Origine : tête d'éléphant de game-icons.net (licence CC BY 3.0, auteur à citer dans les mentions légales avant de vendre), aigle albanais de flag-icons (MIT), cartes Natural Earth (domaine public). Le reste est dessiné par nos scripts.
+
+## Logos des maillots « Thaïlande » (29/12/2026, Pas vérifié : résumés de recherche, pages non ouvertes)
+- Marques citées : Yamaha, KTM, TMAX (moto), Chang, Bank of Palestine ; faits par des marques comme Cadenza ou 90 Minute.
+- Le Temps parle de contrefaçon dans son titre : https://www.letemps.ch/societe/styles/maillot-foot-thailandais-contrefacon-estivale
+- Pas importés sur la fiche. Pour un essai privé, l'onglet « Mon logo » affiche n'importe quelle image sur la veste.
+- Trident de Werenoi : aucune source trouvée sur le dessin ni sur les droits. Trident mis en ligne = dessin à nous, sans son nom.
+- 3 singes : image ElevenLabs (674 crédits), `outils/singes.py`.
