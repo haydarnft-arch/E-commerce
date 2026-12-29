@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8">
+<title>Veste à personnaliser</title>
+<meta name="claude:search" content="Maquette de boutique pour créer un coupe-vent personnalisé : on choisit un dessin original pour le dos, la couleur, le prénom ou la ville, le numéro et la taille, et la veste change en direct. Fond orange, grande veste vue de dos. Personnalisateur, configurateur de veste.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<style>
+@font-face{font-family:Dos;src:url(data:font/woff2;base64,@ANTON@) format("woff2")}
+@font-face{font-family:Ar;src:url(data:font/woff2;base64,@LALEZAR@) format("woff2")}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:#ff6b1a;color:#140a04;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light;overflow-x:clip}
+main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);max-width:1240px;margin:auto;min-height:100vh}
+.vue{position:sticky;top:0;height:100vh;display:grid;place-items:center;padding:12px}
+.vue svg{width:100%;height:100%;max-height:820px}
+form{background:#fff;padding:32px clamp(16px,4vw,48px) 40px}
+h1{font:400 clamp(34px,5vw,50px)/1.05 Dos,Impact,sans-serif;margin:0 0 6px}
+.prix{font-size:22px;font-weight:700;margin:0 0 8px}
+fieldset{border:0;padding:0;margin:24px 0 0}
+legend,.l{font-weight:700;padding:0;margin:0 0 10px;display:block}
+.d{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.c{display:flex;flex-wrap:wrap;gap:8px}
+label.o{position:relative;cursor:pointer;display:block;text-align:center;font-size:14px;font-weight:600}
+.o input{position:absolute;opacity:0;inset:0;width:100%;height:100%;margin:0;cursor:pointer}
+.o svg,.o i{display:block;background:#17171a;border-radius:10px;border:3px solid #fff;outline:2px solid transparent}
+.d svg{width:100%;aspect-ratio:1;padding:9%}
+.c i{width:46px;height:46px;border-radius:50%}
+.o input:checked+*{outline-color:#140a04}.o input:focus-visible+*{outline:3px solid #0a5cff}
+.t{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr) minmax(0,1fr);gap:10px;margin-top:24px}
+.t input,.t select{width:100%;height:48px;font:inherit;padding:0 12px;border:2px solid #140a04;border-radius:8px;background:#fff;color:#140a04}
+button{width:100%;height:56px;margin-top:26px;border:0;border-radius:8px;background:#140a04;color:#fff;font:700 18px system-ui,sans-serif;cursor:pointer}
+button:focus-visible,.t :focus-visible{outline:3px solid #0a5cff;outline-offset:2px}
+#recap:not(:empty){margin-top:14px;padding:14px;background:#ffe3d1;border-radius:8px}
+small{display:block;margin-top:16px;font-size:14px;color:#5a4a40}
+@media(max-width:700px){main{display:block}.vue{height:52vh;z-index:2;background:#ff6b1a;padding:6px}form{padding-top:22px}}
+</style></head><body>
+<main>
+<div class="vue"><svg id="veste" viewBox="0 0 600 720" role="img" aria-label="Coupe-vent vu de dos avec ton dessin"></svg></div>
+<form id="f">
+<h1>Ta veste, ton quartier</h1>
+<p class="prix">79,95 €</p>
+<p style="margin:0">Coupe-vent à capuche. Ton nom et ton dessin dans le dos.</p>
+<fieldset><legend>Dessin</legend><div class="d" id="ds"></div></fieldset>
+<fieldset><legend>Couleur</legend><div class="c" id="cs"></div></fieldset>
+<div class="t">
+<div><label class="l" for="nom">Prénom ou ville</label><input id="nom" maxlength="12" value="MARSEILLE" autocomplete="off"></div>
+<div><label class="l" for="num">Numéro</label><input id="num" maxlength="3" value="13" inputmode="numeric" autocomplete="off"></div>
+<div><label class="l" for="taille">Taille</label><select id="taille"><option>S</option><option>M</option><option selected>L</option><option>XL</option><option>XXL</option></select></div>
+</div>
+<button>Valider ma veste</button>
+<div id="recap" role="status"></div>
+<small>Maquette : aucune commande n'est envoyée. Le numéro s'affiche avec le dessin Quartier. Prix de vente et rendu à confirmer avec le fournisseur.</small>
+</form>
+</main>
+<script>{
+const $=i=>document.getElementById(i);
+const star=(x,y,r,k=.382,n=5,a=-90)=>Array.from({length:n*2},(_,i)=>{const q=i%2?r*k:r,t=(a+i*180/n)*Math.PI/180;return (x+q*Math.cos(t)).toFixed(1)+','+(y+q*Math.sin(t)).toFixed(1)}).join(' ');
+const ar=(t,y,s)=>`<text x="150" y="${y}" font-family="Ar,sans-serif" font-size="${s}" text-anchor="middle" direction="rtl" fill="var(--i)">${t}</text>`;
+const pent=(x,y,r)=>[0,2,4,1,3].map(i=>{const t=(-90+i*72)*Math.PI/180;return (x+r*Math.cos(t)).toFixed(1)+','+(y+r*Math.sin(t)).toFixed(1)}).join(' ');
+const feuille=(x,y,a)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0C10-17 34-20 52 0C34 14 12 12 0 0Z"/>`;
+// Dessins originaux, cadre 300 x 300. --i = encre, --t = tissu
+const D={
+algerie:['Algérie',()=>`<g fill="var(--i)">${Array.from({length:24},(_,i)=>i%2?'':`<path d="M146 4h8l-2 22h-4z" transform="rotate(${i*15} 150 108)"/>`).join('')}
+<path d="M196 52A74 74 0 1 0 196 164A59 59 0 1 1 196 52Z"/><polygon points="${star(178,108,36)}"/></g>${ar('الجزائر',282,92)}`],
+maroc:['Maroc',()=>`<g fill="none" stroke="var(--i)" stroke-width="9" stroke-linejoin="round"><rect x="78" y="34" width="144" height="144"/><rect x="78" y="34" width="144" height="144" transform="rotate(45 150 106)"/><polygon points="${pent(150,109,58)}" stroke-width="11"/></g>${ar('المغرب',288,88)}`],
+palestine:['Palestine',()=>`<g fill="var(--i)"><path d="M34 132Q150 96 268 34" fill="none" stroke="var(--i)" stroke-width="7" stroke-linecap="round"/>
+${[[62,123,-62],[100,109,-68],[140,94,-72],[180,77,-76],[218,59,-82],[72,121,30],[112,106,26],[152,90,22],[192,73,18],[228,55,14]].map(p=>feuille(...p)).join('')}
+<ellipse cx="98" cy="142" rx="11" ry="15"/><ellipse cx="176" cy="112" rx="11" ry="15"/></g>${ar('فلسطين',236,92)}
+<g fill="none" stroke="var(--i)" stroke-width="5">${[0,1,2,3,4,5,6,7].map(i=>`<path d="M${22+i*32} 278l16-14 16 14-16 14z"/>`).join('')}</g>`],
+quartier:['Quartier',()=>`<g fill="var(--i)"><path d="M14 112V58h38v54zM58 112V22h46v90zM110 112V44h34v68zM150 112V8h50v104zM206 112V36h36v76zM248 112V64h38v48z"/><path d="M10 118h280v7H10z"/></g>
+<g fill="var(--t)">${[[22,66,2,3],[67,32,3,5],[117,54,2,4],[159,18,3,6],[213,46,2,4],[256,72,2,2]].map(([x,y,c,r])=>Array.from({length:c*r},(_,i)=>`<rect x="${x+(i%c)*13}" y="${y+(i/c|0)*14}" width="7" height="8"/>`).join('')).join('')}</g>
+<text data-fit="270,158" x="150" y="294" text-anchor="middle" font-family="Dos,Impact,sans-serif" font-size="180" fill="var(--i)">${NUM()}</text>`],
+scooter:['Scooter',()=>`<g fill="var(--i)"><path d="M82 74 34 48q-14-8-20 6l-6 18q-2 10 8 10l44 6zM218 74l48-26q14-8 20 6l6 18q2 10-8 10l-44 6z"/><path d="M112 74Q118 16 150 8q32 8 38 66l-38 14z"/>
+<path d="M70 88 150 100 230 88Q246 132 214 178L186 214H114L86 178Q54 132 70 88Z"/><path d="M108 206h84l10 26-20 8h-64l-20-8z"/><rect x="124" y="222" width="52" height="74" rx="24"/></g>
+<g fill="var(--t)"><path d="M82 112l52 22-8 22q-34-4-44-44zM218 112l-52 22 8 22q34-4 44-44z"/><path d="M132 172h36l-8 22h-20z"/><path d="M124 34q12-14 18-16l-8 52-14 3q0-22 4-39z"/><path d="M126 246l24 10 24-10v8l-24 10-24-10zM126 268l24 10 24-10v8l-24 10-24-10z"/><path d="M106 203h88v6h-88z"/></g>`],
+ronin:['Ronin',()=>`<circle cx="150" cy="118" r="112" fill="var(--i)"/>
+<g stroke="var(--t)" stroke-width="7" fill="var(--i)" stroke-linejoin="round"><path d="M20 296Q30 226 104 206L196 206Q270 226 280 296Z"/><path d="M36 236 12 88l14-4 34 146zM264 236l24-148-14-4-34 146z"/><path d="M4 126l40-9 2 12-40 9zM296 126l-40-9-2 12 40 9z"/>
+<path d="M102 150h96v44q-48 44-96 0z" fill="var(--t)"/><path d="M98 184q52 30 104 0l10 38q-62 32-124 0z"/><path d="M22 146Q92 98 150 38Q208 98 278 146Q150 184 22 146Z"/></g>
+<g fill="var(--i)"><path d="M112 172l32 9-4 7q-22 0-28-16zM188 172l-32 9 4 7q22 0 28-16z"/></g>
+<g stroke="var(--t)" stroke-width="4" fill="none"><path d="M150 46v116M146 54Q112 104 74 155M154 54Q188 104 226 155M112 222l38 70 38-70"/></g>`]};
+const C=[['Noir','#17171a',0],['Marine','#14264d',0],['Bleu','#1f5fae',0],['Rouge','#cf2632',0],['Rose','#cc3f82',0],['Jaune','#f2e35a',1],['Vert fluo','#7dfb4c',1]];
+const NUM=()=>($('num').value.replace(/[^0-9]/g,'')||'13');
+const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
+const sel=n=>document.querySelector(`[name=${n}]:checked`).value;
+$('ds').innerHTML=Object.keys(D).map((k,i)=>`<label class="o"><input type="radio" name="d" id="d${i}" value="${k}"${k=='ronin'?' checked':''}><svg viewBox="0 0 300 300" style="--i:#fff;--t:#17171a" aria-hidden="true">${D[k][1]()}</svg>${D[k][0]}</label>`).join('');
+$('cs').innerHTML=C.map((c,i)=>`<label class="o"><input type="radio" name="c" id="c${i}" value="${i}" aria-label="${c[0]}"${i?'':' checked'}><i style="background:${c[1]}"></i></label>`).join('');
+const fit=r=>r.querySelectorAll('[data-fit]').forEach(t=>{const[w,h]=t.dataset.fit.split(',').map(Number),s=+t.getAttribute('font-size'),l=t.getComputedTextLength();t.setAttribute('font-size',Math.min(s,s*w/l,h*1.16))});
+function draw(){
+const[,t,clair]=C[sel('c')],n=esc($('nom').value.trim().toUpperCase());
+$('veste').style.cssText=`--t:${t};--i:${clair?'#15151a':'#fff'}`;
+$('veste').innerHTML=`<defs><linearGradient id="lum"><stop offset="0" stop-color="#fff" stop-opacity=".13"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".3"/></linearGradient></defs>
+<ellipse cx="308" cy="694" rx="210" ry="16" fill="#b83f00"/>
+<g stroke="#0004" stroke-width="2.5" stroke-linejoin="round"><path id="mg" d="M172 172Q96 196 76 290L30 584Q28 604 46 608L92 616Q108 618 112 600L158 360Z" fill="var(--t)"/><path d="M428 172Q504 196 524 290L570 584Q572 604 554 608L508 616Q492 618 488 600L442 360Z" fill="var(--t)"/>
+<path d="M224 150Q178 160 150 196Q160 300 146 420L136 652Q136 674 158 676Q300 690 442 676Q464 674 464 652L454 420Q440 300 450 196Q422 160 376 150Z" fill="var(--t)"/>
+<path d="M214 178Q196 92 236 46Q300 8 364 46Q404 92 386 178Q300 204 214 178Z" fill="var(--t)"/></g>
+<g fill="url(#lum)"><path d="M172 172Q96 196 76 290L30 584Q28 604 46 608L92 616Q108 618 112 600L158 360Z"/><path d="M224 150Q178 160 150 196Q160 300 146 420L136 652Q136 674 158 676Q300 690 442 676Q464 674 464 652L454 420Q440 300 450 196Q422 160 376 150Z"/><path d="M428 172Q504 196 524 290L570 584Q572 604 554 608L508 616Q492 618 488 600L442 360Z"/><path d="M214 178Q196 92 236 46Q300 8 364 46Q404 92 386 178Q300 204 214 178Z"/></g>
+<g fill="none" stroke="#0005" stroke-width="3"><path d="M300 22V190M214 178Q300 204 386 178M137 650Q300 664 463 650M34 574l76 14M566 574l-76 14"/><path d="M150 560q20 30 8 78M450 540q-24 40-6 96M92 330q14 40-4 90M508 330q-14 40 4 90" stroke="#0003"/></g>
+<text data-fit="236,60" x="300" y="268" text-anchor="middle" font-family="Dos,Impact,sans-serif" font-size="64" fill="var(--i)">${n}</text>
+<g transform="translate(174 292) scale(.84)">${D[sel('d')][1]()}</g>`;
+document.querySelector('#ds label:nth-child(4) svg').innerHTML=D.quartier[1]();fit(document);
+$('recap').textContent=''}
+$('f').addEventListener('input',draw);$('f').addEventListener('change',draw);
+$('f').addEventListener('submit',e=>{e.preventDefault();$('recap').textContent=`Coupe-vent ${C[sel('c')][0].toLowerCase()}, taille ${$('taille').value}, dessin ${D[sel('d')][0]}, texte « ${$('nom').value.trim()||'aucun'} »${sel('d')=='quartier'?', numéro '+NUM():''}. 79,95 €`});
+draw();document.fonts.load('20px Dos').then(draw);document.fonts.load('20px Ar','ج').then(draw);
+}</script>
+@HOT@
+</body></html>
