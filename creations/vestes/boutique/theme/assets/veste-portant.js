@@ -89,7 +89,7 @@ class VestePortant extends HTMLElement {
     this.actif = Math.max(0, this.cintres.findIndex((l) => l.dataset.couleur === c));
     this.style.setProperty('--fond-tuile', getComputedStyle(this.coche('vs-couleur').parentElement).getPropertyValue('--c'));
     const petit = { clair: 'petitClair', sombre: 'petitSombre', uni: 'petitUni' }[this.cintres[this.actif].dataset.encre];
-    this.querySelectorAll('[data-petit-clair]').forEach((i) => { i.src = i.dataset[petit]; });
+    this.querySelectorAll('[data-petit-clair]').forEach((i) => { const v = i.dataset[petit]; i.src = v || i.dataset.petitClair; i.classList.toggle('vs-noir', petit === 'petitSombre' && !v); });
     this.ranger(); this.floquer(); this.acheter();
     this.q('[data-dit=couleur]').textContent = c;
     this.charger(this.cintres[this.actif]);
@@ -107,7 +107,7 @@ class VestePortant extends HTMLElement {
       li.style.transform = `translateX(${x.toFixed(1)}px) rotateY(${a ? s * -66 : 0}deg) scale(${a ? 0.94 : 1})`;
       li.style.zIndex = 10 - a;
       li.toggleAttribute('data-actif', !a);
-      li.toggleAttribute('data-cache', Math.abs(x) - J * 0.25 > L / 2);
+      li.toggleAttribute('data-cache', Math.abs(x) - J * 0.25 > L / 2 || a === n / 2); // nombre pair : autant à gauche qu'à droite
     });
   }
 
@@ -163,12 +163,20 @@ class VestePortant extends HTMLElement {
 
   // Quel dessin sur le dos, quel dessin sur le cœur ?
   dessins(encre) {
-    const cle = encre;
-    const d = this.famille === 'perso' ? null : this.q(`[data-panneau=${this.famille}] :checked`);
-    const dos = this.famille === 'perso' ? this.perso : d?.dataset[cle];
+    // Pas d'image noire fournie : la blanche est passée en noir.
+    const prend = (d, coeur) => {
+      if (!d) return null;
+      const u = coeur && d.coeur ? d.coeur : d[encre];
+      return { u: u || d.clair, noir: encre === 'sombre' && (!!(coeur && d.coeur) || !u) };
+    };
+    const perso = this.famille === 'perso';
+    const d = perso ? null : this.q(`[data-panneau=${this.famille}] :checked`)?.dataset;
+    const image = perso && this.perso ? { u: this.perso } : null;
     const c = this.coche('vs-coeur');
-    const coeur = c.value === 'rien' ? null : c.value === 'meme' ? dos : c.dataset[cle];
-    return { dos, coeur };
+    return {
+      dos: perso ? image : prend(d),
+      coeur: c.value === 'rien' ? null : c.value === 'meme' ? (perso ? image : prend(d, true)) : prend(c.dataset),
+    };
   }
 
   floquer() {
@@ -179,8 +187,9 @@ class VestePortant extends HTMLElement {
         const m = floc.querySelector('.vs__motif'), i = m.querySelector('img');
         m.toggleAttribute('data-plein', !!img);
         if (!img) return;
-        if (i.getAttribute('src') !== img) i.src = img;
-        m.style.setProperty('--forme', url(img));
+        if (i.getAttribute('src') !== img.u) i.src = img.u;
+        i.classList.toggle('vs-noir', !!img.noir);
+        m.style.setProperty('--forme', url(img.u));
         m.style.setProperty('--plis', url(plis));
         m.style.setProperty('--ps', `${100 / t * 100}%`);
         // position du calque de plis pour qu'il tombe pile sur ceux de la photo

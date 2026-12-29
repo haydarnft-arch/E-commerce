@@ -98,9 +98,10 @@
               <label class="vs__tuile" {{ b.shopify_attributes }}>
                 <input type="radio" name="vs-dos" value="{{ b.settings.nom | escape }}" {% if b.id == depart.id %}checked{% endif %}
                   data-clair="{{ b.settings.image_claire | image_url: width: 700 }}"
-                  data-sombre="{{ b.settings.image_sombre | default: b.settings.image_claire | image_url: width: 700 }}"
+                  {% if b.settings.image_sombre != blank %}data-sombre="{{ b.settings.image_sombre | image_url: width: 700 }}"{% endif %}
+                  {% if b.settings.image_coeur != blank %}data-coeur="{{ b.settings.image_coeur | image_url: width: 400 }}"{% endif %}
                   data-uni="{{ b.settings.image_unie | default: b.settings.image_claire | image_url: width: 700 }}">
-                <img src="{{ b.settings.image_claire | image_url: width: 180 }}" data-petit-clair="{{ b.settings.image_claire | image_url: width: 180 }}" data-petit-sombre="{{ b.settings.image_sombre | default: b.settings.image_claire | image_url: width: 180 }}" data-petit-uni="{{ b.settings.image_unie | default: b.settings.image_claire | image_url: width: 180 }}" width="180" height="180" alt="{{ b.settings.nom | escape }}" loading="lazy">
+                <img src="{{ b.settings.image_claire | image_url: width: 180 }}" data-petit-clair="{{ b.settings.image_claire | image_url: width: 180 }}" {% if b.settings.image_sombre != blank %}data-petit-sombre="{{ b.settings.image_sombre | image_url: width: 180 }}"{% endif %} data-petit-uni="{{ b.settings.image_unie | default: b.settings.image_claire | image_url: width: 180 }}" width="180" height="180" alt="{{ b.settings.nom | escape }}" loading="lazy">
               </label>
             {%- endfor -%}
           </div>
@@ -124,8 +125,9 @@
           <label class="vs__tuile vs__tuile--mot"><input type="radio" name="vs-coeur" value="meme" data-nom="{{ section.settings.coeur_meme | escape }}"><span>{{ section.settings.coeur_meme }}</span></label>
           {%- for b in motifs -%}{%- if b.settings.famille != 'pays' -%}{%- continue -%}{%- endif -%}
             <label class="vs__tuile">
-              <input type="radio" name="vs-coeur" value="{{ b.settings.nom | escape }}" data-nom="{{ b.settings.nom | escape }}" data-clair="{{ b.settings.image_claire | image_url: width: 400 }}" data-sombre="{{ b.settings.image_claire | image_url: width: 400 }}" data-uni="{{ b.settings.image_claire | image_url: width: 400 }}">
-              <img src="{{ b.settings.image_claire | image_url: width: 180 }}" width="180" height="180" alt="{{ b.settings.nom | escape }}" loading="lazy">
+              {%- assign ic = b.settings.image_coeur | default: b.settings.image_claire -%}
+              <input type="radio" name="vs-coeur" value="{{ b.settings.nom | escape }}" data-nom="{{ b.settings.nom | escape }}" data-clair="{{ ic | image_url: width: 400 }}">
+              <img src="{{ ic | image_url: width: 180 }}" data-petit-clair="{{ ic | image_url: width: 180 }}" width="180" height="180" alt="{{ b.settings.nom | escape }}" loading="lazy">
             </label>
           {%- endfor -%}
         </div>
@@ -177,7 +179,7 @@
     { "type": "header", "content": "Choix du client" },
     { "type": "text", "id": "titre_dos", "label": "Titre du dos", "default": "Dans le dos" },
     { "type": "text", "id": "famille_cite", "label": "Famille 1", "default": "Cité" },
-    { "type": "text", "id": "famille_pays", "label": "Famille 2", "default": "Drapeaux" },
+    { "type": "text", "id": "famille_pays", "label": "Famille 2", "default": "Pays" },
     { "type": "text", "id": "famille_perso", "label": "Famille 3", "default": "Mon logo" },
     { "type": "text", "id": "fichier_bouton", "label": "Bouton d'envoi", "default": "Choisir mon image" },
     { "type": "text", "id": "fichier_aide", "label": "Aide d'envoi", "default": "PNG, JPG ou SVG, 20 Mo maximum. Envoie une image qui est à toi." },
@@ -220,8 +222,9 @@
       { "type": "text", "id": "nom", "label": "Nom" },
       { "type": "select", "id": "famille", "label": "Famille", "options": [ { "value": "cite", "label": "Famille 1" }, { "value": "pays", "label": "Famille 2" } ], "default": "cite" },
       { "type": "image_picker", "id": "image_claire", "label": "Image (blanc)" },
-      { "type": "image_picker", "id": "image_sombre", "label": "Image (noir)" },
-      { "type": "image_picker", "id": "image_unie", "label": "Image (tout blanc)" }
+      { "type": "image_picker", "id": "image_sombre", "label": "Image (noir)", "info": "Vide : l'image blanche est passée en noir toute seule." },
+      { "type": "image_picker", "id": "image_unie", "label": "Image (tout blanc)" },
+      { "type": "image_picker", "id": "image_coeur", "label": "Image côté cœur" }
     ] }
   ]
 }

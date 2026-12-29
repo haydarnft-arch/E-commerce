@@ -19,6 +19,7 @@
 /* L'axe du flocage est l'axe de la veste : 50 % pile */
 .vs__motif{position:absolute;left:50%;top:var(--y,49.2%);width:var(--t,28.5%);aspect-ratio:1;transform:translate(-50%,-50%)}
 .vs__motif img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;opacity:.97}
+.vs .vs-noir{filter:brightness(.075)}
 .vs__motif:not([data-plein]){display:none}
 /* Les plis du tissu passent sur le flocage, découpés à sa forme */
 .vs__motif::after{content:"";position:absolute;inset:0;background:var(--plis) var(--px) var(--py)/var(--ps) no-repeat;-webkit-mask:var(--forme) center/contain no-repeat;mask:var(--forme) center/contain no-repeat}
@@ -42,7 +43,7 @@ label.vs__q{display:block;margin-bottom:10px}
 .vs__familles{display:flex;gap:6px;margin-bottom:10px}
 .vs__familles button{flex:1;min-height:44px;padding:0 6px;border:1px solid var(--trait);border-radius:4px;background:#fff;font-weight:700;font-size:.9375rem;cursor:pointer;transition:background-color .15s var(--ui),color .15s var(--ui),transform .12s var(--ui)}
 .vs__familles [aria-pressed=true]{border-color:var(--encre)}
-.vs__grille{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.vs__grille{display:grid;grid-template-columns:repeat(5,1fr);gap:6px}
 .vs__bande{display:flex;gap:6px;overflow-x:auto;margin-inline:-18px;padding:3px 18px 8px;scrollbar-width:thin;overscroll-behavior-x:contain}
 .vs__bande .vs__tuile{flex:0 0 68px}
 .vs__tuile{position:relative;display:grid;place-items:center;aspect-ratio:1;border-radius:4px;background:var(--fond-tuile,#1D1D20);cursor:pointer;overflow:hidden;transition:transform .12s var(--ui)}
@@ -85,7 +86,7 @@ label.vs__q{display:block;margin-bottom:10px}
   .vs__choix{padding:30px 30px 0}
   .vs__bande{margin-inline:-30px;padding-inline:30px}
   .vs__achat{margin-inline:-30px;padding:14px 30px 18px}
-  .vs__grille{grid-template-columns:repeat(5,1fr)}
+  .vs__grille{grid-template-columns:repeat(6,1fr)}
 }
 @media(prefers-reduced-motion:reduce){.vs *{transition:none!important}}
 

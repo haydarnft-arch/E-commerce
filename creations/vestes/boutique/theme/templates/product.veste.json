@@ -36,17 +36,6 @@
       "image_ouverte": "shopify://shop_images/veste-rouge-ouverte.webp"
      }
     },
-    "c_vert_fluo": {
-     "type": "couleur",
-     "settings": {
-      "nom": "Vert fluo",
-      "teinte": "#5FF01E",
-      "encre": "clair",
-      "image_dos": "shopify://shop_images/veste-vert-fluo-dos.webp",
-      "image_face": "shopify://shop_images/veste-vert-fluo-face.webp",
-      "image_ouverte": "shopify://shop_images/veste-vert-fluo-ouverte.webp"
-     }
-    },
     "c_marine": {
      "type": "couleur",
      "settings": {
@@ -206,7 +195,8 @@
      "settings": {
       "nom": "Algérie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-dz.webp"
+      "image_claire": "shopify://shop_images/pays-dz.webp",
+      "image_coeur": "shopify://shop_images/pays-dz-coeur.webp"
      }
     },
     "p_ma": {
@@ -214,7 +204,8 @@
      "settings": {
       "nom": "Maroc",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-ma.webp"
+      "image_claire": "shopify://shop_images/pays-ma.webp",
+      "image_coeur": "shopify://shop_images/pays-ma-coeur.webp"
      }
     },
     "p_tn": {
@@ -222,7 +213,8 @@
      "settings": {
       "nom": "Tunisie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-tn.webp"
+      "image_claire": "shopify://shop_images/pays-tn.webp",
+      "image_coeur": "shopify://shop_images/pays-tn-coeur.webp"
      }
     },
     "p_tr": {
@@ -230,7 +222,8 @@
      "settings": {
       "nom": "Turquie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-tr.webp"
+      "image_claire": "shopify://shop_images/pays-tr.webp",
+      "image_coeur": "shopify://shop_images/pays-tr-coeur.webp"
      }
     },
     "p_al": {
@@ -238,7 +231,8 @@
      "settings": {
       "nom": "Albanie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-al.webp"
+      "image_claire": "shopify://shop_images/pays-al.webp",
+      "image_coeur": "shopify://shop_images/pays-al-coeur.webp"
      }
     },
     "p_sn": {
@@ -246,7 +240,8 @@
      "settings": {
       "nom": "Sénégal",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-sn.webp"
+      "image_claire": "shopify://shop_images/pays-sn.webp",
+      "image_coeur": "shopify://shop_images/pays-sn-coeur.webp"
      }
     },
     "p_ml": {
@@ -254,7 +249,8 @@
      "settings": {
       "nom": "Mali",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-ml.webp"
+      "image_claire": "shopify://shop_images/pays-ml.webp",
+      "image_coeur": "shopify://shop_images/pays-ml-coeur.webp"
      }
     },
     "p_ci": {
@@ -262,7 +258,8 @@
      "settings": {
       "nom": "Côte d'Ivoire",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-ci.webp"
+      "image_claire": "shopify://shop_images/pays-ci.webp",
+      "image_coeur": "shopify://shop_images/pays-ci-coeur.webp"
      }
     },
     "p_cm": {
@@ -270,7 +267,8 @@
      "settings": {
       "nom": "Cameroun",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-cm.webp"
+      "image_claire": "shopify://shop_images/pays-cm.webp",
+      "image_coeur": "shopify://shop_images/pays-cm-coeur.webp"
      }
     },
     "p_cd": {
@@ -278,7 +276,8 @@
      "settings": {
       "nom": "RD Congo",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-cd.webp"
+      "image_claire": "shopify://shop_images/pays-cd.webp",
+      "image_coeur": "shopify://shop_images/pays-cd-coeur.webp"
      }
     },
     "p_cg": {
@@ -286,7 +285,8 @@
      "settings": {
       "nom": "Congo",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-cg.webp"
+      "image_claire": "shopify://shop_images/pays-cg.webp",
+      "image_coeur": "shopify://shop_images/pays-cg-coeur.webp"
      }
     },
     "p_gn": {
@@ -294,7 +294,8 @@
      "settings": {
       "nom": "Guinée",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-gn.webp"
+      "image_claire": "shopify://shop_images/pays-gn.webp",
+      "image_coeur": "shopify://shop_images/pays-gn-coeur.webp"
      }
     },
     "p_km": {
@@ -302,7 +303,8 @@
      "settings": {
       "nom": "Comores",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-km.webp"
+      "image_claire": "shopify://shop_images/pays-km.webp",
+      "image_coeur": "shopify://shop_images/pays-km-coeur.webp"
      }
     },
     "p_cv": {
@@ -310,7 +312,8 @@
      "settings": {
       "nom": "Cap-Vert",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-cv.webp"
+      "image_claire": "shopify://shop_images/pays-cv.webp",
+      "image_coeur": "shopify://shop_images/pays-cv-coeur.webp"
      }
     },
     "p_ht": {
@@ -318,7 +321,8 @@
      "settings": {
       "nom": "Haïti",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-ht.webp"
+      "image_claire": "shopify://shop_images/pays-ht.webp",
+      "image_coeur": "shopify://shop_images/pays-ht-coeur.webp"
      }
     },
     "p_ps": {
@@ -326,7 +330,8 @@
      "settings": {
       "nom": "Palestine",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-ps.webp"
+      "image_claire": "shopify://shop_images/pays-ps.webp",
+      "image_coeur": "shopify://shop_images/pays-ps-coeur.webp"
      }
     },
     "p_pt": {
@@ -334,7 +339,8 @@
      "settings": {
       "nom": "Portugal",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-pt.webp"
+      "image_claire": "shopify://shop_images/pays-pt.webp",
+      "image_coeur": "shopify://shop_images/pays-pt-coeur.webp"
      }
     },
     "p_it": {
@@ -342,7 +348,8 @@
      "settings": {
       "nom": "Italie",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-it.webp"
+      "image_claire": "shopify://shop_images/pays-it.webp",
+      "image_coeur": "shopify://shop_images/pays-it-coeur.webp"
      }
     },
     "p_es": {
@@ -350,7 +357,8 @@
      "settings": {
       "nom": "Espagne",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-es.webp"
+      "image_claire": "shopify://shop_images/pays-es.webp",
+      "image_coeur": "shopify://shop_images/pays-es-coeur.webp"
      }
     },
     "p_fr": {
@@ -358,7 +366,96 @@
      "settings": {
       "nom": "France",
       "famille": "pays",
-      "image_claire": "shopify://shop_images/drapeau-fr.webp"
+      "image_claire": "shopify://shop_images/pays-fr.webp",
+      "image_coeur": "shopify://shop_images/pays-fr-coeur.webp"
+     }
+    },
+    "m_c69": {
+     "type": "motif",
+     "settings": {
+      "nom": "69",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c69.webp"
+     }
+    },
+    "m_c59": {
+     "type": "motif",
+     "settings": {
+      "nom": "59",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c59.webp"
+     }
+    },
+    "m_c31": {
+     "type": "motif",
+     "settings": {
+      "nom": "31",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c31.webp"
+     }
+    },
+    "m_c38": {
+     "type": "motif",
+     "settings": {
+      "nom": "38",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-c38.webp"
+     }
+    },
+    "m_hlm": {
+     "type": "motif",
+     "settings": {
+      "nom": "HLM",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-hlm.webp"
+     }
+    },
+    "m_tess": {
+     "type": "motif",
+     "settings": {
+      "nom": "La tess",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-tess.webp"
+     }
+    },
+    "m_tieks": {
+     "type": "motif",
+     "settings": {
+      "nom": "Tieks",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-tieks.webp"
+     }
+    },
+    "m_miff": {
+     "type": "motif",
+     "settings": {
+      "nom": "La miff",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-miff.webp"
+     }
+    },
+    "m_hess": {
+     "type": "motif",
+     "settings": {
+      "nom": "Rue de la hess",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-hess.webp"
+     }
+    },
+    "m_pitie": {
+     "type": "motif",
+     "settings": {
+      "nom": "Sans pitié",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-pitie.webp"
+     }
+    },
+    "m_zone": {
+     "type": "motif",
+     "settings": {
+      "nom": "Zone",
+      "famille": "cite",
+      "image_claire": "shopify://shop_images/logo-zone.webp"
      }
     }
    },
@@ -366,7 +463,6 @@
     "c_noir",
     "c_bleu_royal",
     "c_rouge",
-    "c_vert_fluo",
     "c_marine",
     "c_rose_fluo",
     "c_jaune_fluo",
@@ -379,6 +475,17 @@
     "m_c78",
     "m_c77",
     "m_c75",
+    "m_c69",
+    "m_c59",
+    "m_c31",
+    "m_c38",
+    "m_hlm",
+    "m_tess",
+    "m_tieks",
+    "m_miff",
+    "m_hess",
+    "m_pitie",
+    "m_zone",
     "m_rien100",
     "m_v2v",
     "m_maghrebi",
@@ -489,7 +596,7 @@
     "b3"
    ],
    "settings": {
-    "image": "shopify://shop_images/porte-ouverte-noir.jpg",
+    "image": "shopify://shop_images/porte-ouverte-symbole.jpg",
     "titre": "La veste de près"
    }
   }
