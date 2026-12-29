@@ -61,3 +61,4 @@ Images dans Fichiers (noms exacts) → produits (unité = première variante, lo
 - Prix barré d'un lot : la somme des vrais prix à l'unité, calculée par le thème, avec « à l'unité » écrit à côté. Le montrer sur la fiche, dans le panier et dans la fenêtre du panier.
 - `pageUpdate` : le corps de page se déclare `String!`, pas `HTML!`. Un texte caché en position absolue dans une bande qui défile élargit la page : mettre `position:relative` sur son bloc.
 - Vidéo de produit : refusée par Shopify pendant l'essai gratuit, il faut un forfait. Kling 3 Pro dans ElevenLabs : environ 3 400 crédits les 5 s en 1080p, image de départ = photo du site. Regarder chaque plan image par image et couper les déformations au montage.
+- **Vouvoyer le client partout** (utilisateur, 29/12/2026 : « impossible de tutoyer »). Thème, pages, fiche, référencement, traductions, messages du script, e-mails.

@@ -5,8 +5,8 @@
   {% form 'contact', id: 'retractation' %}
     {%- if form.posted_successfully? -%}
       <div role="status" tabindex="-1" autofocus class="mb-6 border-s-4 border-s-success bg-success/10 p-4 text-on-surface">
-        <p class="font-medium mb-1">Ta demande est bien envoyée.</p>
-        <p>On t'envoie un accusé de réception par e-mail. La suite est expliquée sur la page <a class="underline" href="/pages/pagelune-retours">Retours</a>.</p>
+        <p class="font-medium mb-1">Votre demande est bien envoyée.</p>
+        <p>On vous envoie un accusé de réception par e-mail. La suite est expliquée sur la page <a class="underline" href="/pages/pagelune-retours">Retours</a>.</p>
       </div>
     {%- else -%}
       {%- if page.content != blank -%}
@@ -29,20 +29,20 @@
 
       <div class="flex flex-col gap-4">
         <div class="space-y-1.5">
-          <label for="retractation-nom" class="block font-medium">Ton nom</label>
+          <label for="retractation-nom" class="block font-medium">Votre nom</label>
           <input type="text" id="retractation-nom" name="contact[name]" class="border-on-surface" value="{{ form.name | default: customer.name | escape }}" autocomplete="name" required>
         </div>
         <div class="space-y-1.5">
-          <label for="retractation-commande" class="block font-medium">Ton numéro de commande</label>
+          <label for="retractation-commande" class="block font-medium">Votre numéro de commande</label>
           <input type="text" id="retractation-commande" name="contact[Numéro de commande]" class="border-on-surface" autocomplete="off" aria-describedby="retractation-aide" required>
-          <p id="retractation-aide">Il est dans ton e-mail de confirmation, par exemple #1001.</p>
+          <p id="retractation-aide">Il est dans votre e-mail de confirmation, par exemple #1001.</p>
         </div>
         <div class="space-y-1.5">
-          <label for="retractation-email" class="block font-medium">Ton e-mail, pour recevoir l'accusé de réception</label>
+          <label for="retractation-email" class="block font-medium">Votre e-mail, pour recevoir l'accusé de réception</label>
           <input type="email" id="retractation-email" name="contact[email]" class="border-on-surface" value="{{ form.email | default: customer.email | escape }}" autocomplete="email" autocapitalize="off" autocorrect="off" required>
         </div>
         <div class="space-y-1.5">
-          <label for="retractation-articles" class="block font-medium">Tu gardes une partie de la commande ? Dis-nous ce que tu renvoies (facultatif)</label>
+          <label for="retractation-articles" class="block font-medium">Vous gardez une partie de la commande ? Dites-nous ce que vous renvoyez (facultatif)</label>
           <input type="text" id="retractation-articles" name="contact[Articles renvoyés]" class="border-on-surface" autocomplete="off">
         </div>
         <div>

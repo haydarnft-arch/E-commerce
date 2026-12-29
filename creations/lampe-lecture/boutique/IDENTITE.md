@@ -18,7 +18,7 @@ Contrastes calculés (minimum visé 4,5) : Drap sur Nuit bleue 10,87 ; Encre sur
 - Titres : Fraunces 600, une police de livre. Texte : Figtree 400 et 700, 17 px sur téléphone.
 
 ## Ton
-Tutoiement, phrases calmes, complices. « Encore une page. Promis, la dernière. » / « Il dort. Toi, tu en es au chapitre 12. »
+Vouvoiement partout (utilisateur, 29/12/2026), phrases calmes, complices. « Encore une page. Promis, la dernière. » / « Il dort. Vous, vous en êtes au chapitre 12. »
 
 ## Les 5 règles
 1. Le jaune veut dire « acheter » ou « la lampe éclaire ».

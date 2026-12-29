@@ -17,7 +17,7 @@ Rien n'est créé ni dépensé. Réglages de base : `creations/masseur-nuque/lan
 - Titre : « Lot de 2 lampes de lecture à pince, sans fil, 3 teintes de lumière, PageLune ». À poser sur la variante « Le duo, 2 lampes », dans Google Merchant Center. Ne pas renommer le produit Shopify : la variante « Une seule lampe » porterait alors « Lot de 2 ».
 - Photo : `pagelune-duo.jpg`, gardée après contrôle en petite taille (les 2 lampes se voient tout de suite, fond clair).
 - Lot fait par nous : indiquer « multipack 2 ». Vérifier au moment de créer la fiche les règles Google sur les images créées par IA.
-- Phrase à côté du prix, gardée : « Tu économises 24,99 € » avec 69,98 € barré. Ne pas reproposer « La 2e lampe pour 10 € de plus ».
+- Phrase à côté du prix, gardée : « Vous économisez 24,99 € » avec 69,98 € barré. Ne pas reproposer « La 2e lampe pour 10 € de plus ».
 - Retours : 30 jours sur tout le site. Le retour reste à la charge du client.
 
 ## Mots à exclure : aucun

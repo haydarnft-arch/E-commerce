@@ -15,3 +15,4 @@ Structure d'une fiche Amazon, demandée par l'utilisateur : dense, fond blanc, l
 
 ## Tout le site façon place de marché (28/12/2026, demande de l'utilisateur)
 En-tête : logo, champ de question jaune, bande de livraison datée. Accueil : bannières qui défilent, cartes blanches sur gris, lots à faire défiler. Panier : bandeau vert de l'économie, prix à l'unité barré (69,98 €, soit 2 × 34,99 €), récapitulatif, photo, garanties, duo à offrir, questions. Pied : « Retour en haut ». Le prix barré n'est juste que si la lampe seule se vend vraiment 34,99 € : si ce prix change, il se recalcule seul. Extraits `pl-gestes`, `pl-pourquoi-deux` et `pl-fin` : plus utilisés.
+- Vouvoiement partout, sans exception (utilisateur, 29/12/2026).

@@ -54,8 +54,8 @@
               assign petit = 'Promis, la dernière.'
               assign y = '48%'
             elsif src contains 'il-dort'
-              assign grand = 'Il dort. Toi, tu en es au chapitre 12.'
-              assign petit = 'Ta page éclairée, la grande lumière éteinte.'
+              assign grand = 'Il dort. Vous, vous en êtes au chapitre 12.'
+              assign petit = 'Votre page éclairée, la grande lumière éteinte.'
             elsif src contains 'chacun-son-livre'
               assign grand = 'Chacun son livre. Chacun sa lumière.'
               assign petit = 'Le duo pour lire à deux.'
@@ -99,13 +99,13 @@
         {% form 'product', product %}
           {% render 'pl-prix', cents: current_variant.price %}
           <p class="pl-ligne"><a href="/pages/pagelune-retours">30 jours pour changer d'avis</a></p>
-          {% if est_duo %}<p class="pl-ligne">2 lampes à l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Tu économises {{ gain | money_without_currency }} €</mark></p>{% endif %}
+          {% if est_duo %}<p class="pl-ligne">2 lampes à l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Vous économisez {{ gain | money_without_currency }} €</mark></p>{% endif %}
           <p class="pl-ligne">Livraison <strong>incluse</strong>, estimée <strong>{{ quand }}</strong>. <a href="/pages/pagelune-livraison">Détails</a></p>
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
             <fieldset class="pl-formats">
               <legend>Format : <strong>{% if est_duo %}le duo, 2 lampes{% else %}une seule lampe{% endif %}</strong></legend>
               <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="2 lampes, {{ p_duo }}" {% if est_duo %}checked{% endif %}><strong>Le duo, 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe</small></label>
-              <label class="pl-format" for="formule-une"><input type="radio" id="formule-une" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" data-nom="1 lampe, {{ p_un }}" {% unless est_duo %}checked{% endunless %}><strong>Une seule lampe</strong><span>{{ p_un }}</span><small>Rien que pour toi</small></label>
+              <label class="pl-format" for="formule-une"><input type="radio" id="formule-une" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" data-nom="1 lampe, {{ p_un }}" {% unless est_duo %}checked{% endunless %}><strong>Une seule lampe</strong><span>{{ p_un }}</span><small>Rien que pour vous</small></label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
           </s-variant-picker>
@@ -130,7 +130,7 @@
         <li>Vendu par <a href="/pages/pagelune-a-propos">PageLune</a></li>
         <li><a href="/pages/pagelune-retours">Retours sous 30 jours et garantie légale de 2 ans</a></li>
         <li>Un défaut ? On paie le retour</li>
-        <li><a href="/pages/pagelune-contact">Une vraie personne te répond</a></li>
+        <li><a href="/pages/pagelune-contact">Une vraie personne vous répond</a></li>
       </ul>
       <p class="pl-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
       <p class="pl-garde"><strong>Garder cette lampe pour plus tard</strong><button type="button" class="pl-contour" data-partage>Envoyer le lien</button></p>
@@ -148,7 +148,7 @@
   <h2 class="visually-hidden">Les lots</h2>
   <div class="pl-lots" tabindex="0" role="region" aria-label="Les lots">
     <form class="pl-lot" method="post" action="{{ routes.cart_add_url }}">
-      <h3>Une pour toi, une pour l'autre côté du lit</h3>
+      <h3>Une pour vous, une pour l'autre côté du lit</h3>
       <div class="pl-plus">{% render 'pl-img', nom: 'pagelune-une.jpg', alt: 'Une lampe PageLune', sizes: '140px' %}<b>+</b>{% render 'pl-img', nom: 'pagelune-une.jpg', alt: 'Une deuxième lampe PageLune', sizes: '140px' %}</div>
       <input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-contour">Acheter les deux : {{ p_duo }}</button>
     </form>
@@ -164,13 +164,13 @@
   <h2 class="pl-h-a">Détails du produit</h2>
   <div class="pl-plis pl-plis-a">
     <details open><summary>Principaux points forts</summary><div>
-      <ul class="pl-coches"><li>Trois teintes de lumière, de la plus douce à la plus nette</li><li>Un col souple que tu tournes vers ta phrase</li><li>Une pince large, qui sert aussi de pied</li></ul>
+      <ul class="pl-coches"><li>Trois teintes de lumière, de la plus douce à la plus nette</li><li>Un col souple que vous tournez vers votre phrase</li><li>Une pince large, qui sert aussi de pied</li></ul>
       <details class="pl-plus-loin"><summary><span>Voir plus</span><span>Afficher moins</span></summary>
       <ul class="pl-longs">
-        <li><strong>Ta page éclairée, pas la chambre.</strong> La tête ronde se place juste au-dessus du livre. Tu éteins la grande lumière, l'autre peut dormir, et toi tu finis ton chapitre.</li>
-        <li><strong>3 teintes, intensité réglable.</strong> Chaude pour le soir, froide pour les petits caractères, ou les deux mélangées. Tu règles tout avec le bouton, au centre de la tête.</li>
-        <li><strong>Un col souple.</strong> Tu le plies et tu l'orientes vers la ligne que tu lis, sur la page de gauche ou celle de droite.</li>
-        <li><strong>Une pince qui va partout.</strong> Sur la couverture avec quelques pages, sur ton gilet, ou posée debout sur la table de nuit.</li>
+        <li><strong>Votre page éclairée, pas la chambre.</strong> La tête ronde se place juste au-dessus du livre. Vous éteignez la grande lumière, l'autre peut dormir, et vous finissez votre chapitre.</li>
+        <li><strong>3 teintes, intensité réglable.</strong> Chaude pour le soir, froide pour les petits caractères, ou les deux mélangées. Vous réglez tout avec le bouton, au centre de la tête.</li>
+        <li><strong>Un col souple.</strong> Vous le pliez et vous l'orientez vers la ligne que vous lisez, sur la page de gauche ou celle de droite.</li>
+        <li><strong>Une pince qui va partout.</strong> Sur la couverture avec quelques pages, sur votre gilet, ou posée debout sur la table de nuit.</li>
         <li><strong>Aucun câble.</strong> Au lit, dans le train ou sous la tente : pas de prise à chercher, pas de recharge à attendre.</li>
       </ul></details>
       <div class="pl-puces"><a href="#q-poids">Est-elle légère ?</a><a href="#q-energie">Comment elle s'alimente ?</a><a href="#q-pince">La pince tient bien ?</a><a href="#q-gene">Ça gêne l'autre ?</a></div>
@@ -185,11 +185,11 @@
       <dt>Énergie</dt><dd>2 piles AAA par lampe</dd>
       <dt>Matière</dt><dd>plastique ABS</dd>
     </dl></div></details>
-    <details><summary>À propos de la marque</summary><div>PageLune vient d'ouvrir, avec une seule idée : te laisser finir ton chapitre sans réveiller personne. On ne vend qu'une lampe, et on répond nous-mêmes à tes messages. <a href="/pages/pagelune-a-propos">En savoir plus</a></div></details>
+    <details><summary>À propos de la marque</summary><div>PageLune vient d'ouvrir, avec une seule idée : vous laisser finir votre chapitre sans réveiller personne. On ne vend qu'une lampe, et on répond nous-mêmes à vos messages. <a href="/pages/pagelune-a-propos">En savoir plus</a></div></details>
     {%- assign videos = product.media | where: 'media_type', 'video' -%}
     {% if videos.size > 0 %}<details><summary>Vidéos</summary><div>{% for v in videos %}{{ v | video_tag: controls: true, muted: true, playsinline: true, preload: 'none', image_size: '800x', class: 'pl-video-bas' }}{% endfor %}</div></details>{% endif %}
-    <details><summary>Contenu du carton</summary><div>2 lampes blanches avec le duo, 1 lampe si tu en prends une seule, et la notice en français.</div></details>
-    <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si tu changes d'avis, tu as 30 jours après la réception pour nous prévenir. Les frais de retour sont alors à ta charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
+    <details><summary>Contenu du carton</summary><div>2 lampes blanches avec le duo, 1 lampe si vous en prenez une seule, et la notice en français.</div></details>
+    <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si vous changez d'avis, vous avez 30 jours après la réception pour nous prévenir. Les frais de retour sont alors à votre charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
   </div>
 </section>
 
@@ -200,8 +200,8 @@
 
 <section class="pl-bloc">
   <h2 class="pl-h-a">Sécurité et garantie</h2>
-  <h3>Tes droits de garantie légale</h3>
-  <p>La garantie légale de conformité te couvre pendant 2 ans. Si la lampe a un défaut, on paie le retour. <a href="/pages/pagelune-retours">Voir plus</a></p>
+  <h3>Vos droits de garantie légale</h3>
+  <p>La garantie légale de conformité vous couvre pendant 2 ans. Si la lampe a un défaut, on paie le retour. <a href="/pages/pagelune-retours">Voir plus</a></p>
   <h3>Contacts</h3>
   <dl class="pl-contacts">
     <dt>Fabricant</dt><dd>Lanxi Baocheng Electric Technology Co., Ltd., Qiyi Village, Lanjiang Street, Lanxi City, Zhejiang, Chine, runtoworld@163.com</dd>
@@ -217,7 +217,7 @@
   <h2 class="pl-h-a">Description du produit</h2>
   <div class="pl-aplus">
     <div class="pl-nuit pl-essaie" data-nuit="1500">
-      <div class="pl-essaie-texte"><h3 class="pl-titre">Touche la lampe.</h3><p class="pl-lead">Essaie les trois teintes et règle l'intensité.</p></div>
+      <div class="pl-essaie-texte"><h3 class="pl-titre">Touchez la lampe.</h3><p class="pl-lead">Essayez les trois teintes et réglez l'intensité.</p></div>
       <div class="pl-essaie-scene">{% render 'pl-scene', reglages: true %}</div>
     </div>
     <div class="pl-teinte-texte" aria-live="polite">
@@ -225,22 +225,22 @@
       <div data-texte="deux" hidden><h3>Lumière mélangée</h3><p>Entre les deux, pour lire à toute heure.</p></div>
       <div data-texte="froide" hidden><h3>Lumière froide</h3><p>Blanche et nette, pour les petits caractères.</p></div>
     </div>
-    <div class="pl-nuit pl-affiche">{% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Dans un lit, une personne dort sous la couette et l'autre lit à la lumière de la lampe", sizes: '(min-width: 1040px) 970px, 100vw' %}<div><h3 class="pl-titre">Tu lis. L'autre dort.</h3><p>Tu éteins la grande lumière et tu gardes ta page éclairée.</p></div></div>
+    <div class="pl-nuit pl-affiche">{% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Dans un lit, une personne dort sous la couette et l'autre lit à la lumière de la lampe", sizes: '(min-width: 1040px) 970px, 100vw' %}<div><h3 class="pl-titre">Vous lisez. L'autre dort.</h3><p>Vous éteignez la grande lumière et vous gardez votre page éclairée.</p></div></div>
     <ul class="pl-quatre">
-      <li>{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: 'La lampe penchée sur un livre ouvert', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Un col souple</h3><p>Tu le tournes vers la phrase que tu lis.</p></li>
+      <li>{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: 'La lampe penchée sur un livre ouvert', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Un col souple</h3><p>Vous le tournez vers la phrase que vous lisez.</p></li>
       <li>{% render 'pl-img', nom: 'pagelune-pince.jpg', alt: 'La lampe pincée sur un livre', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Une pince large</h3><p>Sur la couverture et quelques pages. Posée, elle sert de pied.</p></li>
-      <li>{% render 'pl-img', nom: 'pagelune-en-main.jpg', alt: 'Une lampe tenue dans une main', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Dans ton sac</h3><p>Elle tient dans une main et part en voyage avec ton livre.</p></li>
-      <li>{% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Sans câble</h3><p>Même pincée sur ton gilet, loin de toute prise.</p></li>
+      <li>{% render 'pl-img', nom: 'pagelune-en-main.jpg', alt: 'Une lampe tenue dans une main', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Dans votre sac</h3><p>Elle tient dans une main et part en voyage avec votre livre.</p></li>
+      <li>{% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Sans câble</h3><p>Même pincée sur votre gilet, loin de toute prise.</p></li>
     </ul>
     <div class="pl-nuit pl-affiche">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte au lit, chacune avec sa lampe', sizes: '(min-width: 1040px) 970px, 100vw' %}<div><h3 class="pl-titre">Chacun sa lumière.</h3><p>Le duo : une lampe de chaque côté du lit, ou une au lit et une dans le sac.</p></div></div>
     <div class="pl-comparatif">
-      <h3>Comparer avec ce que tu as déjà</h3>
+      <h3>Comparer avec ce que vous avez déjà</h3>
       <table class="pl-compare">
       <thead><tr><th scope="col">PageLune</th><th scope="col">Lampe de chevet</th><th scope="col">Lampe du téléphone</th></tr></thead>
-      <tbody><tr><th colspan="3" scope="colgroup">Ce qu'elle éclaire</th></tr><tr><td>Surtout ta page</td><td>Souvent aussi autour du lit</td><td>Là où tu la diriges</td></tr></tbody>
-      <tbody><tr><th colspan="3" scope="colgroup">Mains libres</th></tr><tr><td>Oui</td><td>Oui</td><td>Non, sauf si tu le cales</td></tr></tbody>
-      <tbody><tr><th colspan="3" scope="colgroup">Te suit dans le train</th></tr><tr><td>Oui</td><td>Non</td><td>Oui</td></tr></tbody>
-      <tbody><tr><th colspan="3" scope="colgroup">Couleur de la lumière</th></tr><tr><td>Chaude, froide ou mélangée</td><td>Celle de ton ampoule</td><td>Celle du téléphone</td></tr></tbody>
+      <tbody><tr><th colspan="3" scope="colgroup">Ce qu'elle éclaire</th></tr><tr><td>Surtout votre page</td><td>Souvent aussi autour du lit</td><td>Là où vous la dirigez</td></tr></tbody>
+      <tbody><tr><th colspan="3" scope="colgroup">Mains libres</th></tr><tr><td>Oui</td><td>Oui</td><td>Non, sauf si vous le calez</td></tr></tbody>
+      <tbody><tr><th colspan="3" scope="colgroup">Vous suit dans le train</th></tr><tr><td>Oui</td><td>Non</td><td>Oui</td></tr></tbody>
+      <tbody><tr><th colspan="3" scope="colgroup">Couleur de la lumière</th></tr><tr><td>Chaude, froide ou mélangée</td><td>Celle de votre ampoule</td><td>Celle du téléphone</td></tr></tbody>
       </table>
     </div>
   </div>
@@ -249,12 +249,12 @@
 <section class="pl-bloc" id="questions">
   <h2 class="pl-h-a">Questions et réponses</h2>
   <div class="pl-plis pl-plis-a">
-    <details id="q-gene" open><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
-    <details id="q-poids"><summary>Est-elle légère sur le livre ?</summary><div>Des acheteurs du même modèle la trouvent très légère. Pince la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
-    <details id="q-pince"><summary>La pince tient vraiment ?</summary><div>Oui, sur la couverture et quelques pages. Si tu prends trop d'épaisseur, elle peut lâcher.</div></details>
+    <details id="q-gene" open><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise votre livre, pas le plafond. Elle reste visible dans une chambre noire, mais vous pouvez la baisser et la garder toute douce.</div></details>
+    <details id="q-poids"><summary>Est-elle légère sur le livre ?</summary><div>Des acheteurs du même modèle la trouvent très légère. Pincez la couverture avec quelques pages pour que le livre reste bien ouvert.</div></details>
+    <details id="q-pince"><summary>La pince tient vraiment ?</summary><div>Oui, sur la couverture et quelques pages. Si vous prenez trop d'épaisseur, elle peut lâcher.</div></details>
     <details id="q-energie"><summary>Comment elle s'alimente ? Elle se branche ?</summary><div>Elle marche avec 2 piles AAA. Aucun câble, aucune prise à chercher.</div></details>
-    <details id="q-retour"><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 30 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
-    <details id="q-defaut"><summary>Et si elle a un défaut ou tombe en panne ?</summary><div>La garantie légale de conformité te couvre pendant 2 ans, et on paie le retour.</div></details>
+    <details id="q-retour"><summary>Et si elle ne me plaît pas ?</summary><div>Vous avez 30 jours après la réception pour changer d'avis, sans vous justifier. Le retour est à votre charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
+    <details id="q-defaut"><summary>Et si elle a un défaut ou tombe en panne ?</summary><div>La garantie légale de conformité vous couvre pendant 2 ans, et on paie le retour.</div></details>
   </div>
 </section>
 
@@ -263,7 +263,7 @@
   {% if nb_avis > 0 %}
     <p class="pl-note"><strong>{{ note.rating }} sur {{ note.scale_max }}</strong> {{ nb_avis }} avis</p>
   {% else %}
-    <p>PageLune vient d'ouvrir : les premiers avis arriveront avec les premières lectrices et les premiers lecteurs. Tu veux savoir quelque chose avant de choisir ?</p>
+    <p>PageLune vient d'ouvrir : les premiers avis arriveront avec les premières lectrices et les premiers lecteurs. Vous voulez savoir quelque chose avant de choisir ?</p>
     <p><a class="pl-contour" href="/pages/pagelune-contact">Poser une question</a></p>
   {% endif %}
 </section>

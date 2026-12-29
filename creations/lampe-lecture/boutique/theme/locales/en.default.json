@@ -44,7 +44,7 @@
   "accessibility": {
     "results_updated": "Résultats mis à jour",
     "variant_updated": "Sélection mise à jour",
-    "update_error": "Quelque chose a coincé. Réessaie."
+    "update_error": "Quelque chose a coincé. Réessayez."
   },
   "blog": {
     "articles_heading": "Articles",
@@ -63,9 +63,9 @@
   },
   "cart": {
     "checkout": "Passer au paiement",
-    "title": "Ta prochaine nuit blanche",
+    "title": "Votre panier",
     "remove": "Supprimer : {{ title }}",
-    "empty": "Ton panier dort encore.",
+    "empty": "Votre panier PageLune est vide.",
     "empty_description": "Réveille-le avec deux petites lampes.",
     "icon_label": {
       "one": "Panier (1 article)",
@@ -84,8 +84,8 @@
     "discount_savings": "(-{{ amount }})",
     "discount_code": "Code de réduction",
     "discount_title": "Réduction : {{ title }}",
-    "update_error": "Impossible de mettre à jour le panier. Réessaie.",
-    "refresh_error": "Le panier a changé, mais l’affichage a du retard. Recharge la page.",
+    "update_error": "Impossible de mettre à jour le panier. Réessayez.",
+    "refresh_error": "Le panier a changé, mais l’affichage a du retard. Rechargez la page.",
     "continue_shopping": "Voir le duo",
     "checkout_description": "Accéder au paiement sécurisé",
     "discount_placeholder": "Saisir le code",
@@ -99,7 +99,7 @@
     "phone": "Téléphone (facultatif)",
     "message": "Message",
     "submit": "Envoyer le message",
-    "success": "Merci, ton message est bien parti."
+    "success": "Merci, votre message est bien parti."
   },
   "collections": {
     "all_collections": "Toutes les collections",
@@ -160,19 +160,19 @@
   "password": {
     "title": "PageLune ouvre bientôt",
     "eyebrow": "Encore une page de patience",
-    "launch_description": "Deux petites lampes de lecture : une pour toi, une pour l'autre côté du lit.",
+    "launch_description": "Deux petites lampes de lecture : une pour vous, une pour l'autre côté du lit.",
     "enter": "Entrer",
     "enter_with_password": "Entrer avec un mot de passe",
     "enter_store": "Entrer dans la boutique",
     "show": "Afficher",
     "hide": "Masquer",
-    "error": "Mot de passe incorrect. Réessaie.",
+    "error": "Mot de passe incorrect. Réessayez.",
     "field_label": "Mot de passe",
     "placeholder": "Entrer le mot de passe",
     "get_updates": "Recevoir les nouvelles de l’ouverture",
-    "updates_description": "Laisse ton e-mail : on te prévient à l'ouverture.",
+    "updates_description": "Laissez votre e-mail : on vous prévient à l'ouverture.",
     "updates_submit": "Me prévenir",
-    "updates_success": "Merci. On te prévient."
+    "updates_success": "Merci. On vous prévient."
   },
   "product": {
     "details": "Détails du produit",

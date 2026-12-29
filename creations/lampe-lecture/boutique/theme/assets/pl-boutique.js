@@ -115,7 +115,7 @@ document.addEventListener('click', async (e) => {
   }
   const retire = await envoie('update', { updates: { [b.dataset.retire]: 0 } }).catch(() => null);
   if (!retire?.ok) {
-    rate.textContent = 'Le duo est ajouté. Retire maintenant la lampe seule de ton panier.';
+    rate.textContent = 'Le duo est ajouté. Retirez maintenant la lampe seule de votre panier.';
     rate.hidden = false;
     return;
   }
@@ -140,7 +140,7 @@ document.querySelectorAll('a[href^="#q-"]').forEach((a) => a.addEventListener('c
   ouvre(document.querySelector(a.hash));
 }));
 
-// Le champ « Pose une question » cherche la réponse dans la page.
+// Le champ « Posez une question » cherche la réponse dans la page.
 const demande = document.querySelector('[data-demande]');
 if (demande) {
   const net = (t) => t.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
@@ -160,7 +160,7 @@ if (demande) {
     });
     dit.hidden = !!mieux;
     if (mieux) ouvre(mieux);
-    else dit.innerHTML = 'Pas de réponse ici. <a href="/pages/pagelune-contact">Écris-nous</a>, on te répond.';
+    else dit.innerHTML = 'Pas de réponse ici. <a href="/pages/pagelune-contact">Écrivez-nous</a>, on vous répond.';
   };
   // Sur une page sans questions, le formulaire part vers la page Questions, qui cherche en arrivant.
   demande.addEventListener('submit', (e) => { if (reponses.length) { e.preventDefault(); cherche(); } });

@@ -13,7 +13,7 @@
   <h1 class="visually-hidden">PageLune, lampes de lecture à pince</h1>
   <div class="pl-bannieres" data-bannieres tabindex="0" role="region" aria-label="À la une">
     <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: 'Deux lampes de lecture éclairent un livre ouvert', sizes: '100vw', vite: true %}<span><strong>Encore une page.</strong>2 lampes de lecture, {{ p_duo }}</span></a>
-    <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Au lit, une personne dort et l'autre lit à la lumière de la lampe", sizes: '100vw' %}<span><strong>Tu lis. L'autre dort.</strong>Ta page éclairée, la grande lumière éteinte</span></a>
+    <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Au lit, une personne dort et l'autre lit à la lumière de la lampe", sizes: '100vw' %}<span><strong>Vous lisez. L'autre dort.</strong>Votre page éclairée, la grande lumière éteinte</span></a>
     <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte, chacune avec sa lampe', sizes: '100vw' %}<span><strong>Chacun sa lumière.</strong>Le duo, pour lire à deux</span></a>
   </div>
 
@@ -24,25 +24,25 @@
       <div>
         <p class="pl-choix-b"><strong>Notre choix</strong></p>
         {% render 'pl-prix', cents: v_duo.price %}
-        <p>À l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Tu économises {{ moins | money_without_currency }} €</mark></p>
+        <p>À l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Vous économisez {{ moins | money_without_currency }} €</mark></p>
         <p>Livraison incluse<br><strong>{{ quand }}</strong></p>
       </div>
       <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button></form>
     </section>
 
     <section class="pl-carton">
-      <h2>Elle te suit partout</h2>
+      <h2>Elle vous suit partout</h2>
       <ul class="pl-tuiles">
         <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-il-dort.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Au lit</span></a></li>
-        <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-gilet.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Dans ton fauteuil</span></a></li>
-        <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-pince.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Sur ton livre</span></a></li>
-        <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-en-main.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Dans ton sac</span></a></li>
+        <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-gilet.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Dans votre fauteuil</span></a></li>
+        <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-pince.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Sur votre livre</span></a></li>
+        <li><a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-en-main.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Dans votre sac</span></a></li>
       </ul>
       <a class="pl-voir" href="{{ lampe.url }}">Voir la lampe</a>
     </section>
 
     <section class="pl-carton">
-      <h2>Choisis ta lumière</h2>
+      <h2>Choisissez votre lumière</h2>
       <ul class="pl-tuiles pl-lumieres">
         <li><a href="{{ url_teintes }}">{% render 'pl-img', nom: 'pagelune-allumee.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Chaude, pour le soir</span></a></li>
         <li><a href="{{ url_teintes }}">{% render 'pl-img', nom: 'pagelune-froide.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}<span>Froide, bien nette</span></a></li>
@@ -53,7 +53,7 @@
     </section>
 
     <section class="pl-carton">
-      <h2>Tu offres à quelqu'un qui lit ?</h2>
+      <h2>Un cadeau pour quelqu'un qui lit ?</h2>
       <a class="pl-grande pl-seule" href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-cadeau.jpg', alt: 'Deux lampes PageLune sur du papier cadeau, à côté d’un livre jaune', sizes: '(min-width: 800px) 320px, 90vw' %}</a>
       <p>Une à offrir, une à garder.</p>
       <a class="pl-voir" href="{{ lampe.url }}">Voir le duo</a>
@@ -71,9 +71,9 @@
   <section class="pl-rayon">
     <h2>Questions fréquentes</h2>
     <div class="pl-plis">
-      <details><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise ton livre, pas le plafond. Elle reste visible dans une chambre noire, mais tu peux la baisser et la garder toute douce.</div></details>
-      <details><summary>Elle arrive quand ?</summary><div>Si tu commandes aujourd'hui, la livraison est estimée {{ quand }}. Elle est incluse dans le prix.</div></details>
-      <details><summary>Et si elle ne me plaît pas ?</summary><div>Tu as 30 jours après la réception pour changer d'avis, sans te justifier. Le retour est à ta charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
+      <details><summary>Ça va gêner la personne à côté ?</summary><div>La lumière vise votre livre, pas le plafond. Elle reste visible dans une chambre noire, mais vous pouvez la baisser et la garder toute douce.</div></details>
+      <details><summary>Elle arrive quand ?</summary><div>Si vous commandez aujourd'hui, la livraison est estimée {{ quand }}. Elle est incluse dans le prix.</div></details>
+      <details><summary>Et si elle ne me plaît pas ?</summary><div>Vous avez 30 jours après la réception pour changer d'avis, sans vous justifier. Le retour est à votre charge. <a href="/pages/pagelune-retours">Comment ça marche</a></div></details>
     </div>
     <p><a class="pl-voir" href="/pages/pagelune-questions">Toutes les questions</a></p>
   </section>

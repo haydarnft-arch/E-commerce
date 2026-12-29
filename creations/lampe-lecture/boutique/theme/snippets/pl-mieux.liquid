@@ -28,10 +28,10 @@
     {%- if unites == 1 -%}
       <p><strong>Et l'autre côté du lit ?</strong> La deuxième pour {{ ecart | money_without_currency | remove: ',00' }} € de plus.</p>
     {%- else -%}
-      <p><strong>Prends plutôt le duo.</strong> Les mêmes lampes, {{ moins | money_without_currency }} € de moins.</p>
+      <p><strong>Prenez plutôt le duo.</strong> Les mêmes lampes, {{ moins | money_without_currency }} € de moins.</p>
     {%- endif -%}
     <button type="button" class="pl-btn" data-mieux="{{ v_duo.id }}" data-retire="{{ v_un.id }}">Passer au duo, {{ v_duo.price | money_without_currency }} €</button>
-    <p class="pl-rate" role="alert" hidden>Ça n'a pas marché. Réessaie, ton panier n'a pas bougé.</p>
+    <p class="pl-rate" role="alert" hidden>Ça n'a pas marché. Réessayez, votre panier n'a pas bougé.</p>
   </div>
 </div>
 {%- endif -%}
