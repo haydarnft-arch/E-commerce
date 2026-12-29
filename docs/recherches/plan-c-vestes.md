@@ -112,3 +112,11 @@ Source : https://www.teamprinted.eu/product/custom-windbreaker/ (fournisseur)
 - Pas importés sur la fiche. Pour un essai privé, l'onglet « Mon logo » affiche n'importe quelle image sur la veste.
 - Trident de Werenoi : aucune source trouvée sur le dessin ni sur les droits. Trident mis en ligne = dessin à nous, sans son nom.
 - 3 singes : image ElevenLabs (674 crédits), `outils/singes.py`.
+
+## Démontage de Quartier Thailande (29/12/2026, page lue + captures de l'utilisateur)
+- Source : https://quartierthailande.com/products/windbreaker-v2-black . Coupe-vent 79,95 €, barré 110 €, 4 couleurs (noir, crème, menthe, rose), tailles XS à XL.
+- Personnalisation en 5 étapes : écusson poitrine (obligatoire), sponsor, nom, numéro (3 chiffres) ou logo, 2e sponsor. En plus : code Spotify à 2,95 €.
+- Applications vues dans le code : Product Personalizer (outil de personnalisation), Fast Bundle (remise : 2 articles 5 %, 3 et plus 10 %), Judge.me (avis), Crisp (messagerie), Kiwi Sizing (tailles), un outil d'alerte de stock.
+- Autres leviers : carte à gratter « 5 % », livraison offerte, « Featured on » avec des noms d'artistes. Production 3 à 6 jours, livraison 7 à 10 jours annoncées.
+- Avis : 301 affichés, mais la page écrit qu'ils viennent d'un groupe de produits, pas de cette veste. À ne pas imiter.
+- Notre onglet « Thaïlande » (essai privé) : liste « Nom|fichier » dans le réglage `logos_test`, images hors du dépôt public.

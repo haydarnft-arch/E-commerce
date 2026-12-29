@@ -78,22 +78,35 @@
         <h1 class="vs__titre">{{ product.title }}</h1>
         <p class="vs__prix">{{ v0.price | money }}</p>
       </div>
+      {%- comment -%} Logos de test : lus par nom de fichier, sans bloc (une section est limitée à 50 blocs). {%- endcomment -%}
+      {%- capture tuiles_test -%}
+        {%- assign lignes = section.settings.logos_test | newline_to_br | strip_newlines | split: '<br />' -%}
+        {%- for l in lignes -%}
+          {%- assign c = l | split: '|' -%}
+          {%- assign fichier = c[1] | strip -%}
+          {%- assign im = images[fichier] -%}
+          {%- if im == blank -%}{%- continue -%}{%- endif -%}
+          {%- assign nom = c[0] | strip | escape -%}
+          <label class="vs__tuile">
+            <input type="radio" name="vs-dos" value="{{ nom }}" data-clair="{{ im | image_url: width: 700 }}">
+            <img src="{{ im | image_url: width: 180 }}" data-petit-clair="{{ im | image_url: width: 180 }}" width="180" height="180" alt="{{ nom }}" loading="lazy">
+          </label>
+        {%- endfor -%}
+      {%- endcapture -%}
       <fieldset class="vs__bloc">
         <legend><span class="vs__q">{{ section.settings.titre_dos }}</span> <output data-dit="dos"></output></legend>
         <div class="vs__familles" role="group" aria-label="{{ section.settings.titre_dos | escape }}">
           <button type="button" data-famille="cite" aria-pressed="true">{{ section.settings.famille_cite }}</button>
           <button type="button" data-famille="pays" aria-pressed="false">{{ section.settings.famille_pays }}</button>
-          {%- for b in motifs -%}{%- if b.settings.famille == 'test' -%}<button type="button" data-famille="test" aria-pressed="false">{{ section.settings.famille_test }}</button>{%- break -%}{%- endif -%}{%- endfor -%}
+          {%- if tuiles_test contains 'vs-dos' -%}<button type="button" data-famille="test" aria-pressed="false">{{ section.settings.famille_test }}</button>{%- endif -%}
           <button type="button" data-famille="perso" aria-pressed="false">{{ section.settings.famille_perso }}</button>
         </div>
-        {%- for f in (1..3) -%}
+        {%- for f in (1..2) -%}
           {%- liquid
             if f == 1
               assign nf = 'cite'
-            elsif f == 2
-              assign nf = 'pays'
             else
-              assign nf = 'test'
+              assign nf = 'pays'
             endif
           -%}
           <div class="vs__grille" data-panneau="{{ nf }}" {% if f > 1 %}hidden{% endif %}>
@@ -109,6 +122,7 @@
             {%- endfor -%}
           </div>
         {%- endfor -%}
+        <div class="vs__grille" data-panneau="test" hidden>{{ tuiles_test }}</div>
         <div class="vs__perso" data-panneau="perso" hidden>
           <label class="vs__fichier">
             <input type="file" name="properties[{{ section.settings.prop_image | escape }}]" accept="image/png,image/jpeg,image/svg+xml" disabled>
@@ -184,6 +198,7 @@
     { "type": "text", "id": "famille_cite", "label": "Famille 1", "default": "Cité" },
     { "type": "text", "id": "famille_pays", "label": "Famille 2", "default": "Pays" },
     { "type": "text", "id": "famille_test", "label": "Famille de test (cachée si vide)", "default": "Thaïlande" },
+    { "type": "textarea", "id": "logos_test", "label": "Logos de test", "info": "Un par ligne : Nom|fichier.webp. Le fichier doit être dans Contenu > Fichiers." },
     { "type": "text", "id": "famille_perso", "label": "Famille 3", "default": "Mon logo" },
     { "type": "text", "id": "fichier_bouton", "label": "Bouton d'envoi", "default": "Choisir mon image" },
     { "type": "text", "id": "fichier_aide", "label": "Aide d'envoi", "default": "PNG, JPG ou SVG, 20 Mo maximum. Envoie une image qui est à toi." },
@@ -224,7 +239,7 @@
     ] },
     { "type": "motif", "name": "Flocage", "settings": [
       { "type": "text", "id": "nom", "label": "Nom" },
-      { "type": "select", "id": "famille", "label": "Famille", "options": [ { "value": "cite", "label": "Famille 1" }, { "value": "pays", "label": "Famille 2" }, { "value": "test", "label": "Famille de test" } ], "default": "cite" },
+      { "type": "select", "id": "famille", "label": "Famille", "options": [ { "value": "cite", "label": "Famille 1" }, { "value": "pays", "label": "Famille 2" } ], "default": "cite" },
       { "type": "image_picker", "id": "image_claire", "label": "Image (blanc)" },
       { "type": "image_picker", "id": "image_sombre", "label": "Image (noir)", "info": "Vide : l'image blanche est passée en noir toute seule." },
       { "type": "image_picker", "id": "image_unie", "label": "Image (tout blanc)" },
