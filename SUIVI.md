@@ -39,3 +39,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 : personnalisateur v4, 102 motifs (Albanie, Turquie, jungle, manga), réglages face par face, image du client. Attend : tri des motifs, accord pour photos portées par IA, prix au panier.
 - 29/12/2026 : personnalisateur v5 limité aux 17 modèles exacts de TeamPrinted (retour utilisateur : pas d'option absente chez le fournisseur). Coût affiché au récapitulatif.
 - 29/12/2026 : familles « Cœurs et gothique » et « Sport » retirées (rejetées par l'utilisateur). Restent 77 motifs : jungle, manga, rue et villes, pays.
+- 29/12/2026 : flocages recentrés sur l'axe réel de la veste (mesuré), contrôle automatique dans `creations/vestes/outils/centre.js`.
