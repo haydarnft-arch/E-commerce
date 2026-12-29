@@ -98,3 +98,7 @@ Hello, for lamp model A8: 1) Please send the EU Declaration of Conformity (PDF, 
 - Regarder le thème « PageLune » dans Shopify, Boutique en ligne, Thèmes, Aperçu, puis dire oui ou ce qu'il faut changer.
 - Adresse postale et e-mail du fabricant et du responsable européen (sur la notice ou la boîte), délai de livraison réel.
 - Adresse e-mail de contact, SIRET, activation des paiements : les textes surlignés en jaune des pages PageLune.
+
+## Lampe : relancer le vendeur Runtow le 2 janvier s'il n'a pas répondu
+Dans la même discussion AliExpress, avec le numéro de dossier de ta capture du 29/12 :
+> Hello, any update on my case [numéro]? I need: 1) 2 AAA batteries inside the box for each lamp, yes or no, 2) size and weight, 3) battery life, 4) the CE certificate (PDF), 5) your French EPR numbers. Thank you.
