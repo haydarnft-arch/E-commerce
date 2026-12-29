@@ -37,3 +37,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 29/12/2026 : maquette refaite sur les photos du vrai coupe-vent, 4 faces, 13 dessins dont 10 nouveaux (`creations/vestes/`). Attend : tri des dessins par l'utilisateur, prix exact au panier.
 - 29/12/2026 : photos de la veste retravaillées et flocage qui suit les plis (`creations/vestes/`, scripts dans `outils/`). Photos portées par IA : attend l'accord de l'utilisateur (crédits ElevenLabs).
 - 29/12/2026 : personnalisateur v4, 102 motifs (Albanie, Turquie, jungle, manga), réglages face par face, image du client. Attend : tri des motifs, accord pour photos portées par IA, prix au panier.
+- 29/12/2026 : personnalisateur v5 limité aux 17 modèles exacts de TeamPrinted (retour utilisateur : pas d'option absente chez le fournisseur). Coût affiché au récapitulatif.

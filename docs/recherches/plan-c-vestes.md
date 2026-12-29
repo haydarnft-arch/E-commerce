@@ -84,3 +84,12 @@ Softshell adulte : https://www.teamprinted.eu/product/softshell-z-wasnym-nadruki
 - Refusés : logo de l'équipage de Luffy et Super Saiyan (droits). Remplacés par Équipage, Capitaine, Aura, kanjis.
 - Jeunes et TikTok : 13,5 millions de publications #Anime et #Manga par les jeunes adultes sur l'année, monde entier (rapport TikTok 2026, vu en extrait seulement). Aucune source trouvée sur « Mowgli » ni sur les motifs de flocage préférés.
 - À faire : si un client envoie son image, vérifier les droits avant impression.
+
+## Ce que TeamPrinted permet vraiment (lu dans leur page le 29/12/2026)
+Source : https://www.teamprinted.eu/product/custom-windbreaker/ (fournisseur)
+- Règle : ne proposer que leurs modèles. Une seule écriture, couleur du texte automatique (blanc sur noir, marine, bleu, rouge, vert ; noir sur rose, jaune), pas de taille, rotation ni arrondi.
+- Dos : texte + grand motif 0 € ; grand motif seul 3,00 € ; nom + numéro 1,60 € ; texte 0 € ; 2 lignes 2,50 € ; numéro 1,20 €.
+- Devant : 9 modèles, 0 € sauf « nom et motif côté cœur » et « initiales, numéro, motif » à 0,70 €. Manches : motif, ou texte + motif, 0 €.
+- Chaque face en plus de la première : 1,15 €. Largeur maximale : 285 mm devant et dos, 90 mm manches.
+- Le motif est une image envoyée : sa couleur est libre.
+- Astuce : au dos, choisir « texte + grand motif » (0 €) plutôt que « grand motif » seul (3 €).
