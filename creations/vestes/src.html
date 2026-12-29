@@ -5,13 +5,13 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <style>
 @font-face{font-family:Dos;src:url(data:font/woff2;base64,@ANTON@) format("woff2")}
-@font-face{font-family:Ar;src:url(data:font/woff2;base64,@LALEZAR@) format("woff2")}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:#fff;color:#140a04;font:17px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;color-scheme:light;overflow-x:clip}
 main{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);max-width:1240px;margin:auto;min-height:100vh}
-.v{display:flex;gap:6px;justify-content:center}.v label{position:relative}.v input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.v b{display:block;padding:10px 12px;font-size:15px;border-radius:8px;background:#eee;white-space:nowrap}.v input:checked+b{background:#140a04;color:#fff}.v input:focus-visible+b{outline:3px solid #0a5cff}
+.v{display:flex;gap:6px;justify-content:center}.v label{position:relative}.v input{position:absolute;inset:0;width:100%;height:100%;margin:0;opacity:0;cursor:pointer}.v b{display:block;padding:10px 12px;font-size:15px;border-radius:8px;background:#fff;white-space:nowrap}.v input:checked+b{background:#140a04;color:#fff}.v input:focus-visible+b{outline:3px solid #0a5cff}
 .vue{position:sticky;top:0;height:100vh;display:grid;grid-template-rows:auto minmax(0,1fr);place-items:center;padding:12px}
-.vue svg{width:100%;height:100%;max-height:820px}
+.vue{background:radial-gradient(90% 75% at 32% 18%,#dedad4,#b5b0a9 52%,#7f7a73)}
+.vue canvas{width:100%;height:100%;object-fit:contain;max-height:860px}
 form{background:#ff6b1a;padding:32px clamp(16px,4vw,48px) 40px}
 h1{font:400 clamp(34px,5vw,50px)/1.05 Dos,Impact,sans-serif;margin:0 0 6px}
 .prix{font-size:22px;font-weight:700;margin:0 0 8px}
@@ -31,10 +31,10 @@ button{width:100%;height:56px;margin-top:26px;border:0;border-radius:8px;backgro
 button:focus-visible,.t :focus-visible{outline:3px solid #0a5cff;outline-offset:2px}
 #recap:not(:empty){margin-top:14px;padding:14px;background:#fff;border-radius:8px}
 small{display:block;margin-top:16px;font-size:14px;color:#140a04}
-@media(max-width:700px){main{display:block}.vue{height:56vh;z-index:2;background:#fff;padding:6px}form{padding-top:22px}}
+@media(max-width:700px){main{display:block}.vue{height:56vh;z-index:2;padding:6px}form{padding-top:22px}}
 </style></head><body>
 <main>
-<div class="vue"><div class="v"><label><input type="radio" name="v" id="v-dos" value="dos" checked form="f"><b>Dos</b></label><label><input type="radio" name="v" id="v-dev" value="dev" form="f"><b>Devant</b></label><label><input type="radio" name="v" id="v-g" value="g" form="f"><b>Manche G</b></label><label><input type="radio" name="v" id="v-d" value="d" form="f"><b>Manche D</b></label></div><svg id="veste" viewBox="0 0 1000 1000" role="img" aria-label="Coupe-vent vu de dos avec ton dessin"></svg></div>
+<div class="vue"><div class="v"><label><input type="radio" name="v" id="v-dos" value="dos" checked form="f"><b>Dos</b></label><label><input type="radio" name="v" id="v-dev" value="dev" form="f"><b>Devant</b></label><label><input type="radio" name="v" id="v-g" value="g" form="f"><b>Manche G</b></label><label><input type="radio" name="v" id="v-d" value="d" form="f"><b>Manche D</b></label></div><canvas id="veste" width="1240" height="1290" role="img" aria-label="Coupe-vent avec ton dessin"></canvas></div>
 <form id="f">
 <h1>Ta veste, ton quartier</h1>
 <p class="prix">79,95 €</p>
@@ -48,17 +48,17 @@ small{display:block;margin-top:16px;font-size:14px;color:#140a04}
 </div>
 <button>Valider ma veste</button>
 <div id="recap" role="status"></div>
-<small>Maquette : aucune commande n'est envoyée. Le numéro s'affiche sur la manche droite, et dans le dos avec le dessin Quartier. Photos de la veste : TeamPrinted.</small>
+<small>Maquette : aucune commande n'est envoyée. Le numéro s'affiche sur la manche droite, et dans le dos avec le dessin Quartier. Photos de la veste : TeamPrinted, lumière et flocage simulés.</small>
 </form>
 </main>
 <script>{
 const $=i=>document.getElementById(i);
 const star=(x,y,r,k=.382,n=5,a=-90)=>Array.from({length:n*2},(_,i)=>{const q=i%2?r*k:r,t=(a+i*180/n)*Math.PI/180;return (x+q*Math.cos(t)).toFixed(1)+','+(y+q*Math.sin(t)).toFixed(1)}).join(' ');
-const ar=(t,y,s)=>`<text x="150" y="${y}" font-family="Ar,sans-serif" font-size="${s}" text-anchor="middle" direction="rtl" fill="var(--i)">${t}</text>`;
+const AR=@AR@;const ar=(t,y,s)=>`<path fill="var(--i)" transform="translate(${150-AR[t][0]*s/2000} ${y}) scale(${s/1000})" d="${AR[t][1]}"/>`;
 const pent=(x,y,r)=>[0,2,4,1,3].map(i=>{const t=(-90+i*72)*Math.PI/180;return (x+r*Math.cos(t)).toFixed(1)+','+(y+r*Math.sin(t)).toFixed(1)}).join(' ');
 const feuille=(x,y,a)=>`<path transform="translate(${x} ${y}) rotate(${a})" d="M0 0C10-17 34-20 52 0C34 14 12 12 0 0Z"/>`;
 // Dessins originaux, cadre 300 x 300. --i = encre, --t = tissu. sym = moitié gauche en miroir
-const sym=p=>p+`<g transform="translate(300) scale(-1 1)">${p}</g>`;
+const sym=p=>`<clipPath id="h"><path shape-rendering="crispEdges" d="M0-9H150V309H0z"/></clipPath><g transform="translate(300) scale(-1 1)">${p}</g><g clip-path="url(#h)">${p}</g>`;
 const I=d=>`<path fill="var(--i)" d="${d}"/>`,T=d=>`<path fill="var(--t)" d="${d}"/>`;
 const bandes=(y,n,cy,r)=>Array.from({length:n},(_,i)=>{const a=y+i*19,h=4+i*1.8,w=Math.sqrt(Math.max(0,r*r-Math.max((a-cy)**2,(a+h-cy)**2)))+3;return `<rect x="${150-w}" y="${a}" width="${2*w}" height="${h}" fill="var(--t)"/>`}).join('');
 const filet=(y,h)=>Array.from({length:9},(_,i)=>`<path d="M${15+i*30} ${y+h/2}l15-${h/2} 15 ${h/2}-15 ${h/2}z"/>`).join('');
@@ -74,33 +74,53 @@ casque:['Casque',()=>sym(I('M151 12C78 12 34 66 34 142L40 214Q44 238 70 248L104 
 cagoule:['Cagoule',()=>sym(I('M151 8C84 8 54 60 56 130C56 182 70 212 60 244L36 298H151Z')+T('M74 128Q104 104 138 134Q132 160 106 162Q82 156 74 128Z')+I('M72 112L142 130 140 142 74 126Z')+'<circle cx="110" cy="142" r="11" fill="var(--i)"/>'+T('M112 204Q132 194 151 201V232Q124 230 112 204Z')+I('M118 209Q136 217 151 213V218Q134 222 118 209Z')+'<path d="M64 248Q108 266 151 266M54 268Q104 286 151 286" fill="none" stroke="var(--t)" stroke-width="5"/>')+'<path d="M150 14V104" stroke="var(--t)" stroke-width="4" stroke-dasharray="9 7"/>'],
 micro:['Micro',()=>I('M96 60L84 10 120 38 150 0 180 38 216 10 204 60ZM98 66h104v11H98z')+`<circle cx="150" cy="136" r="52" fill="var(--i)"/><g stroke="var(--t)" stroke-width="4.5" fill="none"><path d="M100 124H200M100 150H200M112 104 L176 182M188 104 L124 182M134 86L204 146M166 86L96 146"/></g>`+I('M96 180h108l-8 20h-92z')+I('M112 206h76l-16 92h-44z')+T('M140 224h20v34h-20z')+sym(I('M66 96L18 176H50L32 246 92 156H60L86 96Z'))],
 algerie:['Algérie',()=>`<g fill="var(--i)">${Array.from({length:24},(_,i)=>i%2?'':`<path d="M146 4h8l-2 22h-4z" transform="rotate(${i*15} 150 108)"/>`).join('')}
-<path d="M196 52A74 74 0 1 0 196 164A59 59 0 1 1 196 52Z"/><polygon points="${star(178,108,36)}"/></g>${ar('الجزائر',282,92)}`],
+<path d="M196 52A74 74 0 1 0 196 164A59 59 0 1 1 196 52Z"/><polygon points="${star(178,108,36)}"/></g>${ar('الجزائر',274,88)}`],
 quartier:['Quartier',()=>`<g fill="var(--i)"><path d="M14 112V58h38v54zM58 112V22h46v90zM110 112V44h34v68zM150 112V8h50v104zM206 112V36h36v76zM248 112V64h38v48z"/><path d="M10 118h280v7H10z"/></g>
 <g fill="var(--t)">${[[22,66,2,3],[67,32,3,5],[117,54,2,4],[159,18,3,6],[213,46,2,4],[256,72,2,2]].map(([x,y,c,r])=>Array.from({length:c*r},(_,i)=>`<rect x="${x+(i%c)*13}" y="${y+(i/c|0)*14}" width="7" height="8"/>`).join('')).join('')}</g>
 <text data-fit="270,158" x="150" y="294" text-anchor="middle" font-family="Dos,Impact,sans-serif" font-size="180" fill="var(--i)">${NUM()}</text>`],
 marseille:['Port',()=>`<circle cx="150" cy="112" r="110" fill="var(--i)"/>${bandes(112,6,112,110)}<g fill="var(--i)" stroke="var(--t)" stroke-width="8" stroke-linejoin="round" paint-order="stroke"><path d="M102 204V44Q50 128 44 204ZM112 204V72Q152 140 162 204ZM30 214H176L156 246H52Z"/><path d="M222 208V108Q188 160 184 208ZM230 208V126Q254 168 260 208ZM174 216H270L256 240H190Z"/></g><g fill="none" stroke="var(--i)" stroke-width="10" stroke-linecap="round"><path d="M14 262q17-16 34 0t34 0 34 0 34 0 34 0 34 0 34 0 34 0M48 286q17-16 34 0t34 0 34 0 34 0 34 0 34 0"/></g>`],
 paris:['Paris',()=>`<circle cx="150" cy="118" r="112" fill="var(--i)"/>${bandes(124,5,118,112)}<path d="M146 2h8L160 60C164 150 184 220 222 296H184C178 262 168 246 150 246S122 262 116 296H78C116 220 136 150 140 60Z" fill="var(--i)" stroke="var(--t)" stroke-width="9" paint-order="stroke" stroke-linejoin="round"/>`+T('M132 118h36v6h-36zM118 186h64v7h-64zM106 226h88v7h-88z')+'<path d="M141 70L162 114M159 70L138 114M136 128L170 182M164 128L130 182" stroke="var(--t)" stroke-width="4"/>'],
-maroc:['Maroc',()=>I('M40 200V96Q40 74 58 66Q66 14 150 0Q234 14 242 66Q260 74 260 96V200Z')+T('M64 200V104Q64 90 78 84Q88 38 150 24Q212 38 222 84Q236 90 236 104V200Z')+`<circle cx="150" cy="118" r="70" fill="var(--i)"/><polygon points="${pent(150,122,56)}" fill="none" stroke="var(--t)" stroke-width="10" stroke-linejoin="round"/>`+ar('المغرب',288,96)],
+maroc:['Maroc',()=>I('M40 200V96Q40 74 58 66Q66 14 150 0Q234 14 242 66Q260 74 260 96V200Z')+T('M64 200V104Q64 90 78 84Q88 38 150 24Q212 38 222 84Q236 90 236 104V200Z')+`<circle cx="150" cy="118" r="70" fill="var(--i)"/><polygon points="${pent(150,122,56)}" fill="none" stroke="var(--t)" stroke-width="10" stroke-linejoin="round"/>`+ar('المغرب',272,92)],
 palestine:['Palestine',()=>`<path fill="var(--i)" d="M8 78H292V214H8Z"/><g fill="none" stroke="var(--i)" stroke-width="7" stroke-linejoin="round">${filet(4,30)}${filet(36,30)}${filet(228,30)}${filet(260,30)}</g>`+ar('فلسطين',168,82).replace('var(--i)','var(--t)')],
-tunisie:['Tunisie',()=>`<g fill="var(--i)">${Array.from({length:16},(_,i)=>`<path d="M136 26L150 0 164 26Z" transform="rotate(${i*22.5} 150 106)"/>`).join('')}<circle cx="150" cy="106" r="76"/></g>`+T('M170 60A50 50 0 1 0 170 152A40 40 0 1 1 170 60Z')+`<polygon points="${star(164,106,27)}" fill="var(--t)"/>`+ar('تونس',288,96)]};
-const PH=@PH@;
-const C=[['Noir','#17171a',0,'black'],['Marine','#14204a',0,'navy-blue-st'],['Bleu','#1f55b0',0,'royal-blue'],['Rouge','#d92431',0,'red'],['Rose','#c93a80',0,'fluor-pink'],['Jaune','#e9ef1c',1,'fluor-yellow'],['Vert fluo','#66e01c',1,'fluor-green']];
+tunisie:['Tunisie',()=>`<g fill="var(--i)">${Array.from({length:16},(_,i)=>`<path d="M136 26L150 0 164 26Z" transform="rotate(${i*22.5} 150 106)"/>`).join('')}<circle cx="150" cy="106" r="76"/></g>`+T('M170 60A50 50 0 1 0 170 152A40 40 0 1 1 170 60Z')+`<polygon points="${star(164,106,27)}" fill="var(--t)"/>`+ar('تونس',272,92)]};
+const {ph:PH,rel:REL}=@DATA@;
+const C=[['Noir','#17171a',0,'black'],['Marine','#14204a',0,'navy-blue'],['Bleu','#1f55b0',0,'royal-blue'],['Rouge','#d92431',0,'red'],['Rose','#c93a80',0,'fluor-pink'],['Jaune','#e9ef1c',1,'fluor-yellow'],['Vert fluo','#66e01c',1,'fluor-green']];
 const NUM=()=>($('num').value.replace(/[^0-9]/g,'')||'13');
 const esc=s=>s.replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const sel=n=>document.querySelector(`[name=${n}]:checked`).value;
 $('ds').innerHTML=Object.keys(D).map((k,i)=>`<label class="o"><input type="radio" name="d" id="d-${k}" value="${k}"${k=='oni'?' checked':''}><svg viewBox="0 0 300 300" style="--i:#fff;--t:#17171a" aria-hidden="true">${D[k][1]()}</svg>${D[k][0]}</label>`).join('');
 $('cs').innerHTML=C.map((c,i)=>`<label class="o"><input type="radio" name="c" id="c${i}" value="${i}" aria-label="${c[0]}"${i?'':' checked'}><i style="background:${c[1]}"></i></label>`).join('');
 const fit=r=>r.querySelectorAll('[data-fit]').forEach(t=>{const[w,h]=t.dataset.fit.split(',').map(Number),s=+t.getAttribute('font-size'),l=t.getComputedTextLength();t.setAttribute('font-size',Math.min(s,s*w/l,h*1.16))});
-function draw(){
-const[,t,clair,ph]=C[sel('c')],n=esc($('nom').value.trim().toUpperCase()),v=sel('v'),dos=v=='dos',d=D[sel('d')][1]();
-const tx=(x,y,s,w,h)=>`<text data-fit="${w},${h}" x="${x}" y="${y}" text-anchor="middle" font-family="Dos,Impact,sans-serif" font-size="${s}" fill="var(--i)">${n}</text>`;
-$('veste').style.cssText=`--t:${t};--i:${clair?'#15151a':'#fff'}`;
-$('veste').innerHTML=`<image href="${PH[ph+{dos:'_back',dev:'_front',g:'_left',d:'_right'}[v]]}" width="1000" height="1000"/>`+(dos?tx(500,306,76,330,64)+`<g transform="translate(359 326) scale(.94)">${d}</g>`:v=='g'?`<g transform="translate(460 190) scale(.4)">${d}</g>`:v=='d'?`<text data-fit="120,110" x="480" y="310" text-anchor="middle" font-family="Dos,Impact,sans-serif" font-size="110" fill="var(--i)">${NUM()}</text>`:`<g transform="translate(313 268) scale(.38)">${d}</g>`+tx(625,344,50,150,44));
-document.querySelector('#d-quartier+svg').innerHTML=D.quartier[1]();fit(document);
-$('recap').textContent=''}
+// Rendu : le dessin devient une encre qui suit les plis (relief), prend la lumière du tissu et a une légère épaisseur
+const S=1100,cv=$('veste'),cx=cv.getContext('2d'),mk=()=>{const c=document.createElement('canvas');c.width=c.height=S;return c.getContext('2d',{willReadFrequently:true})};
+const im=u=>new Promise((ok,ko)=>{const i=new Image;i.onload=()=>ok(i);i.onerror=ko;i.src=u}),cache={},once=(k,f)=>cache[k]??=f();
+const relief=v=>once('r'+v,async()=>{const c=mk();c.drawImage(await im(REL[v]),0,0,S,S);const d=c.getImageData(0,0,S,S).data,r=new Float32Array(S*S);for(let i=0;i<r.length;i++)r[i]=(d[i*4]-128)/420;return r});
+const dessin=k=>once('d'+k,()=>im('data:image/svg+xml,'+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="900" height="900" viewBox="0 0 300 300">${D[k][1]().replace(/<text[^]*?<\/text>/g,'').replaceAll('var(--i)','#fff').replaceAll('var(--t)','#000')}</svg>`)).then(i=>{const c=document.createElement('canvas');c.width=c.height=900;c.getContext('2d').drawImage(i,0,0,900,900);return c}));
+const mot=(c,s,x,y,w,h)=>{c.font='100px Dos,Impact,sans-serif';const z=Math.min(h*1.16,100*w/Math.max(1,c.measureText(s).width));c.font=z+'px Dos,Impact,sans-serif';c.textAlign='center';c.fillStyle='#fff';c.fillText(s,x,y)};
+let tour=0;
+async function draw(){
+const moi=++tour,k=sel('d'),v={dos:'back',dev:'front',g:'left',d:'right'}[sel('v')],[,,clair,ph]=C[sel('c')],n=$('nom').value.trim().toUpperCase(),num=NUM();
+document.querySelector('#d-quartier+svg').innerHTML=D.quartier[1]();fit(document);$('recap').textContent='';
+const [veste,r,des]=await Promise.all([once(ph+v,()=>im(PH[ph+'_'+v])),relief(v),dessin(k),document.fonts.load('20px Dos')]);if(moi!=tour)return;
+const p=mk();p.scale(1.1,1.1);
+const pose=(x,y,w)=>{p.drawImage(des,x-w/2,y,w,w);if(k=='quartier')mot(p,num,x,y+w*.98,w*.9,w*.527)};
+if(v=='back'){mot(p,n,497,330,390,58);pose(497,344,290)}
+else if(v=='front'){pose(638,240,124);mot(p,n,382,322,170,40)}
+else if(v=='left')pose(522,232,128);
+else mot(p,num,474,350,130,118);
+const f=mk();f.drawImage(veste,0,0,S,S);const F=f.getImageData(0,0,S,S),o=F.data,q=p.getImageData(0,0,S,S).data;
+const A=(x,y)=>{const X=x|0,Y=y|0,a=x-X,b=y-Y,i=(Y*S+X)*4,g=j=>q[j]*q[j+3]/65025;return (g(i)*(1-a)+g(i+4)*a)*(1-b)+(g(i+S*4)*(1-a)+g(i+S*4+4)*a)*b};
+const e=8;
+for(let y=200;y<740;y++)for(let x=200;x<900;x++){const j=y*S+x,lim=z=>Math.max(-.07,Math.min(.07,z)),gx=lim(r[j+e]-r[j-e]),gy=lim(r[j+e*S]-r[j-e*S]),X=x+gx*30,Y=y+gy*30,a=A(X,Y),om=A(X-2.4,Y-2.8)*(1-a);if(a<.004&&om<.004)continue;
+const i=j*4,bord=A(X+1.3,Y+1.3)-A(X-1.3,Y-1.3),l=(1.08-.2*y/S)*(1.03-.1*x/S),s=clair?Math.max(0,r[j]*150)+30:246*l*Math.min(1.12,Math.max(.5,1+r[j]*2.8)),b=clair?bord*46:bord*26,g=((x*7+y*13)%5-2)*.9;
+for(let h=0;h<3;h++){const t=o[i+h]*(1-om*.38),enc=s+b+g+(clair?0:[0,-2,-6][h]);o[i+h]=t+(enc-t)*a*.965}}
+f.putImageData(F,0,0);
+cx.clearRect(0,0,1240,1290);cx.save();
+for(const[b,dx,dy,al]of[[70,34,46,.42],[16,9,13,.38]]){cx.shadowColor=`rgba(20,14,10,${al})`;cx.shadowBlur=b;cx.shadowOffsetX=dx;cx.shadowOffsetY=dy;cx.drawImage(f.canvas,56,30)}
+cx.restore();cx.drawImage(f.canvas,56,30);cv.dataset.pret=moi}
 document.addEventListener('input',draw);document.addEventListener('change',draw);
 $('f').addEventListener('submit',e=>{e.preventDefault();$('recap').textContent=`Coupe-vent ${C[sel('c')][0].toLowerCase()}, taille ${$('taille').value}, dessin ${D[sel('d')][0]}, texte « ${$('nom').value.trim()||'aucun'} », numéro ${NUM()}. 79,95 €`});
-draw();document.fonts.load('20px Dos').then(draw);document.fonts.load('20px Ar','ج').then(draw);
+draw();
 }</script>
 @HOT@
 </body></html>
