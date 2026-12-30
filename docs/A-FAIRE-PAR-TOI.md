@@ -94,10 +94,11 @@ Textes, e-mails, réponses aux clients, pages, réglages Google : c'est prêt ou
 Hello, for lamp model A8: 1) Please send the EU Declaration of Conformity (PDF, signed and dated) and the EMC and RoHS test reports. 2) Which batteries does it use, and how many? 3) Do you own the product photos, and may I use them on my website in France?
 ```
 
-### 11. Pour ouvrir PageLune (site monté le 28/12, rien en ligne)
-- Regarder le thème « PageLune » dans Shopify, Boutique en ligne, Thèmes, Aperçu, puis dire oui ou ce qu'il faut changer.
-- Adresse postale et e-mail du fabricant et du responsable européen (sur la notice ou la boîte), délai de livraison réel.
-- Adresse e-mail de contact, SIRET, activation des paiements : les textes surlignés en jaune des pages PageLune.
+### 11. Pour ouvrir PageLune (à jour au 30/12, boutique fermée par mot de passe)
+- Dire oui ou non : publier les 3 corrections du parcours d'achat ; mettre TurtleZen (2 produits, 10 pages) en brouillon.
+- SIRET dès réception : il débloque le paiement, les pages légales et les réglages de taxes.
+- Vendeur déjà interrogé (piles, taille, poids, autonomie, papiers) : attendre, relancer le 2 janvier.
+- Après le paiement activé : une commande d'essai sur ton téléphone (vidéo, panier, paiement).
 
 ## Lampe : relancer le vendeur Runtow le 2 janvier s'il n'a pas répondu
 Dans la même discussion AliExpress, avec le numéro de dossier de ta capture du 29/12 :
