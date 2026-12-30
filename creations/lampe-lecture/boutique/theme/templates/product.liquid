@@ -99,13 +99,12 @@
         {%- assign product_form_error_id = 'product-form-error-' | append: product.id -%}
         {% form 'product', product %}
           {% render 'pl-prix', cents: current_variant.price %}
-          <p class="pl-ligne"><a href="/pages/pagelune-retours">30 jours pour changer d'avis</a></p>
           {% if est_duo %}<p class="pl-ligne">2 lampes à l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Vous économisez {{ gain | money_without_currency }} €</mark></p>{% endif %}
           <p class="pl-ligne">Livraison <strong>incluse</strong>, estimée <strong>{{ quand }}</strong>. <a href="/pages/pagelune-livraison">Détails</a></p>
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
             <fieldset class="pl-formats">
               <legend>Format : <strong>{% if est_duo %}le duo, 2 lampes{% else %}une seule lampe{% endif %}</strong></legend>
-              <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="2 lampes, {{ p_duo }}" data-sous="Économisez {{ gain | money_without_currency }} €" {% if est_duo %}checked{% endif %}><strong>Le duo, 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe</small></label>
+              <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="2 lampes, {{ p_duo }}" data-sous="Économisez {{ gain | money_without_currency }} €" {% if est_duo %}checked{% endif %}><strong>Le duo, 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe<br>+ 7 histoires offertes</small></label>
               <label class="pl-format" for="formule-une"><input type="radio" id="formule-une" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" data-nom="1 lampe, {{ p_un }}" data-sous="Livraison incluse" {% unless est_duo %}checked{% endunless %}><strong>Une seule lampe</strong><span>{{ p_un }}</span><small>Rien que pour vous</small></label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
@@ -113,6 +112,7 @@
           <input type="hidden" name="id" value="{{ current_variant.id }}">
           {%- capture add_button_attrs -%}aria-describedby="{{ product_form_error_id }}"{%- endcapture -%}
           {%- if current_variant.available -%}
+            {% render 'pl-offre', duo: est_duo, seules: seules, prix: v_duo.price, quand: quand %}
             <p class="pl-dispo">Disponible</p>
             <label class="pl-quantite">Quantité : <select name="quantity">{% for n in (1..5) %}<option value="{{ n }}">{{ n }}{% if est_duo %} duo{% if n > 1 %}s{% endif %} ({{ n | times: 2 }} lampes){% endif %}</option>{% endfor %}</select></label>
             {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'pl-btn pl-achat w-full', attributes: add_button_attrs %}Ajouter au panier{% endblock %}

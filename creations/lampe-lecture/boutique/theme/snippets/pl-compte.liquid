@@ -34,6 +34,7 @@
   <div><dt>{{ nb }} lampes, prix à l'unité</dt><dd><s>{{ seules | money_without_currency }} €</s></dd></div>
   <div class="pl-gain"><dt>Avantage duo</dt><dd>- {{ gain | money_without_currency }} €</dd></div>
   {%- endif -%}
+  {%- if duos > 0 -%}<div class="pl-gain"><dt>7 histoires, par e-mail dès ce soir</dt><dd>Offertes</dd></div>{%- endif -%}
   <div><dt>Livraison</dt><dd>Incluse</dd></div>
 </dl>
 {%- endif -%}

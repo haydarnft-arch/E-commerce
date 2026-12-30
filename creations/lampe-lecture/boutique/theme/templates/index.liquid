@@ -25,6 +25,7 @@
         <p class="pl-choix-b"><strong>Notre choix</strong></p>
         {% render 'pl-prix', cents: v_duo.price %}
         <p>À l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Vous économisez {{ moins | money_without_currency }} €</mark></p>
+        <p>+ 7 histoires offertes, à lire dès ce soir</p>
         <p>Livraison incluse<br><strong>{{ quand }}</strong></p>
       </div>
       <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button></form>
