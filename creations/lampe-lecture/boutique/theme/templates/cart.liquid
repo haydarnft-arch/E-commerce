@@ -37,6 +37,7 @@
           {%- endcapture -%}
           {% render 'cart-line-item', item: item, cart_id: 'cart', compact: false, media: line_media, unit_price: line_unit_price, remove_button: line_remove_button %}
         {% endfor %}
+        {% render 'pl-offre' %}
       </div>
 
       {%- comment -%} Order summary panel {%- endcomment -%}

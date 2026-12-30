@@ -583,7 +583,7 @@ main:has(.pl-panier){background:var(--gris)}
 #cart .pl-lignes{background:#fff;border-radius:8px;padding:0 14px;margin-top:10px}
 #cart .pl-lignes a{line-height:1.35}
 #cart .pl-lignes [data-quantity-display]~*,#cart .pl-lignes img{max-width:none}
-#cart .pl-lignes>div>div:first-child:not(:only-child){width:92px}
+#cart .pl-lignes>div:not(.pl-offre)>div:first-child:not(:only-child){width:92px}
 #cart .pl-somme{background:#fff;border:0;border-radius:8px;padding:16px 14px}
 :is(#cart,#cart-drawer) .inline-flex.border{border:2px solid var(--lampe);border-radius:99px}
 .pl-suite-panier{display:grid;gap:10px;margin-top:10px}
@@ -723,22 +723,15 @@ body:has(.pl-noir[open]){overflow:hidden}
 [open] .pl-bravo{animation:pl-allume 1.400s .25s both}
 @media(prefers-reduced-motion:reduce){[open] .pl-bravo{animation:none}}
 
-/* Tout ce que contient la commande */
+/* Panier : le recueil offert avec le lot */
 .pl-offre{margin:16px 0 0;border:2px solid var(--bleu);border-radius:12px;overflow:hidden}
 .pl-offre-tete{display:grid;grid-template-columns:1fr 92px;gap:14px;padding:16px 14px 0 16px;background:var(--drap)}
 .pl-offre-tete p{margin:0 0 14px;line-height:1.4}
 .pl-offre-tete .pl-offre-titre{font-size:1.250rem;font-weight:700;line-height:1.2;margin:0 0 6px}
 .pl-offre-tete img{align-self:end;display:block;width:92px;height:128px;object-fit:cover;object-position:top;border-radius:5px 5px 0 0;box-shadow:0 2px 14px rgb(24 35 66/.45)}
-.pl-offre ul{list-style:none;margin:0;padding:6px 16px}
-.pl-offre li{display:flex;justify-content:space-between;gap:12px;padding:8px 0}
-.pl-offre li+li{border-top:1px solid var(--trait)}
-.pl-offre li>:last-child{white-space:nowrap;font-weight:700}
-.pl-offre li s{font-weight:400;color:#525b78}
-.pl-offre li b{color:#0a6b2d}
 .pl-offre details{border-top:1px solid var(--trait)}
 .pl-offre summary{padding:12px 16px;min-height:44px;color:var(--lien);cursor:pointer}
 .pl-offre details p{margin:0;padding:0 16px 14px}
-.pl-offre-non{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--drap)}
 @media(min-width:800px){.pl-offre-tete{grid-template-columns:1fr 110px}.pl-offre-tete img{width:110px;height:150px}}
 
 /* La promesse, première chose lue sur la fiche */
@@ -755,3 +748,5 @@ body:has(.pl-noir[open]){overflow:hidden}
 .pl-deux-boutons{display:flex;gap:8px;padding:12px 16px 0}
 .pl-deux-boutons .pl-pilule.pl-pilule{position:static;flex:1;justify-content:center;gap:8px;padding:8px 10px;background:#fff;color:var(--encre);border-color:var(--encre);white-space:nowrap}
 @media(min-width:800px){.pl-deux-boutons{padding:12px 0}.pl-deux-boutons .pl-pilule.pl-pilule{flex:none;padding-inline:20px}}
+:is(#cart,#cart-drawer) .pl-offre img{aspect-ratio:auto!important;object-position:top;border-radius:5px 5px 0 0}
+#cart .pl-lignes .pl-offre{margin:16px 0;max-width:560px;border:2px solid var(--bleu)}

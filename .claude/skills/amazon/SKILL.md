@@ -53,7 +53,7 @@ Appliquer l'étape 1 de `nouvelle-boutique` : prix livré, marge du lot et de l'
 Repérés en relisant le parcours, pas encore mesurés avec de vrais visiteurs.
 - Première ligne de la fiche : ce que ça change pour le client (« Lisez sans allumer la chambre. »), puis le nom de l'objet. Phrase assez large pour tous ceux qui cherchent l'objet ; le public précis (le couple) vient dans les images plus bas.
 - Après l'achat : images et usage, puis lots, détails, questions. Adresse de l'usine et sécurité tout en bas, mais toujours présentes.
-- Une seule carte « ce que contient la commande » au-dessus du bouton (`pl-offre`). Un cadeau numérique utile, reçu le jour même, répond à l'attente de la livraison. Jamais de valeur en euros inventée, et l'envoi doit être en place avant d'ouvrir.
+- La carte du cadeau (`pl-offre`) va dans le panier seulement ; la fiche reste légère, le cadeau y tient en quelques mots. Un cadeau numérique utile, reçu le jour même, répond à l'attente de la livraison. Jamais de valeur en euros inventée, et l'envoi doit être en place avant d'ouvrir.
 - **Rien de posé sur la photo principale** : les boutons vont dessous (l'utilisateur ne voyait plus le produit).
 - Un lot se dit partout où le prix apparaît : titre, prix, bouton, barre du bas, panier. Un premier visiteur n'avait pas compris que le prix valait pour deux.
 - Pas d'onglet qui mène à une partie vide.

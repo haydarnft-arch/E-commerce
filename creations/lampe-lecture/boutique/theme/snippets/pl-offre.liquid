@@ -1,28 +1,24 @@
 {% doc %}
-  Tout ce que contient la commande, au-dessus du bouton. Le recueil est offert avec le duo et envoyé dans l'e-mail de confirmation.
-
-  @param {boolean} duo - true si le duo est choisi
-  @param {number} seules - Prix des deux lampes à l'unité, en centimes
-  @param {number} prix - Prix du duo, en centimes
-  @param {string} quand - Dates de livraison
+  Panier seulement (décision du 30/12) : le recueil offert avec le lot de 2, envoyé dans l'e-mail de confirmation. Les montants sont dans pl-compte.
 
   @example
-  {% render 'pl-offre', duo: true, seules: 6998, prix: 4499, quand: 'entre le 6 et le 11 janvier' %}
+  {% render 'pl-offre' %}
 {% enddoc %}
-{%- if duo -%}
+{%- liquid
+  assign v_duo = all_products['lampe-de-lecture-pagelune'].variants[0]
+  assign lots = 0
+  for ligne in cart.items
+    if ligne.variant_id == v_duo.id
+      assign lots = lots | plus: ligne.quantity
+    endif
+  endfor
+-%}
+{%- if lots > 0 -%}
 <div class="pl-offre">
   <div class="pl-offre-tete">
-    <div><p class="pl-offre-titre">Commandez aujourd'hui, lisez dès ce soir.</p><p>Vos 7 histoires offertes arrivent tout de suite par e-mail. Vos lampes, {{ quand }}.</p></div>
+    <div><p class="pl-offre-titre">Commandez aujourd'hui, lisez dès ce soir.</p><p>Vos 7 histoires offertes arrivent tout de suite par e-mail. Vos lampes, {% render 'pl-livraison', mode: 'complet' %}.</p></div>
     {% render 'pl-img', nom: 'pagelune-recueil.jpg', alt: 'Couverture du recueil offert : 7 histoires pour attendre votre lampe', sizes: '120px' %}
   </div>
-  <ul>
-    <li><span>2 lampes de lecture</span><span><s>{{ seules | money_without_currency }} €</s> {{ prix | money_without_currency }} €</span></li>
-    <li><span>7 histoires, une par nuit</span><b>Offertes</b></li>
-    <li><span>Livraison</span><b>Incluse</b></li>
-    <li><span>Changer d'avis</span><b>30 jours</b></li>
-  </ul>
   <details><summary>Voir les 7 histoires</summary><p>Les Étoiles, La Parure, La Mule du pape, La Peur, Le Secret de maître Cornille, L'Aventure de Walter Schnaffs et Le Curé de Cucugnan, de Daudet et Maupassant. Un livre numérique (PDF) de 118 pages, au format de votre téléphone.</p></details>
 </div>
-{%- else -%}
-<p class="pl-offre-non">Avec le duo, vous recevez aussi 7 histoires à lire dès ce soir, offertes.</p>
 {%- endif -%}

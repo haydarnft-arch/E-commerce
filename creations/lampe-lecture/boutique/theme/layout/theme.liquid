@@ -148,6 +148,7 @@
                 {% render 'cart-line-item', item: item, cart_id: 'cart-drawer-items', compact: true, media: line_media, unit_price: line_unit_price, remove_button: line_remove_button %}
               {% endfor %}
             </div>
+            {% render 'pl-offre' %}
             {% render 'pl-mieux' %}
             {% render 'pl-rassure' %}
           {% else %}

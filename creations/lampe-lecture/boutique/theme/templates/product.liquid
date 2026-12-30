@@ -111,7 +111,6 @@
           <input type="hidden" name="id" value="{{ current_variant.id }}">
           {%- capture add_button_attrs -%}aria-describedby="{{ product_form_error_id }}"{%- endcapture -%}
           {%- if current_variant.available -%}
-            {% render 'pl-offre', duo: est_duo, seules: seules, prix: v_duo.price, quand: quand %}
             <p class="pl-dispo">Disponible</p>
             <label class="pl-quantite">Quantité : <select name="quantity">{% for n in (1..5) %}<option value="{{ n }}">{{ n }}{% if est_duo %} lot{% if n > 1 %}s{% endif %} ({{ n | times: 2 }} lampes){% endif %}</option>{% endfor %}</select></label>
             {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'pl-btn pl-achat w-full', attributes: add_button_attrs %}{% if est_duo %}Ajouter le lot de 2 au panier{% else %}Ajouter au panier{% endif %}{% endblock %}
