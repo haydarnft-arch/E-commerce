@@ -5,7 +5,11 @@
 ## Message à coller dans une nouvelle session
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
-## PAGELUNE : SITE MONTÉ (28/12, nuit), thème NON publié
+## PAGELUNE : ÉTAT AU 30/12 (soir)
+Thème PageLune `217351356806` maintenant EN LIGNE (rôle MAIN, pas publié par Claude), boutique nommée PageLune, toujours fermée par mot de passe. Thème TurtleZen `217163006342` absent de la liste (copie du code dans le dépôt). Thème inconnu « Vestes – fiche produit » : ne pas toucher. Modifier le thème en ligne : `theme_bash` + `theme_commit`, publier avec son oui seulement.
+Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-lecture/lancement/analyse-30-12.md`. Attend son oui : passer les 2 produits et 10 pages TurtleZen en brouillon.
+
+## PAGELUNE : SITE MONTÉ (28/12, nuit)
 Demande de l'utilisateur : thème neuf, fiche soignée, duo mis en avant. Thème « PageLune » `217351356806` dans la vraie boutique (copie de TurtleZen entièrement réécrite). Rien n'est en ligne : boutique fermée par mot de passe. Ne pas publier sans son oui.
 - Produit `16862378197382` (`lampe-de-lecture-pagelune`) : le duo 44,99 € en premier, une lampe 34,99 €. Actif, nécessaire pour l'aperçu.
 - 10 pages `pagelune-…`, 3 menus `pagelune-menu`, `pagelune-pied`, `pagelune-legal`. Pages, menus et produits TurtleZen intacts.
