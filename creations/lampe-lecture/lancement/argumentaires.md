@@ -8,7 +8,7 @@
 | 1 | Il dort. Vous, vous en êtes au chapitre 12. | Votre page éclairée, la grande lumière éteinte. | Lit, un dort, l'autre lit |
 | 2 | « Tu éteins bientôt ? » | La phrase que vous n'entendrez plus. | Main vers l'interrupteur |
 | 3 | Une pour vous. Une pour l'autre côté du lit. | 2 lampes, 44,99 €. | Les deux tables de nuit |
-| 4 | Chacun son livre. Chacun sa lumière. | Le duo pour lire à deux. | Couple qui lit |
+| 4 | Chacun son livre. Chacun sa lumière. | Le lot de 2, pour lire à deux. | Couple qui lit |
 | 5 | Encore une page. | Promis, la dernière. | Page éclairée dans le noir |
 | 6 | Juste un chapitre. (Il est 1 h du matin.) | On ne juge pas. On éclaire. | Réveil et livre |
 | 7 | Votre livre mérite mieux que la lampe du téléphone. | Posez votre téléphone. Gardez votre page. | Téléphone calé, puis la lampe |
