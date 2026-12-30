@@ -58,7 +58,7 @@
               assign petit = 'Votre page éclairée, la grande lumière éteinte.'
             elsif src contains 'chacun-son-livre'
               assign grand = 'Chacun son livre. Chacun sa lumière.'
-              assign petit = 'Le duo pour lire à deux.'
+              assign petit = 'Le lot de 2, pour lire à deux.'
             elsif src contains 'une-heure'
               assign grand = 'Juste un chapitre. (Il est 1 h du matin.)'
               assign petit = 'On ne juge pas. On éclaire.'
@@ -161,8 +161,7 @@
       <li>{% render 'pl-img', nom: 'pagelune-en-main.jpg', alt: 'Une lampe tenue dans une main', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Dans votre sac</h3><p>Elle tient dans une main et part en voyage avec votre livre.</p></li>
       <li>{% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Sans câble</h3><p>Même pincée sur votre gilet, loin de toute prise.</p></li>
     </ul>
-    <div class="pl-nuit pl-affiche">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte au lit, chacune avec sa lampe', sizes: '(min-width: 1040px) 970px, 100vw' %}<div><h3 class="pl-titre">Chacun sa lumière.</h3><p>Le duo : une lampe de chaque côté du lit, ou une au lit et une dans le sac.</p></div></div>
-    {% render 'pl-pacte', prix: p_duo %}
+    <div class="pl-nuit pl-affiche">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte au lit, chacune avec sa lampe', sizes: '(min-width: 1040px) 970px, 100vw' %}<div><h3 class="pl-titre">Chacun sa lumière.</h3><p>Le lot de 2 : une lampe de chaque côté du lit, ou une au lit et une dans le sac.</p></div></div>
     <div class="pl-comparatif">
       <h3>Comparer avec ce que vous avez déjà</h3>
       <table class="pl-compare">
@@ -185,9 +184,9 @@
       <input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-contour">Acheter les deux : {{ p_duo }}</button>
     </form>
     <form class="pl-lot" method="post" action="{{ routes.cart_add_url }}">
-      <h3>Un duo à garder, un duo à offrir</h3>
-      <div class="pl-plus">{% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Le duo PageLune', sizes: '140px' %}<b>+</b>{% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Un deuxième duo PageLune', sizes: '140px' %}</div>
-      <input type="hidden" name="id" value="{{ v_duo.id }}"><input type="hidden" name="quantity" value="2"><button type="submit" class="pl-contour">Acheter les 2 duos : {{ double_duo | money_without_currency }} €</button>
+      <h3>Un lot à garder, un lot à offrir</h3>
+      <div class="pl-plus">{% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Lot de 2 lampes PageLune', sizes: '140px' %}<b>+</b>{% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Un deuxième lot de 2 lampes PageLune', sizes: '140px' %}</div>
+      <input type="hidden" name="id" value="{{ v_duo.id }}"><input type="hidden" name="quantity" value="2"><button type="submit" class="pl-contour">Acheter les 4 lampes : {{ double_duo | money_without_currency }} €</button>
     </form>
   </div>
 </section>
@@ -221,7 +220,7 @@
     <details><summary>À propos de la marque</summary><div>PageLune vient d'ouvrir, avec une seule idée : vous laisser finir votre chapitre sans réveiller personne. On ne vend qu'une lampe, et on répond nous-mêmes à vos messages. <a href="/pages/pagelune-a-propos">En savoir plus</a></div></details>
     {%- assign videos = product.media | where: 'media_type', 'video' -%}
     {% if videos.size > 0 %}<details><summary>Vidéos</summary><div>{% for v in videos %}{{ v | video_tag: controls: true, muted: true, playsinline: true, preload: 'none', image_size: '800x', class: 'pl-video-bas' }}{% endfor %}</div></details>{% endif %}
-    <details><summary>Contenu du carton</summary><div>2 lampes blanches avec le duo, 1 lampe si vous en prenez une seule, et la notice en français.</div></details>
+    <details><summary>Contenu du carton</summary><div>2 lampes blanches avec le lot de 2, 1 lampe si vous en prenez une seule, et la notice en français.</div></details>
     <details><summary>Livraison et retours</summary><div>La livraison est incluse. Pour une commande passée aujourd'hui, elle est estimée {{ quand }}. Si vous changez d'avis, vous avez 30 jours après la réception pour nous prévenir. Les frais de retour sont alors à votre charge. <a href="/pages/pagelune-retours">Voir la page Retours</a></div></details>
   </div>
 </section>

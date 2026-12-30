@@ -23,7 +23,7 @@
       <input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button>
     </form>
     <form method="post" action="{{ routes.cart_add_url }}">
-      <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-cadeau.jpg', sizes: '(min-width: 800px) 300px, 60vw' %}<span>2 duos PageLune : un à garder, un à offrir</span></a>
+      <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-cadeau.jpg', sizes: '(min-width: 800px) 300px, 60vw' %}<span>2 lots de 2 lampes : un à garder, un à offrir</span></a>
       {% render 'pl-prix', cents: double_duo %}
       <p>4 lampes, {{ par_lampe | money_without_currency }} € la lampe</p>
       <p>Livraison incluse</p>

@@ -647,19 +647,6 @@ main:has(.pl-panier){background:var(--gris)}
 @media(min-width:800px){.pl-sous-photo .pl-vignettes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}}
 
 
-/* Le pacte du lit partagé */
-.pl-pacte{padding:36px 20px;display:grid;gap:28px;margin-bottom:28px}
-.pl-pacte .pl-titre.pl-titre{font-size:clamp(1.800rem,7.600vw,2.800rem)}
-.pl-pacte p{margin:8px 0 18px}
-.pl-pacte-noms{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:16px;align-items:end}
-.pl-pacte-noms label{font-size:var(--t-petit)}
-.pl-pacte-noms input{display:block;width:100%;height:50px;margin-top:6px;padding:0 14px;border:1px solid #7f8bab;border-radius:10px;background:#fff;color:var(--encre);font:400 1rem var(--font-body)}
-.pl-pacte-noms input::placeholder{color:#59617c;opacity:1}
-.pl-pacte [data-apres] p{margin:18px 0 12px;font-weight:700}
-.pl-pacte .pl-btn{width:100%;border-radius:99px}
-.pl-pacte .pl-petit.pl-petit{margin:14px 0 0;color:#b9c6ea}
-.pl-pacte canvas{display:block;width:100%;max-width:400px;height:auto;margin-inline:auto;border-radius:10px}
-@media(min-width:800px){.pl-pacte{grid-template-columns:1fr 1fr;align-items:center;padding:48px}}
 
 /* Téléphone : la photo plus haut. Le panier s'éclaire quand le duo y entre. */
 @media(max-width:799px){.pl-nom-long.pl-nom-long span{display:none}}

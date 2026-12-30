@@ -12,7 +12,7 @@
     "title": "404",
     "title_accessible": "404 — Page introuvable",
     "not_found": "Page introuvable.",
-    "back_to_shopping": "Voir le duo",
+    "back_to_shopping": "Voir le lot de 2 lampes",
     "suggestions_heading": "Quelqu'un a éteint cette page.",
     "recovery_body": "On ne la trouve plus. Les lampes, elles, sont toujours là."
   },
@@ -66,7 +66,7 @@
     "title": "Votre panier",
     "remove": "Supprimer : {{ title }}",
     "empty": "Votre panier PageLune est vide.",
-    "empty_description": "Le duo : 2 lampes de lecture, livraison incluse.",
+    "empty_description": "Le lot de 2 lampes de lecture, livraison incluse.",
     "icon_label": {
       "one": "Panier (1 article)",
       "other": "Panier ({{ count }} articles)"
@@ -86,7 +86,7 @@
     "discount_title": "Réduction : {{ title }}",
     "update_error": "Impossible de mettre à jour le panier. Réessayez.",
     "refresh_error": "Le panier a changé, mais l’affichage a du retard. Rechargez la page.",
-    "continue_shopping": "Voir le duo",
+    "continue_shopping": "Voir le lot de 2 lampes",
     "checkout_description": "Accéder au paiement sécurisé",
     "discount_placeholder": "Saisir le code",
     "discount_apply": "Appliquer",
