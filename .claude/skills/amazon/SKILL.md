@@ -51,7 +51,7 @@ Appliquer l'étape 1 de `nouvelle-boutique` : prix livré, marge du lot et de l'
 
 ## Ordre et offre, appris sur PageLune (30/12/2026)
 Repérés en relisant le parcours, pas encore mesurés avec de vrais visiteurs.
-- Première ligne de la fiche : ce que ça change pour le client (« Vous lisez, l'autre dort. »), puis le nom de l'objet.
+- Première ligne de la fiche : ce que ça change pour le client (« Lisez sans allumer la chambre. »), puis le nom de l'objet. Phrase assez large pour tous ceux qui cherchent l'objet ; le public précis (le couple) vient dans les images plus bas.
 - Après l'achat : images et usage, puis lots, détails, questions. Adresse de l'usine et sécurité tout en bas, mais toujours présentes.
 - Une seule carte « ce que contient la commande » au-dessus du bouton (`pl-offre`). Un cadeau numérique utile, reçu le jour même, répond à l'attente de la livraison. Jamais de valeur en euros inventée, et l'envoi doit être en place avant d'ouvrir.
 - Pas d'onglet qui mène à une partie vide.

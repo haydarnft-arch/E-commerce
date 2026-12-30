@@ -24,7 +24,7 @@
   <s-view-event class="block" view-event-trigger="connect" view-event-payload="{{ product | standard_event_data: 'view', context: 'page' | escape }}">
   <div class="pl-produit" id="haut">
     <div class="pl-tete">
-      <p class="pl-marque"><strong>Vous lisez, l'autre dort.</strong>{% if nb_avis > 0 %}<a href="#avis">{{ note.rating }} sur {{ note.scale_max }} ({{ nb_avis }} avis)</a>{% endif %}</p>
+      <p class="pl-marque"><strong>Lisez sans allumer la chambre.</strong>{% if nb_avis > 0 %}<a href="#avis">{{ note.rating }} sur {{ note.scale_max }} ({{ nb_avis }} avis)</a>{% endif %}</p>
       {%- comment -%} Les partiels product-title et product-form sont rechargés par s-variant-picker.js : garder leurs noms. {%- endcomment -%}
       {% partial 'product-title' %}
         <div>
