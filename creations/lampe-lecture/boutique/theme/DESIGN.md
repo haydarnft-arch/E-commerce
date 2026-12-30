@@ -20,3 +20,4 @@ En-tête : logo, champ de question jaune, bande de livraison datée. Accueil : b
 ## Essayer dans le noir et pacte (30/12/2026)
 - `pl-noir` : la seule fenêtre plein écran. Tout bouton `data-noir="chaude|froide|deux"` l'ouvre, le lien `#noir` aussi. Garder « Simulation » et le bouton « Éteindre » en plus du cordon. « Tu éteins ? » est une parole entre deux personnes, pas une adresse au client.
 - `pl-pacte` : bonus gratuit. Aucun prénom envoyé ni enregistré, la carte est donnée sans achat.
+- `pl-offre` : ce que contient la commande, une seule carte, juste au-dessus du bouton. Le cadeau est réservé au duo. Ne jamais lui inventer une valeur en euros.

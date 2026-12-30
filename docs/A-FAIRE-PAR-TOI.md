@@ -99,6 +99,7 @@ Hello, for lamp model A8: 1) Please send the EU Declaration of Conformity (PDF, 
 - SIRET dès réception : il débloque le paiement, les pages légales et les réglages de taxes.
 - Vendeur déjà interrogé (piles, taille, poids, autonomie, papiers) : attendre, relancer le 2 janvier.
 - Après le paiement activé : une commande d'essai sur ton téléphone (vidéo, panier, paiement).
+- **Obligatoire avant d'ouvrir :** coller le code des 7 histoires dans l'e-mail « Confirmation de commande » (Paramètres, Notifications, Notifications clients), puis envoyer un e-mail d'essai.
 
 ## Lampe : relancer le vendeur Runtow le 2 janvier s'il n'a pas répondu
 Dans la même discussion AliExpress, avec le numéro de dossier de ta capture du 29/12 :
