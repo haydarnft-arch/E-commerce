@@ -49,5 +49,13 @@ Appliquer l'étape 1 de `nouvelle-boutique` : prix livré, marge du lot et de l'
 - [ ] Rien de faux (liste dans `references/vente.md`).
 - [ ] L'utilisateur l'a vu sur son téléphone. Rien n'est publié sans son oui clair.
 
+## Ordre et offre, appris sur PageLune (30/12/2026)
+Repérés en relisant le parcours, pas encore mesurés avec de vrais visiteurs.
+- Première ligne de la fiche : ce que ça change pour le client (« Vous lisez, l'autre dort. »), puis le nom de l'objet.
+- Après l'achat : images et usage, puis lots, détails, questions. Adresse de l'usine et sécurité tout en bas, mais toujours présentes.
+- Une seule carte « ce que contient la commande » au-dessus du bouton (`pl-offre`). Un cadeau numérique utile, reçu le jour même, répond à l'attente de la livraison. Jamais de valeur en euros inventée, et l'envoi doit être en place avant d'ouvrir.
+- Pas d'onglet qui mène à une partie vide.
+- Une animation qui ne répond à aucune question du client ne sert à rien (lampe 3D refusée).
+
 ## Le risque à connaître
 Copier l'allure d'un site connu peut être reproché en France (parasitisme : profiter de la réputation d'un autre). L'utilisateur le sait et garde ce style. **Ne pas lui refaire la leçon**, mais ne jamais ajouter : le nom ou le logo d'Amazon, « Prime », « Choix d'Amazon », leur police, leurs textes ou leurs images. Si Amazon écrit un jour : lui dire de montrer le message, et corriger tout de suite.
