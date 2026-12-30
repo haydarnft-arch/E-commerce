@@ -740,3 +740,6 @@ body:has(.pl-noir[open]){overflow:hidden}
 .pl-offre details p{margin:0;padding:0 16px 14px}
 .pl-offre-non{margin:14px 0 0;padding:10px 14px;border-radius:10px;background:var(--drap)}
 @media(min-width:800px){.pl-offre-tete{grid-template-columns:1fr 110px}.pl-offre-tete img{width:110px;height:150px}}
+
+/* La promesse, première chose lue sur la fiche */
+.pl-marque strong{font-size:1.500rem;line-height:1.2;color:var(--encre)}

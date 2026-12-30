@@ -13,6 +13,8 @@ Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-l
 
 **Offre complète + recueil offert : PUBLIÉE le 30/12 avec son oui.** Il a refusé la lampe en 3D (« ça sert à rien, faut un truc qui incite à l'achat ») : ne pas la reproposer. À la place, `pl-offre` au-dessus du bouton : les 2 lampes, 7 histoires offertes avec le duo (PDF de 118 pages, `creations/lampe-lecture/recueil/`, textes du domaine public), livraison, 30 jours. PDF et couverture dans Fichiers Shopify. **AVANT D'OUVRIR, obligatoire :** coller `lancement/emails/pagelune-histoires.liquid` (avec le lien du PDF pris dans Fichiers) dans l'e-mail « Confirmation de commande », sinon le cadeau promis n'arrive pas. Retour d'un collègue qui ne savait pas : lot remarqué, prix jugé correct, objet jugé utile (une seule personne, pas d'achat).
 
+**Audit conversion (30/12, soir), corrections en BROUILLON, attend son oui.** Fiche : promesse « Vous lisez, l'autre dort. » en premier ; description et images avant les détails ; sécurité et adresse d'usine en bas ; onglet Avis vide retiré ; cadeau visible dès le premier écran. Reste, hors thème : piles incluses (oui écrit), taille/poids/autonomie mesurés sur la commande d'essai, vraies photos et vidéo de la lampe reçue. Angle à préparer ensuite : cadeau de Saint-Valentin.
+
 ## PAGELUNE : SITE MONTÉ (28/12, nuit)
 Demande de l'utilisateur : thème neuf, fiche soignée, duo mis en avant. Thème « PageLune » `217351356806` dans la vraie boutique (copie de TurtleZen entièrement réécrite). Rien n'est en ligne : boutique fermée par mot de passe. Ne pas publier sans son oui.
 - Produit `16862378197382` (`lampe-de-lecture-pagelune`) : le duo 44,99 € en premier, une lampe 34,99 €. Actif, nécessaire pour l'aperçu.
