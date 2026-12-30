@@ -33,7 +33,13 @@ Coût **affiché dans Google Ads** à ne pas dépasser (marge ÷ 1,236, frais et
 | Une tortue, 69,99 € | 20,07 € | **16,24 €** |
 | Le Duo, 124,99 € | 31,69 € | **25,64 €** |
 
-Panier mélangé 80 % unités, 20 % duos : 18 €. Au-dessus, on perd de l'argent, même avec un beau CTR. Si le prix d'achat, le prix de vente ou la TVA change, refaire avec `systeme/finance.py`.
+| **PageLune, lot de 2 lampes, 44,99 €** | 16,64 € | **13,46 €** |
+| **PageLune, une lampe, 34,99 €** | 12,34 € | **9,98 €** |
+
+**ROAS minimum lu dans Google Ads : 3,34 pour le lot, 3,50 pour une lampe** (Google affiche la dépense sans ses frais ni sa TVA ; sur l'argent vraiment payé, c'est 2,70).
+Exercice du soir de l'utilisateur (30/12) : dépense, clics, paniers, ventes, puis il dit où ça bloque avant toi. Calcul : `systeme/soir.py`.
+
+TurtleZen, panier mélangé 80 % unités, 20 % duos : 18 €. Au-dessus, on perd de l'argent, même avec un beau CTR. Si le prix d'achat, le prix de vente ou la TVA change, refaire avec `systeme/finance.py`.
 
 ## 4. Lire le résultat
 

@@ -15,6 +15,8 @@ Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-l
 
 **30/12, 22 h 30, PUBLIÉ avec son oui et md5 vérifiés :** « Le pacte du lit partagé » retiré, plus aucun « duo » visible sur PageLune (thème, menu, pages questions/livraison/conditions). Variante « Lot de 2 lampes » (même identifiant, même prix). Produit renommé « PageLune, lampes de lecture à pince » : pas « lot de 2 » dans ce titre, sinon l'acheteur d'une seule lampe lirait « lot de 2 » au paiement. La galerie du bas RESTE (son choix).
 
+**30/12, 23 h 30 : attentes et suivi.** Objectif réaliste donné si la lampe marche : 3 lots par jour, environ 600 € par mois à 10 € de pub par vente (à prouver). L'utilisateur accepte une perte longue : il doit encore donner la somme maximum qu'il peut perdre. Outil du soir prêt : `systeme/soir.py`. ROAS minimum affiché par Google : 3,34 (et non 2,7, qui vaut pour l'argent payé). Franchise de TVA : 85 000 € l'année d'avant, 93 500 € en cours d'année ([Officiel](https://entreprendre.service-public.gouv.fr/vosdroits/F21746), lu en extrait).
+
 **Publication, règle donnée par l'utilisateur le 30/12 : « publie direct pas besoin de me demander à chaque fois ».** Ce qu'il DEMANDE de changer sur PageLune se publie directement, après contrôle. Mes propres idées, et les tâches planifiées, restent en brouillon jusqu'à son oui. Toujours demander pour : dépense, prix, pub, message à un tiers, ouverture de la boutique, suppression définitive, TurtleZen. Vander intouchable.
 
 **« Essayer dans le noir » supprimé partout (30/12 : « franchement j'aime pas »). PUBLIÉ le 30/12 avec son oui, md5 vérifiés.** Ne pas le reproposer. Les 3 lumières s'essaient toujours dans la partie « Touchez la lampe » de la fiche.
