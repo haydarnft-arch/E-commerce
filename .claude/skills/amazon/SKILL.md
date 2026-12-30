@@ -14,7 +14,7 @@ Demandé par l'utilisateur le 29/12/2026 : le site PageLune lui plaît (« il es
 - **Le lot est choisi d'avance** et mis en avant partout. L'unité reste en vente, plus chère à la pièce.
 - Livraison incluse, France métropolitaine, date calculée. Retours 30 jours à la charge du client, réponse sous 48 h.
 - « Vous économisez X € » à côté de la somme des prix à l'unité, barrée.
-- Vidéo : bouton « Voir la vidéo » en bas à droite de la photo.
+- Vidéo : bouton « Voir la vidéo » sous la photo, jamais dessus (30/12).
 - **Aucun avis repris du fournisseur**, même annoncé comme tel (décision du 29/12 : ça tuerait la crédibilité). Les vrais avis s'affichent seuls quand ils existent.
 - Rien qui fasse fuir sur la fiche (exemple : « piles non fournies »). Ce qui manque est dit une fois, simplement, dans les conditions de vente.
 
@@ -54,7 +54,8 @@ Repérés en relisant le parcours, pas encore mesurés avec de vrais visiteurs.
 - Première ligne de la fiche : ce que ça change pour le client (« Lisez sans allumer la chambre. »), puis le nom de l'objet. Phrase assez large pour tous ceux qui cherchent l'objet ; le public précis (le couple) vient dans les images plus bas.
 - Après l'achat : images et usage, puis lots, détails, questions. Adresse de l'usine et sécurité tout en bas, mais toujours présentes.
 - Une seule carte « ce que contient la commande » au-dessus du bouton (`pl-offre`). Un cadeau numérique utile, reçu le jour même, répond à l'attente de la livraison. Jamais de valeur en euros inventée, et l'envoi doit être en place avant d'ouvrir.
-- Un lot se dit partout où le prix apparaît : photo, titre, prix, bouton, barre du bas, panier. Un premier visiteur n'avait pas compris que le prix valait pour deux.
+- **Rien de posé sur la photo principale** : les boutons vont dessous (l'utilisateur ne voyait plus le produit).
+- Un lot se dit partout où le prix apparaît : titre, prix, bouton, barre du bas, panier. Un premier visiteur n'avait pas compris que le prix valait pour deux.
 - Pas d'onglet qui mène à une partie vide.
 - Une animation qui ne répond à aucune question du client ne sert à rien (lampe 3D refusée).
 

@@ -35,7 +35,7 @@
     </div>
 
     <div class="pl-vitrine">
-      <div class="pl-cadre"><p class="pl-sceau">Lot de 2 lampes</p>
+      <div class="pl-cadre">
       <div class="pl-vues" role="region" aria-label="Photos et vidéo des lampes" tabindex="0" data-vues>
         {% for media in product.media %}
           {%- liquid
@@ -73,9 +73,8 @@
           {% endif %}
         {% endfor %}
       </div>
-        <div class="pl-bulles">
-          {% assign teintes = 'froide,deux,chaude' | split: ',' %}{% for t in teintes %}{% if t == 'froide' %}{% assign tn = 'froide' %}{% elsif t == 'deux' %}{% assign tn = 'mélangée' %}{% else %}{% assign tn = 'chaude' %}{% endif %}<button type="button" data-noir="{{ t }}" aria-label="Essayer dans le noir, lumière {{ tn }}">{% if t != 'chaude' %}<img src="{{ images['pagelune-froide.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}{% if t != 'froide' %}<img src="{{ images['pagelune-allumee.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}</button>{% endfor %}
-        </div>
+      </div>
+      <div class="pl-deux-boutons">
         <button type="button" class="pl-pilule pl-essai" data-noir="chaude">Essayer dans le noir</button>
         {%- assign film = -1 -%}{%- for m in product.media -%}{%- if m.media_type == 'video' and film < 0 -%}{%- assign film = forloop.index0 -%}{%- endif -%}{%- endfor -%}
         {% if film >= 0 %}<button type="button" class="pl-pilule pl-voir" data-aller="{{ film }}" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg> Voir la vidéo</button>{% endif %}
