@@ -13,6 +13,8 @@ Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-l
 
 **Offre complète + recueil offert : PUBLIÉE le 30/12 avec son oui.** Il a refusé la lampe en 3D (« ça sert à rien, faut un truc qui incite à l'achat ») : ne pas la reproposer. À la place, `pl-offre` au-dessus du bouton : les 2 lampes, 7 histoires offertes avec le duo (PDF de 118 pages, `creations/lampe-lecture/recueil/`, textes du domaine public), livraison, 30 jours. PDF et couverture dans Fichiers Shopify. **AVANT D'OUVRIR, obligatoire :** coller `lancement/emails/pagelune-histoires.liquid` (avec le lien du PDF pris dans Fichiers) dans l'e-mail « Confirmation de commande », sinon le cadeau promis n'arrive pas. Retour d'un collègue qui ne savait pas : lot remarqué, prix jugé correct, objet jugé utile (une seule personne, pas d'achat).
 
+**« Essayer dans le noir » supprimé partout (30/12 : « franchement j'aime pas »). En BROUILLON, attend son oui.** Ne pas le reproposer. Les 3 lumières s'essaient toujours dans la partie « Touchez la lampe » de la fiche.
+
 **Carte « Commandez aujourd'hui, lisez dès ce soir » : dans le panier SEULEMENT (demande de l'utilisateur, 30/12, 21 h 46). En BROUILLON, attend son oui.** Retirée de la fiche, mise dans la fenêtre du panier et la page panier, si le lot y est. Les montants restent dans `pl-compte`. Ne pas la remettre sur la fiche.
 
 **Photo de la fiche libérée (30/12, 21 h 34) : PUBLIÉE avec son oui.** Capture iPhone de l'utilisateur : « on voit même plus le produit ». Étiquette et 3 ronds (vides sur son iPhone) retirés, « Essayer dans le noir » et « Voir la vidéo » passés sous la photo. page-lune.fr s'ouvre sur son iPhone.

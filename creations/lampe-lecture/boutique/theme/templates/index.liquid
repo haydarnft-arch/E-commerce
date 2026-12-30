@@ -5,7 +5,7 @@
   assign v_un = lampe.variants[1]
   assign seules = v_un.price | times: 2
   assign moins = v_un.price | times: 2 | minus: v_duo.price
-  assign url_teintes = lampe.url | append: '#noir'
+  assign url_teintes = lampe.url | append: '#explorer'
 -%}
 {%- capture p_duo -%}{{ v_duo.price | money_without_currency }} €{%- endcapture -%}
 {%- capture quand -%}{% render 'pl-livraison', mode: 'complet' %}{%- endcapture -%}{%- assign quand = quand | strip -%}
@@ -50,7 +50,7 @@
         <li><a href="{{ url_teintes }}"><span class="pl-melange">{% render 'pl-img', nom: 'pagelune-allumee.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}{% render 'pl-img', nom: 'pagelune-froide.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}</span><span>Les deux mélangées</span></a></li>
         <li><a href="{{ url_teintes }}"><span class="pl-melange pl-basse">{% render 'pl-img', nom: 'pagelune-eteinte.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}{% render 'pl-img', nom: 'pagelune-allumee.jpg', sizes: '(min-width: 800px) 150px, 45vw' %}</span><span>Intensité réglable</span></a></li>
       </ul>
-      <a class="pl-voir" href="{{ url_teintes }}">Essayer dans le noir</a>
+      <a class="pl-voir" href="{{ url_teintes }}">Essayer les 3 lumières</a>
     </section>
 
     <section class="pl-carton">

@@ -75,7 +75,6 @@
       </div>
       </div>
       <div class="pl-deux-boutons">
-        <button type="button" class="pl-pilule pl-essai" data-noir="chaude">Essayer dans le noir</button>
         {%- assign film = -1 -%}{%- for m in product.media -%}{%- if m.media_type == 'video' and film < 0 -%}{%- assign film = forloop.index0 -%}{%- endif -%}{%- endfor -%}
         {% if film >= 0 %}<button type="button" class="pl-pilule pl-voir" data-aller="{{ film }}" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg> Voir la vidéo</button>{% endif %}
       </div>
@@ -270,5 +269,4 @@
 </section>
 </div>
 
-{% render 'pl-noir', prix: p_duo %}
 <div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}Lot de 2 lampes{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span data-suit-sous>{% if est_duo %}{{ p_duo }} les deux{% else %}Livraison incluse{% endif %}</span></p></div>

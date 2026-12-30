@@ -202,38 +202,6 @@ if (ban && !calme.matches) {
   ['pointerdown', 'wheel', 'focusin', 'touchstart'].forEach((t) => ban.addEventListener(t, () => clearInterval(tour), { passive: true, once: true }));
 }
 
-// Essayer dans le noir : on tire le cordon, la grande lumière s'éteint, la page reste éclairée.
-const noir = document.getElementById('noir');
-if (noir) {
-  const cordon = noir.querySelector('[data-cordon]');
-  const teinte = (t) => {
-    noir.dataset.teinteNoir = t;
-    noir.querySelectorAll('[data-t]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === t)));
-  };
-  const phase = (p) => {
-    noir.dataset.phase = p;
-    delete noir.dataset.regle;
-    cordon.setAttribute('aria-pressed', String(p === 'nuit'));
-    noir.querySelectorAll('[data-quand]').forEach((x) => { x.inert = x.dataset.quand !== p; });
-  };
-  const ouvreNoir = (t) => { phase('jour'); teinte(t); noir.showModal(); };
-  const bascule = () => {
-    phase(noir.dataset.phase === 'jour' ? 'nuit' : 'jour');
-    noir.querySelector('[data-dit-noir]').textContent = noir.dataset.phase === 'nuit' ? "La grande lumière est éteinte. Vous lisez, l'autre dort." : 'La grande lumière est allumée.';
-  };
-  document.querySelectorAll('[data-noir]').forEach((b) => b.addEventListener('click', () => ouvreNoir(b.dataset.noir)));
-  if (location.hash === '#noir') ouvreNoir('chaude');
-  let y = null;
-  cordon.addEventListener('pointerdown', (e) => { y = e.clientY; cordon.setPointerCapture(e.pointerId); cordon.dataset.tenu = ''; });
-  cordon.addEventListener('pointermove', (e) => { if (y !== null) cordon.style.setProperty('--tire', Math.max(0, Math.min(70, e.clientY - y))); });
-  ['pointerup', 'pointercancel'].forEach((t) => cordon.addEventListener(t, () => { y = null; delete cordon.dataset.tenu; cordon.style.setProperty('--tire', 0); }));
-  cordon.addEventListener('click', bascule);
-  noir.querySelector('[data-eteint]').addEventListener('click', () => { bascule(); cordon.focus({ preventScroll: true }); });
-  noir.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => teinte(b.dataset.t)));
-  noir.querySelector('[data-f]').addEventListener('input', (e) => { noir.dataset.regle = ''; noir.style.setProperty('--f', e.target.value / 100); });
-  noir.querySelector('[data-fermer]').addEventListener('click', () => noir.close());
-}
-
 // Le pacte du lit partagé : la carte se dessine ici, aucun prénom n'est envoyé.
 const pacte = document.querySelector('[data-pacte]');
 if (pacte) {

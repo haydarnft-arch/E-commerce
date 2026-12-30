@@ -646,62 +646,6 @@ main:has(.pl-panier){background:var(--gris)}
 .pl-pilule.pl-voir{background:var(--encre);color:#fff;font-weight:600;border-color:#fff}
 @media(min-width:800px){.pl-sous-photo .pl-vignettes{grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr)}}
 
-/* Essayer dans le noir */
-.pl-pilule.pl-essai{left:16px;right:auto;top:56%;bottom:auto;background:var(--lampe);border-color:var(--lampe)}
-.pl-noir{width:100%;height:100dvh;max-width:none;max-height:none;margin:0;padding:0;border:0;background:#0d1730;color:var(--drap);overflow:auto;--color-on-surface:var(--drap);--f:1}
-.pl-noir[open]{display:flex;flex-direction:column}
-.pl-noir::backdrop{background:#0d1730}
-body:has(.pl-noir[open]){overflow:hidden}
-.pl-noir-scene{position:relative;flex:1 1 auto;min-height:290px;overflow:hidden;background:#e4cfa9;transition:background-color .5s}
-.pl-noir[data-phase=nuit] .pl-noir-scene{background:#0d1730}
-.pl-noir-photo{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:max(100%,calc(100cqh*.8));aspect-ratio:4/5}
-.pl-noir-photo img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
-.pl-noir .fond{filter:brightness(2.7) sepia(.42) saturate(.75) contrast(.8);transition:filter .45s;-webkit-mask-image:linear-gradient(transparent,#000 28%);mask-image:linear-gradient(transparent,#000 28%)}
-.pl-noir[data-phase=nuit] .fond{filter:brightness(.34) saturate(.8)}
-.pl-noir .lueur{opacity:0;-webkit-mask-image:radial-gradient(ellipse 34% 34% at 71% 52%,#000 38%,transparent);mask-image:radial-gradient(ellipse 34% 34% at 71% 52%,#000 38%,transparent)}
-.pl-noir[data-phase=nuit] .lueur{opacity:var(--f);transition:opacity .9s .55s var(--courbe),filter .4s;filter:brightness(1.18) sepia(.4) saturate(1.6)}
-.pl-noir[data-regle][data-phase=nuit] .lueur{transition:filter .4s}
-.pl-noir[data-phase=nuit][data-teinte-noir=froide] .lueur{filter:brightness(1.35) saturate(.3)}
-.pl-noir[data-phase=nuit][data-teinte-noir=deux] .lueur{filter:brightness(1.2) saturate(.9)}
-.pl-dit{position:absolute;left:7%;top:44%;padding:8px 14px;border-radius:16px 16px 16px 3px;background:#fff;color:var(--encre);font-weight:700;transition:opacity .25s,transform .25s}
-.pl-noir[data-phase=nuit] .pl-dit{opacity:0;transform:translateY(8px)}
-.pl-zz{position:absolute;left:24%;top:52%;font-weight:700;color:#b9c6ea;opacity:0}
-.pl-zz i{position:absolute;font-style:normal}
-.pl-zz i:nth-child(2){left:16px;top:-20px;font-size:1.300em}
-.pl-zz i:nth-child(3){left:36px;top:-46px;font-size:1.700em}
-.pl-noir[data-phase=nuit] .pl-zz{opacity:1;transition:opacity .8s 1.6s}
-.pl-noir[data-phase=nuit] .pl-zz i{animation:pl-dors 3.600s infinite ease-in-out}
-.pl-zz i:nth-child(2){animation-delay:.4s!important}.pl-zz i:nth-child(3){animation-delay:.8s!important}
-@keyframes pl-dors{0%,100%{opacity:.25;transform:none}50%{opacity:1;transform:translateY(-6px)}}
-.pl-cordon{position:absolute;top:0;left:50%;margin-left:-32px;width:64px;height:190px;padding:0;border:0;background:none;cursor:grab;touch-action:none;transform:translateY(calc(var(--tire,0)*1px));transition:transform .45s cubic-bezier(.3,1.8,.5,1)}
-.pl-cordon[data-tenu]{cursor:grabbing;transition:none}
-.pl-cordon:before{content:"";position:absolute;left:31px;top:-80px;width:2px;height:226px;background:#7a6642}
-.pl-cordon span{position:absolute;left:21px;bottom:22px;width:22px;height:30px;border-radius:11px 11px 13px 13px;background:var(--lampe);box-shadow:0 0 0 2px #7a6642}
-.pl-noir[data-phase=nuit] .pl-cordon:before{background:#5a6894}
-.pl-noir[data-phase=nuit] .pl-cordon span{background:#5a6894;box-shadow:none}
-.pl-noir[data-phase=jour] .pl-cordon:not([data-tenu]){animation:pl-tire 2.200s 1s 3}
-@keyframes pl-tire{0%,60%,100%{transform:none}75%{transform:translateY(16px)}}
-.pl-cordon:focus-visible,.pl-noir-fermer:focus-visible{outline:3px solid var(--encre);outline-offset:-3px;background:rgb(255 255 255/.35)}
-.pl-noir-fermer{position:absolute;z-index:3;right:12px;top:calc(12px + env(safe-area-inset-top));width:48px;height:48px;padding:13px;border:0;border-radius:50%;background:#fff;color:var(--encre);cursor:pointer}
-.pl-noir-fermer svg{display:block;width:22px;height:22px;fill:none;stroke:currentColor;stroke-width:2.500;stroke-linecap:round}
-.pl-noir-bas{position:relative;flex:none;padding:18px 20px calc(16px + env(safe-area-inset-bottom));background:#0d1730}
-.pl-noir-bas .pl-titre.pl-titre{font-size:1.650rem}
-.pl-noir-bas p{margin:6px 0 14px}
-.pl-noir-etats{display:grid}
-.pl-noir-etats>div{grid-area:1/1;transition:opacity .35s}
-.pl-noir-etats>[inert]{opacity:0;visibility:hidden}
-.pl-noir-bas .pl-force{margin-top:12px}
-.pl-noir-bas .pl-btn{width:100%;margin-top:14px;border-radius:99px}
-.pl-noir-bas .pl-petit.pl-petit{margin:10px 0 0;color:#b9c6ea}
-.pl-noir-scene{container-type:size}
-@media(max-width:799px) and (max-height:640px){.pl-noir-scene{min-height:230px}.pl-noir-bas{padding-top:12px}.pl-noir-bas p{margin:2px 0 8px}.pl-noir-bas .pl-titre.pl-titre{font-size:1.400rem}.pl-noir-bas .pl-petit{display:none}}
-@media(min-width:800px){
-.pl-noir[open]{flex-direction:row}
-.pl-noir-bas{width:440px;display:flex;flex-direction:column;justify-content:center;padding:40px}
-.pl-noir-bas .pl-titre.pl-titre{font-size:2.400rem}
-.pl-noir-photo{bottom:auto;top:50%;transform:translate(-50%,-56%)}
-}
-@media(prefers-reduced-motion:reduce){.pl-noir *,.pl-noir *:before{animation:none!important;transition:none!important}}
 
 /* Le pacte du lit partagé */
 .pl-pacte{padding:36px 20px;display:grid;gap:28px;margin-bottom:28px}
@@ -744,7 +688,7 @@ body:has(.pl-noir[open]){overflow:hidden}
 .pl-lot-ligne{display:inline-block;padding:2px 8px;border-radius:5px;background:var(--nuit);color:#fff;font-size:.875rem;font-weight:600}
 :is(.pl-carton-achat,.pl-etal) .pl-les-deux{display:block;line-height:1.2;margin-top:4px}
 
-/* La photo reste libre : les deux gestes passent dessous */
+/* La photo reste libre : le bouton vidéo passe dessous */
 .pl-deux-boutons{display:flex;gap:8px;padding:12px 16px 0}
 .pl-deux-boutons .pl-pilule.pl-pilule{position:static;flex:1;justify-content:center;gap:8px;padding:8px 10px;background:#fff;color:var(--encre);border-color:var(--encre);white-space:nowrap}
 @media(min-width:800px){.pl-deux-boutons{padding:12px 0}.pl-deux-boutons .pl-pilule.pl-pilule{flex:none;padding-inline:20px}}
