@@ -743,3 +743,12 @@ body:has(.pl-noir[open]){overflow:hidden}
 
 /* La promesse, première chose lue sur la fiche */
 .pl-marque strong{font-size:1.500rem;line-height:1.2;color:var(--encre)}
+
+/* Lot de 2 : dit sur la photo, au prix, sur le bouton et au panier */
+.pl-sceau{position:absolute;z-index:2;left:16px;top:14px;margin:0;padding:8px 14px;border-radius:8px;background:var(--nuit);color:#fff;font-size:1.125rem;font-weight:700;line-height:1.2;pointer-events:none}
+body:has(#formule-une:checked) .pl-sceau{display:none}
+.pl-les-deux{font-size:1.250rem;font-weight:700;letter-spacing:0;white-space:nowrap}
+.pl-etal .pl-les-deux{font-size:1rem}
+.pl-nom-long b{font-weight:700}
+.pl-lot-ligne{display:inline-block;padding:2px 8px;border-radius:5px;background:var(--nuit);color:#fff;font-size:.875rem;font-weight:600}
+:is(.pl-carton-achat,.pl-etal) .pl-les-deux{display:block;line-height:1.2;margin-top:4px}

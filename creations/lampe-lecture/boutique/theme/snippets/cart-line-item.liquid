@@ -51,7 +51,7 @@
             {{ item.product.title | escape }}
           </a>
           {% if item.variant.title != 'Default Title' %}
-            <p class="text-xs text-on-surface-secondary">{{ item.variant.title | escape }}</p>
+            <p class="text-xs text-on-surface-secondary">{% if item.variant.title contains 'duo' %}<strong class="pl-lot-ligne">Lot de 2 lampes</strong>{% else %}{{ item.variant.title | escape }}{% endif %}</p>
           {% endif %}
           <p class="pl-dispo-l">Disponible</p>
           {{ unit_price }}
@@ -102,7 +102,7 @@
             {{ item.product.title | escape }}
           </a>
           {% if item.variant.title != 'Default Title' %}
-            <p class="text-sm text-on-surface-secondary mt-0.5">{{ item.variant.title | escape }}</p>
+            <p class="text-sm text-on-surface-secondary mt-0.5">{% if item.variant.title contains 'duo' %}<strong class="pl-lot-ligne">Lot de 2 lampes</strong>{% else %}{{ item.variant.title | escape }}{% endif %}</p>
           {% endif %}
           <p class="pl-dispo-l">Disponible</p>
           {{ unit_price }}

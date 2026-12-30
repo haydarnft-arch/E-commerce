@@ -28,14 +28,14 @@
       {%- comment -%} Les partiels product-title et product-form sont rechargés par s-variant-picker.js : garder leurs noms. {%- endcomment -%}
       {% partial 'product-title' %}
         <div>
-          {% block 'heading', tag: 'h1', class: 'pl-nom-long' %}{% if est_duo %}PageLune, lot de 2 lampes de lecture à pince pour livre{% else %}PageLune, lampe de lecture à pince pour livre{% endif %} <span>3 teintes de lumière (chaude, froide, mélangée), intensité réglable, col souple, sans câble, pour lire au lit</span>{% endblock %}
+          {% block 'heading', tag: 'h1', class: 'pl-nom-long' %}{% if est_duo %}<b>Lot de 2 lampes</b> de lecture à pince pour livre{% else %}PageLune, lampe de lecture à pince pour livre{% endif %} <span>3 teintes de lumière (chaude, froide, mélangée), intensité réglable, col souple, sans câble, pour lire au lit</span>{% endblock %}
           {% if est_duo %}<p class="pl-choix-b"><strong>Notre choix</strong> {{ par_lampe | money_without_currency }} € la lampe, 7 histoires offertes</p>{% endif %}
         </div>
       {% endpartial %}
     </div>
 
     <div class="pl-vitrine">
-      <div class="pl-cadre">
+      <div class="pl-cadre"><p class="pl-sceau">Lot de 2 lampes</p>
       <div class="pl-vues" role="region" aria-label="Photos et vidéo des lampes" tabindex="0" data-vues>
         {% for media in product.media %}
           {%- liquid
@@ -98,13 +98,13 @@
         <script type="application/json" data-product-view-payload>{{ product | standard_event_data: 'view' }}</script>
         {%- assign product_form_error_id = 'product-form-error-' | append: product.id -%}
         {% form 'product', product %}
-          {% render 'pl-prix', cents: current_variant.price %}
+          {% render 'pl-prix', cents: current_variant.price, lot: est_duo %}
           {% if est_duo %}<p class="pl-ligne">2 lampes à l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Vous économisez {{ gain | money_without_currency }} €</mark></p>{% endif %}
           <p class="pl-ligne">Livraison <strong>incluse</strong>, estimée <strong>{{ quand }}</strong>. <a href="/pages/pagelune-livraison">Détails</a></p>
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
             <fieldset class="pl-formats">
-              <legend>Format : <strong>{% if est_duo %}le duo, 2 lampes{% else %}une seule lampe{% endif %}</strong></legend>
-              <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="2 lampes, {{ p_duo }}" data-sous="Économisez {{ gain | money_without_currency }} €" {% if est_duo %}checked{% endif %}><strong>Le duo, 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe<br>+ 7 histoires offertes</small></label>
+              <legend>Format : <strong>{% if est_duo %}lot de 2 lampes{% else %}une seule lampe{% endif %}</strong></legend>
+              <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="Lot de 2 lampes" data-sous="{{ p_duo }} les deux" {% if est_duo %}checked{% endif %}><strong>Lot de 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe<br>+ 7 histoires offertes</small></label>
               <label class="pl-format" for="formule-une"><input type="radio" id="formule-une" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" data-nom="1 lampe, {{ p_un }}" data-sous="Livraison incluse" {% unless est_duo %}checked{% endunless %}><strong>Une seule lampe</strong><span>{{ p_un }}</span><small>Rien que pour vous</small></label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
@@ -114,8 +114,8 @@
           {%- if current_variant.available -%}
             {% render 'pl-offre', duo: est_duo, seules: seules, prix: v_duo.price, quand: quand %}
             <p class="pl-dispo">Disponible</p>
-            <label class="pl-quantite">Quantité : <select name="quantity">{% for n in (1..5) %}<option value="{{ n }}">{{ n }}{% if est_duo %} duo{% if n > 1 %}s{% endif %} ({{ n | times: 2 }} lampes){% endif %}</option>{% endfor %}</select></label>
-            {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'pl-btn pl-achat w-full', attributes: add_button_attrs %}Ajouter au panier{% endblock %}
+            <label class="pl-quantite">Quantité : <select name="quantity">{% for n in (1..5) %}<option value="{{ n }}">{{ n }}{% if est_duo %} lot{% if n > 1 %}s{% endif %} ({{ n | times: 2 }} lampes){% endif %}</option>{% endfor %}</select></label>
+            {% block 'button', type: 'submit', name: 'add', variant: 'button-primary', class: 'pl-btn pl-achat w-full', attributes: add_button_attrs %}{% if est_duo %}Ajouter le lot de 2 au panier{% else %}Ajouter au panier{% endif %}{% endblock %}
             <button type="submit" name="return_to" value="/checkout" class="pl-btn pl-direct">Acheter maintenant</button>
           {%- else -%}
             {% block 'button', type: 'button', inert: true, variant: 'button-primary', class: 'pl-btn pl-achat w-full', disabled: true %}{{- 'product.sold_out' | t -}}{% endblock %}
@@ -273,4 +273,4 @@
 </div>
 
 {% render 'pl-noir', prix: p_duo %}
-<div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}2 lampes, {{ p_duo }}{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span data-suit-sous>{% if est_duo %}Économisez {{ gain | money_without_currency }} €{% else %}Livraison incluse{% endif %}</span></p></div>
+<div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}Lot de 2 lampes{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span data-suit-sous>{% if est_duo %}{{ p_duo }} les deux{% else %}Livraison incluse{% endif %}</span></p></div>

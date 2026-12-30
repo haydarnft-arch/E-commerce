@@ -12,18 +12,18 @@
 <div class="pl-accueil">
   <h1 class="visually-hidden">PageLune, lampes de lecture à pince</h1>
   <div class="pl-bannieres" data-bannieres tabindex="0" role="region" aria-label="À la une">
-    <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: 'Deux lampes de lecture éclairent un livre ouvert', sizes: '100vw', vite: true %}<span><strong>Encore une page.</strong>2 lampes de lecture, {{ p_duo }}</span></a>
+    <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-encore-une-page.jpg', alt: 'Deux lampes de lecture éclairent un livre ouvert', sizes: '100vw', vite: true %}<span><strong>Encore une page.</strong>Lot de 2 lampes, {{ p_duo }}</span></a>
     <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Au lit, une personne dort et l'autre lit à la lumière de la lampe", sizes: '100vw' %}<span><strong>Vous lisez. L'autre dort.</strong>Votre page éclairée, la grande lumière éteinte</span></a>
     <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte, chacune avec sa lampe', sizes: '100vw' %}<span><strong>Chacun sa lumière.</strong>Le duo, pour lire à deux</span></a>
   </div>
 
   <div class="pl-cartons">
     <section class="pl-carton pl-carton-achat">
-      <h2>Le duo : 2 lampes de lecture</h2>
+      <h2>Lot de 2 lampes de lecture</h2>
       <a class="pl-grande" href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-duo.jpg', alt: 'Les deux lampes de lecture PageLune, blanches, à pince et col souple', sizes: '(min-width: 800px) 300px, 45vw' %}</a>
       <div>
         <p class="pl-choix-b"><strong>Notre choix</strong></p>
-        {% render 'pl-prix', cents: v_duo.price %}
+        {% render 'pl-prix', cents: v_duo.price, lot: true %}
         <p>À l'unité : <s>{{ seules | money_without_currency }} €</s><br><mark class="pl-vert">Vous économisez {{ moins | money_without_currency }} €</mark></p>
         <p>+ 7 histoires offertes, à lire dès ce soir</p>
         <p>Livraison incluse<br><strong>{{ quand }}</strong></p>

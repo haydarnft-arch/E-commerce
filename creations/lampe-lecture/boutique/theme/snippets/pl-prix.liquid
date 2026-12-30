@@ -2,10 +2,11 @@
   Un prix en grand, les centimes en petit et en haut.
 
   @param {number} cents - Le prix en centimes
+  @param {boolean} [lot] - true pour écrire que le prix vaut pour les 2 lampes
 
   @example
   {% render 'pl-prix', cents: 4499 %}
 {% enddoc %}
 {%- assign prix = cents | money_without_currency -%}
 {%- assign morceaux = prix | split: ',' -%}
-<p class="pl-prix-a"><span class="visually-hidden">{{ prix }} €</span><span aria-hidden="true">{{ morceaux[0] }}<sup>{{ morceaux[1] | default: '00' }} €</sup></span></p>
+<p class="pl-prix-a"><span class="visually-hidden">{{ prix }} €</span><span aria-hidden="true">{{ morceaux[0] }}<sup>{{ morceaux[1] | default: '00' }} €</sup></span>{% if lot %} <strong class="pl-les-deux">les 2 lampes</strong>{% endif %}</p>

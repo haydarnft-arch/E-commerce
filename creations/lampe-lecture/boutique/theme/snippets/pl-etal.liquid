@@ -17,7 +17,7 @@
   <div class="pl-etal" tabindex="0" role="region" aria-label="Les lots">
     <form method="post" action="{{ routes.cart_add_url }}">
       <a href="{{ lampe.url }}">{% render 'pl-img', nom: 'pagelune-duo.jpg', sizes: '(min-width: 800px) 300px, 60vw' %}<span>PageLune, lot de 2 lampes de lecture à pince</span></a>
-      {% render 'pl-prix', cents: v_duo.price %}
+      {% render 'pl-prix', cents: v_duo.price, lot: true %}
       <p>{{ par_lampe | money_without_currency }} € la lampe</p>
       <p>Livraison incluse</p>
       <input type="hidden" name="id" value="{{ v_duo.id }}"><button type="submit" class="pl-btn pl-achat">Ajouter au panier</button>

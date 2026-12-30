@@ -15,6 +15,8 @@ Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-l
 
 **Audit conversion (30/12, soir), corrections en BROUILLON, attend son oui.** Fiche : promesse « Lisez sans allumer la chambre. » en premier (« Vous lisez, l'autre dort. » ciblait trop les couples, remarque de l'utilisateur ; reste plus bas avec sa photo) ; description et images avant les détails ; sécurité et adresse d'usine en bas ; onglet Avis vide retiré ; cadeau visible dès le premier écran. Reste, hors thème : piles incluses (oui écrit), taille/poids/autonomie mesurés sur la commande d'essai, vraies photos et vidéo de la lampe reçue. Angle à préparer ensuite : cadeau de Saint-Valentin. Leçons ajoutées à la compétence `amazon`.
 
+**« Lot de 2 lampes » (30/12, soir), en BROUILLON avec l'audit ci-dessus.** Son collègue n'avait pas compris que 44,99 € était pour deux lampes. Écrit maintenant sur la photo, dans le titre, à côté du prix (« les 2 lampes »), dans le choix du format, sur le bouton, dans la barre du bas, dans le panier et sur l'accueil. Dire « lot de 2 lampes », pas « duo » seul.
+
 ## PAGELUNE : SITE MONTÉ (28/12, nuit)
 Demande de l'utilisateur : thème neuf, fiche soignée, duo mis en avant. Thème « PageLune » `217351356806` dans la vraie boutique (copie de TurtleZen entièrement réécrite). Rien n'est en ligne : boutique fermée par mot de passe. Ne pas publier sans son oui.
 - Produit `16862378197382` (`lampe-de-lecture-pagelune`) : le duo 44,99 € en premier, une lampe 34,99 €. Actif, nécessaire pour l'aperçu.
