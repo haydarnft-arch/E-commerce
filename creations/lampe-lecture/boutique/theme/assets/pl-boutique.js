@@ -201,3 +201,92 @@ if (ban && !calme.matches) {
   }, 5500);
   ['pointerdown', 'wheel', 'focusin', 'touchstart'].forEach((t) => ban.addEventListener(t, () => clearInterval(tour), { passive: true, once: true }));
 }
+
+// Essayer dans le noir : on tire le cordon, la grande lumière s'éteint, la page reste éclairée.
+const noir = document.getElementById('noir');
+if (noir) {
+  const cordon = noir.querySelector('[data-cordon]');
+  const teinte = (t) => {
+    noir.dataset.teinteNoir = t;
+    noir.querySelectorAll('[data-t]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.t === t)));
+  };
+  const phase = (p) => {
+    noir.dataset.phase = p;
+    delete noir.dataset.regle;
+    cordon.setAttribute('aria-pressed', String(p === 'nuit'));
+    noir.querySelectorAll('[data-quand]').forEach((x) => { x.inert = x.dataset.quand !== p; });
+  };
+  const ouvreNoir = (t) => { phase('jour'); teinte(t); noir.showModal(); };
+  const bascule = () => {
+    phase(noir.dataset.phase === 'jour' ? 'nuit' : 'jour');
+    noir.querySelector('[data-dit-noir]').textContent = noir.dataset.phase === 'nuit' ? "La grande lumière est éteinte. Vous lisez, l'autre dort." : 'La grande lumière est allumée.';
+  };
+  document.querySelectorAll('[data-noir]').forEach((b) => b.addEventListener('click', () => ouvreNoir(b.dataset.noir)));
+  if (location.hash === '#noir') ouvreNoir('chaude');
+  let y = null;
+  cordon.addEventListener('pointerdown', (e) => { y = e.clientY; cordon.setPointerCapture(e.pointerId); cordon.dataset.tenu = ''; });
+  cordon.addEventListener('pointermove', (e) => { if (y !== null) cordon.style.setProperty('--tire', Math.max(0, Math.min(70, e.clientY - y))); });
+  ['pointerup', 'pointercancel'].forEach((t) => cordon.addEventListener(t, () => { y = null; delete cordon.dataset.tenu; cordon.style.setProperty('--tire', 0); }));
+  cordon.addEventListener('click', bascule);
+  noir.querySelector('[data-eteint]').addEventListener('click', () => { bascule(); cordon.focus({ preventScroll: true }); });
+  noir.querySelectorAll('[data-t]').forEach((b) => b.addEventListener('click', () => teinte(b.dataset.t)));
+  noir.querySelector('[data-f]').addEventListener('input', (e) => { noir.dataset.regle = ''; noir.style.setProperty('--f', e.target.value / 100); });
+  noir.querySelector('[data-fermer]').addEventListener('click', () => noir.close());
+}
+
+// Le pacte du lit partagé : la carte se dessine ici, aucun prénom n'est envoyé.
+const pacte = document.querySelector('[data-pacte]');
+if (pacte) {
+  const toile = pacte.querySelector('canvas');
+  const c = toile.getContext('2d');
+  const [lit, dort] = pacte.querySelectorAll('input');
+  const police = getComputedStyle(document.body).fontFamily;
+  const nom = (i) => i.value.trim() || i.placeholder;
+  const ecrit = (texte, x, yy, taille, gras, large, main) => {
+    let t = taille;
+    do { c.font = `${gras} ${t}px ${main || police}`; t -= 2; } while (c.measureText(texte).width > large && t > 20);
+    c.fillText(texte, x, yy);
+  };
+  const dessine = () => {
+    const a = nom(lit);
+    const b = nom(dort);
+    c.fillStyle = '#23305C'; c.fillRect(0, 0, 1080, 1350);
+    c.fillStyle = '#fff'; c.beginPath(); c.roundRect(60, 60, 960, 1230, 24); c.fill();
+    c.fillStyle = '#FFD42E'; c.beginPath(); c.arc(890, 190, 62, 0, 7); c.fill();
+    c.fillStyle = '#fff'; c.beginPath(); c.arc(862, 172, 56, 0, 7); c.fill();
+    c.fillStyle = '#1A2140'; c.textAlign = 'left';
+    ecrit('Le pacte', 130, 210, 92, 700, 620);
+    ecrit('du lit partagé', 130, 310, 92, 700, 820);
+    [[`${a} n'allume plus`, 'la grande lumière.'], [`${b} ne dit plus`, '« Tu éteins ? »'], ['« Encore une page » veut dire', 'une page. Environ.']].forEach((l, i) => {
+      const yy = 440 + i * 190;
+      c.fillStyle = '#FFD42E'; c.beginPath(); c.arc(156, yy - 14, 26, 0, 7); c.fill();
+      c.fillStyle = '#1A2140'; c.textAlign = 'center'; ecrit(String(i + 1), 156, yy + 1, 36, 700, 50);
+      c.textAlign = 'left'; ecrit(l[0], 220, yy, 48, 700, 730); ecrit(l[1], 220, yy + 62, 48, 400, 730);
+    });
+    c.fillStyle = '#5a6070'; ecrit(`Fait au lit, le ${new Date().toLocaleDateString('fr-FR', { day: 'numeric', month: 'long', year: 'numeric' })}`, 130, 1010, 34, 400, 800);
+    c.fillStyle = '#23305C';
+    const main = '"Snell Roundhand","Segoe Script","Dancing Script",cursive';
+    ecrit(a, 130, 1120, 76, 400, 370, main); ecrit(b, 570, 1120, 76, 400, 370, main);
+    c.fillRect(130, 1145, 370, 3); c.fillRect(570, 1145, 370, 3);
+    c.fillStyle = '#5a6070'; ecrit('lit', 130, 1190, 30, 400, 300); ecrit('dort', 570, 1190, 30, 400, 300);
+    c.fillStyle = '#23305C'; ecrit('PageLune', 130, 1254, 36, 700, 300);
+    toile.setAttribute('aria-label', `Le pacte du lit partagé. ${a} n'allume plus la grande lumière. ${b} ne dit plus « Tu éteins ? ». « Encore une page » veut dire une page, environ.`);
+  };
+  dessine();
+  document.fonts?.ready.then(dessine);
+  pacte.addEventListener('input', dessine);
+  pacte.querySelector('[data-garder]').addEventListener('click', () => toile.toBlob(async (blob) => {
+    const f = new File([blob], 'pacte-du-lit-partage.png', { type: 'image/png' });
+    try {
+      if (matchMedia('(pointer: coarse)').matches && navigator.canShare?.({ files: [f] })) await navigator.share({ files: [f] });
+      else {
+        const l = document.createElement('a');
+        l.href = URL.createObjectURL(blob);
+        l.download = f.name;
+        l.click();
+        setTimeout(() => URL.revokeObjectURL(l.href), 4000);
+      }
+    } catch { return; }
+    pacte.querySelector('[data-apres]').hidden = false;
+  }));
+}

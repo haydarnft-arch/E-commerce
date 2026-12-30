@@ -1,0 +1,43 @@
+{% doc %}
+  « Essayer dans le noir » : plein écran. On tire le cordon, la grande lumière s'éteint, la page reste éclairée.
+  S'ouvre avec un bouton [data-noir]. Géré par assets/pl-boutique.js.
+
+  @param {string} prix - Prix du duo
+
+  @example
+  {% render 'pl-noir', prix: '44,99 €' %}
+{% enddoc %}
+<dialog class="pl-noir" id="noir" aria-labelledby="noir-titre" data-phase="jour" data-teinte-noir="chaude">
+  <div class="pl-noir-scene">
+    <div class="pl-noir-photo">
+      {% render 'pl-img', nom: 'pagelune-il-dort.jpg', alt: "Au lit, une personne lit avec la lampe pincée sur son livre, l'autre est couchée à côté", class: 'fond', sizes: '(min-width: 800px) 60vw, 100vw' %}
+      {% render 'pl-img', nom: 'pagelune-il-dort.jpg', class: 'lueur', sizes: '(min-width: 800px) 60vw, 100vw' %}
+      <span class="pl-dit" aria-hidden="true">Tu éteins ?</span>
+      <span class="pl-zz" aria-hidden="true"><i>z</i><i>z</i><i>z</i></span>
+    </div>
+    <button type="button" class="pl-cordon" data-cordon aria-pressed="false" aria-label="Tirer le cordon de la grande lumière"><span></span></button>
+  </div>
+  <button type="button" class="pl-noir-fermer" data-fermer aria-label="Fermer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button>
+  <div class="pl-noir-bas">
+    <p class="visually-hidden" role="status" data-dit-noir></p>
+    <div class="pl-noir-etats">
+      <div data-quand="jour">
+        <h2 class="pl-titre" id="noir-titre">23 h. L'autre voudrait dormir.</h2>
+        <p>Tirez le cordon.</p>
+        <button type="button" class="pl-contour" data-eteint>Éteindre la grande lumière</button>
+      </div>
+      <div data-quand="nuit" inert>
+        <h2 class="pl-titre">Vous lisez. L'autre dort.</h2>
+        <p>Choisissez votre lumière.</p>
+        <div class="pl-teintes" role="group" aria-label="Teinte de la lumière">
+          <button type="button" data-t="chaude" aria-pressed="true">Chaude</button>
+          <button type="button" data-t="froide" aria-pressed="false">Froide</button>
+          <button type="button" data-t="deux" aria-pressed="false">Mélangée</button>
+        </div>
+        <label class="pl-force"><span>Intensité</span><input type="range" min="25" max="100" value="100" data-f></label>
+        <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ all_products['lampe-de-lecture-pagelune'].variants[0].id }}"><button type="submit" class="pl-btn pl-achat">Prendre le duo, {{ prix }}</button></form>
+      </div>
+    </div>
+    <p class="pl-petit">Simulation, pour vous donner une idée.</p>
+  </div>
+</dialog>

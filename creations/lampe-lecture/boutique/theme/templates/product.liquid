@@ -74,10 +74,11 @@
         {% endfor %}
       </div>
         <div class="pl-bulles">
-          {% assign teintes = 'froide,deux,chaude' | split: ',' %}{% for t in teintes %}{% if t == 'froide' %}{% assign tn = 'froide' %}{% elsif t == 'deux' %}{% assign tn = 'mélangée' %}{% else %}{% assign tn = 'chaude' %}{% endif %}<button type="button" data-montre="{{ t }}" aria-label="Essayer la lumière {{ tn }}">{% if t != 'chaude' %}<img src="{{ images['pagelune-froide.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}{% if t != 'froide' %}<img src="{{ images['pagelune-allumee.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}</button>{% endfor %}
+          {% assign teintes = 'froide,deux,chaude' | split: ',' %}{% for t in teintes %}{% if t == 'froide' %}{% assign tn = 'froide' %}{% elsif t == 'deux' %}{% assign tn = 'mélangée' %}{% else %}{% assign tn = 'chaude' %}{% endif %}<button type="button" data-noir="{{ t }}" aria-label="Essayer dans le noir, lumière {{ tn }}">{% if t != 'chaude' %}<img src="{{ images['pagelune-froide.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}{% if t != 'froide' %}<img src="{{ images['pagelune-allumee.jpg'] | image_url: width: 400 }}" alt="" loading="lazy">{% endif %}</button>{% endfor %}
         </div>
+        <button type="button" class="pl-pilule pl-essai" data-noir="chaude">Essayer dans le noir</button>
         {%- assign film = -1 -%}{%- for m in product.media -%}{%- if m.media_type == 'video' and film < 0 -%}{%- assign film = forloop.index0 -%}{%- endif -%}{%- endfor -%}
-        {% if film >= 0 %}<button type="button" class="pl-pilule pl-voir" data-aller="{{ film }}" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg> Voir la vidéo</button>{% else %}<button type="button" class="pl-pilule" data-montre="chaude">Allumer la lampe <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></button>{% endif %}
+        {% if film >= 0 %}<button type="button" class="pl-pilule pl-voir" data-aller="{{ film }}" data-film><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg> Voir la vidéo</button>{% endif %}
       </div>
       <div class="pl-sous-photo">
       {% if product.media.size > 1 %}
@@ -234,6 +235,7 @@
       <li>{% render 'pl-img', nom: 'pagelune-gilet.jpg', alt: 'La lampe pincée sur un gilet éclaire un livre', sizes: '(min-width: 800px) 240px, 50vw' %}<h3>Sans câble</h3><p>Même pincée sur votre gilet, loin de toute prise.</p></li>
     </ul>
     <div class="pl-nuit pl-affiche">{% render 'pl-img', nom: 'pagelune-chacun-son-livre.jpg', alt: 'Deux personnes lisent côte à côte au lit, chacune avec sa lampe', sizes: '(min-width: 1040px) 970px, 100vw' %}<div><h3 class="pl-titre">Chacun sa lumière.</h3><p>Le duo : une lampe de chaque côté du lit, ou une au lit et une dans le sac.</p></div></div>
+    {% render 'pl-pacte', prix: p_duo %}
     <div class="pl-comparatif">
       <h3>Comparer avec ce que vous avez déjà</h3>
       <table class="pl-compare">
@@ -270,4 +272,5 @@
 </section>
 </div>
 
+{% render 'pl-noir', prix: p_duo %}
 <div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}2 lampes, {{ p_duo }}{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span data-suit-sous>{% if est_duo %}Économisez {{ gain | money_without_currency }} €{% else %}Livraison incluse{% endif %}</span></p></div>

@@ -1,0 +1,25 @@
+{% doc %}
+  Le pacte du lit partagé : deux prénoms, une carte à garder ou à envoyer. Dessinée dans le navigateur, rien n'est enregistré.
+
+  @param {string} prix - Prix du duo
+
+  @example
+  {% render 'pl-pacte', prix: '44,99 €' %}
+{% enddoc %}
+<section class="pl-nuit pl-pacte" data-pacte aria-labelledby="pacte-titre">
+  <div>
+    <h3 class="pl-titre" id="pacte-titre">Le pacte du lit partagé</h3>
+    <p>Écrivez vos deux prénoms. La carte est à vous, même sans rien acheter.</p>
+    <div class="pl-pacte-noms">
+      <label>La personne qui lit<input type="text" name="lit" maxlength="14" autocomplete="off" placeholder="Camille"></label>
+      <label>La personne qui dort<input type="text" name="dort" maxlength="14" autocomplete="off" placeholder="Sacha"></label>
+    </div>
+    <button type="button" class="pl-contour" data-garder>Garder la carte</button>
+    <div data-apres hidden>
+      <p role="status">Le pacte est prêt. Il ne manque que les lampes.</p>
+      <form method="post" action="{{ routes.cart_add_url }}"><input type="hidden" name="id" value="{{ all_products['lampe-de-lecture-pagelune'].variants[0].id }}"><button type="submit" class="pl-btn pl-achat">Prendre le duo, {{ prix }}</button></form>
+    </div>
+    <p class="pl-petit">Vos prénoms restent sur votre appareil.</p>
+  </div>
+  <canvas width="1080" height="1350" role="img" aria-label="Aperçu de la carte"></canvas>
+</section>
