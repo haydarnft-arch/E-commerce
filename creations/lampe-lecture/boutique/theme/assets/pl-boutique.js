@@ -93,6 +93,7 @@ if (suit) {
     const r = e.target.closest?.('input[name=Formule]');
     if (!r) return;
     suit.querySelector('[data-suit-nom]').textContent = r.dataset.nom;
+    suit.querySelector('[data-suit-sous]').textContent = r.dataset.sous;
   });
 }
 

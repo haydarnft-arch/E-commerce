@@ -7,7 +7,7 @@
 
 ## PAGELUNE : ÉTAT AU 30/12 (soir)
 Thème PageLune `217351356806` maintenant EN LIGNE (rôle MAIN, pas publié par Claude), boutique nommée PageLune, toujours fermée par mot de passe. Thème TurtleZen `217163006342` absent de la liste (copie du code dans le dépôt). Thème inconnu « Vestes – fiche produit » : ne pas toucher. Modifier le thème en ligne : `theme_bash` + `theme_commit`, publier avec son oui seulement.
-Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-lecture/lancement/analyse-30-12.md`. Attend son oui : passer les 2 produits et 10 pages TurtleZen en brouillon.
+Analyse complète, chances sur 7 jours et points à régler : `creations/lampe-lecture/lancement/analyse-30-12.md`. Attend son oui : (1) publier les 3 corrections de conversion enregistrées dans le thème PageLune (voir la fin de l'analyse) ; (2) passer les 2 produits et 10 pages TurtleZen en brouillon.
 
 ## PAGELUNE : SITE MONTÉ (28/12, nuit)
 Demande de l'utilisateur : thème neuf, fiche soignée, duo mis en avant. Thème « PageLune » `217351356806` dans la vraie boutique (copie de TurtleZen entièrement réécrite). Rien n'est en ligne : boutique fermée par mot de passe. Ne pas publier sans son oui.

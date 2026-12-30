@@ -18,7 +18,6 @@
       assign duos = duos | plus: ligne.quantity
     endif
   endfor
-  assign ecart = v_duo.price | minus: v_un.price
   assign moins = v_un.price | times: 2 | minus: v_duo.price
 -%}
 {%- if duos == 0 and unites > 0 and unites < 3 and v_duo.available -%}
@@ -26,7 +25,7 @@
   {% render 'pl-img', nom: 'pagelune-duo.jpg', sizes: '96px' %}
   <div>
     {%- if unites == 1 -%}
-      <p><strong>Et l'autre côté du lit ?</strong> La deuxième pour {{ ecart | money_without_currency | remove: ',00' }} € de plus.</p>
+      <p><strong>Et l'autre côté du lit ?</strong> Avec le duo, vous économisez {{ moins | money_without_currency }}&nbsp;€.</p>
     {%- else -%}
       <p><strong>Prenez plutôt le duo.</strong> Les mêmes lampes, {{ moins | money_without_currency }} € de moins.</p>
     {%- endif -%}

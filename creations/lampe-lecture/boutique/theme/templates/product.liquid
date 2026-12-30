@@ -104,8 +104,8 @@
           <s-variant-picker class="block" data-updated-message="{{ 'accessibility.variant_updated' | t }}" data-error-message="{{ 'accessibility.update_error' | t | escape }}" data-product-id="{{ product.id }}" data-product-title="{{ product.title | escape }}" data-product-handle="{{ product.handle }}">
             <fieldset class="pl-formats">
               <legend>Format : <strong>{% if est_duo %}le duo, 2 lampes{% else %}une seule lampe{% endif %}</strong></legend>
-              <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="2 lampes, {{ p_duo }}" {% if est_duo %}checked{% endif %}><strong>Le duo, 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe</small></label>
-              <label class="pl-format" for="formule-une"><input type="radio" id="formule-une" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" data-nom="1 lampe, {{ p_un }}" {% unless est_duo %}checked{% endunless %}><strong>Une seule lampe</strong><span>{{ p_un }}</span><small>Rien que pour vous</small></label>
+              <label class="pl-format" for="formule-duo"><input type="radio" id="formule-duo" name="Formule" value="{{ v_duo.title | escape }}" data-variant-id="{{ v_duo.id }}" data-nom="2 lampes, {{ p_duo }}" data-sous="Économisez {{ gain | money_without_currency }} €" {% if est_duo %}checked{% endif %}><strong>Le duo, 2 lampes</strong><span>{{ p_duo }}</span><small>{{ par_lampe | money_without_currency }} € la lampe</small></label>
+              <label class="pl-format" for="formule-une"><input type="radio" id="formule-une" name="Formule" value="{{ v_un.title | escape }}" data-variant-id="{{ v_un.id }}" data-nom="1 lampe, {{ p_un }}" data-sous="Livraison incluse" {% unless est_duo %}checked{% endunless %}><strong>Une seule lampe</strong><span>{{ p_un }}</span><small>Rien que pour vous</small></label>
             </fieldset>
             <p data-variant-picker-error hidden class="text-sm text-sale">{{ 'accessibility.update_error' | t }}</p>
           </s-variant-picker>
@@ -270,4 +270,4 @@
 </section>
 </div>
 
-<div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}2 lampes, {{ p_duo }}{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span>Livraison incluse</span></p></div>
+<div class="pl-suit" inert><button type="button" class="pl-btn pl-achat">Ajouter au panier</button><p><strong data-suit-nom>{% if est_duo %}2 lampes, {{ p_duo }}{% else %}1 lampe, {{ p_un }}{% endif %}</strong><span data-suit-sous>{% if est_duo %}Économisez {{ gain | money_without_currency }} €{% else %}Livraison incluse{% endif %}</span></p></div>

@@ -24,3 +24,11 @@ Milieu : 4 ventes. Équilibre : 16 ventes, soit 3 acheteurs pour 100 clics à 0,
 5. **Piles :** demander un oui écrit au vendeur. Si elles sont incluses, le dire sur la fiche et corriger les conditions de vente, qui disent « pas fournies ».
 6. **Délai Google :** premier contrôle des produits jusqu'à 3 à 5 jours ouvrés, boutique ouverte. Ouvrir le 12 ne veut pas dire pub le 12.
 7. **Images faites par IA :** Google demande de garder leur marque cachée ; vérifier que les images envoyées l'ont.
+
+## Parcours d'achat (conversion), revu le 30/12
+Corrigé en brouillon dans le thème (à publier avec son oui) :
+- Panier avec une seule lampe : la phrase refusée « La deuxième pour 10 € de plus » était encore là. Remplacée par « Avec le duo, vous économisez 24,99 € ».
+- Bouton du panier : « (1 article) » enlevé, trompeur pour un lot de 2 lampes.
+- Bouton qui suit sur téléphone : « Économisez 24,99 € » à la place de « Livraison incluse », déjà écrit en haut.
+Vérifié : achat sans compte autorisé ; panier plein vu dans une imitation hors Shopify seulement.
+Reste, dans l'ordre : paiement (carte, PayPal, Apple Pay), réponse sur les piles, taille et poids, commande d'essai.

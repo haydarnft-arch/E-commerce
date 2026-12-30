@@ -55,7 +55,7 @@
           <p class="pl-petit pb-4 m-0">Livraison estimée <strong>{{ quand }}</strong></p>
           {%- comment -%} Checkout button {%- endcomment -%}
           <span id="checkout-description" class="sr-only">{{ 'cart.checkout_description' | t }}</span>
-          {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}Passer la commande ({{ cart.item_count }} article{% if cart.item_count > 1 %}s{% endif %}){% endblock %}
+          {% block 'button', type: 'submit', name: 'checkout', variant: 'button-primary', class: 'w-full h-11 text-sm rounded-button', attributes: 'aria-describedby="checkout-description"' %}Passer la commande{% endblock %}
           <p class="pl-cartes">{% for type in shop.enabled_payment_types %}{{ type | payment_type_svg_tag }}{% endfor %}</p>
 
           {%- comment -%} Additional checkout buttons are server-rendered by Shopify when accelerated checkout methods are available. The platform class is required by Shopify's injected markup. {%- endcomment -%}
