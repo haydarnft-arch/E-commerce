@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Vander, maquette de la refonte</title>
+<meta name="claude:search" content="Maquette cliquable d'une boutique de mode homme : accueil, fiche produit et panier d'un ensemble gilet réversible et pantalon, avec haut en option et lot de deux. Fond blanc, noir et orange, grandes photos portées.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..900&display=swap">
+<style>
+*{box-sizing:border-box;min-width:0}
+:root{--o:#ff5b14;--k:#111;--g:#f0f0f1;--l:#d5d5d8;--m:#5c5c62}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:#fff;color:var(--k);color-scheme:light;font:16px/1.5 Archivo,Arial,sans-serif;overflow-x:clip}
+h1,h2,h3,p{margin:0}h1,h2,.logo{font-stretch:118%;font-weight:850;line-height:1.02;letter-spacing:-.02em;text-wrap:balance}
+h1{font-size:clamp(34px,4.6vw,60px)}h2{font-size:clamp(28px,3.6vw,46px)}h3{font-size:18px;font-weight:750}
+img{display:block;max-width:100%}button{font:inherit;color:inherit;cursor:pointer}a{color:inherit}
+:focus-visible{outline:3px solid #1d5cff;outline-offset:2px}
+.w{max-width:1240px;margin:auto;padding:0 20px}.s{padding:64px 0}
+.note{background:#e9e9ff;font-size:13px;text-align:center;padding:6px 16px}
+.bar{background:var(--k);color:#fff;text-align:center;font-size:14px;font-weight:650;padding:9px 16px}
+header{position:sticky;top:0;z-index:20;background:#fff;border-bottom:1px solid var(--l)}
+header .w{display:flex;align-items:center;gap:26px;height:62px}.logo{font-size:25px;text-decoration:none;border:0;background:none;padding:0}
+nav{display:flex;gap:22px;margin-left:auto}nav a{text-decoration:none;font-weight:600;font-size:15px;padding:12px 0}nav a:hover{text-decoration:underline}
+.cb{border:0;background:var(--k);color:#fff;border-radius:6px;height:44px;padding:0 16px;font-weight:700}
+.b{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:58px;border:0;border-radius:8px;font-weight:800;font-size:18px;text-decoration:none;padding:10px 20px;transition:transform .12s}
+.b:active{transform:scale(.98)}.bo{background:var(--o);color:var(--k)}.bo:hover{background:#ff7437}.bk{background:var(--k);color:#fff}.bk:hover{background:#333}
+.hero{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);background:var(--o)}
+.ht{padding:56px 40px 56px max(20px,calc((100vw - 1200px)/2));display:flex;flex-direction:column;justify-content:center;gap:20px}
+.ht p{font-size:19px;max-width:32em}.ht .b{max-width:380px}.pr{font-size:17px;font-weight:650}.pr b{font-size:30px;font-weight:850;font-stretch:115%}
+.hp{display:grid;grid-template-columns:repeat(3,1fr);background:var(--g)}.hp img{width:100%;height:min(640px,72vh);object-fit:cover;object-position:50% 12%}
+.facts{display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid var(--l)}.facts div{padding:20px;font-weight:650;border-right:1px solid var(--l)}.facts div:last-child{border:0}.facts span{display:block;font-weight:400;color:var(--m);font-size:15px}
+.rack{background:var(--g);padding:60px 0 44px;overflow:hidden}.rail{display:flex;gap:26px;overflow-x:auto;scroll-snap-type:x proximity;padding:0 max(20px,calc((100vw - 1200px)/2)) 12px;margin-top:34px;position:relative}
+.rail::before{content:"";position:absolute;left:0;top:10px;width:1700px;height:7px;background:var(--k)}
+.pc{flex:0 0 212px;scroll-snap-align:center;border:0;background:none;text-align:center;padding:0;position:relative}
+.pc::before{content:"";display:block;width:16px;height:44px;border:4px solid var(--k);border-bottom:0;border-left-color:transparent;border-radius:12px 12px 0 0;margin:0 auto -14px;position:relative}
+.pc img{height:320px;margin:auto;transition:transform .35s;transform-origin:50% -30px;position:relative}.pc:hover img{transform:rotate(-3deg)}.pc b{display:block;margin-top:14px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 18px;margin-top:32px}
+.card a{text-decoration:none}.card a:not(.b){display:block}.card .ph{position:relative;background:var(--g);aspect-ratio:4/5;overflow:hidden;border-radius:8px}.card img{width:100%;height:100%;object-fit:cover;object-position:50% 10%}.card .ph img+img{position:absolute;inset:0;opacity:0;transition:opacity .25s}.card:hover .ph img+img{opacity:1}
+.card h3{margin-top:12px}.card .b{min-height:48px;font-size:16px;margin-top:10px}
+.cmp{background:var(--k);color:#fff}.cmp .w{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}.cmp p{margin:18px 0 26px;font-size:18px;color:#ddd;max-width:34em}
+.sl{position:relative;background:#e7e2d8;border-radius:10px;aspect-ratio:1/1.05;overflow:hidden;color:#111}.sl img{position:absolute;inset:6% 0;height:88%;width:100%;object-fit:contain}.sl .top{position:absolute;inset:0;background:#fff;clip-path:inset(0 0 0 var(--x,50%))}.sl i{position:absolute;top:0;bottom:0;left:var(--x,50%);width:4px;margin-left:-2px;background:var(--o)}
+.sl input{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:ew-resize;margin:0;touch-action:pan-y}.sl:has(input:focus-visible){outline:3px solid #7ea2ff}
+.kn{position:absolute;left:var(--x,50%);top:50%;translate:-50% -50%;background:var(--o);width:52px;height:52px;border-radius:50%;display:grid;place-items:center;font-weight:850;font-size:20px}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:30px}.pair>div{background:var(--g);border-radius:10px;padding:28px}.pair strong{display:block;font-size:clamp(34px,5vw,58px);font-weight:850;font-stretch:115%;line-height:1.1;margin:8px 0}.pair .hot{background:var(--o)}.pair .b{margin-top:18px}
+.prod{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:44px;padding-top:26px;align-items:start}
+.gal{display:grid;grid-template-columns:76px minmax(0,1fr);gap:12px;position:sticky;top:84px}.th{display:grid;gap:10px;align-content:start}.th button{padding:0;border:2px solid transparent;border-radius:7px;overflow:hidden;background:var(--g)}.th button[aria-pressed=true]{border-color:var(--k)}.th img{width:100%;aspect-ratio:3/4;object-fit:cover}
+.big{background:var(--g);border-radius:10px;overflow:hidden}.big img{width:100%;max-height:calc(100vh - 110px);object-fit:cover;object-position:50% 10%}
+.buy{display:grid;gap:18px}.buy h1{font-size:clamp(28px,3vw,40px)}.nm{color:var(--m)}.price{font-size:38px;font-weight:850;font-stretch:112%;line-height:1}.price small{font:500 15px Archivo;color:var(--m)}
+fieldset{border:0;padding:0;margin:0}legend{padding:0;font-weight:750;margin-bottom:9px;width:100%}
+.sw{display:flex;gap:10px;flex-wrap:wrap}.sw button{width:46px;height:46px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px var(--l)}.sw button[aria-pressed=true]{box-shadow:0 0 0 3px var(--k)}
+.sz{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}.sz button{height:50px;border:1.5px solid var(--l);background:#fff;border-radius:7px;font-weight:750}.sz button:hover{border-color:var(--k)}.sz button[aria-pressed=true]{background:var(--k);color:#fff;border-color:var(--k)}
+.er{color:#b51200;font-weight:700;font-size:15px}.lk{border:0;background:none;text-decoration:underline;padding:8px 0;font-size:15px}
+.opt{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:center;border:2px solid var(--l);border-radius:10px;padding:14px 16px;cursor:pointer}.opt:has(input:checked){border-color:var(--k);background:#fff4ee}.opt input{width:22px;height:22px;accent-color:var(--o)}.opt span span{display:block;color:var(--m);font-size:14px}.opt b{font-size:17px}.opts{display:grid;gap:9px}
+.tag{display:inline-block!important;background:var(--o);color:var(--k)!important;font-weight:750;font-size:13px!important;border-radius:4px;padding:1px 8px;margin-top:4px}
+.two{background:var(--g);border-radius:10px;padding:16px;display:grid;gap:14px}.ok{display:grid;gap:7px;font-size:15px}.ok div{display:flex;gap:9px}.ok div::before{content:"✓";font-weight:850;color:#b93600}
+.act{display:grid;gap:10px}details{border-top:1px solid var(--l)}details:last-child{border-bottom:1px solid var(--l)}summary{font-weight:750;padding:15px 0;cursor:pointer}details p,details ul{padding:0 0 16px;margin:0;color:#333}details ul{padding-left:20px}
+.trip{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:30px}.trip img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:50% 8%;border-radius:10px;background:var(--g)}.trip h3{margin:12px 0 4px}
+.faq{display:grid;grid-template-columns:4fr 8fr;gap:44px}
+footer{background:var(--k);color:#fff;padding:40px 0 110px}footer .w{display:flex;flex-wrap:wrap;gap:14px 30px;align-items:center}footer span{color:#bbb}
+.stick{position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--l);padding:10px 16px calc(10px + env(safe-area-inset-bottom));display:flex;gap:14px;align-items:center;justify-content:center;z-index:15;transform:translateY(110%);transition:transform .25s;visibility:hidden}.stick.on{transform:none;visibility:visible}.stick .b{max-width:340px;min-height:52px}.stick div{line-height:1.2}
+dialog{border:0;padding:0;color:inherit}dialog::backdrop{background:#0009}#cart{margin:0 0 0 auto;height:100dvh;max-height:none;width:min(440px,100vw);max-width:none}.ci{display:flex;flex-direction:column;height:100%}.hd{display:flex;justify-content:space-between;align-items:center;padding:14px 20px;border-bottom:1px solid var(--l);font-weight:850;font-size:21px}.x{width:44px;height:44px;border:0;background:none;font-size:26px}
+.ln{display:grid;grid-template-columns:78px 1fr auto;gap:14px;padding:16px 0;border-bottom:1px solid var(--l);font-size:15px}.ln img{width:78px;height:98px;object-fit:cover;object-position:50% 10%;border-radius:6px}.items{flex:1;overflow:auto;padding:0 20px}.up{background:#fff0e8;border-radius:10px;padding:14px;margin:16px 0;display:grid;gap:10px}.up .b{min-height:46px;font-size:16px}.ft{padding:16px 20px;border-top:1px solid var(--l);display:grid;gap:10px}.rw{display:flex;justify-content:space-between}.rw.t{font-size:22px;font-weight:850}
+#guide{border-radius:12px;padding:24px;width:min(460px,92vw)}
+[hidden]{display:none!important}
+@media(max-width:820px){nav{display:none}header .cb{margin-left:auto}.hero,.cmp .w,.prod,.faq{grid-template-columns:minmax(0,1fr)}.hp{order:-1;grid-template-columns:1fr 1fr}.hp img{height:50vh}.hp img:nth-child(3){display:none}.ht{padding:26px 20px 34px;gap:14px}.ht p{font-size:17px}.ht .b{max-width:none}.facts{grid-template-columns:1fr 1fr}.facts div{border-bottom:1px solid var(--l);padding:14px 16px}.facts div:nth-child(2){border-right:0}.grid{grid-template-columns:1fr 1fr;gap:24px 12px}.s{padding:46px 0}.card .b{font-size:15px;padding:8px}.pair{grid-template-columns:1fr}.pc{flex-basis:176px}.pc img{height:266px}
+.prod{padding:0;gap:20px}.gal{position:static;grid-template-columns:minmax(0,1fr);margin:0 -20px}.big{border-radius:0;order:-1}.big img{aspect-ratio:1/1.05;max-height:none}.th{display:flex;padding:0 20px}.th button{flex:0 0 58px}.trip{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin-inline:-20px;padding-inline:20px}.trip>div{flex:0 0 76%;scroll-snap-align:center}.faq{gap:20px}.cmp .w{gap:28px}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style></head><body>
+<p class="note">Maquette à valider : rien n'est en ligne, les boutons de paiement sont factices.</p>
+<div class="bar">Livraison offerte en France · 2ᵉ ensemble à -20 %</div>
+<header><div class="w"><a class="logo" href="#accueil">VANDER</a><nav><a href="#ensemble">L'ensemble gilet + pantalon</a><a href="#accueil" data-to="couleurs">Les 6 couleurs</a><a href="#accueil" data-to="questions">Questions</a></nav><button class="cb" id="open">Panier (<span id="n">0</span>)</button></div></header>
+
+<main id="home">
+<section class="hero"><div class="ht"><h1>Une tenue complète. Deux looks.</h1><p>Le gilet réversible et son pantalon assorti. Vous le mettez côté couleur, vous le retournez côté clair : la tenue change.</p><div class="pr"><b>99,99 €</b> le gilet + le pantalon<br><span style="font-weight:500;font-size:15px">Haut assorti en option, +20 €</span></div><a class="b bk" href="#ensemble">Choisir ma couleur</a></div>
+<div class="hp"><img src="img/kaki-2.jpg" alt="Homme en ensemble kaki, gilet ouvert sur la face claire"><img src="img/noir-1.jpg" alt="Homme en ensemble noir"><img src="img/bordeaux-1.jpg" alt="Homme en ensemble bordeaux"></div></section>
+<div class="w facts"><div>Livraison offerte<span>En France, avec suivi</span></div><div>14 jours pour changer d'avis<span>Dès la réception</span></div><div>Du S au XXL<span>Coupe ajustée</span></div><div>Paiement sécurisé<span>Sur Shopify</span></div></div>
+<section class="rack"><div class="w"><h2>Décrochez le vôtre</h2></div><div class="rail" id="rail" tabindex="0" aria-label="Portant des six gilets"></div></section>
+<section class="s"><div class="w" id="couleurs"><h2>L'ensemble gilet + pantalon</h2><p style="margin-top:10px">Six couleurs, un seul prix. Le haut se rajoute si vous le voulez.</p><div class="grid" id="grid"></div></div></section>
+<section class="s cmp"><div class="w"><div><h2>Retournez-le. C'est un autre gilet.</h2><p>Kaki d'un côté, clair de l'autre. Glissez le curseur pour voir les deux faces.</p><a class="b bo" href="#ensemble" style="max-width:360px">Je veux les deux faces</a></div><div class="sl"><img src="img/kaki-face.webp" alt="Gilet porté côté kaki"><div class="top"><img src="img/kaki-clair.webp" alt="Le même gilet retourné côté clair"></div><i></i><div class="kn" aria-hidden="true">↔</div><input type="range" min="4" max="96" value="50" id="cmp" aria-label="Comparer les deux faces du gilet"></div></div></section>
+<section class="s"><div class="w"><h2>Deux ensembles, quatre looks</h2><div class="pair"><div><h3>1 ensemble</h3><strong>99,99 €</strong>Gilet réversible + pantalon<a class="b bk" href="#ensemble">Prendre un ensemble</a></div><div class="hot"><h3>2 ensembles, couleurs au choix</h3><strong>179,98 €</strong>Vous économisez 20 €, soit 89,99 € l'ensemble<a class="b bk" href="#ensemble" data-pack="2">Prendre le lot de 2</a></div></div></div></section>
+</main>
+
+<main id="page" hidden><div class="w"><div class="prod"><div class="gal"><div class="th" id="th"></div><div class="big"><img id="big" src="img/kaki-1.jpg" alt=""></div></div>
+<div class="buy"><div><h1>Deux looks dans un seul ensemble.</h1><p class="nm" id="nm" style="margin-top:8px"></p></div><div class="price"><span id="p"></span> <small id="ps"></small></div>
+<fieldset><legend>Couleur : <span id="cn"></span></legend><div class="sw" id="sw"></div></fieldset>
+<fieldset id="szf"><legend>Votre taille</legend><div class="sz" id="sz"></div><p class="er" id="er" role="alert" hidden>Choisissez votre taille pour continuer.</p><button class="lk" id="gb">Quelle taille prendre ?</button></fieldset>
+<label class="opt"><input type="checkbox" id="haut"><span><b>Ajouter le haut assorti</b><span>Manches longues, celui des photos. Tenue complète en 3 pièces.</span></span><b>+20 €</b></label>
+<fieldset><legend>Combien d'ensembles ?</legend><div class="opts"><label class="opt"><input type="radio" name="q" value="1" checked><span><b>1 ensemble</b><span>Livraison offerte</span></span><b id="q1"></b></label><label class="opt"><input type="radio" name="q" value="2"><span><b>2 ensembles</b><span id="q2s"></span><span class="tag">2ᵉ à -20 %</span></span><b id="q2"></b></label></div></fieldset>
+<div class="two" id="two" hidden><b>Votre 2ᵉ ensemble</b><div class="sw" id="sw2"></div><div class="sz" id="sz2"></div></div>
+<div class="act"><button class="b bo" id="add">Ajouter au panier</button><button class="b bk" id="now">Acheter maintenant</button></div>
+<div class="ok"><div><span>Livraison offerte, estimée <b id="dt"></b></span></div><div>14 jours pour changer d'avis après réception</div><div>Une question ? Réponse par e-mail</div></div>
+<div><details open><summary>Ce que vous recevez</summary><ul><li>1 gilet réversible sans manches, col montant et zip</li><li>1 pantalon assorti, coupe ajustée, avec poches</li><li id="rh">Le haut n'est pas compris : ajoutez-le pour 20 €</li></ul></details><details><summary>Matière et entretien</summary><p>Gilet et pantalon en 100 % polyester, toucher souple. Lavage à 30 °C à l'envers, pas de sèche-linge.</p></details><details><summary>Livraison et retours</summary><p>Préparé à la commande, livré en 10 à 15 jours ouvrés avec numéro de suivi. Vous avez 14 jours après réception pour nous le renvoyer ; le retour est à votre charge.</p></details></div></div></div>
+<section class="s"><h2>Trois façons de le porter</h2><div class="trip"><div><img src="img/kaki-1.jpg" alt="Gilet kaki porté côté couleur"><h3>Côté couleur</h3>Ton sur ton avec le pantalon.</div><div><img src="img/kaki-3.jpg" alt="Gilet kaki porté côté clair"><h3>Côté clair</h3>Le même gilet, retourné.</div><div><img src="img/kaki-2.jpg" alt="Gilet kaki ouvert"><h3>Ouvert</h3>Les deux faces se voient.</div></div></section></div></main>
+
+<section class="s" style="background:var(--g)"><div class="w faq" id="questions"><h2>Avant de commander</h2><div><details><summary>Le haut est-il compris ?</summary><p>L'ensemble comprend le gilet et le pantalon. Le haut manches longues des photos s'ajoute en un clic pour 20 €.</p></details><details><summary>Le pantalon est-il aussi réversible ?</summary><p>Non, seul le gilet se retourne.</p></details><details><summary>Quand vais-je le recevoir ?</summary><p>En 10 à 15 jours ouvrés. Vous recevez un numéro de suivi par e-mail dès l'expédition.</p></details><details><summary>Et si la taille ne va pas ?</summary><p>Vous avez 14 jours après réception pour le renvoyer et être remboursé. Le retour est à votre charge.</p></details><details><summary>Pourquoi « hollandais » ?</summary><p>C'est le nom du style : gilet zippé et pantalon assorti. Ce n'est pas le lieu de fabrication.</p></details></div></div></section>
+<footer><div class="w"><a class="logo" href="#accueil">VANDER</a><span>Une tenue complète. Deux looks.</span><span>Livraison</span><span>Retours</span><span>Conditions de vente</span><span>Mentions légales</span><span>Contact</span></div></footer>
+<div class="stick" id="stick"><div><b id="sp"></b><br><small id="sn"></small></div><button class="b bo" id="sadd">Ajouter au panier</button></div>
+<dialog id="cart" aria-label="Panier"><div class="ci"><div class="hd">Votre panier<button class="x" data-x aria-label="Fermer">×</button></div><div class="items" id="items"></div><div class="ft" id="ft"></div></div></dialog>
+<dialog id="guide"><h2 style="font-size:28px">Quelle taille prendre ?</h2><p style="margin:14px 0">La coupe est ajustée : prenez votre taille habituelle. Entre deux tailles, prenez celle du dessus.</p><p class="note" style="text-align:left;border-radius:8px">Maquette : le tableau en centimètres viendra ici, avec les mesures de ton échantillon.</p><button class="b bk" data-x style="margin-top:16px">J'ai compris</button></dialog>
+<script>{
+const $=i=>document.getElementById(i),C=[['kaki','Kaki','#4b4f2c'],['noir','Noir','#161616'],['marine','Bleu marine','#1a2036'],['gris','Gris','#5b5b5e'],['marron','Marron','#432820'],['bordeaux','Bordeaux','#5c1a30']],Z=['S','M','L','XL','XXL'],B=9999,H=2000;
+const e=c=>(c/100).toFixed(2).replace('.',',')+' €',nom=k=>C.find(c=>c[0]===k)[1];
+const T=['de face','gilet ouvert','côté clair','de dos'],vues=k=>[1,2,3,4].filter(n=>!(k==='marron'&&n===3));
+let s={c:'kaki',z:'',c2:'noir',z2:'',h:false,q:1},cart=[];
+const u=()=>B+(s.h?H:0),dis=l=>[...l].sort((a,b)=>b-a).reduce((t,x,i)=>t+(i%2?Math.round(x*.2):0),0),tot=()=>s.q===2?2*u()-dis([u(),u()]):u();
+$('rail').innerHTML=C.map(c=>`<button class="pc" data-c="${c[0]}"><img src="img/${c[0]}-g.webp" alt="Gilet réversible ${c[1]}"><b>${c[1]}</b></button>`).join('');
+$('grid').innerHTML=C.map(c=>`<div class="card"><a href="#ensemble" data-c="${c[0]}"><div class="ph"><img src="img/${c[0]}-1.jpg" alt="Ensemble ${c[1]} de face"><img loading="lazy" src="img/${c[0]}-2.jpg" alt=""></div><h3>Ensemble ${c[1]}</h3>99,99 € <small>haut en option</small></a><a class="b bo" href="#ensemble" data-c="${c[0]}">Choisir ma taille</a></div>`).join('');
+const sw=(id,k)=>$(id).innerHTML=C.map(c=>`<button type="button" data-k="${k}" data-v="${c[0]}" aria-label="${c[1]}" aria-pressed="${s[k]===c[0]}" style="background:${c[2]}"></button>`).join('');
+const sz=(id,k)=>$(id).innerHTML=Z.map(z=>`<button type="button" data-k="${k}" data-v="${z}" aria-pressed="${s[k]===z}">${z}</button>`).join('');
+const vue=n=>{$('big').src=`img/${s.c}-${n}.jpg`;$('big').alt=`Ensemble ${nom(s.c)}, ${T[n-1]}`;$('th').querySelectorAll('button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.n==n))};
+const draw=()=>{sw('sw','c');sz('sz','z');sw('sw2','c2');sz('sz2','z2');$('cn').textContent=nom(s.c);$('nm').textContent=`Ensemble hollandais homme, gilet réversible + pantalon${s.h?' + haut':''}`;
+$('p').textContent=e(tot());$('ps').textContent=s.q===2?`soit ${e(tot()/2)} l'ensemble`:s.h?'gilet + pantalon + haut':'gilet + pantalon';$('q1').textContent=e(u());$('q2').textContent=e(2*u()-dis([u(),u()]));$('q2s').textContent=`Vous économisez ${e(dis([u(),u()]))}`;
+$('two').hidden=s.q<2;$('rh').textContent=s.h?'1 haut assorti à manches longues':"Le haut n'est pas compris : ajoutez-le pour 20 €";$('add').textContent=$('sadd').textContent=`Ajouter au panier`;$('sp').textContent=e(tot());$('sn').textContent=s.q===2?'Lot de 2 ensembles':`${nom(s.c)}${s.z?', '+s.z:''}`;$('er').hidden=!s.err};
+const thumbs=()=>{if(s.c2===s.c){s.c2=s.c==='noir'?'kaki':'noir';s.z2=''}$('th').innerHTML=vues(s.c).map(n=>`<button data-n="${n}" aria-label="Voir ${T[n-1]}"><img src="img/${s.c}-${n}.jpg" alt=""></button>`).join('');vue(1)};
+const sync=()=>{$('haut').checked=s.h;document.querySelector(`[name=q][value="${s.q}"]`).checked=true;draw()};
+const route=()=>{const p=location.hash==='#ensemble';$('home').hidden=p;$('page').hidden=!p;scrollTo({top:0,behavior:'instant'});stick()};
+const rc=()=>{const L=cart.map(l=>B+(l.h?H:0)),d=dis(L),i=cart.findIndex(l=>!l.h),t=L.reduce((a,b)=>a+b,0);$('n').textContent=cart.length;
+$('items').innerHTML=cart.length?cart.map((l,j)=>`<div class="ln"><img src="img/${l.c}-1.jpg" alt=""><div><b>Ensemble ${nom(l.c)}</b><br>Taille ${l.z}<br>Gilet + pantalon${l.h?' + haut':''}<br><button class="lk" data-del="${j}">Retirer</button></div><b>${e(L[j])}</b></div>`).join('')+(i>=0?`<div class="up"><div><b>Complétez l'ensemble ${nom(cart[i].c)}</b><br>Le haut assorti, en taille ${cart[i].z}.</div><button class="b bk" data-h="${i}">Ajouter le haut, +20 €</button></div>`:'')+(cart.length%2?`<div class="up"><div><b>Le 2ᵉ ensemble est à -20 %</b><br>Choisissez une autre couleur.</div><button class="b bk" data-more>Choisir le 2ᵉ</button></div>`:''):'<p style="padding:30px 0">Votre panier est vide.</p>';
+$('ft').hidden=!cart.length;$('ft').innerHTML=(d?`<div class="rw"><span>2ᵉ ensemble à -20 %</span><b>-${e(d)}</b></div>`:'')+`<div class="rw"><span>Livraison</span><b>Offerte</b></div><div class="rw t"><span>Total</span><span>${e(t-d)}</span></div><button class="b bo" id="pay">Valider ma commande</button><small id="pm">Livraison estimée ${$('dt').textContent}</small>`};
+const show=()=>{rc();if(!$('cart').open)$('cart').showModal()};
+const add=()=>{if(!s.z||(s.q===2&&!s.z2)){s.err=true;draw();$(s.z?'two':'szf').scrollIntoView({block:'center'});$('er').textContent=s.z?'Choisissez la taille du 2ᵉ ensemble pour continuer.':'Choisissez votre taille pour continuer.';return}
+cart.push({c:s.c,z:s.z,h:s.h});if(s.q===2)cart.push({c:s.c2,z:s.z2,h:s.h});show()};
+const stick=()=>{const r=$('add').getBoundingClientRect(),on=!$('page').hidden&&(r.bottom<60||r.top>innerHeight);$('stick').classList.toggle('on',on)};
+document.addEventListener('click',ev=>{const t=ev.target.closest('[data-c],[data-k],[data-n],[data-x],[data-del],[data-h],[data-more],[data-pack],[data-to]');if(ev.target.id==='pay')$('pm').textContent='Maquette : ici, le client arrive sur le paiement Shopify.';if(!t)return;const d=t.dataset;
+if(d.c){s.c=d.c;s.z='';thumbs();draw();location.hash='ensemble'}
+if(d.pack){s.q=2;sync()}
+if(d.k){s[d.k]=d.v;s.err=false;if(d.k==='c')thumbs();const f=document.activeElement===t;draw();if(f)document.querySelector(`[data-k="${d.k}"][data-v="${d.v}"]`).focus()}
+if(d.n)vue(+d.n);if('x'in d)t.closest('dialog').close();
+if(d.del){cart.splice(+d.del,1);rc()}if(d.h){cart[+d.h].h=true;rc()}
+if('more'in d){$('cart').close();s.q=1;s.z='';sync();location.hash='ensemble'}
+if(d.to){ev.preventDefault();if(d.to==='couleurs'){location.hash='accueil'}setTimeout(()=>$(d.to).scrollIntoView(),80)}});
+$('haut').onchange=x=>{s.h=x.target.checked;draw()};document.querySelectorAll('[name=q]').forEach(r=>r.onchange=()=>{s.q=+r.value;draw()});
+$('add').onclick=$('now').onclick=$('sadd').onclick=add;$('open').onclick=show;$('gb').onclick=()=>$('guide').showModal();
+$('cmp').oninput=x=>x.target.parentNode.style.setProperty('--x',x.target.value+'%');
+for(const d of['cart','guide'])$(d).addEventListener('click',v=>{if(v.target===$(d))$(d).close()});
+const jo=n=>{const d=new Date();while(n){d.setDate(d.getDate()+1);if(d.getDay()%6&&!(d.getMonth()===0&&d.getDate()===1))n--}return d.toLocaleDateString('fr-FR',{day:'numeric',month:'long'})};$('dt').textContent=`entre le ${jo(10)} et le ${jo(15)}`;
+addEventListener('hashchange',route);addEventListener('scroll',stick,{passive:true});thumbs();draw();rc();route();
+}</script></body></html>

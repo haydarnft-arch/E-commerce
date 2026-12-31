@@ -5,6 +5,13 @@
 ## Message à coller dans une nouvelle session
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
+## VANDER : REFONTE DEMANDÉE LE 31/12 (branche `claude/vander-refonte`)
+L'utilisateur lève l'interdiction de toucher à Vander pour cette refonte. Produit phare : gilet réversible sans manches + pantalon (2 pièces), haut en option payante, nouvelle catégorie, plus de fond vert, méthode de vente de PageLune en plus agressif (pas la compétence `amazon`). Garder le portant et les photos. Trafic : vidéos gratuites.
+- Fait : maquette cliquable `creations/vander/refonte/index.html` (accueil, fiche, panier). Rien dans Shopify.
+- Proposé, à valider : 99,99 €, haut +20 €, 2e ensemble à -20 % (déjà dans PLAN-CASH), noir / blanc / orange. Marge par vente à 99,99 € : 26,19 € sans retour, 13,04 € avec 15 % de retours, avec un coût livré de 56,50 € noté pour veste + pantalon.
+- Manque : boutique Vander à reconnecter (Shopify est branché sur PageLune), site de référence promis, prix de Bruce pour gilet + pantalon et pour le haut, mesures en cm.
+- Ensuite : reprendre le vrai portant du thème (la maquette n'en montre qu'une version simple), dans un thème non publié.
+
 ## PAGELUNE : ÉTAT AU 30/12 (soir)
 **31/12 : la compétence `amazon` contient maintenant toute la méthode** (demande de l'utilisateur). Pour un nouveau produit, il dit seulement « skill Amazon » et le produit : suivre `.claude/skills/amazon/references/parcours.md`. Chiffres : `outils/chiffres.py`, contrôle : `outils/test_amazon.py`. Règle donnée pour PageLune : 16 lots en 7 jours = pub remboursée, on garde 30 € ; 21 ou plus = 40 € par jour. Autres lampes montrées le 31/12 : une seule offre pendant le test ; lampe de cou en réserve, plaque lumineuse écartée.
 
