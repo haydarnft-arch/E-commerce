@@ -18,7 +18,7 @@
   <div class="va-phare__texte">
     <h2>{{ section.settings.titre }}</h2>
     <p>{{ section.settings.texte }}</p>
-    {%- if mini > 0 -%}<p class="va-phare__prix"><strong>{{ mini | money }}</strong> <span>l'ensemble, livraison offerte</span></p>{%- endif -%}
+    {%- if mini > 0 -%}<p class="va-phare__prix"><span>L'ensemble dès</span> <strong>{{ mini | money }}</strong> <span>livraison offerte</span></p>{%- endif -%}
     <a class="va-bouton" href="{{ section.settings.lien | default: '#' }}">{{ section.settings.bouton }}</a>
   </div>
 </div>

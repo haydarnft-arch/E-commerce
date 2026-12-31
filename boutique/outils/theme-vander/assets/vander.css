@@ -325,3 +325,5 @@
 
 /* Logo : le fichier est foncé, on le passe en blanc sur le fond noir */
 .header-logo img { filter: brightness(0) invert(1); }
+.text-block.h2 :is(h1, h2), .text-block.h2, h1, h2, .collection-list h3 { text-transform: uppercase; }
+footer input, footer .button { border-radius: 0 !important; }
