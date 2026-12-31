@@ -19,7 +19,7 @@
 .vf-photos { position: relative; display: flex; margin: 0; padding: 0; list-style: none; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: none; background: #C9CED5; }
 .vf-photos::-webkit-scrollbar { display: none; }
 .vf-photos li { position: relative; flex: 0 0 100%; scroll-snap-align: start; scroll-snap-stop: always; }
-.vf-photos img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 30%; max-height: calc(100svh - 120px); }
+.vf-photos img { display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 0; max-height: max(600px, calc(100svh - 130px)); }
 .vf-legende { position: absolute; left: 12px; bottom: 12px; padding: 6px 10px; background: #07080A; font-size: 0.8125rem; font-weight: 600; }
 .vf-fleche { position: absolute; top: 50%; width: 44px; height: 44px; margin-top: -22px; padding: 0; display: grid; place-items: center; border: 0; background: rgb(7 8 10 / 0.8); transition: opacity 0.2s var(--ease), background-color 0.2s var(--ease), transform 0.12s var(--ease); }
 .vf-fleche svg { width: 22px; }
@@ -98,6 +98,7 @@
 #vf-decouvrir { display: grid; gap: clamp(40px, 6vw, 88px); }
 .vf-partie h2 { font-size: clamp(2.25rem, 5vw, 4.25rem); }
 .vf-large { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: clamp(20px, 5vw, 80px); align-items: center; }
+.vf-large--inverse { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); }
 .vf-large--inverse .vf-large__photo { order: 2; }
 .vf-large__photo { display: block; width: 100%; aspect-ratio: 1; object-fit: cover; object-position: 50% 25%; }
 .vf-duo { display: grid; grid-template-columns: 1fr 1fr; gap: 4px; }
@@ -146,10 +147,10 @@
   .vf-haut { grid-template-columns: minmax(0, 1fr); gap: 20px; }
   .vf-visuel { position: static; grid-template-columns: minmax(0, 1fr); margin-inline: calc(clamp(16px, 3vw, 40px) * -1); }
   .vf-galerie, .vf-vignettes { order: 0; }
-  .vf-photos img { aspect-ratio: 1; max-height: 62svh; object-position: 50% 22%; }
+  .vf-photos img { aspect-ratio: 1; max-height: 62svh; object-position: 50% 0; }
   .vf-vignettes { display: flex; overflow-x: auto; scrollbar-width: none; padding-inline: 16px; }
   .vf-vignettes button { flex: 0 0 52px; }
-  .vf-large { grid-template-columns: minmax(0, 1fr); }
+  .vf-large, .vf-large--inverse { grid-template-columns: minmax(0, 1fr); }
   .vf-large--inverse .vf-large__photo { order: 0; }
 }
 @media (max-width: 599px) {
