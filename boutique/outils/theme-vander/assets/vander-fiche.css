@@ -161,6 +161,7 @@
   .vf-suit .vf-ajouter span { display: none; }
   .vf-cartes { grid-template-columns: 1fr 1fr; }
   .vf-cartes li { padding: 18px 14px; }
+  .vf-cartes li:last-child:nth-child(odd) { grid-column: 1 / -1; }
   .vf-tableau :is(th, td) { padding: 12px 8px; font-size: 0.875rem; }
   .vf-contact { grid-template-columns: 1fr; }
   .vf-colis img { width: 130px; }

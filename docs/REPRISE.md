@@ -13,7 +13,11 @@ L'utilisateur lève l'interdiction de toucher à Vander pour cette refonte. Prod
 - **Portant** : une pièce cliquée ouvre l'ENSEMBLE, pas la pièce seule. Gilet kaki → gilet + pantalon kaki ; veste marine → ensemble veste + pantalon marine. Prix de l'ensemble affiché. Les pièces seules restent en vente à part.
 - **Fiche produit à refaire comme PageLune** (`creations/lampe-lecture/boutique/theme/templates/product.liquid`) : il trouve très laids les blocs détails, matière, taille et « livraison offerte dès 60 € ».
 - Prix encore proposés, pas validés : 99,99 €, haut +20 €, 2e ensemble à -20 %. Marge par vente à 99,99 € : 26,19 € sans retour, 13,04 € avec 15 % de retours, avec un coût livré de 56,50 € noté pour veste + pantalon.
-- Shopify : PageLune débranchée le 31/12 à sa demande, connexion à Vander à faire par lui. Toujours vérifier la boutique avec `store_info` avant d'écrire.
+- **FAIT le 31/12, en attente de son accord pour mettre en ligne** : thème « Vander nuit (brouillon) » `216462950731` (accueil, fiche, en-tête, pied, panier), 6 produits `ensemble-gilet-pantalon-{couleur}` accessibles seulement par lien (statut UNLISTED), collection `ensembles-gilet-pantalon`, menu `menu-nuit`. Thème en ligne `215189684555` non touché.
+- **À faire après son oui** : passer les 6 produits en ACTIVE, publier le thème, corriger la réponse FAQ « Que contiennent les ensembles ? » (elle parle encore du 3 pièces), refaire un essai réel d'ajout au panier (testé seulement en local, 11 contrôles bons).
+- **Avant de vendre** : mentions légales et CGV contiennent encore [PRÉNOM NOM], [SIRET], [ADRESSE], [NOM DU MÉDIATEUR] ; boutique encore sous mot de passe, forfait à activer.
+- Envoi de fichiers au thème : commit + push, puis `themeFilesUpsert` avec l'adresse brute GitHub, puis `theme_bash` action `rebase`. Attendre 45 à 60 s entre deux appels.
+- Shopify : connecté à Vander le 31/12. Toujours vérifier la boutique avec `store_info` avant d'écrire.
 - Manque : prix de Bruce pour gilet + pantalon et pour le haut, mesures en cm, site de référence.
 
 ## PAGELUNE : ÉTAT AU 30/12 (soir)
@@ -144,5 +148,4 @@ SIRET ; a-t-il encore son ancien masseur (pour filmer) ; réponse écrite d'Ecol
 ### Vander, images de l'ensemble gilet + pantalon (31/12)
 - Décision de l'utilisateur : le mannequin porte toujours un t-shirt blanc sous le gilet, jamais torse nu. Ne pas parler du t-shirt dans les textes.
 - Fait : kaki (`photos/ensemble-gilet-pantalon/`). Les images aux bras nus du flow ElevenLabs `kHoVoYBlfEKp0HCcbPrW` sont refusées, ne pas les utiliser.
-- Bloqué : ElevenLabs n'a plus assez de crédits (357 restants, une image en coûte 458). Restent 5 couleurs, la scène de nuit à deux et les 6 photos à plat sans le haut.
-- Thème de travail : « Vander nuit (brouillon) » `216462950731`, pas encore modifié.
+- Les 13 images sont faites, contrôlées et dans les fichiers Shopify (6 couleurs portées, 6 à plat, 1 scène de nuit).
