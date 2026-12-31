@@ -322,3 +322,6 @@
   to { transform: translate3d(0, 104vh, 0); }
 }
 @media (prefers-reduced-motion: reduce) { .vander-neige { display: none; } }
+
+/* Logo : le fichier est foncé, on le passe en blanc sur le fond noir */
+.header-logo img { filter: brightness(0) invert(1); }
