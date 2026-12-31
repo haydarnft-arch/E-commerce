@@ -1,0 +1,10 @@
+[{"clip":"c1.mp4","debut":32,"duree":2.3,"vitesse":1.05,"plonge":1},
+{"clip":"e2k.mp4","debut":2,"duree":1.95,"vitesse":1.0,"z0":1.12,"sujet":[700,900],"plonge":1},
+{"n":4,"apres":"b4.jpg","duree":3.9,"change":2.0,"de":0,"vers":1,"zoom":[1.05,1.15],"fuite":[660,440],"sujet":[380,680],"fond":[0.15,0],"pastilles":[560,1010,0.85]},
+{"clip":"d5.mp4","debut":0,"duree":1.4,"vitesse":1.0,"z0":1.15,"sujet":[543,971]},
+{"clip":"c2n.mp4","debut":100,"duree":1.35,"vitesse":1.1,"plonge":1},
+{"n":2,"apres":"b2.jpg","duree":3.8,"change":1.6,"de":1,"vers":2,"zoom":[1.10,1.21],"fuite":[752,600],"sujet":[540,760],"fond":[0.2,-16],"logo":[[90,800,35,50]],"pastilles":[540,470,1.15]},
+{"clip":"d2h.mp4","debut":0,"duree":2.2,"vitesse":1.0,"z0":1.21,"sujet":[771,1086],"plonge":1},
+{"n":3,"apres":"b3w.png","duree":4.53,"change":1.85,"de":2,"vers":3,"zoom":[1.15,1.05],"fuite":[680,440],"sujet":[380,680],"fond":[0.15,0],"logo":[[130,980,50,60]],"pastilles":[560,1010,0.85]},
+{"clip":"g2w.mp4","debut":0,"duree":1.42,"vitesse":1.0},
+{"clip":"d4.mp4","debut":0,"duree":2.15,"vitesse":1.0}]
