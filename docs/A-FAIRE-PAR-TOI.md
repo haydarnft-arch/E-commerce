@@ -95,7 +95,8 @@ Hello, for lamp model A8: 1) Please send the EU Declaration of Conformity (PDF, 
 ```
 
 ### 11. Pour ouvrir PageLune (à jour au 30/12, boutique fermée par mot de passe)
-- Dire oui ou non : publier les 3 corrections du parcours d'achat ; mettre TurtleZen (2 produits, 10 pages) en brouillon.
+- Dire oui ou non : mettre TurtleZen (2 produits, 10 pages) en brouillon.
+- Décider de commander un lot de 2 lampes pour toi (environ 15 € livré) : vraies photos, mesures, vidéos TikTok. Quoi vérifier : `creations/lampe-lecture/lancement/a-la-reception.md`.
 - SIRET dès réception : il débloque le paiement, les pages légales et les réglages de taxes.
 - Vendeur déjà interrogé (piles, taille, poids, autonomie, papiers) : attendre, relancer le 2 janvier.
 - Après le paiement activé : une commande d'essai sur ton téléphone (vidéo, panier, paiement).
