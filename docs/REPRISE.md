@@ -140,3 +140,9 @@ SIRET ; a-t-il encore son ancien masseur (pour filmer) ; réponse écrite d'Ecol
 - Le nouveau compte doit avoir accès à ce dépôt GitHub (public : n'y mettre ni donnée personnelle, ni lien de la boutique d'essai).
 - Le réveil de chaque heure et le point de 19 h 37 appartiennent à l'ancien compte : les recréer sur le nouveau, les couper sur l'ancien.
 - Les connecteurs (Shopify, Alibaba, etc.) sont à reconnecter.
+
+### Vander, images de l'ensemble gilet + pantalon (31/12)
+- Décision de l'utilisateur : le mannequin porte toujours un t-shirt blanc sous le gilet, jamais torse nu. Ne pas parler du t-shirt dans les textes.
+- Fait : kaki (`photos/ensemble-gilet-pantalon/`). Les images aux bras nus du flow ElevenLabs `kHoVoYBlfEKp0HCcbPrW` sont refusées, ne pas les utiliser.
+- Bloqué : ElevenLabs n'a plus assez de crédits (357 restants, une image en coûte 458). Restent 5 couleurs, la scène de nuit à deux et les 6 photos à plat sans le haut.
+- Thème de travail : « Vander nuit (brouillon) » `216462950731`, pas encore modifié.
