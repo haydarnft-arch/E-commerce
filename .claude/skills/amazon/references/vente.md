@@ -7,7 +7,8 @@ Méthodes et études : `techniques-commerciales`. Ici, ce qu'on applique sur ce 
 - **Chaque pièce a un rôle** : une pour vous, une pour l'autre côté du lit. Sans deuxième usage évident, chercher un autre lot (recharges, tailles, cadeau) plutôt que « x2 ».
 - L'unité est vraiment en vente à son prix. Le prix barré est la somme des unités, **calculée par le thème**, avec « à l'unité » écrit à côté. Changer un prix dans Shopify change tout le site.
 - Repère PageLune : unité 34,99 €, lot de 2 à 44,99 €. Marge par vente : 12,34 € et 16,64 € (`finance.py`, 10 % de retours). Le lot doit laisser plus d'argent que l'unité, sinon revoir les prix.
-- Ne pas écrire « la 2e pour 10 € de plus » sur la fiche (refusé par l'utilisateur).
+- Ne pas écrire « la 2e pour 10 € de plus » (refusé par l'utilisateur).
+- Un cadeau réservé au lot, reçu le jour même par e-mail : `parcours.md`, partie 5.
 - **Lot de 3, 10 ou 20** : le thème multiplie par 2 à plusieurs endroits. Suivre la partie 2 de `A-CHANGER.md`.
 
 ## Sur la page
@@ -19,7 +20,7 @@ Méthodes et études : `techniques-commerciales`. Ici, ce qu'on applique sur ce 
 6. Le panier rassure et félicite, il ne presse pas.
 
 ## Les mots
-- **Bénéfice d'abord, détail ensuite** : « Votre page éclairée, pas la chambre. » puis comment ça marche.
+- **Bénéfice d'abord, détail ensuite** : « Lisez sans allumer la chambre. » puis comment ça marche.
 - Une scène que le client a vécue : « Il dort. Vous, vous en êtes au chapitre 12. » Trouver la scène du nouveau produit et la reprendre partout.
 - Phrases courtes, un peu de complicité, vouvoiement.
 - Écrire 20 argumentaires, l'utilisateur en choisit 3 ou 4. Modèle : `creations/lampe-lecture/lancement/argumentaires.md`.

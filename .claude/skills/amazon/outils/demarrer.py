@@ -12,8 +12,8 @@ RACINE = pathlib.Path(__file__).resolve().parents[4]
 MODELE = RACINE / "creations/lampe-lecture/boutique/theme"
 OUVERTURE = RACINE / ".claude/skills/nouvelle-boutique/references/ouverture.md"
 INUTILES = {"pl-gestes.liquid", "pl-pourquoi-deux.liquid", "pl-fin.liquid"}
-ANCIEN = re.compile(r"\blampes?\b(?!\.|\s*=)|lumi[eè]re|teintes?\b|\blire\b|\blit\b|\blisez\b|lecture|lect(?:eur|rice)s?|\blivres?\b|chapitre|\bpages? éclair|encore une page|\bdort\b|pince|\bcol\b|\bpiles?\b|chevet|\bLED\b|\bABS\b|allum|éteint|éclair|gilet|\bnuit\b|enfants", re.I)
-LOT = re.compile(r"times: 2\b|divided_by: 2\b|\bduos?\b|les deux", re.I)
+ANCIEN = re.compile(r"\blampes?\b(?!\.|\s*=)|lumi[eè]re|teintes?\b|\blire\b|\blit\b|\blisez\b|lecture|lect(?:eur|rice)s?|\blivres?\b|chapitre|\bpages? éclair|encore une page|\bdort\b|pince|\bcol\b|\bpiles?\b|chevet|\bLED\b|\bABS\b|allum|éteint|éclair|gilet|\bnuits?\b|enfants|histoires?\b|recueil|Daudet|Maupassant|chambre|réveill", re.I)
+LOT = re.compile(r"times: 2\b|divided_by: 2\b|\bduos?\b|les deux|lots? de 2|\b2 lampes|les 2\b", re.I)
 VIDE = "[À REMPLIR]"
 
 
@@ -68,7 +68,7 @@ def principal():
             if t:
                 liste += [f"\n### {cible}\n"] + t
     (sortie / "images").mkdir()
-    (sortie / "boutique.json").write_text(json.dumps({"marque": o.marque, "slug": slug, "prefixe": prefixe, "produit": o.produit, "prix_lot": 4499, "prix_un": 3499, "nom_lot": "Le duo", "nom_un": "Un seul"}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+    (sortie / "boutique.json").write_text(json.dumps({"marque": o.marque, "slug": slug, "prefixe": prefixe, "produit": o.produit, "prix_lot": 4499, "prix_un": 3499, "nom_lot": "Lot de 2", "nom_un": "Un seul"}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     (sortie / "A-VALIDER.md").write_text(OUVERTURE.read_text(encoding="utf-8"), encoding="utf-8")
     (sortie / "A-CHANGER.md").write_text(
         "# Ce qui parle encore de la lampe\n\nÀ réécrire pour le nouvel objet, pas à remplacer mot à mot. Cette liste repère des mots, pas le sens : relire aussi le reste.\n"

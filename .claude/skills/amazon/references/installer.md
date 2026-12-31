@@ -3,9 +3,11 @@
 Lire d'abord `Shopify:editing-themes` et les pièges de `nouvelle-boutique/references/theme-shopify.md`.
 
 ## La base
-Ce thème **ne marche pas dans Horizon**. Il lui faut les fichiers du thème de PageLune, non publié, dans « Ma boutique » : nos fichiers ne sont que ceux qu'on a changés.
+Ce thème **ne marche pas dans Horizon**. Il lui faut les fichiers du thème de PageLune, dans sa boutique Shopify : nos fichiers ne sont que ceux qu'on a changés.
 Donc : copier ce thème (`themeDuplicate`), vérifier que la copie est non publiée, lui donner le nom de la marque, puis y charger les nouveaux fichiers. Demander avant de copier. Les anciens fichiers `pl-…` et `tz-…` de la copie ne servent plus : l'outil ne peut pas les supprimer, l'utilisateur le fait dans l'éditeur de code.
 Dans une autre boutique Shopify : télécharger ce thème depuis l'admin, puis l'importer. Pas encore essayé.
+
+**Mise à jour du 30/12 :** le thème PageLune est maintenant le thème en ligne. Le copier pour un autre produit, ne jamais travailler dessus. Regarder d'abord si la nouvelle marque va dans la même boutique : le nom, le domaine et la page de paiement y sont ceux de PageLune.
 
 ## L'ordre
 1. `shop { name }` : la bonne boutique ? **Jamais Vander.**
@@ -27,3 +29,6 @@ L'e-mail, l'adresse et le téléphone vont **dans Shopify seulement**, jamais da
 - 29/12 : un titre du panier tutoyait encore. Chercher aussi les ordres (« Commande », « Choisis », « Touche »), pas seulement « tu ».
 - 29/12 : vidéo envoyée dès le forfait Basic : `stagedUploadsCreate`, envoi du fichier, `productUpdate`, `productReorderMedia`. Compter environ 2 minutes de préparation.
 - 29/12 : le site était fini avant de vérifier le nom, et « Pagelune » était déjà une librairie en ligne. **Vérifier le nom AVANT de construire** : adresse .fr et .com, INPI, TMview, puis recherche web du nom seul et de « nom.fr ».
+- 30/12 : pour changer un thème déjà en place, `theme_bash` puis `theme_commit`, puis `theme_publish` avec un oui. Comparer ensuite les empreintes md5 avec le dépôt. Si l'outil répond « occupé », attendre 75 secondes.
+- 30/12 : renommer un mot partout : chercher aussi dans les données de Shopify (nom de variante, titre du produit, menu, pages) et dans les langues du thème, pas seulement dans les fichiers.
+- 30/12 : un nom de variante sert de repère au thème (« contains 'Lot de 2' »). Garder « Lot de 2 … » ou changer la condition dans `cart-line-item`.

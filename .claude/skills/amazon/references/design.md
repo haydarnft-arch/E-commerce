@@ -41,7 +41,7 @@ Le jaune sert à acheter, et rien d'autre. Texte lisible : contraste de 4,5 au m
 - Un seul grand mouvement sur le site, coupé si le visiteur demande moins d'animations.
 
 ## Le geste signature
-Sur PageLune, on touche la lampe et la page s'éclaire (`-scene`, `-bulles`, bouton « Allumer la lampe »). **C'est propre à une lampe.** Pour un autre objet, trouver son propre geste avec trois photos alignées au pixel (fermé, ouvert, utilisé ; avant, pendant, après) ou l'enlever proprement :
-- fiche : `-bulles`, le bouton `data-montre` et le bloc `-essaie` avec `-teinte-texte` ;
+Sur PageLune, on touche la lampe et la page s'éclaire (`-scene`, dans la description de la fiche). **C'est propre à une lampe.** Pour un autre objet, trouver son propre geste avec trois photos alignées au pixel (fermé, ouvert, utilisé ; avant, pendant, après) ou l'enlever proprement :
+- fiche : le bloc `-essaie` avec `-teinte-texte` ;
 - accueil : la carte « Choisissez votre lumière » et `url_teintes` ;
 - script : le premier bloc et `data-montre`.
