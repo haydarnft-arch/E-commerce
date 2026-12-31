@@ -7,10 +7,14 @@
 
 ## VANDER : REFONTE DEMANDÉE LE 31/12 (branche `claude/vander-refonte`)
 L'utilisateur lève l'interdiction de toucher à Vander pour cette refonte. Produit phare : gilet réversible sans manches + pantalon (2 pièces), haut en option payante, nouvelle catégorie, plus de fond vert, méthode de vente de PageLune en plus agressif (pas la compétence `amazon`). Garder le portant et les photos. Trafic : vidéos gratuites.
-- Fait : maquette cliquable `creations/vander/refonte/index.html` (accueil, fiche, panier). Rien dans Shopify.
-- Proposé, à valider : 99,99 €, haut +20 €, 2e ensemble à -20 % (déjà dans PLAN-CASH), noir / blanc / orange. Marge par vente à 99,99 € : 26,19 € sans retour, 13,04 € avec 15 % de retours, avec un coût livré de 56,50 € noté pour veste + pantalon.
-- Manque : boutique Vander à reconnecter (Shopify est branché sur PageLune), site de référence promis, prix de Bruce pour gilet + pantalon et pour le haut, mesures en cm.
-- Ensuite : reprendre le vrai portant du thème (la maquette n'en montre qu'une version simple), dans un thème non publié.
+- **Maquette blanc/noir/orange REFUSÉE le 31/12** (`creations/vander/refonte/`, ne pas reprendre). Plus de maquette : travailler dans la vraie boutique, sur un thème non publié.
+- **Direction donnée par l'utilisateur** : fond noir, quelques flocons qui tombent, bleu pour les boutons d'action, gris en second. Public : jeunes de cité, style Pays-Bas / Rotterdam ; site plus agressif, sans jamais parler de ce public dans les textes.
+- **Garder tel quel** : le portant et son animation, l'accueil du portant, « Vous aimerez aussi ».
+- **Portant** : une pièce cliquée ouvre l'ENSEMBLE, pas la pièce seule. Gilet kaki → gilet + pantalon kaki ; veste marine → ensemble veste + pantalon marine. Prix de l'ensemble affiché. Les pièces seules restent en vente à part.
+- **Fiche produit à refaire comme PageLune** (`creations/lampe-lecture/boutique/theme/templates/product.liquid`) : il trouve très laids les blocs détails, matière, taille et « livraison offerte dès 60 € ».
+- Prix encore proposés, pas validés : 99,99 €, haut +20 €, 2e ensemble à -20 %. Marge par vente à 99,99 € : 26,19 € sans retour, 13,04 € avec 15 % de retours, avec un coût livré de 56,50 € noté pour veste + pantalon.
+- Shopify : PageLune débranchée le 31/12 à sa demande, connexion à Vander à faire par lui. Toujours vérifier la boutique avec `store_info` avant d'écrire.
+- Manque : prix de Bruce pour gilet + pantalon et pour le haut, mesures en cm, site de référence.
 
 ## PAGELUNE : ÉTAT AU 30/12 (soir)
 **31/12 : la compétence `amazon` contient maintenant toute la méthode** (demande de l'utilisateur). Pour un nouveau produit, il dit seulement « skill Amazon » et le produit : suivre `.claude/skills/amazon/references/parcours.md`. Chiffres : `outils/chiffres.py`, contrôle : `outils/test_amazon.py`. Règle donnée pour PageLune : 16 lots en 7 jours = pub remboursée, on garde 30 € ; 21 ou plus = 40 € par jour. Autres lampes montrées le 31/12 : une seule offre pendant le test ; lampe de cou en réserve, plaque lumineuse écartée.
