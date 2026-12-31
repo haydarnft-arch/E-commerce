@@ -172,7 +172,7 @@
     <div class="vf-panneau">
       {%- if ville != blank -%}<p class="vf-ville">Vander <span aria-hidden="true">/</span> {{ ville }}</p>{%- endif -%}
       <h1 class="vf-titre">{{ nom }}</h1>
-      {%- if benefice != blank -%}<p class="vf-benefice">{{ benefice }}</p>{%- endif -%}
+      {%- if benefice != blank -%}<p class="vf-benefice">{{ benefice | replace: ' :', '&nbsp;:' }}</p>{%- endif -%}
 
       <p class="vf-prix">
         <strong data-prix>{{ v0.price | money }}</strong>
@@ -228,16 +228,18 @@
 
         {%- assign tailles = product.variants | map: 'option1' | uniq -%}
         {%- if tailles.size > 1 -%}
-          <fieldset class="vf-groupe" data-tailles>
-            <legend class="vf-legende-choix">Taille</legend>
+          <div class="vf-groupe" data-tailles>
             <button type="button" class="vf-aide-taille" data-vander-fenetre="vf-guide" aria-haspopup="dialog">Trouver ma taille</button>
+            <fieldset>
+            <legend class="vf-legende-choix">Taille</legend>
             <div class="vf-tailles">
               {%- for t in tailles -%}
                 <label><input type="radio" name="vf-taille" value="{{ t | escape }}"><span>{{ t }}</span></label>
               {%- endfor -%}
             </div>
+            </fieldset>
             <p class="vf-erreur" role="alert" data-erreur></p>
-          </fieldset>
+          </div>
         {%- else -%}
           <p class="vf-erreur" role="alert" data-erreur></p>
         {%- endif -%}

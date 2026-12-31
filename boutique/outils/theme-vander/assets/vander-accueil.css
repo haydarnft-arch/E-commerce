@@ -61,5 +61,6 @@
   .va-phare::after { inset: auto 0 auto; top: calc(100vw - 90px); height: 90px; background: linear-gradient(transparent, #07080A); }
   .va-phare__texte { width: auto; min-width: 0; padding-block: 8px 40px; margin-block-start: -28px; }
   .va-bouton { width: 100%; }
+  .va-phare__prix span:last-child { flex-basis: 100%; font-weight: 700; }
 }
 @media (prefers-reduced-motion: reduce) { .va-carte *, .va-bouton { transition: none !important; } }
