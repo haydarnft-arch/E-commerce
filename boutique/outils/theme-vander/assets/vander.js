@@ -118,6 +118,50 @@ class VanderLook extends HTMLElement {
   }
 }
 
+// Remplace la ligne « Sans le haut » par la même taille « Avec le haut ».
+class VanderHaut extends HTMLElement {
+  connectedCallback() {
+    const bouton = this.querySelector('button');
+    if (!bouton || bouton.dataset.pret) return;
+    bouton.dataset.pret = '1';
+    bouton.addEventListener('click', () => this.changer(bouton));
+  }
+
+  async changer(bouton) {
+    bouton.disabled = true;
+    bouton.textContent = 'Ajout…';
+    const racine = window.Shopify?.routes?.root ?? '/';
+    const id = Number(this.dataset.variante);
+    const quantity = Number(this.dataset.quantite) || 1;
+    const envoyer = async (route, corps) => {
+      const r = await fetch(`${racine}cart/${route}.js`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify(corps),
+      });
+      if (!r.ok) throw new Error(route);
+    };
+    try {
+      await envoyer('add', { items: [{ id, quantity }] });
+      await envoyer('change', { id: this.dataset.ligne, quantity: 0 });
+      const { CartLinesUpdateEvent } = await import('@shopify/events');
+      const attente = CartLinesUpdateEvent.createPromise();
+      document.dispatchEvent(new CartLinesUpdateEvent({
+        action: 'add', context: 'product', lines: [{ merchandiseId: String(id), quantity }], promise: attente.promise,
+      }));
+      const panier = await (await fetch(`${racine}cart.js`)).json();
+      attente.resolve({
+        cart: CartLinesUpdateEvent.createCartFromAjaxResponse(panier),
+        detail: { items: panier.items, source: 'vander-haut', itemCount: quantity },
+      });
+      setTimeout(() => { if (this.isConnected) window.location.reload(); }, 3000);
+    } catch (e) {
+      window.location.href = `${racine}cart`;
+    }
+  }
+}
+if (!customElements.get('vander-haut')) customElements.define('vander-haut', VanderHaut);
+
 if (!customElements.get('vander-look')) customElements.define('vander-look', VanderLook);
 
 // Guide des tailles : le lien ouvre la fenêtre, un clic à côté la ferme.

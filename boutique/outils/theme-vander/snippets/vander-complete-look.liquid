@@ -52,7 +52,28 @@
 {%- endcapture -%}
 {%- if nb > 0 -%}
   <div class="vander-look{% if context == 'drawer' %} vander-look--tiroir{% endif %}">
-    <p class="vander-look__titre">Complète ton look</p>
+    <p class="vander-look__titre">Complétez votre look</p>
     {{ cartes }}
   </div>
 {%- endif -%}
+{%- comment -%} Ensemble gilet + pantalon pris sans le haut : on propose de l'ajouter (prix lus sur le produit). {%- endcomment -%}
+{%- for item in cart.items -%}
+  {%- if item.product.type == 'Ensemble gilet + pantalon' and item.variant.option2 == 'Sans le haut' -%}
+    {%- for v in item.product.variants -%}
+      {%- if v.option1 == item.variant.option1 and v.option2 == 'Avec le haut' and v.available -%}
+        {%- assign couleur = item.product.handle | split: '-' | last -%}
+        {%- assign cle_trio = 'ensemble-gilet-reversible-' | append: couleur -%}
+        {%- assign trio = all_products[cle_trio] -%}
+        <vander-haut class="vander-haut" data-ligne="{{ item.key }}" data-variante="{{ v.id }}" data-quantite="{{ item.quantity }}">
+          {%- if trio.featured_image != blank -%}
+            {{ trio.featured_image | image_url: width: 200 | image_tag: loading: 'lazy', alt: 'Ensemble porté avec le haut manches longues', widths: '100, 200' }}
+          {%- else -%}<span></span>{%- endif -%}
+          <p><strong>Ajoutez le haut manches longues</strong>+{{ v.price | minus: item.variant.price | money }}, taille {{ v.option1 }}</p>
+          <button type="button" class="button">Ajouter</button>
+        </vander-haut>
+        {%- break -%}
+      {%- endif -%}
+    {%- endfor -%}
+    {%- break -%}
+  {%- endif -%}
+{%- endfor -%}

@@ -1,0 +1,447 @@
+{%- doc -%}
+  Fiche produit Vander, construite comme celle de PageLune : photos, prix, choix, deux boutons
+  d'achat, rassurance, puis onglets qui suivent (Découvrir, Détails, Questions).
+  Tout est lu sur le produit : prix, tailles, option « Haut », photos. Les textes changent selon
+  le type du produit. Aucun avis, stock ou prix barré n'est inventé.
+{%- enddoc -%}
+{{ 'vander-fiche.css' | asset_url | stylesheet_tag }}
+<script src="{{ 'vander-fiche.js' | asset_url }}" type="module"></script>
+{%- liquid
+  assign genre = 'gp'
+  assign reversible = true
+  assign article = 'le gilet'
+  case product.type
+    when 'Ensemble gilet + pantalon'
+      assign base = 'ensemble-gilet-pantalon-'
+      assign benefice = 'Gilet réversible sans manches et pantalon assorti : deux faces, une tenue complète.'
+      assign contenu = 'Le gilet réversible sans manches|Le pantalon assorti'
+    when 'Ensemble 2 pièces'
+      assign genre = 'vp'
+      assign article = 'la veste'
+      assign base = 'ensemble-veste-reversible-'
+      assign benefice = 'Veste réversible et pantalon assorti : deux faces, une tenue complète.'
+      assign contenu = 'La veste réversible|Le pantalon assorti'
+    when 'Ensemble'
+      assign genre = 'gp'
+      assign base = 'ensemble-gilet-reversible-'
+      assign benefice = 'Gilet réversible, haut manches longues et pantalon assorti : la tenue complète.'
+      assign contenu = 'Le gilet réversible sans manches|Le haut manches longues|Le pantalon assorti'
+    when 'Gilet'
+      assign genre = 'g'
+      assign base = 'gilet-reversible-'
+      assign benefice = 'Un gilet sans manches, deux faces : vous le retournez, vous changez de tenue.'
+      assign contenu = 'Le gilet réversible sans manches'
+    when 'Veste'
+      assign genre = 'v'
+      assign article = 'la veste'
+      assign base = 'veste-reversible-'
+      assign benefice = 'Une veste, deux faces : vous la retournez, vous changez de tenue.'
+      assign contenu = 'La veste réversible'
+    when 'Pantalon'
+      assign genre = 'p'
+      assign reversible = false
+      assign article = 'le pantalon'
+      assign base = 'pantalon-slim-'
+      assign benefice = 'Coupe ajustée, ton sur ton avec votre gilet ou votre veste.'
+      assign contenu = 'Le pantalon'
+    else
+      assign genre = 'x'
+      assign reversible = false
+      assign article = 'la pièce'
+      assign base = ''
+      assign benefice = ''
+      assign contenu = product.title
+  endcase
+  assign contenu = contenu | split: '|'
+  assign le = 'le'
+  assign e = ''
+  if article contains 'la '
+    assign le = 'la'
+    assign e = 'e'
+  endif
+
+  assign couleur = product.handle | split: '-' | last
+  assign face_b = 'crème'
+  if couleur == 'marron'
+    assign face_b = 'camel'
+  elsif couleur == 'gris'
+    assign face_b = 'gris clair'
+  endif
+  assign face_a = couleur
+  if couleur == 'marine'
+    assign face_a = 'bleu marine'
+  endif
+
+  assign morceaux = product.title | split: ' – '
+  assign ville = ''
+  assign nom = product.title
+  if morceaux.size > 1
+    assign ville = morceaux[0]
+    assign nom = morceaux[1]
+  endif
+
+  assign a_haut = false
+  if product.options contains 'Haut'
+    assign a_haut = true
+  endif
+  assign v0 = product.selected_or_first_available_variant
+  assign image_haut = blank
+  if a_haut
+    assign cle_trio = 'ensemble-gilet-reversible-' | append: couleur
+    assign trio = all_products[cle_trio]
+    assign image_haut = trio.featured_image
+    for v in product.variants
+      if v.option1 == v0.option1 and v.option2 == 'Avec le haut'
+        assign prix_avec = v.price
+      elsif v.option1 == v0.option1
+        assign prix_sans = v.price
+      endif
+    endfor
+    assign plus_haut = prix_avec | minus: prix_sans
+  endif
+
+  assign img_porte = product.featured_image
+  assign img_ouvert = blank
+  assign img_seul = blank
+  assign img_pantalon = blank
+  assign img_profil = blank
+  assign img_plat = blank
+  for img in product.images
+    assign a = img.alt | downcase
+    if a contains 'ouvert'
+      assign img_ouvert = img_ouvert | default: img
+    elsif a contains 'plat'
+      assign img_plat = img_plat | default: img
+    elsif a contains 'profil'
+      assign img_profil = img_profil | default: img
+    elsif a contains 'pantalon slim' or a contains 'pantalon' and a contains 'de face' and img != product.featured_image
+      assign img_pantalon = img_pantalon | default: img
+    elsif a contains 'seul' or a contains 'gilet réversible' or a contains 'veste réversible'
+      if img != product.featured_image
+        assign img_seul = img_seul | default: img
+      endif
+    endif
+  endfor
+  assign img_ouvert = img_ouvert | default: product.images[1] | default: img_porte
+  assign img_seul = img_seul | default: product.images[2] | default: img_porte
+  assign img_pantalon = img_pantalon | default: img_profil
+  assign offerte = false
+  if v0.price >= 6000
+    assign offerte = true
+  endif
+-%}
+<vander-fiche class="vf" data-devise="{{ cart.currency.iso_code }}">
+  <div class="vf-haut">
+    <div class="vf-visuel">
+      <div class="vf-galerie">
+        <ul class="vf-photos" role="list" tabindex="0" aria-label="Photos du produit" data-photos>
+          {%- for img in product.images -%}
+            <li>
+              {%- assign charge = 'lazy' -%}{%- if forloop.first -%}{%- assign charge = 'eager' -%}{%- endif -%}
+              {{ img | image_url: width: 1600 | image_tag: loading: charge, widths: '400, 600, 800, 1100, 1600', sizes: '(min-width: 990px) 48vw, 100vw', alt: img.alt }}
+            </li>
+          {%- endfor -%}
+          {%- if image_haut != blank -%}
+            <li data-photo-haut>
+              {{ image_haut | image_url: width: 1600 | image_tag: loading: 'lazy', widths: '400, 600, 800, 1100, 1600', sizes: '(min-width: 990px) 48vw, 100vw', alt: "L'ensemble porté avec le haut manches longues en option" }}
+              <span class="vf-legende">Avec le haut en option</span>
+            </li>
+          {%- endif -%}
+        </ul>
+        <button type="button" class="vf-fleche vf-fleche--avant" data-avant aria-label="Photo précédente">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+        <button type="button" class="vf-fleche vf-fleche--apres" data-apres aria-label="Photo suivante">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </button>
+      </div>
+      <div class="vf-vignettes" data-vignettes>
+        {%- for img in product.images -%}
+          <button type="button" aria-label="Photo {{ forloop.index }}"{% if forloop.first %} aria-current="true"{% endif %}>
+            {{ img | image_url: width: 160 | image_tag: loading: 'lazy', alt: '', widths: '80, 160', sizes: '64px' }}
+          </button>
+        {%- endfor -%}
+        {%- if image_haut != blank -%}
+          <button type="button" aria-label="Photo avec le haut">
+            {{ image_haut | image_url: width: 160 | image_tag: loading: 'lazy', alt: '', widths: '80, 160', sizes: '64px' }}
+          </button>
+        {%- endif -%}
+      </div>
+    </div>
+
+    <div class="vf-panneau">
+      {%- if ville != blank -%}<p class="vf-ville">Vander <span aria-hidden="true">/</span> {{ ville }}</p>{%- endif -%}
+      <h1 class="vf-titre">{{ nom }}</h1>
+      {%- if benefice != blank -%}<p class="vf-benefice">{{ benefice }}</p>{%- endif -%}
+
+      <p class="vf-prix">
+        <strong data-prix>{{ v0.price | money }}</strong>
+        <s data-barre{% unless v0.compare_at_price > v0.price %} hidden{% endunless %}><span class="visually-hidden">Prix habituel </span><span data-barre-texte>{{ v0.compare_at_price | money }}</span></s>
+        {%- if offerte -%}<span class="vf-offert">Livraison offerte</span>{%- endif -%}
+      </p>
+
+      {% form 'product', product, id: 'vf-achat', class: 'vf-form', data-formulaire: '' %}
+        <input type="hidden" name="id" value="{{ v0.id }}" data-id>
+
+        {%- if base != blank -%}
+          {%- capture teintes -%}
+            {%- assign liste = 'noir,gris,marine,kaki,marron,bordeaux' | split: ',' -%}
+            {%- for c in liste -%}
+              {%- assign cle = base | append: c -%}
+              {%- assign frere = all_products[cle] -%}
+              {%- if frere.id == blank -%}{%- continue -%}{%- endif -%}
+              <a href="{{ frere.url }}"{% if frere.id == product.id %} aria-current="true"{% endif %}>
+                {{ frere.featured_image | image_url: width: 180 | image_tag: loading: 'lazy', alt: '', widths: '90, 180', sizes: '64px' }}
+                <span>{% if c == 'marine' %}Marine{% else %}{{ c | capitalize }}{% endif %}</span>
+              </a>
+            {%- endfor -%}
+          {%- endcapture -%}
+          <div class="vf-groupe">
+            <p class="vf-legende-choix">Couleur : <strong>{{ face_a }}</strong></p>
+            <div class="vf-teintes">{{ teintes }}</div>
+          </div>
+        {%- endif -%}
+
+        {%- if a_haut -%}
+          <fieldset class="vf-groupe">
+            <legend class="vf-legende-choix">Votre ensemble</legend>
+            <div class="vf-formules">
+              <label class="vf-formule">
+                <input type="radio" name="vf-haut" value="Sans le haut"{% if v0.option2 != 'Avec le haut' %} checked{% endif %}>
+                <span class="vf-formule__corps">
+                  {{ img_plat | default: img_porte | image_url: width: 240 | image_tag: loading: 'lazy', alt: '', widths: '120, 240', sizes: '72px' }}
+                  <span><b>Gilet + pantalon</b><small>Les 2 pièces</small></span>
+                  <span class="vf-formule__prix">{{ prix_sans | money }}</span>
+                </span>
+              </label>
+              <label class="vf-formule">
+                <input type="radio" name="vf-haut" value="Avec le haut"{% if v0.option2 == 'Avec le haut' %} checked{% endif %}>
+                <span class="vf-formule__corps">
+                  {{ image_haut | default: img_porte | image_url: width: 240 | image_tag: loading: 'lazy', alt: '', widths: '120, 240', sizes: '72px' }}
+                  <span><b>+ le haut manches longues</b><small>{{ plus_haut | money }} de plus</small></span>
+                  <span class="vf-formule__prix">{{ prix_avec | money }}</span>
+                </span>
+              </label>
+            </div>
+          </fieldset>
+        {%- endif -%}
+
+        {%- assign tailles = product.variants | map: 'option1' | uniq -%}
+        {%- if tailles.size > 1 -%}
+          <fieldset class="vf-groupe" data-tailles>
+            <legend class="vf-legende-choix">Taille</legend>
+            <button type="button" class="vf-aide-taille" data-vander-fenetre="vf-guide" aria-haspopup="dialog">Trouver ma taille</button>
+            <div class="vf-tailles">
+              {%- for t in tailles -%}
+                <label><input type="radio" name="vf-taille" value="{{ t | escape }}"><span>{{ t }}</span></label>
+              {%- endfor -%}
+            </div>
+            <p class="vf-erreur" role="alert" data-erreur></p>
+          </fieldset>
+        {%- else -%}
+          <p class="vf-erreur" role="alert" data-erreur></p>
+        {%- endif -%}
+
+        <div class="vf-achat">
+          <div class="vf-quantite">
+            <button type="button" data-moins aria-label="Un de moins">−</button>
+            <input type="number" name="quantity" value="1" min="1" max="9" inputmode="numeric" aria-label="Quantité" data-quantite>
+            <button type="button" data-plus aria-label="Un de plus">+</button>
+          </div>
+          <button type="submit" class="vf-ajouter" data-ajouter{% unless product.available %} disabled{% endunless %}>
+            {%- if product.available -%}Ajouter au panier{%- else -%}Épuisé{%- endif -%}
+          </button>
+        </div>
+        {%- if product.available -%}
+          <button type="button" class="vf-acheter" data-acheter>Acheter maintenant</button>
+        {%- endif -%}
+      {% endform %}
+
+      {% render 'vander-livraison' %}
+
+      <ul class="vf-rassure" role="list">
+        <li><b>{% if offerte %}Livraison offerte{% else %}Livraison 4,90 €{% endif %}</b> {% if offerte %}avec numéro de suivi{% else %}offerte dès 60 € d'achat{% endif %}</li>
+        <li><b>Retours sous 14 jours</b> si la taille ne va pas</li>
+        <li><b>Garantie légale de 2 ans</b> comme sur tout produit neuf</li>
+        <li><b>Paiement sécurisé</b> en une ou plusieurs fois</li>
+      </ul>
+      {%- if shop.enabled_payment_types.size > 0 -%}
+        <div class="vf-paiements" aria-label="Moyens de paiement acceptés">
+          {%- for type in shop.enabled_payment_types -%}{{ type | payment_type_svg_tag }}{%- endfor -%}
+        </div>
+      {%- endif -%}
+    </div>
+  </div>
+
+  <nav class="vf-onglets" aria-label="Parties de la fiche" data-onglets>
+    <a href="#vf-decouvrir" aria-current="true">Découvrir</a>
+    <a href="#vf-details">Détails</a>
+    <a href="#vf-questions">Questions</a>
+  </nav>
+
+  <section class="vf-partie" id="vf-decouvrir">
+    {%- if reversible -%}
+      <div class="vf-large">
+        <div class="vf-duo">
+          {{ img_porte | image_url: width: 1200 | image_tag: loading: 'lazy', alt: img_porte.alt, widths: '400, 700, 1000, 1200', sizes: '(min-width: 990px) 30vw, 50vw' }}
+          {{ img_ouvert | image_url: width: 1200 | image_tag: loading: 'lazy', alt: img_ouvert.alt, widths: '400, 700, 1000, 1200', sizes: '(min-width: 990px) 30vw, 50vw' }}
+        </div>
+        <div class="vf-large__texte">
+          <h2>Retournez-{{ le }}. <em>Nouvelle tenue.</em></h2>
+          <p>Une face {{ face_a }}, une face {{ face_b }}. Vous sortez en {{ face_a }}, vous rentrez en {{ face_b }}. Personne ne voit la même tenue deux fois.</p>
+        </div>
+      </div>
+      <div class="vf-large vf-large--inverse">
+        {{ img_seul | image_url: width: 1400 | image_tag: loading: 'lazy', alt: img_seul.alt, class: 'vf-large__photo', widths: '500, 800, 1100, 1400', sizes: '(min-width: 990px) 50vw, 100vw' }}
+        <div class="vf-large__texte">
+          <h2>Col droit. <em>Zip métal.</em></h2>
+          <p>Le col monte et tient en place. Le zip argenté coupe la tenue en deux. Fermé, c'est net. Ouvert, on voit la face {{ face_b }}.</p>
+        </div>
+      </div>
+    {%- endif -%}
+    {%- if img_pantalon != blank and genre != 'g' and genre != 'v' -%}
+      <div class="vf-large">
+        {{ img_pantalon | image_url: width: 1400 | image_tag: loading: 'lazy', alt: img_pantalon.alt, class: 'vf-large__photo', widths: '500, 800, 1100, 1400', sizes: '(min-width: 990px) 50vw, 100vw' }}
+        <div class="vf-large__texte">
+          <h2>Le pantalon <em>suit la ligne.</em></h2>
+          <p>Même tissu, même {{ face_a }}, coupe ajustée. Des poches latérales pour le téléphone et les clés. Rien à assortir : c'est déjà fait.</p>
+        </div>
+      </div>
+    {%- endif -%}
+
+    <ul class="vf-cartes" role="list">
+      {%- if reversible -%}<li><b>2 faces</b><span>{{ face_a | capitalize }} d'un côté, {{ face_b }} de l'autre.</span></li>{%- endif -%}
+      <li><b>Doux</b><span>Toucher peau de pêche, fini mat.</span></li>
+      {%- if genre == 'gp' or genre == 'vp' or genre == 'p' -%}<li><b>Ajusté</b><span>Pantalon près du corps, qui tombe droit.</span></li>{%- endif -%}
+      <li><b>30 °C</b><span>En machine, à l'envers. Il se froisse peu.</span></li>
+    </ul>
+
+    {%- if genre == 'gp' or genre == 'vp' -%}
+      <div class="vf-tableau">
+        <h2>Pourquoi prendre l'ensemble</h2>
+        <table>
+          <thead><tr><th scope="col"><span class="visually-hidden">Critère</span></th><th scope="col">Ensemble Vander</th><th scope="col">Pièces achetées à part</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Couleur</th><td>Haut et bas assortis</td><td>À trouver vous-même</td></tr>
+            <tr><th scope="row">Faces</th><td>2, {{ article }} se retourne</td><td>1 le plus souvent</td></tr>
+            <tr><th scope="row">Livraison</th><td>Offerte</td><td>Souvent à payer à chaque commande</td></tr>
+          </tbody>
+        </table>
+      </div>
+    {%- endif -%}
+  </section>
+
+  <section class="vf-partie" id="vf-details">
+    <h2>Tout ce qu'il faut savoir</h2>
+    <details open>
+      <summary>Ce que vous recevez</summary>
+      <div class="vf-colis">
+        {%- if img_plat != blank -%}{{ img_plat | image_url: width: 700 | image_tag: loading: 'lazy', alt: img_plat.alt, widths: '300, 500, 700', sizes: '260px' }}{%- endif -%}
+        <ul>
+          {%- for ligne in contenu -%}<li>{{ ligne }}</li>{%- endfor -%}
+          {%- if a_haut -%}<li data-colis-haut{% if v0.option2 != 'Avec le haut' %} hidden{% endif %}>Le haut manches longues</li>{%- endif -%}
+        </ul>
+      </div>
+    </details>
+    <details>
+      <summary>Coupe et taille</summary>
+      <p>Coupe ajustée, du S au XXL. Prenez votre taille habituelle. Entre deux tailles, prenez celle au-dessus.</p>
+      <p><button type="button" class="vf-lien" data-vander-fenetre="vf-guide" aria-haspopup="dialog">Trouver ma taille</button></p>
+    </details>
+    <details>
+      <summary>Matière et entretien</summary>
+      <table class="vf-specs"><tbody>
+        <tr><th scope="row">Composition</th><td>100 % polyester{% if a_haut or product.type == 'Ensemble' %} (gilet et pantalon){% endif %}</td></tr>
+        <tr><th scope="row">Toucher</th><td>Peau de pêche, fini mat</td></tr>
+        {%- if reversible -%}<tr><th scope="row">Fermeture</th><td>Zip en métal argenté</td></tr>{%- endif -%}
+        <tr><th scope="row">Lavage</th><td>30 °C, à l'envers, repassage doux</td></tr>
+        <tr><th scope="row">Séchage</th><td>À l'air libre, pas de sèche-linge</td></tr>
+      </tbody></table>
+    </details>
+    <details>
+      <summary>Livraison et retours</summary>
+      <p>Votre commande arrive en 10 à 15 jours ouvrés, avec un numéro de suivi. La livraison coûte 4,90 €, elle est offerte dès 60 € d'achat.</p>
+      <p>La taille ne va pas ? Vous avez 14 jours après réception pour nous le dire. <a href="/pages/retours">Voir les retours</a></p>
+    </details>
+    {%- assign univers = product.metafields.custom.univers.value -%}
+    {%- if univers != blank -%}
+      <details>
+        <summary>Pourquoi {{ ville | default: 'cette ville' }}</summary>
+        <p>{{ univers }}</p>
+      </details>
+    {%- endif -%}
+  </section>
+
+  <section class="vf-partie" id="vf-questions">
+    <h2>Vos questions</h2>
+    {%- if reversible -%}
+      <details>
+        <summary>Les deux faces se portent vraiment ?</summary>
+        <p>Oui, c'est fait pour. Vous retournez {{ article }}, et vous portez l'autre face.</p>
+      </details>
+    {%- endif -%}
+    {%- if a_haut -%}
+      <details>
+        <summary>Le haut manches longues est compris ?</summary>
+        <p>Non, il est en option. Choisissez « + le haut manches longues » au-dessus des tailles : il est ajouté dans la même taille, pour {{ plus_haut | money }} de plus.</p>
+      </details>
+    {%- endif -%}
+    {%- if genre == 'gp' or genre == 'vp' -%}
+      <details>
+        <summary>Je peux prendre deux tailles différentes ?</summary>
+        <p>L'ensemble part dans une seule taille. Pour deux tailles, prenez les pièces séparément, elles existent aussi seules.</p>
+      </details>
+    {%- endif -%}
+    <details>
+      <summary>Quand est-ce que je le reçois ?</summary>
+      <p>Entre 10 et 15 jours ouvrés après la commande. Vous recevez un numéro de suivi par e-mail.</p>
+    </details>
+    <details>
+      <summary>Je peux payer en plusieurs fois ?</summary>
+      <p>Oui, avec PayPal, si votre achat remplit leurs conditions. Le choix se fait au moment du paiement.</p>
+    </details>
+    <div class="vf-contact">
+      <p><strong>Un doute sur la taille ?</strong> Envoyez votre taille et votre poids, on vous conseille.</p>
+      <a class="vf-acheter" href="/pages/contact">Nous écrire</a>
+    </div>
+  </section>
+
+  <div class="vf-suit" data-suit inert>
+    {{ product.featured_image | image_url: width: 120 | image_tag: loading: 'lazy', alt: '', widths: '60, 120', sizes: '44px' }}
+    <p><b>{{ nom }}</b><span data-prix-suit>{{ v0.price | money }}</span></p>
+    <button type="button" class="vf-ajouter" data-ajouter-suit{% unless product.available %} disabled{% endunless %}>Ajouter<span> au panier</span></button>
+  </div>
+
+  <dialog id="vf-guide" class="vander-tailles__fenetre" aria-labelledby="vf-guide-titre">
+    <div class="vander-tailles__contenu">
+      <div class="vander-tailles__entete">
+        <h2 id="vf-guide-titre" class="h4">Trouver ma taille</h2>
+        <form method="dialog"><button type="submit" class="vander-tailles__fermer" aria-label="Fermer"><span aria-hidden="true">&times;</span></button></form>
+      </div>
+      <div class="vander-tailles__mesurer">
+        <p>Prenez la taille que vous portez d'habitude. Entre deux tailles, prenez celle au-dessus : la coupe est ajustée.</p>
+        <p><strong>Poitrine</strong> : le tour du torse au plus large, mètre ruban bien à plat.</p>
+        <p><strong>Taille</strong> : là où vous portez votre pantalon.</p>
+        <p><strong>Entrejambe</strong> : de l'entrejambe au bas de la cheville.</p>
+      </div>
+      <p class="vander-tailles__aide">Un doute ? <a href="/pages/contact">Écrivez-nous</a> avec votre taille et votre poids.</p>
+    </div>
+  </dialog>
+
+  <script type="application/json" data-variantes>
+    [{%- for v in product.variants -%}{"id":{{ v.id }},"taille":{{ v.option1 | json }},"haut":{{ v.option2 | json }},"dispo":{{ v.available }},"prix":{{ v.price | money | strip_html | json }},"barre":{% if v.compare_at_price > v.price %}{{ v.compare_at_price | money | strip_html | json }}{% else %}null{% endif %}}{% unless forloop.last %},{% endunless %}{%- endfor -%}]
+  </script>
+</vander-fiche>
+<script type="application/ld+json">{{ product | structured_data }}</script>
+
+{% schema %}
+{
+  "name": "Fiche Vander",
+  "tag": "section",
+  "enabled_on": { "templates": ["product"] },
+  "settings": [
+    { "type": "paragraph", "content": "Prix, tailles, photos et option « Haut » se changent dans le produit." }
+  ],
+  "presets": [{ "name": "Fiche Vander" }]
+}
+{% endschema %}

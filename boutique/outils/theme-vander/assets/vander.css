@@ -1,9 +1,11 @@
 /* Vander : date de livraison, rassurance, Complète ton look, badges, stock bas */
 :root {
-  --vander-vert: #1F3329;
-  --vander-creme: #F5F0E6;
-  --vander-lin: #C8B99F;
-  --vander-rouge: #A3302A;
+  --vander-action: #1F5BFF;
+  --vander-action-clair: #8FAEFF;
+  --vander-gris: #A3ACB8;
+  --vander-creme: #12151A;
+  --vander-lin: #39404A;
+  --vander-rouge: #8FAEFF;
 }
 
 .vander-icone { flex: 0 0 auto; width: 20px; height: 20px; }
@@ -12,7 +14,7 @@
 .vander-livraison {
   display: flex; align-items: flex-start; gap: 10px; margin: 0;
   padding: 12px 14px; background: var(--vander-creme); border: 1px solid var(--vander-lin);
-  font-size: 0.875rem; line-height: 1.45; color: var(--vander-vert);
+  font-size: 0.875rem; line-height: 1.45; color: var(--vander-encre);
 }
 .vander-livraison strong { font-weight: 700; }
 .vander-livraison--panier { margin-block-end: 12px; font-size: 0.8125rem; padding: 10px 12px; }
@@ -42,28 +44,28 @@
   margin: 0; font-family: var(--font-heading--family); font-size: 1.375rem; line-height: 1.2;
 }
 .vander-look__carte { display: grid; grid-template-columns: 84px 1fr; gap: 14px; align-items: center; }
-.vander-look__image img { display: block; width: 84px; height: 112px; object-fit: cover; background: #fff; }
+.vander-look__image img { display: block; width: 84px; height: 112px; object-fit: cover; background: #1A1E24; }
 .vander-look__infos { display: grid; gap: 4px; min-width: 0; }
 .vander-look__pour {
   margin: 0; font-size: 0.6875rem; text-transform: uppercase; letter-spacing: 0.06em;
-  color: rgb(28 33 29 / 0.65);
+  color: var(--vander-gris);
 }
 .vander-look__nom { font-size: 0.9375rem; font-weight: 600; text-decoration: none; color: inherit; }
 .vander-look__prix { margin: 0; font-size: 0.875rem; }
 .vander-look__actions { display: flex; gap: 8px; margin-block-start: 4px; }
 .vander-look__taille {
-  min-width: 72px; padding: 8px 10px; border: 1px solid var(--vander-lin); background: #fff;
-  font: inherit; font-size: 0.8125rem; border-radius: 0;
+  min-width: 72px; padding: 8px 10px; border: 1px solid var(--vander-lin); background: #1A1E24;
+  font: inherit; font-size: 0.8125rem; border-radius: 0; color: inherit;
 }
 .vander-look__ajouter { padding: 8px 16px; min-height: 0; font-size: 0.75rem; }
 .vander-look--tiroir { margin-inline: 0; }
 
 /* Badges */
 .vander-badge {
-  display: inline-block; padding: 5px 10px; background: var(--vander-vert); color: var(--vander-creme);
+  display: inline-block; padding: 5px 10px; background: var(--vander-action); color: #FFFFFF;
   font-size: 0.6875rem; letter-spacing: 0.08em; text-transform: uppercase; line-height: 1;
 }
-.product-badges__badge.vander-badge-carte { background: var(--vander-vert); color: var(--vander-creme); }
+.product-badges__badge.vander-badge-carte { background: var(--vander-action); color: #FFFFFF; }
 
 /* Stock bas en rouge (s'affiche seulement si le stock est suivi et sous le seuil) */
 .product-inventory:has(.product-inventory__icon-low) .product-inventory__status,
@@ -77,10 +79,10 @@
 .vander-seuil { display: grid; gap: 8px; margin-block: 4px 12px; }
 .vander-seuil__texte { display: flex; align-items: center; gap: 8px; margin: 0; font-size: 0.8125rem; line-height: 1.4; }
 .vander-seuil__texte .vander-icone { flex: none; }
-.vander-seuil__barre { height: 6px; border-radius: 3px; background: rgb(200 185 159 / 0.45); overflow: hidden; }
-.vander-seuil__barre span { display: block; height: 100%; border-radius: inherit; background: #1F3329; transition: width 0.4s ease; }
-.vander-seuil--atteint .vander-seuil__texte { color: #1F3329; }
-.vander-look__bonus { margin: 2px 0 0; font-size: 0.75rem; font-weight: 600; color: #1F3329; }
+.vander-seuil__barre { height: 6px; border-radius: 3px; background: #2A2F37; overflow: hidden; }
+.vander-seuil__barre span { display: block; height: 100%; border-radius: inherit; background: var(--vander-action); transition: width 0.4s ease; }
+.vander-seuil--atteint .vander-seuil__texte { color: var(--vander-action-clair); }
+.vander-look__bonus { margin: 2px 0 0; font-size: 0.75rem; font-weight: 600; color: var(--vander-action-clair); }
 
 /* Stock bas sur les cartes produit (accueil, catégories) : « Plus que 4 en stock » en haut à
    droite de la photo, sous Promotion / Coup de cœur */
@@ -97,12 +99,12 @@
   padding: 0; background: none; border: 0; cursor: pointer; color: inherit;
   font-size: 0.8125rem; letter-spacing: 0.02em; text-decoration: underline; text-underline-offset: 3px;
 }
-.vander-tailles__lien:hover { color: var(--vander-vert); }
+.vander-tailles__lien:hover { color: var(--vander-encre); }
 .vander-tailles__fenetre {
-  padding: 0; border: 1px solid var(--vander-lin); background: var(--vander-creme); color: var(--vander-vert);
+  padding: 0; border: 1px solid var(--vander-lin); background: var(--vander-creme); color: var(--vander-encre);
   width: min(620px, calc(100vw - 32px)); max-height: calc(100dvh - 48px);
 }
-.vander-tailles__fenetre::backdrop { background: rgb(28 33 29 / 0.55); }
+.vander-tailles__fenetre::backdrop { background: rgb(0 0 0 / 0.75); }
 .vander-tailles__contenu { padding: 24px; display: grid; gap: 18px; }
 .vander-tailles__entete { display: flex; align-items: center; justify-content: space-between; gap: 16px; }
 .vander-tailles__entete h2 { margin: 0; }
@@ -113,7 +115,7 @@
 .vander-tailles__intro, .vander-tailles__aide { margin: 0; font-size: 0.875rem; }
 .vander-tailles__aide a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
 .vander-tailles__tableau { overflow-x: auto; }
-.vander-tailles__tableau table { width: 100%; border-collapse: collapse; font-size: 0.875rem; background: #fff; }
+.vander-tailles__tableau table { width: 100%; border-collapse: collapse; font-size: 0.875rem; background: #1A1E24; }
 .vander-tailles__tableau caption {
   text-align: left; padding-bottom: 6px; font-weight: 700; font-size: 0.75rem;
   letter-spacing: 0.08em; text-transform: uppercase;
@@ -121,7 +123,7 @@
 .vander-tailles__tableau th, .vander-tailles__tableau td {
   padding: 8px 10px; border: 1px solid var(--vander-lin); text-align: center; white-space: nowrap;
 }
-.vander-tailles__tableau thead th { background: var(--vander-vert); color: var(--vander-creme); font-weight: 600; }
+.vander-tailles__tableau thead th { background: var(--vander-action); color: #FFFFFF; font-weight: 600; }
 .vander-tailles__tableau tbody th { font-weight: 700; }
 .vander-tailles__mesurer { font-size: 0.875rem; }
 .vander-tailles__mesurer p { margin: 0 0 6px; }
@@ -132,8 +134,8 @@
    cartes produit plus franches, liens soulignés, apparition douce au défilement.
    ========================================================================== */
 :root {
-  --vander-encre: #1C211D;
-  --vander-sable: #E2D8C6;
+  --vander-encre: #F3F5F7;
+  --vander-sable: #1C2026;
   --vander-ease: cubic-bezier(0.16, 1, 0.3, 1);
 }
 
@@ -216,7 +218,7 @@
 .vander-ouverture__legende {
   position: absolute; inset-block-end: 16px; inset-inline-start: 16px; z-index: 1;
   display: flex; flex-wrap: wrap; gap: 2px 10px; max-width: calc(100% - 32px);
-  padding: 8px 12px; background: rgb(245 240 230 / 0.94);
+  padding: 8px 12px; background: rgb(7 8 10 / 0.88);
   font-size: 0.75rem; line-height: 1.3; color: var(--vander-encre);
 }
 .vander-ouverture__nom { font-weight: 600; }
@@ -272,7 +274,7 @@
 .vander-ouverture__barre { margin-inline-start: 8px; font-weight: 400; opacity: 0.6; }
 .vander-ouverture__promo {
   position: absolute; inset-block-start: 16px; inset-inline-end: 16px; z-index: 1;
-  padding: 5px 10px; background: var(--vander-rouge); color: #FFFFFF;
+  padding: 5px 10px; background: var(--vander-action); color: #FFFFFF;
   font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase;
 }
 @media screen and (max-width: 749px) {
@@ -282,17 +284,41 @@
 /* Contenu des ensembles sous le titre (16/12) : « Gilet + haut + pantalon », « Veste + pantalon » */
 .vander-contenu { margin: 0; font-size: 0.8125rem; line-height: 1.35; letter-spacing: 0.01em; opacity: 0.72; }
 .vander-contenu--fiche { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin-block: 2px 4px; font-size: 0.9375rem; opacity: 1; }
-.vander-contenu__nombre { padding: 4px 9px; background: #1F3329; color: #F5F0E6; font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; }
+.vander-contenu__nombre { padding: 4px 9px; background: var(--vander-action); color: #FFFFFF; font-size: 0.6875rem; font-weight: 700; line-height: 1.2; letter-spacing: 0.08em; text-transform: uppercase; }
 .vander-contenu__pieces { font-weight: 600; }
 
 /* Fiche produit : les deux faces côte à côte (17/12) */
-.vander-faces__titre { margin: 0; font-family: var(--font-heading--family); font-weight: var(--font-heading--weight, 600); font-size: 1.5rem; line-height: 1.15; color: #1F3329; }
+.vander-faces__titre { margin: 0; font-family: var(--font-heading--family); font-weight: var(--font-heading--weight, 600); font-size: 1.5rem; line-height: 1.15; color: var(--vander-action-clair); }
 .vander-faces__titre em { font-family: var(--font-accent--family); font-style: var(--font-accent--style, italic); }
 .vander-faces__texte { margin: 4px 0 0; font-size: 0.875rem; opacity: 0.78; }
 .vander-faces__duo { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; margin-block-start: 12px; }
 .vander-faces__face { margin: 0; }
-.vander-faces__photo { display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 14px 10px 8px; background: #F5F0E6; }
-.vander-faces__photo img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(28, 33, 29, 0.16)); }
+.vander-faces__photo { display: grid; place-items: center; aspect-ratio: 4 / 5; padding: 14px 10px 8px; background: #C9CED5; }
+.vander-faces__photo img { display: block; width: 100%; height: 100%; object-fit: contain; filter: drop-shadow(0 10px 12px rgba(0, 0, 0, 0.16)); }
 .vander-faces__face figcaption { display: flex; align-items: center; justify-content: center; gap: 8px; margin-block-start: 8px; font-size: 0.875rem; }
 .vander-faces__rond { width: 12px; height: 12px; border-radius: 50%; background: var(--c, #ccc); box-shadow: inset 0 0 0 1px rgba(0, 0, 0, 0.18); }
 .cart-items__title-row + .vander-contenu { margin-block-start: 2px; }
+
+/* Panier : ajouter le haut manches longues à un ensemble gilet + pantalon */
+.vander-haut { display: grid; grid-template-columns: 64px 1fr auto; gap: 12px; align-items: center; margin-block: 16px 4px; padding: 12px; background: var(--vander-creme); border: 1px solid var(--vander-action); }
+.vander-haut img { display: block; width: 64px; height: 84px; object-fit: cover; }
+.vander-haut p { margin: 0; font-size: 0.875rem; line-height: 1.35; }
+.vander-haut strong { display: block; font-weight: 700; }
+.vander-haut .button { min-height: 44px; padding: 8px 14px; font-size: 0.8125rem; white-space: nowrap; }
+
+/* Titres : capitales serrées, mot d'accent en bleu clair */
+:is(.text-block, .section-resource-list__header) :is(h1, h2) { text-transform: uppercase; }
+.text-block :is(h1, h2, h3) em { color: var(--vander-action-clair); }
+
+/* Quelques flocons : décor, jamais cliquables, coupés si l'appareil demande moins d'animations */
+.vander-neige { position: fixed; inset: 0; z-index: 3; overflow: hidden; pointer-events: none; }
+.vander-neige i {
+  position: absolute; top: -12px; left: var(--x); width: var(--d); height: var(--d); border-radius: 50%;
+  background: #FFFFFF; opacity: var(--o); animation: vander-neige var(--t) linear var(--r) infinite;
+}
+@keyframes vander-neige {
+  from { transform: translate3d(0, 0, 0); }
+  50% { transform: translate3d(var(--v), 52vh, 0); }
+  to { transform: translate3d(0, 104vh, 0); }
+}
+@media (prefers-reduced-motion: reduce) { .vander-neige { display: none; } }

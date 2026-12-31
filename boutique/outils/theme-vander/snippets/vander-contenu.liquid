@@ -12,6 +12,9 @@
     when 'Ensemble 2 pièces'
       assign nombre = '2 pièces'
       assign pieces = 'Veste + pantalon'
+    when 'Ensemble gilet + pantalon'
+      assign nombre = '2 pièces'
+      assign pieces = 'Gilet + pantalon'
   endcase
 -%}
 {%- if pieces != blank -%}

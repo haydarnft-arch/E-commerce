@@ -7,7 +7,7 @@
   du produit (flèches ou glisser), la taille et l'ajout au panier sans quitter la page (le
   tiroir panier du thème s'ouvre ensuite).
   Chaque pièce est un bloc : le produit, la photo détourée de chaque face, le nom et la
-  couleur de chaque face, et l'ensemble assorti (facultatif).
+  couleur de chaque face, et l'ensemble (pièce + pantalon) que la pièce ouvre : nom, prix, photos et tailles sont les siens.
   Le nom, le prix, le prix barré et les tailles sont lus sur le produit, jamais écrits à la main.
   Avec « réduire les animations » activé sur l'appareil, rien ne bouge : les changements sont
   immédiats.
@@ -82,20 +82,28 @@
             assign largeur_max = ratio | times: 420 | times: echelle | ceil
             assign largeur_tel = ratio | times: 270 | times: echelle | ceil
             assign tailles_img = '(min-width: 750px) ' | append: largeur_max | append: 'px, ' | append: largeur_tel | append: 'px'
-            assign e = block.settings.ensemble
+            assign v = p
+            if block.settings.ensemble != blank
+              assign v = block.settings.ensemble
+              if type_piece contains 'veste'
+                assign libelle_type = 'Ensemble veste + pantalon'
+              else
+                assign libelle_type = 'Ensemble gilet + pantalon'
+              endif
+            endif
           -%}
           {%- comment -%} La pièce du départ : son nom et son prix sont écrits tout de suite sous le portant. {%- endcomment -%}
           {%- if n_piece <= depart -%}
             {%- assign d_type = libelle_type -%}
-            {%- assign d_titre = p.title -%}
-            {%- assign d_url = p.url -%}
+            {%- assign d_titre = v.title -%}
+            {%- assign d_url = v.url -%}
             {%- assign d_face = block.settings.face_a | downcase -%}
             {%- assign d_couleur = block.settings.couleur_a -%}
             {%- capture d_prix -%}
-              {%- if p.compare_at_price > p.price -%}
-                <span><span class="visually-hidden">Prix promotionnel </span>{{ p.price | money | strip_html }}</span><s><span class="visually-hidden">Prix habituel </span>{{ p.compare_at_price | money | strip_html }}</s><span class="vp-promo">{{ 'content.product_badge_sale' | t }}</span>
+              {%- if v.compare_at_price > v.price -%}
+                <span><span class="visually-hidden">Prix promotionnel </span>{{ v.price | money | strip_html }}</span><s><span class="visually-hidden">Prix habituel </span>{{ v.compare_at_price | money | strip_html }}</s><span class="vp-promo">{{ 'content.product_badge_sale' | t }}</span>
               {%- else -%}
-                <span>{{ p.price | money | strip_html }}</span>
+                <span>{{ v.price | money | strip_html }}</span>
               {%- endif -%}
             {%- endcapture -%}
           {%- endif -%}
@@ -105,8 +113,8 @@
             style="--ratio: {{ ratio }}; --echelle: {{ echelle }};"
             {{ block.shopify_attributes }}
           >
-            <a class="vp__accroche" href="{{ p.url }}" tabindex="-1" draggable="false">
-              <span class="visually-hidden">{{ p.title }}, {{ p.price | money | strip_html }}</span>
+            <a class="vp__accroche" href="{{ v.url }}" tabindex="-1" draggable="false">
+              <span class="visually-hidden">{{ v.title }}, {{ v.price | money | strip_html }}</span>
               <span class="vp__balance">
                 <svg class="vp__crochet" viewBox="0 0 24 66" preserveAspectRatio="xMidYMin meet" aria-hidden="true" focusable="false">
                   <path d="M12 65V26M12 26c0-5 7-6 7-13a7 7 0 1 0-14 0" fill="none" stroke="#A9A7A0" stroke-width="2.6" stroke-linecap="round"/>
@@ -140,27 +148,30 @@
             </a>
             <script type="application/json" data-vp-donnees>
               {
-                "titre": {{ p.title | json }},
-                "url": {{ p.url | json }},
+                "titre": {{ v.title | json }},
+                "url": {{ v.url | json }},
                 "type": {{ libelle_type | json }},
-                "prix": {{ p.price | money | strip_html | json }},
-                "barre": {% if p.compare_at_price > p.price %}{{ p.compare_at_price | money | strip_html | json }}{% else %}null{% endif %},
+                "prix": {{ v.price | money | strip_html | json }},
+                "barre": {% if v.compare_at_price > v.price %}{{ v.compare_at_price | money | strip_html | json }}{% else %}null{% endif %},
                 "faceA": {{ block.settings.face_a | json }},
                 "faceB": {{ block.settings.face_b | json }},
                 "couleurA": "{{ block.settings.couleur_a }}",
                 "couleurB": "{{ block.settings.couleur_b }}",
                 "photos": [
-                  {%- for img in p.images limit: 12 -%}
+                  {%- for img in v.images limit: 12 -%}
                     {%- capture jeu -%}{{ img | image_url: width: 500 }} 500w, {{ img | image_url: width: 800 }} 800w, {{ img | image_url: width: 1200 }} 1200w{%- endcapture -%}
-                    {"src": {{ img | image_url: width: 800 | json }}, "srcset": {{ jeu | json }}, "ratio": {{ img.aspect_ratio | default: 0.6667 }}, "alt": {{ img.alt | default: p.title | json }}}{% unless forloop.last %},{% endunless %}
+                    {"src": {{ img | image_url: width: 800 | json }}, "srcset": {{ jeu | json }}, "ratio": {{ img.aspect_ratio | default: 0.6667 }}, "alt": {{ img.alt | default: v.title | json }}}{% unless forloop.last %},{% endunless %}
                   {%- endfor -%}
                 ],
                 "tailles": [
-                  {%- for v in p.variants -%}
-                    {"id": {{ v.id }}, "nom": {{ v.title | json }}, "dispo": {{ v.available | json }}}{% unless forloop.last %},{% endunless %}
+                  {%- assign premier = true -%}
+                  {%- for t in v.variants -%}
+                    {%- if t.option2 == 'Avec le haut' -%}{%- continue -%}{%- endif -%}
+                    {%- unless premier -%},{%- endunless -%}{"id": {{ t.id }}, "nom": {{ t.option1 | json }}, "dispo": {{ t.available | json }}}
+                    {%- assign premier = false -%}
                   {%- endfor -%}
                 ],
-                "ensemble": {% if e != blank %}{"titre": {{ e.title | json }}, "url": {{ e.url | json }}, "prix": {{ e.price | money | strip_html | json }}}{% else %}null{% endif %}
+                "ensemble": null
               }
             </script>
           </li>
@@ -245,10 +256,6 @@
           <button type="button" class="vp-fenetre__ajouter" data-vp-f-ajouter>Ajouter au panier</button>
           <p class="vp-fenetre__etat" role="status" aria-live="polite" data-vp-f-etat></p>
 
-          <p class="vp-fenetre__ensemble" data-vp-f-ensemble hidden>
-            <span>{{ section.settings.libelle_ensemble }}</span>
-            <a href="#" data-vp-f-ensemble-lien></a>
-          </p>
 
           {%- if section.settings.livraison != blank -%}
             <details class="vp-fenetre__details">
@@ -279,11 +286,10 @@
     { "type": "text", "id": "libelle_retourner", "label": "Bouton pour retourner", "default": "Retourner" },
     { "type": "text", "id": "libelle_choisir", "label": "Bouton pour choisir", "default": "Voir l'article" },
     { "type": "text", "id": "note_faces", "label": "Note sous les deux faces (fenêtre)", "default": "Une seule pièce, deux faces : vous la retournez quand vous voulez." },
-    { "type": "text", "id": "libelle_ensemble", "label": "Phrase avant l'ensemble assorti (fenêtre)", "default": "Existe aussi en ensemble :" },
     { "type": "text", "id": "livraison", "label": "Livraison et retours (fenêtre)", "default": "Livraison offerte dès 60 € d'achat. Retours sous 14 jours." },
     { "type": "header", "content": "Portant" },
     { "type": "range", "id": "depart", "label": "Pièce au centre au départ", "min": 1, "max": 16, "step": 1, "default": 5 },
-    { "type": "color", "id": "background_color", "label": "Fond", "default": "#F5F0E6" }
+    { "type": "color", "id": "background_color", "label": "Fond", "default": "#07080A" }
   ],
   "blocks": [
     {
@@ -293,7 +299,7 @@
         { "type": "product", "id": "produit", "label": "Produit" },
         { "type": "image_picker", "id": "image_a", "label": "Photo détourée, première face", "info": "Fond transparent. Sinon, la photo du produit est utilisée." },
         { "type": "text", "id": "face_a", "label": "Nom de la première face", "default": "Couleur" },
-        { "type": "color", "id": "couleur_a", "label": "Couleur de la première face", "default": "#1C211D" },
+        { "type": "color", "id": "couleur_a", "label": "Couleur de la première face", "default": "#1D1D1D" },
         { "type": "image_picker", "id": "image_b", "label": "Photo détourée, seconde face" },
         { "type": "text", "id": "face_b", "label": "Nom de la seconde face", "default": "Crème" },
         { "type": "color", "id": "couleur_b", "label": "Couleur de la seconde face", "default": "#E1D3B8" },

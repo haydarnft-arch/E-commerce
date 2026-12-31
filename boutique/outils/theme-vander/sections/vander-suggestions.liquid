@@ -10,7 +10,7 @@
 {%- enddoc -%}
 
 {% liquid
-  assign familles = 'ensembles-2-pieces,ensembles-3-pieces,gilets,vestes,pantalons' | split: ','
+  assign familles = 'ensembles-gilet-pantalon,ensembles-2-pieces,gilets,vestes,pantalons' | split: ','
   assign source = nil
   for collection_produit in product.collections
     if familles contains collection_produit.handle
@@ -54,7 +54,7 @@
     {%- for p in candidats -%}
       {%- if compte >= section.settings.max_products -%}{%- break -%}{%- endif -%}
       {%- assign cle = ',' | append: p.id | append: ',' -%}
-      {%- if deja contains cle -%}{%- continue -%}{%- endif -%}
+      {%- if deja contains cle or p.type == 'Ensemble' -%}{%- continue -%}{%- endif -%}
       <div class="resource-list__item">
         {% content_for 'block',
           type: '_product-card',

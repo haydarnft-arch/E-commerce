@@ -1,0 +1,64 @@
+/* Vander : sections de l'accueil (offre phare, ensembles, faits et questions) */
+:is(.va-phare, .va-grille, .va-preuves) { --a: #1F5BFF; --a2: #8FAEFF; --g1: #12151A; --g2: #39404A; --g3: #A3ACB8; --ease: cubic-bezier(0.16, 1, 0.3, 1); --marge: clamp(16px, 4vw, 64px); color: #F3F5F7; }
+:is(.va-phare, .va-grille, .va-preuves) :is(p, h2) { margin: 0; }
+:is(.va-phare, .va-grille, .va-preuves) h2 { font-family: var(--font-heading--family); font-weight: var(--font-heading--weight); font-size: clamp(2.75rem, 7vw, 6rem); line-height: 0.9; letter-spacing: -0.01em; text-transform: uppercase; text-wrap: balance; }
+:is(.va-phare, .va-grille, .va-preuves) h2 em { font-family: var(--font-accent--family); font-style: var(--font-accent--style); font-weight: var(--font-accent--weight); color: var(--a2); }
+
+.va-phare { position: relative; display: grid; align-items: end; min-height: min(56.25vw, 92svh); overflow: hidden; background: #07080A; }
+.va-phare__image { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 30%; }
+.va-phare::after { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, rgb(7 8 10 / 0.82) 0%, rgb(7 8 10 / 0.45) 38%, transparent 58%); }
+.va-phare__texte { position: relative; z-index: 1; display: grid; gap: 18px; justify-items: start; width: min(46%, 640px); min-width: 420px; padding: var(--marge); }
+.va-phare__texte p { font-size: 1.125rem; line-height: 1.45; max-width: 28em; }
+.va-phare__prix strong { font-family: var(--font-heading--family); font-weight: var(--font-heading--weight); font-size: 2.75rem; line-height: 1; margin-inline-end: 8px; }
+.va-bouton { display: grid; place-items: center; min-height: 58px; padding: 0 32px; background: var(--a); color: #FFF; font-size: 1.0625rem; font-weight: 800; text-decoration: none; transition: background-color 0.2s var(--ease), transform 0.12s var(--ease); }
+.va-bouton:active, .va-carte:active .va-carte__bouton { transform: scale(0.97); }
+.va-bouton:focus-visible, .va-carte:focus-visible, .va-questions summary:focus-visible { outline: 2px solid var(--a2); outline-offset: 3px; }
+
+.va-grille { padding: clamp(56px, 7vw, 112px) var(--marge); }
+.va-grille__tete { display: grid; gap: 14px; margin-block-end: clamp(24px, 3vw, 44px); }
+.va-grille__tete p { font-size: 1.125rem; color: #C3CAD3; max-width: 40em; }
+.va-cartes { display: grid; grid-template-columns: repeat(var(--n, 3), minmax(0, 1fr)); gap: clamp(8px, 1.2vw, 18px); margin: 0; padding: 0; list-style: none; }
+.va-carte { display: flex; flex-direction: column; height: 100%; background: var(--g1); color: inherit; text-decoration: none; }
+.va-carte__photo { position: relative; display: block; overflow: hidden; background: #C9CED5; }
+.va-carte__photo img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; object-position: 50% 25%; }
+.va-carte__photo .va-carte__seconde { position: absolute; inset: 0; height: 100%; opacity: 0; transition: opacity 0.25s var(--ease); object-position: 50% 45%; }
+.va-carte__infos { display: grid; grid-template-columns: 1fr auto; gap: 2px 12px; align-items: baseline; padding: 16px 16px 14px; margin-block-end: auto; }
+.va-carte__infos strong { font-family: var(--font-heading--family); font-weight: var(--font-heading--weight); font-size: clamp(1.5rem, 2.4vw, 2.25rem); line-height: 1; text-transform: uppercase; }
+.va-carte__prix { grid-column: 2; grid-row: 1; font-weight: 800; font-variant-numeric: tabular-nums; }
+.va-carte__prix s { font-weight: 400; color: var(--g3); font-size: 0.875rem; }
+.va-carte__faces { grid-column: 1 / -1; color: var(--g3); }
+.va-carte__bouton { display: grid; place-items: center; min-height: 50px; background: var(--g2); font-weight: 800; transition: background-color 0.2s var(--ease), transform 0.12s var(--ease); }
+@media (hover: hover) {
+  .va-bouton:hover { background: #4377FF; }
+  .va-carte:hover .va-carte__bouton { background: var(--a); }
+  .va-carte:hover .va-carte__seconde { opacity: 1; }
+}
+
+.va-preuves { padding: 0 var(--marge) clamp(56px, 7vw, 112px); }
+.va-preuves > ul { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin: 0; padding: 0; list-style: none; background: var(--g2); border-block: 1px solid var(--g2); }
+.va-preuves > ul li { display: grid; gap: 6px; align-content: start; padding: 28px 20px; background: #07080A; }
+.va-preuves b { font-family: var(--font-heading--family); font-weight: var(--font-heading--weight); font-size: clamp(1.75rem, 3vw, 2.75rem); line-height: 1; text-transform: uppercase; }
+.va-preuves li span { color: #C3CAD3; line-height: 1.4; }
+.va-questions { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: clamp(24px, 5vw, 80px); margin-block-start: clamp(56px, 7vw, 112px); }
+.va-questions details { border-block-end: 1px solid var(--g2); }
+.va-questions summary { display: flex; justify-content: space-between; gap: 16px; padding: 18px 0; cursor: pointer; list-style: none; font-size: 1.125rem; font-weight: 700; }
+.va-questions summary::-webkit-details-marker { display: none; }
+.va-questions summary::after { content: '+'; color: var(--a2); font-size: 1.5rem; line-height: 1; transition: transform 0.2s var(--ease); }
+.va-questions details[open] summary::after { transform: rotate(45deg); }
+.va-questions details p { padding-block-end: 18px; line-height: 1.55; color: #C3CAD3; max-width: 60ch; }
+
+@media (max-width: 989px) {
+  .va-cartes { grid-template-columns: 1fr 1fr; }
+  .va-carte__infos { grid-template-columns: 1fr; padding: 12px; }
+  .va-carte__prix { grid-column: 1; grid-row: auto; }
+  .va-preuves > ul { grid-template-columns: 1fr 1fr; }
+  .va-questions { grid-template-columns: minmax(0, 1fr); }
+}
+@media (max-width: 749px) {
+  .va-phare { min-height: 0; }
+  .va-phare__image { position: static; height: auto; aspect-ratio: 1; object-position: 88% 30%; }
+  .va-phare::after { inset: auto 0 auto; top: calc(100vw - 90px); height: 90px; background: linear-gradient(transparent, #07080A); }
+  .va-phare__texte { width: auto; min-width: 0; padding-block: 8px 40px; margin-block-start: -28px; }
+  .va-bouton { width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) { .va-carte *, .va-bouton { transition: none !important; } }

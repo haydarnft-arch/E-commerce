@@ -1,0 +1,39 @@
+{%- doc -%}
+  Grande image de nuit avec l'offre phare : titre, phrase, prix « à partir de » lu sur les
+  produits, bouton. L'image est derrière le texte sur ordinateur, au-dessus sur téléphone.
+{%- enddoc -%}
+{{ 'vander-accueil.css' | asset_url | stylesheet_tag }}
+{%- liquid
+  assign mini = 0
+  for p in section.settings.produits
+    if mini == 0 or p.price < mini
+      assign mini = p.price
+    endif
+  endfor
+-%}
+<div class="va-phare">
+  {%- if section.settings.image != blank -%}
+    {{ section.settings.image | image_url: width: 2720 | image_tag: loading: 'lazy', class: 'va-phare__image', widths: '700, 1100, 1600, 2200, 2720', sizes: '100vw', alt: section.settings.image.alt }}
+  {%- endif -%}
+  <div class="va-phare__texte">
+    <h2>{{ section.settings.titre }}</h2>
+    <p>{{ section.settings.texte }}</p>
+    {%- if mini > 0 -%}<p class="va-phare__prix"><strong>{{ mini | money }}</strong> <span>l'ensemble, livraison offerte</span></p>{%- endif -%}
+    <a class="va-bouton" href="{{ section.settings.lien | default: '#' }}">{{ section.settings.bouton }}</a>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Offre phare Vander",
+  "tag": "section",
+  "settings": [
+    { "type": "image_picker", "id": "image", "label": "Image" },
+    { "type": "inline_richtext", "id": "titre", "label": "Titre", "default": "Un gilet. Deux faces." },
+    { "type": "text", "id": "texte", "label": "Texte" },
+    { "type": "product_list", "id": "produits", "label": "Produits (pour le prix)", "limit": 6 },
+    { "type": "text", "id": "bouton", "label": "Bouton", "default": "Choisir ma couleur" },
+    { "type": "url", "id": "lien", "label": "Lien du bouton" }
+  ],
+  "presets": [{ "name": "Offre phare Vander" }]
+}
+{% endschema %}

@@ -1,0 +1,59 @@
+{%- doc -%}
+  Rangée d'ensembles : grande photo, nom court, couleur des deux faces, prix et bouton. Au survol,
+  la deuxième photo du produit. Tout est lu sur le produit.
+{%- enddoc -%}
+{{ 'vander-accueil.css' | asset_url | stylesheet_tag }}
+<div class="va-grille" id="{{ section.settings.ancre }}">
+  <div class="va-grille__tete">
+    <h2>{{ section.settings.titre }}</h2>
+    {%- if section.settings.texte != blank -%}<p>{{ section.settings.texte }}</p>{%- endif -%}
+  </div>
+  <ul class="va-cartes" role="list" style="--n: {{ section.settings.colonnes }};">
+    {%- for p in section.settings.produits -%}
+      {%- liquid
+        assign couleur = p.handle | split: '-' | last
+        assign face_b = 'crème'
+        if couleur == 'marron'
+          assign face_b = 'camel'
+        elsif couleur == 'gris'
+          assign face_b = 'gris clair'
+        endif
+        assign face_a = couleur
+        if couleur == 'marine'
+          assign face_a = 'bleu marine'
+        endif
+        assign ville = p.title | split: ' – ' | first
+      -%}
+      <li>
+        <a class="va-carte" href="{{ p.url }}">
+          <span class="va-carte__photo">
+            {{ p.featured_image | image_url: width: 1000 | image_tag: loading: 'lazy', widths: '300, 500, 750, 1000', sizes: '(min-width: 990px) 32vw, 50vw', alt: p.featured_image.alt }}
+            {%- if p.images[1] != blank -%}
+              {{ p.images[1] | image_url: width: 1000 | image_tag: loading: 'lazy', widths: '300, 500, 750, 1000', sizes: '(min-width: 990px) 32vw, 50vw', alt: '', class: 'va-carte__seconde' }}
+            {%- endif -%}
+          </span>
+          <span class="va-carte__infos">
+            <strong>{{ ville }}</strong>
+            <span class="va-carte__faces">{{ face_a | capitalize }} / {{ face_b }}</span>
+            <span class="va-carte__prix">{{ p.price | money }}{% if p.compare_at_price > p.price %} <s>{{ p.compare_at_price | money }}</s>{% endif %}</span>
+          </span>
+          <span class="va-carte__bouton">Voir l'ensemble</span>
+        </a>
+      </li>
+    {%- endfor -%}
+  </ul>
+</div>
+{% schema %}
+{
+  "name": "Ensembles Vander",
+  "tag": "section",
+  "settings": [
+    { "type": "inline_richtext", "id": "titre", "label": "Titre", "default": "Choisissez votre couleur" },
+    { "type": "text", "id": "texte", "label": "Texte" },
+    { "type": "product_list", "id": "produits", "label": "Produits", "limit": 8 },
+    { "type": "range", "id": "colonnes", "label": "Colonnes (ordinateur)", "min": 2, "max": 4, "step": 1, "default": 3 },
+    { "type": "text", "id": "ancre", "label": "Ancre", "default": "ensembles" }
+  ],
+  "presets": [{ "name": "Ensembles Vander" }]
+}
+{% endschema %}

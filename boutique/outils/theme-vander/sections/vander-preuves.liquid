@@ -1,0 +1,31 @@
+{%- doc -%} Bandeau de quatre faits vérifiables et questions courtes sous l'accueil. {%- enddoc -%}
+{{ 'vander-accueil.css' | asset_url | stylesheet_tag }}
+<div class="va-preuves">
+  <ul role="list">
+    {%- for block in section.blocks -%}
+      {%- if block.type == 'fait' -%}<li {{ block.shopify_attributes }}><b>{{ block.settings.fort }}</b><span>{{ block.settings.texte }}</span></li>{%- endif -%}
+    {%- endfor -%}
+  </ul>
+  <div class="va-questions">
+    <h2>{{ section.settings.titre }}</h2>
+    <div>
+      {%- for block in section.blocks -%}
+        {%- if block.type == 'question' -%}
+          <details {{ block.shopify_attributes }}><summary>{{ block.settings.question }}</summary>{{ block.settings.reponse }}</details>
+        {%- endif -%}
+      {%- endfor -%}
+    </div>
+  </div>
+</div>
+{% schema %}
+{
+  "name": "Faits et questions",
+  "tag": "section",
+  "settings": [{ "type": "inline_richtext", "id": "titre", "label": "Titre", "default": "Avant de commander" }],
+  "blocks": [
+    { "type": "fait", "name": "Fait", "settings": [{ "type": "text", "id": "fort", "label": "Mot fort" }, { "type": "text", "id": "texte", "label": "Texte" }] },
+    { "type": "question", "name": "Question", "settings": [{ "type": "text", "id": "question", "label": "Question" }, { "type": "richtext", "id": "reponse", "label": "Réponse" }] }
+  ],
+  "presets": [{ "name": "Faits et questions" }]
+}
+{% endschema %}
