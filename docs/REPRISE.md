@@ -6,6 +6,8 @@
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
 ## PAGELUNE : ÉTAT AU 30/12 (soir)
+**31/12 : TikTok gratuit.** L'utilisateur a demandé si c'était possible : oui, à côté de Google, avec la vraie lampe en main. Brouillon : `creations/lampe-lecture/lancement/tiktok-30-videos.md`. Rien de publié, il n'a pas encore donné son avis dessus.
+
 **31/12 : la compétence `amazon` contient maintenant toute la méthode** (demande de l'utilisateur). Pour un nouveau produit, il dit seulement « skill Amazon » et le produit : suivre `.claude/skills/amazon/references/parcours.md`. Chiffres : `outils/chiffres.py`, contrôle : `outils/test_amazon.py`. Règle donnée pour PageLune : 16 lots en 7 jours = pub remboursée, on garde 30 € ; 21 ou plus = 40 € par jour. Autres lampes montrées le 31/12 : une seule offre pendant le test ; lampe de cou en réserve, plaque lumineuse écartée.
 
 Thème PageLune `217351356806` maintenant EN LIGNE (rôle MAIN, pas publié par Claude), boutique nommée PageLune, toujours fermée par mot de passe. Thème TurtleZen `217163006342` absent de la liste (copie du code dans le dépôt). Thème inconnu « Vestes – fiche produit » : ne pas toucher. Modifier le thème en ligne : `theme_bash` + `theme_commit`, publier avec son oui seulement.
