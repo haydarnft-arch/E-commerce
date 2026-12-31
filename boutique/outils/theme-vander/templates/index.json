@@ -210,13 +210,13 @@
             "text_position_horizontal": "start",
             "text_position_vertical": "end",
             "text_background": true,
-            "text_background_color": "#F3F5F7",
+            "text_background_color": "#07080A",
             "text_color": "#F3F5F7",
             "image_ratio": "portrait",
             "width": "custom",
             "custom_width": 46,
             "width_mobile": "fill",
-            "slider_handle_color": "#F3F5F7"
+            "slider_handle_color": "#1F5BFF"
           }
         },
         "texte": {
@@ -258,23 +258,17 @@
                 "gilets": {
                   "type": "button",
                   "settings": {
-                    "label": "Voir les gilets",
-                    "link": "shopify://collections/gilets",
-                    "style_class": "button-custom",
-                    "custom_button_background": "#F3F5F7",
-                    "custom_button_text": "#F3F5F7",
-                    "custom_button_border": "#F3F5F7"
+                    "label": "Voir les ensembles",
+                    "link": "#ensembles",
+                    "style_class": "button"
                   }
                 },
                 "vestes": {
                   "type": "button",
                   "settings": {
-                    "label": "Voir les vestes",
-                    "link": "shopify://collections/vestes",
-                    "style_class": "button-custom",
-                    "custom_button_background": "#F3F5F700",
-                    "custom_button_text": "#F3F5F7",
-                    "custom_button_border": "#F3F5F7"
+                    "label": "Version veste",
+                    "link": "#vestes",
+                    "style_class": "button-secondary"
                   }
                 }
               },
