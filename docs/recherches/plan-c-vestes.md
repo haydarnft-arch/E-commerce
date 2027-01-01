@@ -159,3 +159,10 @@ Message à envoyer à Wordans (devis) et à TeamPrinted :
 - Hypothèse de coût : prix + 20 % de TVA + 6 € d'import, 5 % de retours, vente à 79,95 €. A : 23,38 €, X 3,42, 38,63 € avant pub. TeamPrinted reste à 31,43 €, 30,58 €.
 - Les logos de marques, clubs et artistes restent refusés sans autorisation.
 - Question ouverte : l'associé (flockwear78) peut-il floquer lui-même en DTF ? Alors une veste vierge suffit.
+
+### Deuxième analyse de Quartier Thailande (01/01/2027, pages lues)
+- Veste : capuche à cordons, couture horizontale sur la poitrine, zips noirs, poignets élastiques. Marquage : écusson et petit logo devant, nom et numéro au dos, sponsors en option.
+- Boutique néerlandaise. Production 3 à 5 jours puis 7 à 10 jours de livraison, dans le monde entier : https://quartierthailande.com/pages/faq . Pas de remboursement sur le personnalisé. Fournisseur non indiqué. Hypothèse : usine de maillots qui imprime à l'unité.
+- Les vendeurs AliExpress « your logo » ne suffisent pas pour ce niveau (coupes différentes). Veste AliExpress la plus proche de la coupe : 26,29 $, 889 vendues, https://www.aliexpress.com/item/1005007525269775.html (vierge).
+- Piste retenue : usine de maillots et vestes de sport sur Alibaba, recherche par photo, minimum 1 pièce, 5 zones de marquage, envoi direct. Cible : 22,80 € livré et marqué (X 3,5 à 79,95 €) ; encore 32 € avant pub à 30 € livré.
+- Flocage en France sur la veste à 26,29 $ : environ 50,50 € de coût (flocage 9 € et envoi 6 € supposés), 11,51 € avant pub. Trop juste à l'unité.
