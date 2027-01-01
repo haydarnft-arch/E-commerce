@@ -6,6 +6,8 @@
 > Reprends mon projet e-commerce. Récupère la branche claude/sweet-wright-23wptw (git fetch origin claude/sweet-wright-23wptw puis git checkout), lis docs/REPRISE.md, docs/MISSION.md et docs/FILE-DE-TRAVAIL.md, et continue la première tâche non cochée. Enregistre et pousse à chaque étape. Réponds court, en français simple.
 
 ## PAGELUNE : ÉTAT AU 30/12 (soir)
+**01/01, point du soir :** 12 réponses aux clients prêtes, en brouillon : `creations/lampe-lecture/lancement/service-client.md` (calées sur les pages en ligne : 48 h, 7 à 12 jours, 30 jours). La réponse 7 (piles) change si Runtow confirme qu'elles sont incluses. À rappeler le 2 janvier : relancer Runtow. Une autre session dit avoir fini une refonte de Vander en brouillon : ne pas y toucher ici.
+
 **31/12, point du soir :** liste de contrôle des lampes à la réception, en brouillon : `creations/lampe-lecture/lancement/a-la-reception.md`. La commande reste à décider par l'utilisateur.
 
 **31/12 : TikTok gratuit.** L'utilisateur a demandé si c'était possible : oui, à côté de Google, avec la vraie lampe en main. Brouillon : `creations/lampe-lecture/lancement/tiktok-30-videos.md`. Rien de publié, il n'a pas encore donné son avis dessus.
