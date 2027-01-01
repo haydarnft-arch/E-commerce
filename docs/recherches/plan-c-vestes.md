@@ -1,6 +1,6 @@
 # Plan C : vestes personnalisées avec TeamPrinted (29/12/2026)
 
-> **ABANDONNÉ le 29/12/2026 par l'utilisateur. Ne plus proposer.** Aucune veste trouvée ne lui plaît à un prix qui laisse une marge. Fichiers retirés de `creations/vestes/`, encore dans l'historique git (commit 5089261).
+> **ROUVERT le 01/01/2027 par l'utilisateur** (voir la dernière partie). Il l'avait abandonné le 29/12/2026 : Aucune veste trouvée ne lui plaît à un prix qui laisse une marge. Fichiers retirés de `creations/vestes/`, encore dans l'historique git (commit 5089261).
 
 **Verdict : NON avec Jul, Dragon Ball, logos de clubs et de marques. À TESTER avec des dessins à nous et le texte du client.** Rien n'est construit.
 
@@ -148,3 +148,14 @@ L'utilisateur trouve Yoycol bizarre (« la mise en disposition »). Recherche d'
 
 Message à envoyer à Wordans (devis) et à TeamPrinted :
 > Bonjour, je lance une boutique de vestes personnalisées. Pouvez-vous fournir la veste Elevate Dinlas homme (réf. 38329), noire, avec un marquage DTF dos 28 x 35 cm et un petit marquage poitrine 8 cm ? Merci de me donner : 1) le prix TTC tout compris pour 1, 10 et 50 pièces ; 2) si vous acceptez des commandes à l'unité, avec un motif différent à chaque fois ; 3) si vous envoyez directement à mon client en France, sans votre logo, et à quel prix ; 4) les délais ; 5) les couleurs en stock, dont la blanche ; 6) le prix d'une veste test. Merci.
+
+## Réouverture (01/01/2027)
+- L'utilisateur veut concurrencer Quartier Thailande avec un coupe-vent personnalisé (DTF) et des vidéos gratuites. Il cherche le fournisseur.
+- Nouvelle piste : des vendeurs AliExpress qui annoncent la veste avec le logo du client. Prix lus par outil, à confirmer au panier, marquage peut-être en plus :
+  - A : 15,49 $, 538 vendues, 4,8 : https://www.aliexpress.com/item/1005010271817554.html
+  - B (vierge, la plus proche du style streetwear) : 29,99 $, 195 vendues, 4,8 : https://www.aliexpress.com/item/1005008335909026.html
+  - C : 31,99 $, 481 vendues, 4,8 : https://www.aliexpress.com/item/1005009448792929.html
+  - D : 18,65 $, 581 vendues, 4,9 : https://www.aliexpress.com/item/1005008735610505.html
+- Hypothèse de coût : prix + 20 % de TVA + 6 € d'import, 5 % de retours, vente à 79,95 €. A : 23,38 €, X 3,42, 38,63 € avant pub. TeamPrinted reste à 31,43 €, 30,58 €.
+- Les logos de marques, clubs et artistes restent refusés sans autorisation.
+- Question ouverte : l'associé (flockwear78) peut-il floquer lui-même en DTF ? Alors une veste vierge suffit.
