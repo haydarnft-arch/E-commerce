@@ -186,8 +186,11 @@ Message à envoyer à Wordans (devis) et à TeamPrinted :
 
 ### Recherche à 5 agents (01/01/2027) : photos regardées, prix lus, totaux calculés (pas de panier réel)
 Base : 79,95 €, 5 % de retours, 1 $ = 0,935 €.
-- **Yoycol 2MHPJR90, bomber délavé gris anthracite, DTF** : https://www.yoycol.com/product_detail/2MHPJR90/Mens-Fleece-Lined-Vintage-Wash-Zip-Hoodie-360GSM-DTF . 15,66 $ + dès 1,50 $ par emplacement + port 13,73 $. La photo montre 2 logos poitrine, 2 manches et le dos. Avec TVA 20 % et 3 € de douane (supposés) : 36,77 € en dos + 1 poitrine, 41,84 € en 5 emplacements. Une couleur, molleton, sans capuche.
+- **Yoycol 2MHPJR90, bomber délavé gris anthracite, DTF** : https://www.yoycol.com/product_detail/2MHPJR90/Mens-Fleece-Lined-Vintage-Wash-Zip-Hoodie-360GSM-DTF . 15,66 $ + dès 1,50 $ par emplacement + port 13,73 $. La photo montre 2 logos poitrine, 2 manches et le dos. Avec TVA 20 % et 3 € de douane (supposés) : 36,77 € en dos + 1 poitrine, 41,82 € en 5 emplacements. Une couleur, molleton, sans capuche.
 - **Yoycol 2MJKJR29, sweat zippé à capuche délavé** : 18,60 $, 40,08 € en dos + poitrine.
 - **Tapstitch RQ0019, veste football rétro** : 36 à 43 € ; **UT0298, veste à capuche** : 43 à 51 € (taxes : le site se contredit).
 - PrintKK 9R3M5C, coupe-vent imprimé partout : 32,10 € en L ; même famille que le modèle rejeté.
 - Écartés : Printful (environ 51 €), Printify, Gelato, Hoplix, PodPartner. Alibaba : captcha. AliExpress 1005013913018138 : belle mais vierge.
+- Wordans BY151 (coupe-vent noir, belle, imprimée à l'unité) : https://www.wordans.fr/build-your-brand-by151-veste-eco-active-en-fibres-recyclees-516601 . 30,89 € + dos 15,13 € + poitrine 10,61 € + port 4,62 € = 61,25 €. Trop cher ; envoi en colis neutre non confirmé.
+- B&C BC630 vierge 13,63 € : https://www.wordans.fr/b-c-bc630-coupe-vent-impermeable-662874 . Seulement avec un atelier qui imprime et expédie, non trouvé.
+- **Choix proposé : bomber Yoycol 2MHPJR90.** Reste à confirmer : total au panier, taille du dos, une veste test. Accord de l'utilisateur attendu, rien commandé.
