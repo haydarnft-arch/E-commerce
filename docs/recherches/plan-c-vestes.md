@@ -166,3 +166,9 @@ Message à envoyer à Wordans (devis) et à TeamPrinted :
 - Les vendeurs AliExpress « your logo » ne suffisent pas pour ce niveau (coupes différentes). Veste AliExpress la plus proche de la coupe : 26,29 $, 889 vendues, https://www.aliexpress.com/item/1005007525269775.html (vierge).
 - Piste retenue : usine de maillots et vestes de sport sur Alibaba, recherche par photo, minimum 1 pièce, 5 zones de marquage, envoi direct. Cible : 22,80 € livré et marqué (X 3,5 à 79,95 €) ; encore 32 € avant pub à 30 € livré.
 - Flocage en France sur la veste à 26,29 $ : environ 50,50 € de coût (flocage 9 € et envoi 6 € supposés), 11,51 € avant pub. Trop juste à l'unité.
+
+### Grossistes européens (01/01/2027, extraits de recherche)
+- L'utilisateur ne croit pas trouver sur Alibaba. Autre voie : veste vierge achetée en France et floquée par l'associé (flockwear78), sans stock.
+- Roly Angelo, capuche, unisexe : 18,24 € TTC l'unité (moins de 50 pièces), https://flashtextile.fr/produit/coupe-vent-a-capuche-unisexe . B&C à capuche : 35,65 €, https://www.tenuecomplete.com/90-coupe-vent . Photos non vues.
+- Coût avec planche DTF A3 à 8 € (https://m8d.io/fr/imprimante-dtf/ , extrait), petit marquage 3 € et envoi 6 € (supposés), sans rémunérer l'associé, 5 % de retours, 79,95 € : Roly 35,24 € de coût, 26,77 € avant pub ; B&C 52,65 €, 9,36 €.
+- Pistes : demander à l'associé ses fournisseurs ; acheter une veste Quartier Thailande pour lire l'étiquette et l'expéditeur.
