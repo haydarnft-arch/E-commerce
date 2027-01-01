@@ -3,7 +3,7 @@
 Fichier de passage de relais entre les deux comptes Claude. À lire en premier, à mettre à jour avant chaque fin de travail.
 Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 
-**Dernière mise à jour :** 31/12/2026, pub Vander refaite en un seul plan continu (`vander-matrix.mp4`).
+**Dernière mise à jour :** 01/01/2027, tableau de recherche produit créé (`recherche-produit/`).
 
 ## Projet en cours
 **Pack sacoche + portefeuille homme** (`docs/PRODUIT-CHOISI.md`). Décision du 24/12 : plus de recherche ouverte, échantillon d'abord.
@@ -14,6 +14,7 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 3. Comparer les réponses des vendeurs dès qu'elles arrivent
 
 ## Attend l'utilisateur
+- Tableau de recherche produit : accès à la bibliothèque Meta et à TrendTrack, ou liens de pubs à coller dans l'onglet `Pubs`
 - Envoyer le message de `docs/PRODUIT-CHOISI.md` à 5 vendeurs Alibaba
 - Réponses de IKAO, Frilivin et du fournisseur chinois (Vander)
 - SIRET
@@ -60,3 +61,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 31/12/2026 : pub Vander refaite en 15 s après retours de l'utilisateur : `creations/vander/tunnel-couleurs/vander-tunnel-15s.mp4` (remplace la version de 35 s). 3 slaloms maximum par ensemble, vrais ralentis avec zoom lent et décor qui avance, caméra qui tremble, 4 nouveaux angles (3/4 dos, côté, 3/4 face, ras du sol), le scooter ne s'arrête jamais. Ordre kaki, bordeaux, marine, gris. Montage : `montage/15s/` (`python3 -I montage15.py plan.json sortie.mp4`). L'utilisateur a rajouté 110 000 crédits ElevenLabs ; il en reste 91 171. Environ 7 800 crédits partis sans correspondre à nos générations : à vérifier par l'utilisateur. Attend son avis.
 - 31/12/2026 : pub Vander refaite en 25 s après retours de l'utilisateur : `creations/vander/tunnel-couleurs/vander-tunnel-25s.mp4` (remplace la version de 15 s). Environ 6 s par ensemble. Angle 3/4 dos incohérent supprimé et remplacé par un scooter dans l'axe de la route ; angle de face ajouté pour kaki et bordeaux ; plan rapproché gris ajouté ; aucun tremblement pendant les ralentis, tremblement réduit ailleurs. Scripts et sources dans `montage/25s/`. Ne pas utiliser le début du clip `g2v` : une marque de casque y apparaît. Au moment de publier sur TikTok, activer « Contenu généré par l'IA ».
 - 31/12/2026 : version 25 s refusée par l'utilisateur (images figées, coupures). Refaite en plan continu, 27 s : `creations/vander/tunnel-couleurs/vander-matrix.mp4`. Vrai ralenti, habit qui change en 0,2 s, kaki → bordeaux → marine → gris. Méthode : 4 prises enchaînées (chacune part de la dernière image de la précédente), habit tourné en bleu vif puis recoloré sans crédit (`montage/matrix/matrix.py`, `teinte.py`). Ce bleu vif n'est pas un produit et n'apparaît pas dans la vidéo. Crédits ElevenLabs : environ 11 restants. Attend l'avis de l'utilisateur.
+- 01/01/2027 : tableau de recherche produit créé sur le modèle Zecom (captures de l'utilisateur) : `recherche-produit/tableau-recherche-produit.xlsx`, 18 produits, prix AliExpress lus le jour même, prix concurrents, X, marge, emplacements AD1 à AD15 remplis seuls depuis l'onglet `Pubs`. 5 pubs Google déjà lues ; 0 pub Meta (facebook.com et TrendTrack bloqués, Brandsearch à 0 crédit). Alibaba : contrôle anti-robot, liens de recherche seulement. Ne pas relancer `construire.py` après une saisie : il écrase le fichier.
