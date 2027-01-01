@@ -14,6 +14,7 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 3. Comparer les réponses des vendeurs dès qu'elles arrivent
 
 ## Attend l'utilisateur
+- Applique murale : envoyer au vendeur le message de `creations/applique/fiche-produit.md`, donner le prix de la couleur choisie
 - Tableau de recherche produit : pubs Meta à remplir depuis son PC (session locale avec son Chrome connecté à TrendTrack), ou liens et captures envoyés ici
 - Envoyer le message de `docs/PRODUIT-CHOISI.md` à 5 vendeurs Alibaba
 - Réponses de IKAO, Frilivin et du fournisseur chinois (Vander)
@@ -70,3 +71,4 @@ Le détail des tâches reste dans `docs/FILE-DE-TRAVAIL.md`.
 - 01/01/2027 : captures TrendTrack de Lumixia envoyées par l'utilisateur (estimations de l'outil). Visites : 2,7k juin, 2,1k juil., 470 août, 2,7k sept., 1,2k oct., 11k nov. Ventes estimées 24 k$ en novembre seulement. Meta : 257 pubs lancées en 6 mois, 0 active. Google : 13 actives, 12 à 14 en continu depuis fin octobre, France. Lecture : bon signe pour Google Shopping, mais pic de fin d'année et trafic faible le reste du temps. Décision : test limité, pas de gros lancement. Port annoncé par l'utilisateur : 6 €, à confirmer pour les 2 appliques.
 - 01/01/2027 : 2e capture TrendTrack de Lumixia (ventes par jour, estimées) : 48 $ en octobre, 932 $ mi-novembre, plateau à 1 800 $ de fin novembre à environ le 20/12, puis 1 200 $, 808 $ le 01/01. CORRIGE la ligne précédente : les 24 k$ sont le rythme du 01/01 (808 x 30), pas les ventes de novembre. Les 13 pubs Google tournaient dès fin octobre sans ventes visibles ; la montée suit le pic des pubs Meta (43 actives mi-novembre) et la baisse suit leur arrêt. Donc ne pas conclure que Google seul fait vendre. Décision inchangée : test limité, après panier AliExpress et papiers CE.
 - 01/01/2027 : courbe Meta par jour de Lumixia : pic à 46 pubs vers le 10/11, environ 6 dès le 10/12, alors que les ventes estimées restent à 1 800 $ par jour jusque vers le 18/12. Le rôle de Meta n'est donc pas prouvé (l'utilisateur avait raison d'en douter), celui de Google non plus : saison possible, budgets inconnus. Google Shopping en premier, inchangé.
+- 01/01/2027 : l'utilisateur confirme 6 € de port pour les 2 appliques. Coût du duo 19,71 € si l'applique est bien à 7,33 $ : X 4,05 et 20 € de marge avant pub à 79,90 €. Sous la limite de 24 €. Fiche produit en brouillon et message vendeur dans `creations/applique/fiche-produit.md`. Rien de publié, rien de commandé. Tableau en ligne à jour.
