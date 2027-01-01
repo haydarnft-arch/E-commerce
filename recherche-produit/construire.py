@@ -62,8 +62,8 @@ REG = [("1 dollar en euros",0.935,"0.000","BCE, 24/12/2026 (Officiel, relevé da
 ("Douane et frais par colis (€)",5,EUR,"3 € + 2 € par type d'article (Officiel, douane.gouv.fr)."),
 ("Réserve casse (€)",3,EUR,"Hypothèse de tes notes."),
 ("Commandes remboursées",0.10,"0%","Hypothèse. Mettre 15 % pour un vêtement."),
-("X minimum pour lancer",3,"0.0","Ta règle : coût x3 minimum."),
-("Marge avant pub minimum (€)",20,EUR,"Hypothèse, à ajuster selon ton coût de pub réel."),
+("X minimum (produit cashflow)",3.5,"0.0","Ta règle du 01/01/2027 : 3,5 minimum."),
+("Marge avant pub minimum (€)",0,EUR,"Ta règle est le X. Ce second filtre est coupé à 0, remets un montant pour l'activer."),
 ("Pubs Meta actives pour « À tester »",3,"0","CLAUDE.md / guide des captures : 3 ou plus."),
 ("Pubs Meta actives pour « URGENT »",10,"0","Choix de départ, à ajuster.")]
 for j,h in enumerate(("Réglage","Valeur","Origine")): put(R,f"{'ABC'[j]}3",h,True,"FFFFFF",NOIR)
@@ -125,7 +125,7 @@ pub=f"Pubs!$M$2:$M${M+1}"
 for i in range(2,N+2):
     ok=f'$A{i}=""'
     put(P,f"E{i}",f'=IF({ok},"",IF(COUNTIFS(Pubs!$A$2:$A${M+1},$A{i},Pubs!$C$2:$C${M+1},"Meta")=0,"?",COUNTIFS(Pubs!$A$2:$A${M+1},$A{i},Pubs!$C$2:$C${M+1},"Meta",Pubs!$H$2:$H${M+1},"Oui")))',al="center",bold=True)
-    put(P,f"F{i}",f'=IF({ok},"",IF(BX{i}="Oui","STOP",IF(NOT(ISNUMBER(E{i})),"Pubs à vérifier",IF(OR(J{i}="",BU{i}=""),"Prix à compléter",IF(AND(E{i}>={K["urgent"]},J{i}>={K["xmin"]},BU{i}>={K["margemin"]}),"URGENT : à lancer",IF(AND(E{i}>={K["tester"]},J{i}>={K["xmin"]},BU{i}>={K["margemin"]}),"À tester","À surveiller"))))))',al="center",bold=True)
+    put(P,f"F{i}",f'=IF({ok},"",IF(BX{i}="Oui","STOP",IF(OR(J{i}="",BU{i}=""),"Prix à compléter",IF(ROUND(J{i},2)<{K["xmin"]},"X trop bas",IF(NOT(ISNUMBER(E{i})),"Pubs à vérifier",IF(AND(E{i}>={K["urgent"]},J{i}>={K["xmin"]},BU{i}>={K["margemin"]}),"URGENT : à lancer",IF(AND(E{i}>={K["tester"]},J{i}>={K["xmin"]},BU{i}>={K["margemin"]}),"À tester","À surveiller")))))))',al="center",bold=True)
     put(P,f"G{i}",P[f"G{i}"].value,color=LIEN,bg=SAISIE)
     put(P,f"H{i}",f'=IF({ok},"",IFERROR(INDEX(Fournisseurs!$K$2:$K${N+1},MATCH($A{i},Fournisseurs!$A$2:$A${N+1},0)),""))',fmt=EUR)
     put(P,f"J{i}",f'=IF(OR({ok},H{i}="",AND(BT{i}="",I{i}="")),"",IF(BT{i}<>"",BT{i},I{i})/H{i})',fmt="0.00",al="center",bold=True)
@@ -152,7 +152,7 @@ liste(U,f"A2:A{M+1}",f"Products!$A$2:$A${N+1}"); liste(U,f"C2:C{M+1}",["Meta","G
 def regle(ws,ref,f,bg,fg="000000"): ws.conditional_formatting.add(ref,FormulaRule(formula=[f],fill=PatternFill("solid",bgColor=bg),font=Font(color=fg)))
 for n,bg,fg in PAYS: regle(P,f"C2:C{N+1}",f'$C2="{n}"',bg,fg)
 for n,bg in NIC: regle(P,f"D2:D{N+1}",f'$D2="{n}"',bg)
-for n,bg,fg in (("URGENT : à lancer","CC0000","FFFFFF"),("À tester","38761D","FFFFFF"),("À surveiller","F6B26B","000000"),("Pubs à vérifier","CFE2F3","000000"),("Prix à compléter","FFF2CC","000000"),("STOP","434343","FFFFFF")): regle(P,f"F2:F{N+1}",f'$F2="{n}"',bg,fg)
+for n,bg,fg in (("URGENT : à lancer","CC0000","FFFFFF"),("À tester","38761D","FFFFFF"),("À surveiller","F6B26B","000000"),("Pubs à vérifier","CFE2F3","000000"),("Prix à compléter","FFF2CC","000000"),("X trop bas","F4CCCC","990000"),("STOP","434343","FFFFFF")): regle(P,f"F2:F{N+1}",f'$F2="{n}"',bg,fg)
 regle(P,f"J2:J{N+1}",'AND(ISNUMBER($J2),$J2>=4.5)',"00E000"); regle(P,f"J2:J{N+1}",'AND(ISNUMBER($J2),$J2>=3)',"93C47D"); regle(P,f"J2:J{N+1}",'ISNUMBER($J2)',"F6B26B")
 regle(P,f"BU2:BU{N+1}",'AND(ISNUMBER($BU2),$BU2<Réglages!$B$11)',"F4CCCC"); regle(P,f"BU2:BU{N+1}",'ISNUMBER($BU2)',"D9EAD3")
 for a in range(15):
@@ -188,7 +188,7 @@ TX=[("Mode d'emploi",1),("Ajouter une pub (onglet Pubs)",1),("1. Dans Products, 
 ("X : notre prix divisé par le COGS. Sans notre prix, c'est le prix du concurrent.",0),
 ("COGS : prix affiché sur AliExpress + port estimé. Le port n'est pas un devis et le prix peut changer selon la variante ou le pays.",0),
 ("Marge avant pub : après TVA, cotisations, paiement, douane, casse et retours. La pub n'est pas encore payée.",0),
-("Priorité : STOP si bloquant, sinon selon les pubs Meta, le X et la marge. Les seuils se changent dans Réglages.",0),
+("Priorité : STOP si bloquant, « X trop bas » sous 3,5, sinon selon les pubs Meta. Les seuils se changent dans Réglages.",0),
 ("« ? » dans une colonne Spend : donnée non lue, jamais inventée.",0)]
 for i,(t,b) in enumerate(TX,1): put(G,f"A{i}",t,bool(b),size=13 if i==1 else 10,al="wrap")
 G.column_dimensions["A"].width=130
