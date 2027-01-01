@@ -172,3 +172,14 @@ Message à envoyer à Wordans (devis) et à TeamPrinted :
 - Roly Angelo, capuche, unisexe : 18,24 € TTC l'unité (moins de 50 pièces), https://flashtextile.fr/produit/coupe-vent-a-capuche-unisexe . B&C à capuche : 35,65 €, https://www.tenuecomplete.com/90-coupe-vent . Photos non vues.
 - Coût avec planche DTF A3 à 8 € (https://m8d.io/fr/imprimante-dtf/ , extrait), petit marquage 3 € et envoi 6 € (supposés), sans rémunérer l'associé, 5 % de retours, 79,95 € : Roly 35,24 € de coût, 26,77 € avant pub ; B&C 52,65 €, 9,36 €.
 - Pistes : demander à l'associé ses fournisseurs ; acheter une veste Quartier Thailande pour lire l'étiquette et l'expéditeur.
+
+### Plus d'associé : atelier qui imprime à l'unité et envoie au client (01/01/2027, extraits de recherche)
+- **L'utilisateur n'a plus d'associé floqueur. Ne plus proposer cette voie.**
+- RETIRÉ : Roly Angelo (60 g/m², fermeture et élastiques contrastés, https://roly.eu/fr/model_CB5088 ). Proche du style TeamPrinted que l'utilisateur trouve moche.
+- **Service trouvé : Tunetoo (France).** Colis neutre, bon de livraison sans prix, commandes automatiques par Shopify ou API, production 3 à 7 jours ouvrés puis 24 à 72 h, port domicile affiché 4,99 € : https://www.tunetoo.com/print-on-demand-france.php et https://www.tunetoo.com/api-tunetoo-doc.php . Prix du grand dos et possibilité sur coupe-vent : non trouvés.
+- Ses coupe-vents ne ressemblent pas à celui de Quartier Thailande : K616 et Sirocco (capuche cachée dans le col, dès 11,60 à 11,70 €), Stanley/Stella STJU819 rembourré (dès 39,40 €).
+- À demander : peuvent-ils commander une autre veste chez leurs grossistes (ex. Elevate Dinlas 38329) et l'imprimer à l'unité ? Plafond : 35 € tout compris pour garder 27 €.
+- Autres ateliers à contacter : imprime-ton-tshirt.fr (dropshipping, Marseille), tissus-print.com.
+- Blocage : la session « Default » ne peut pas ouvrir ces sites ni voir leurs photos. L'environnement « E-commerce » a un accès réseau complet.
+
+**Reprise dans une session « E-commerce » :** parcourir les catalogues (Tunetoo, Imprime-ton-tshirt, Tissus Print, grossistes, usines de maillots), regarder les photos, garder seulement les vestes qui ressemblent à `https://quartierthailande.com/products/windbreaker-v2-black` (capuche à cordons, couture poitrine, zips ton sur ton), imprimables à l'unité et envoyées au client, 35 € maximum.
