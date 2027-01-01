@@ -194,3 +194,13 @@ Base : 79,95 €, 5 % de retours, 1 $ = 0,935 €.
 - Wordans BY151 (coupe-vent noir, belle, imprimée à l'unité) : https://www.wordans.fr/build-your-brand-by151-veste-eco-active-en-fibres-recyclees-516601 . 30,89 € + dos 15,13 € + poitrine 10,61 € + port 4,62 € = 61,25 €. Trop cher ; envoi en colis neutre non confirmé.
 - B&C BC630 vierge 13,63 € : https://www.wordans.fr/b-c-bc630-coupe-vent-impermeable-662874 . Seulement avec un atelier qui imprime et expédie, non trouvé.
 - **Choix proposé : bomber Yoycol 2MHPJR90.** Reste à confirmer : total au panier, taille du dos, une veste test. Accord de l'utilisateur attendu, rien commandé.
+
+### Recherche mondiale de coupe-vent (01/01/2027) : choix PrintKK 9R3M5C
+**Consigne de l'utilisateur : uniquement un coupe-vent personnalisable au même détail que Quartier Thailande. Il gère lui-même persona, angles, marketing et CRO. Bomber abandonné.**
+- **Choix : https://www.printkk.com/product/info/mens-hooded-windbreaker** . Face-à-face des photos : capuche à cordons, zip central noir, poignets élastiques, ourlet droit comme Quartier Thailande. Différences : pas de couture horizontale, poches à rabat au lieu de zips noirs, intérieur et zones non imprimées blancs.
+- Lu : 15,49 $ de XS à 6XL, sublimation sur toute la surface (nom, numéro, écusson, sponsors sans supplément affiché), aucun logo PrintKK dans le colis, défaut signalé sous 30 jours, pas de reprise si la taille ne va pas (https://www.printkk.com/policy/returns ). Livré en L : 32,10 € (TVA et douane estimées), 29,91 € avant pub à 79,95 €.
+- Taille petit : tour de poitrine L 103 cm, XL 110,5 cm.
+- Commande personnalisée : produit modèle sur Shopify, puis remplacer le dessin dans la commande et payer, à la main (https://www.printkk.com/help/products/1821347686071087132 ). API non lue.
+- Conseil : crème, menthe, rose (zip noir comme eux) ; éviter le noir intégral tant qu'il n'est pas vu en vrai.
+- Éliminés : TKNP (10 pièces), Meinhard Thaïlande (10 pièces), usines de Sialkot (10 à 50 pièces), HAMCO (34,99 $ à partir de 101 pièces), iqoniq Logan (28,95 € HT vierge). Pologne : impression dès 1 pièce (iShirt, Promostars 51002, 60,98 à 84,08 zł) mais envoi au client en France non trouvé.
+- Reste : une veste test, pas commandée.
