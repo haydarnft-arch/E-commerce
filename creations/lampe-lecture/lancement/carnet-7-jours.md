@@ -49,7 +49,7 @@ Lots seulement, 259,56 € payés (calcul avec 16,64 € de marge par vente) :
 Une lampe seule rapporte 12,34 € au lieu de 16,64 €. Si Google dépense moins que prévu, je refais le calcul avec la vraie dépense.
 
 ## L'argent à avancer
-Tu paies le vendeur à chaque commande, avant que Shopify te verse l'argent du client. Le délai du premier versement est **à lire dans Shopify quand le paiement sera activé**.
+Tu paies le vendeur à chaque commande, avant que Shopify te verse l'argent du client. Compte environ 3 jours plus la banque ([Shopify](https://help.shopify.com/en/manual/payments/shopify-payments/supported-countries/france/payouts), Officiel, noté dans `docs/recherches/obligations-lancement.md`), à vérifier dans ton compte une fois le paiement activé.
 
 | Lots vendus | À avancer au vendeur | En plus de la pub (259,56 €) |
 |---|---|---|
