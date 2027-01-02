@@ -2,7 +2,7 @@
 
 - Fiche : https://www.printkk.com/product/info/mens-hooded-windbreaker
 - Imprimé partout (sublimation), un seul modèle, tailles XS à 6XL, 95 % polyester et 5 % élasthanne. Zip et cordons noirs.
-- Fichiers JPG ou PNG, 150 dpi minimum, RVB. Aucun gabarit fourni : tailles des zones à lire dans leur outil (design-maker-v2.printkk.com, bloqué depuis Claude).
+- Fichiers JPG ou PNG, 150 dpi minimum, RVB. Aucun gabarit fourni : tailles des zones à lire dans leur outil (design-maker-v2.printkk.com : compte PrintKK obligatoire, donc captures de l’utilisateur).
 - Position du dessin non garantie au millimètre : rien de vital sur les coutures ni sur le zip.
 - Règle : dessins à nous seulement, aucun logo de marque, de club ou de fédération.
 
