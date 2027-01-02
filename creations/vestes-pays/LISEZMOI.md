@@ -11,5 +11,5 @@
 
 ## Modèle validé (Tunisie, 02/01/2027) : `tunisie/VALIDE-versions-1-et-2.png`
 - Version 1 : couleur unie, fine bande claire le long des manches, petite carte du pays sur le cœur, carte moyenne et nom du pays en petites capitales dans le dos.
-- Version 2 : dégradé lisse sans motif, nom en arabe d'un côté de la poitrine, carte de l'autre, nom en arabe seul dans le dos.
+- Version 2 : dégradé lisse de DEUX couleurs maximum (trois = rejeté), sans motif, nom en arabe d'un côté de la poitrine, carte de l'autre, nom en arabe seul dans le dos.
 - Rejetés : chevaux, aigle, illustrations, grand texte sur le devant, dessins faits en code. Tout doit rester propre.
